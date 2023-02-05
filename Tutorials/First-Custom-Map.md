@@ -130,7 +130,7 @@ A level can be ended using a `Complete Area` trigger, or with a `Crystal Heart` 
 The standard way of preventing the player from returning to a previous room is to place an `Invisible Barrier` just off-screen of the room you want the player to stay in. The barrier will only be loaded when they enter the room, so it will not prevent them from leaving the previous room.
 
 ## What's ____ called?
-If you're unsure what an entity is called, make sure to check the vanilla [Entity and Trigger List:link:](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation) and the [Custom Entity List:link:](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog) for modded entities.
+If you're unsure what an entity is called, make sure to check the vanilla [Entity and Trigger List:link:](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation) and the [Custom Entity List:link:](https://max480.ovh/celeste/custom-entity-catalog) for modded entities.
 
 
 ### Make sure to check out the sidebar of this wiki for many more resources!
