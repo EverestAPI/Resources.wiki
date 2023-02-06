@@ -1,6 +1,6 @@
 # What is an everest.yaml?
 
-An everest.yaml is a file within your mod that tells Everest information about your mod it needs to be able to load and run it. If you want to make sure your yaml is structured correctly, use the [everest.yaml Validator](https://max480-random-stuff.appspot.com/celeste/everest-yaml-validator). You can also find an example to get you started at the bottom of this page.
+An everest.yaml is a file within your mod that tells Everest information about your mod it needs to be able to load and run it. If you want to make sure your yaml is structured correctly, use the [everest.yaml Validator](https://max480.ovh/celeste/everest-yaml-validator). You can also find an example to get you started at the bottom of this page.
 
 ## Name
 
