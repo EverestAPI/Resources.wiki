@@ -40,7 +40,7 @@
 [**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
 [**Overworld Customisation**](Overworld-Customisation)  
 [**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
-[**Custom Entity List**:link:](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)  
+[**Custom Entity List**:link:](https://max480.ovh/celeste/custom-entity-catalog)  
 [**Ahorn Scripts**](Ahorn-Scripts)  
 
 ## Graphics
