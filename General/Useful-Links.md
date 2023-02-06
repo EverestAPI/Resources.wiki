@@ -22,7 +22,7 @@ Olympus (formerly "the Everest installer") will auto-download and verify the .zi
 ### [Everest Wiki](https://github.com/EverestAPI/Resources/wiki)
 You're here right now! This is a great resource for documentation and info on everything modding related.
 
-### [Glossary of all Custom Entities](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)
+### [Glossary of all Custom Entities](https://max480.ovh/celeste/custom-entity-catalog)
 This list is auto-generated and contains an up-to-date listing of every custom entity you can use.
 Search through it to figure out which helper to use to get a certain feature.
 
