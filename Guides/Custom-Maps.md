@@ -51,7 +51,7 @@ From the Chapter Selection Screen (where you can navigate between different chap
 
 
 ## Adding Custom Entities
-Custom entites can be added to the game using "Helper" mods. Many helper mods are already available for use on [GameBanana:link:](https://gamebanana.com/mods/cats/5081). A full list of all currently registered custom entites can be found in the [Custom Entity Catalog:link:](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog).
+Custom entites can be added to the game using "Helper" mods. Many helper mods are already available for use on [GameBanana:link:](https://gamebanana.com/mods/cats/5081). A full list of all currently registered custom entites can be found in the [Custom Entity Catalog:link:](https://max480.ovh/celeste/custom-entity-catalog).
 
 To use a helper mod in your map, make sure you have it installed, reload Lönn, and any custom entities or triggers should automatically be loaded by the editor.
 
