@@ -1,6 +1,6 @@
 <!--
 This page is parsed automatically to add links to the Custom Entity Catalog.
-(https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)
+(https://max480.ovh/celeste/custom-entity-catalog)
 
 Any additions must follow the specific structure of:
 
@@ -47,7 +47,7 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Documentation](https://github.com/EverestAPI/ModResources/wiki/Jackal)
 
 ## LuaCutscenes
-- [Mod Documentation](https://storage.googleapis.com/lua-cutscenes-documentation/index.html)
+- [Mod Documentation](https://max480.ovh/lua-cutscenes-documentation/index.html)
 - [Lua Documentation](https://www.lua.org/pil/1.html)
 - [Examples](https://github.com/Cruor/LuaCutscenes/tree/master/LuaCutscenes/Assets/LuaCutscenes/examples)
 
