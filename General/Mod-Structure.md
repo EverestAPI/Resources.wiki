@@ -123,7 +123,7 @@ All custom graphics go to `Mods/yourmodname/Graphics`. For example,
 - if you want to add decals, drop them in `Mods/yourmod/Graphics/Atlases/Gameplay/decals/yournickname/yourcampaignname/decal.png`. The decal's dimensions should be multiples of 16.
 - if you want to add stylegrounds, drop them in `Mods/yourmod/Graphics/Atlases/Gameplay/bgs/yournickname/yourcampaignname/bg.png`
 - to add Everest custom NPC textures, drop the frames in `Mods/yourmod/Graphics/Atlases/Gameplay/characters/yournickname/yourcampaignname/animXX.png` then use `yournickname/yourcampaignname/anim` in the NPC's properties.
-- to add a custom icon to your map, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areas/yournickname/yourcampaignname/mymapicon.png` and set the "title banner icon" to `areas/yournickname/yourcampaignname/mymapicon` in your map's metadata in Ahorn.
+- to add a custom icon to your map, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areas/yournickname/yourcampaignname/mymapicon.png` and set the "title banner icon" to `areas/yournickname/yourcampaignname/mymapicon` in your map's metadata in Lönn.
 
 **You should always have your nickname and campaign name in the path to prevent conflicts.**
 
@@ -133,7 +133,7 @@ If you are code modding, you can access those textures in code as well: check [A
 
 _Check the [Audio: How Tos](Adding-Custom-Audio) to learn how to make a custom bank file._
 
-Once you built a bank with your custom audio, drop the .bank and .guids.txt file to the `Mods/yourmod/Audio` directory: `Mods/yourmod/Audio/yournickname_yourcampaignname.bank` and `.guids.txt`. Everest will load the bank, and you will be able to use events in it as background music in Ahorn, or in code mods.
+Once you built a bank with your custom audio, drop the .bank and .guids.txt file to the `Mods/yourmod/Audio` directory: `Mods/yourmod/Audio/yournickname_yourcampaignname.bank` and `.guids.txt`. Everest will load the bank, and you will be able to use events in it as background music in Lönn, or in code mods.
 
 ### Adding Custom Tutorial Ghosts
 
@@ -143,7 +143,7 @@ Move this file to `Mods/yourmod/Tutorials/yournickname/yourcampaignname/tutorial
 
 ## Using Helper Mods
 
-When making maps, you can use helper mods: you can find the list [on GameBanana, under the Game files category](https://gamebanana.com/gamefiles/games/6460). Just install one of them as you would install any other mod and restart Ahorn to access the entities/triggers it provides.
+When making maps, you can use helper mods: you can find the list [on GameBanana, under the Game files category](https://gamebanana.com/gamefiles/games/6460). Just install one of them as you would install any other mod and restart Lönn to access the entities/triggers it provides.
 
 When you use something from a helper, you must _add a dependency_ to this helper, to be sure that people that play your map also have it installed. To do that:
 - open the helper's zip, and open its everest.yaml. You should see something like this:

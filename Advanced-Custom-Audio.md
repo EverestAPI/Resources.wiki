@@ -31,18 +31,18 @@ Understanding how parameters interact with the game's code and their purpose in 
 
 If you have followed the [Adding Custom Audio](https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio) page, then you have already implemented a basic parameter: ``fade``:
 * You created a curve that changed the volume of the event based on the value of ``fade``, where a value of 1 corresponded to 0 dB (full volume) and a value of 0 corresponded to -∞ dB (no volume). In FMOD, this is referred to as **automation**, and many different properties of an event and its audio can be controlled in this way.
-* You could now adjust the volume of the music in-game using the Music Fade Trigger in Ahorn. This is because when this trigger is entered by the player, the game tells FMOD "change the value of the parameter with the name ``fade`` from this value to that value". Because you specified in FMOD Studio that changing the value of ``fade`` should correspond to a change in volume according to the curve, the FMOD audio engine carries out that change in volume.
+* You could now adjust the volume of the music in-game using the Music Fade Trigger in Lönn. This is because when this trigger is entered by the player, the game tells FMOD "change the value of the parameter with the name ``fade`` from this value to that value". Because you specified in FMOD Studio that changing the value of ``fade`` should correspond to a change in volume according to the curve, the FMOD audio engine carries out that change in volume.
 
 Thus, the primary function of parameters is to provide an easy link between the game's code and FMOD Studio, so that effects like this volume change can be setup in FMOD Studio using its interface and tools rather than doing so via complicated code, and all the game code has to do is provide the name of a parameter and adjust its value on a certain condition (like entering a trigger). 
 
 Other common examples of these interactions include:
-* The ``Music Progress`` and ``Ambience Progress`` boxes in the Ahorn Room Config tell FMOD to change the value of the parameter specifically named ``progress`` for the music or ambience currently present in that room to the specified value.
-* The ``Music Layer 1`` box in the Ahorn Room Config tells FMOD to change the value of the parameter specifically named ``layer1`` for the music currently present in that room from 0 to 1 (same for Layer 2, Layer 3, etc).
+* The ``Music Progress`` and ``Ambience Progress`` boxes in the Lönn Room Config tell FMOD to change the value of the parameter specifically named ``progress`` for the music or ambience currently present in that room to the specified value.
+* The ``Music Layer 1`` box in the Lönn Room Config tells FMOD to change the value of the parameter specifically named ``layer1`` for the music currently present in that room from 0 to 1 (same for Layer 2, Layer 3, etc).
 * If you go to the event ``music/menu/level_select`` in FMOD Studio, click on the ``moon`` tab and expand the ``main`` and ``moon`` audio tracks, you can see that their volume is automated to be the inverse of each other, meaning when one is active, the other is silent, and they will cross-fade into each other. In-game, when Farewell is selected and the overworld changes, the game code changes the value of the parameter named ``moon`` from 0 to 1, and thus the music changes. You can simulate this yourself in FMOD Studio by playing with the ``moon`` knob at the top.
 
    <img src="https://cdn.discordapp.com/attachments/711541942554722325/877773766778814524/unknown.png" width="45%">
 
-The vanilla triggers and options built into Ahorn have strict definitions for the parameter names that they are set to adjust, and do not take custom arguments. If you're looking to use custom parameters that don't fit these definitions, some community-made helpers provide more flexible triggers that allow you to input whatever parameter name you like, e.g. [Shroom Helper's](https://gamebanana.com/mods/53691) Multilayer Music Fade Trigger and [Communal Helper's](https://gamebanana.com/mods/53697) Music Param Trigger.
+The vanilla triggers and options built into Lönn have strict definitions for the parameter names that they are set to adjust, and do not take custom arguments. If you're looking to use custom parameters that don't fit these definitions, some community-made helpers provide more flexible triggers that allow you to input whatever parameter name you like, e.g. [Shroom Helper's](https://gamebanana.com/mods/53691) Multilayer Music Fade Trigger and [Communal Helper's](https://gamebanana.com/mods/53697) Music Param Trigger.
 
 ***
 
@@ -123,7 +123,7 @@ To add layers to your custom music:
 
       <img src="https://cdn.discordapp.com/attachments/711541942554722325/877794364095606824/unknown.png" width="50%">
 
-   Now, when Layer 1 is called by the game (e.g. through the Ahorn room config window, music layer triggers, etc) this Audio Track will increase from silent (-∞ dB) to the peak volume you specified, and will decrease back to silent in areas it is designated to be turned off.
+   Now, when Layer 1 is called by the game (e.g. through the Lönn room config window, music layer triggers, etc) this Audio Track will increase from silent (-∞ dB) to the peak volume you specified, and will decrease back to silent in areas it is designated to be turned off.
 
 5. Repeat Step 4 for the other Audio Tracks to set them up as their own layers, i.e. in _layer2_, adjust the volume curve for your Layer 2 Audio Track, etc. Don’t touch the volume curve of an Audio Track outside of its _layerX_ parameter, they should remain dotted (this just means that the volume is being controlled by something elsewhere).
 
@@ -215,7 +215,7 @@ To add progression using transitions to your custom music:
 
    <img src="https://cdn.discordapp.com/attachments/711541942554722325/845561505416347658/unknown.png" width="40%">
 
-And that should be it! Use those progression values in the Ahorn room config window, and the music should now progress according to the logic you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing to mimic how the progression value would increase in-game.
+And that should be it! Use those progression values in the Lönn room config window, and the music should now progress according to the logic you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing to mimic how the progression value would increase in-game.
 
 ### Progression using Volume Automation
 
@@ -223,7 +223,7 @@ The use of progression through volume automation is tricky to define, but the be
 
 <img src="https://cdn.discordapp.com/attachments/711541942554722325/883917439480524821/unknown.png" width="55%">
 
-Frankly, this setup is very similar to the use of [layers](#adding-layers-to-music) in other events, but it does allow for more precise control over the speed and volume of each audio track as they fade in and out, and the source audio is arranged differently to how layers are typically arranged. This approach is also one way to add more than four layers to your music to circumvent the limitation of only four layer options being provided in Ahorn's Room Config window.
+Frankly, this setup is very similar to the use of [layers](#adding-layers-to-music) in other events, but it does allow for more precise control over the speed and volume of each audio track as they fade in and out, and the source audio is arranged differently to how layers are typically arranged. This approach is also one way to add more than four layers to your music to circumvent the limitation of only four layer options being provided in Lönn's Room Config window.
 
 To add progression using volume automation to your custom music:
 
@@ -272,7 +272,7 @@ To add progression using volume automation to your custom music:
 
       <img src="https://cdn.discordapp.com/attachments/711541942554722325/883926868678565888/unknown.png" width="50%">
 
-And that should be it! Use those progression values in the Ahorn room config window, and the various Sections should now fade in and out according to the volume automation curves you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing - you should see the knobs on the left for each Audio Track be increased/decreased depending on your setup, and the changes in music will be reflected in real time. I strongly recommend that you read the next sub-section [Adjusting Progression Seek Speed](#adjusting-progression-seek-speed) to properly polish off your audio, but it is optional.
+And that should be it! Use those progression values in the Lönn room config window, and the various Sections should now fade in and out according to the volume automation curves you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing - you should see the knobs on the left for each Audio Track be increased/decreased depending on your setup, and the changes in music will be reflected in real time. I strongly recommend that you read the next sub-section [Adjusting Progression Seek Speed](#adjusting-progression-seek-speed) to properly polish off your audio, but it is optional.
 
 #### Adjusting Progression Seek Speed
 
@@ -318,4 +318,4 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 
 9. Use the FMOD banks tutorial on the [Adding Custom Audio](https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio) page to make a bank file and export your files as normal.
 
-10. In metadata in Ahorn, set your cassette music like you would for normal music.
+10. In metadata in Lönn, set your cassette music like you would for normal music.

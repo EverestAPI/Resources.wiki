@@ -36,11 +36,11 @@ For the platform-specific location of this folder, look [here](https://www.pcgam
 ## Making Maps
 
 ### What do you use to make maps?
-[Ahorn](https://github.com/CelestialCartographers/Ahorn/blob/master/README.md), the community made map making program. It is a visual editor, with full support for modded entities.  
-Ahorn can be installed through [Olympus](https://everestapi.github.io/#olympus) (recommended), or manually by following the instructions on the [README page](https://github.com/CelestialCartographers/Ahorn/blob/master/README.md).
+[Lönn](https://github.com/CelestialCartographers/Loenn/blob/master/README.md), the community made map making program. It is a visual editor, with full support for modded entities.  
+Lönn can be installed through [Olympus](https://everestapi.github.io/#olympus) (recommended), or manually by following the instructions on the [README page](https://github.com/CelestialCartographers/Loenn/blob/master/README.md).
 
 ### How do I play my custom map?
-Once you have Everest installed, you can play your map simply by saving the `.bin` file from Ahorn into the Mods folder inside your Celeste install folder.  
+Once you have Everest installed, you can play your map simply by saving the `.bin` file from Lönn into the Mods folder inside your Celeste install folder.  
 *However*, it is recommended to follow the [Mod Structure](Mod-Structure) guide, since it allows you to do things like add custom assets, change your map's name in-game, and much more.
 
 ### Why do I have to include my nickname and modname in my folders? <a id="conflicts"></a>
@@ -51,7 +51,7 @@ This means that if two mods have a file in the same location *relative to the mo
 ### How do I change/add/configure ______ for my map?
 Check the [Mod Structure](Mod-Structure) and [Map Metadata](Map-Metadata) pages, your question will likely be answered there. 
 
-### What is ______ called in Ahorn?
+### What is ______ called in Lönn?
 See the list of [base-game Entities](Entity-and-Trigger-Documentation) for the commonly used names (The Celeste Fandom wiki is unreliable).
 
 ### How do I add a background to my map?

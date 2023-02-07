@@ -68,7 +68,7 @@
 
 ## Code Additions
 [**Custom Entities**](Custom-Entities-and-Triggers)  
-[**Ahorn Integration**](Adding-Custom-Objects-to-Ahorn)  
+<!-- [**Ahorn Integration**](Adding-Custom-Objects-to-Ahorn)   -->
 [**Lönn Integration**:link:](https://github.com/CelestialCartographers/Loenn/wiki)  
 [**Custom Events**](Creating-Custom-Events)  
 [**Adding Sprites**](Adding-Sprites)  

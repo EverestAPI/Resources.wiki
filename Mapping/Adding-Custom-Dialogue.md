@@ -96,7 +96,7 @@ Examples include:
 * Everest Dialog Cutscene
 * Everest Custom NPC
 
-To set an Object to use a set Dialog ID right click them in Ahorn to open up the Entity Properties Menu
+To set an Object to use a set Dialog ID right click them in Lönn to open up the Entity Properties Menu
 Here you will likely see `Dialog ID` or something of similar nature. Copy your ID into the field, click update, save your map and your changes should now be present ingame.
 
 Code Mods can also setup Custom Objects that allow for Custom Dialogue IDs to be used.

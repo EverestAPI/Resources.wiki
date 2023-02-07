@@ -9,10 +9,11 @@ Ask for advice, get help with issues, show your stuff off, or just hang out.
 Make sure to follow it to stay up-to-date on modding-related news.  
 Ping 0x0ade#1584, Flagpole1up#3457, or Lilium#0864 in the Discord server if you want to get something promoted on there.
 
+
 ## Modding
 
 ### [Olympus](https://everestapi.github.io/)
-Celeste modders swiss army knife - you'll need this to install Everest (the mod loader) and Ahorn (the map editor).
+Celeste modders swiss army knife - you'll need this to install Everest (the mod loader) and Lönn (the map editor).
 Make sure to read the website for a feature list and instructions.
 
 ### [Celeste GameBanana](https://gamebanana.com/games/6460)
@@ -26,20 +27,20 @@ You're here right now! This is a great resource for documentation and info on ev
 This list is auto-generated and contains an up-to-date listing of every custom entity you can use.
 Search through it to figure out which helper to use to get a certain feature.
 
+
 ## Mapping
 
-### [Ahorn (Map Editor)](https://github.com/CelestialCartographers/Ahorn/blob/master/README.md)
-**Read the Ahorn README on GitHub!**  
-Ahorn itself doesn't add any features to Celeste.  
+### [Lönn (Map Editor)](https://github.com/CelestialCartographers/Loenn/blob/master/README.md)
+**Read the Lönn README on GitHub!**  
+Lönn itself doesn't add any features to Celeste.  
 If you want something entirely new, go write a code mod for Everest.
 
 ### [Holly's Mapsterclasses](https://youtube.com/playlist?list=PLErPMvePYJWlg1z2O208ZL12q3HtkmTCJ)
 Great information on how to design good maps.
 
 ### [iamdadbod's Ahorn Tutorials](https://youtube.com/playlist?list=PLBP5_qAilzbjr7DGxatTQbPfftY3LiVA4)
-Basic video guides to Ahorn functionality. Information in these may be out of data, it is recommended to look through the Wiki first.
-
-### [Maple (Ahorn's Backbone)](https://github.com/CelestialCartographers/Maple)
+Basic video guides to Ahorn functionality. Information in these may be out of data, it is recommended to look through the Wiki first.  
+:information_source: Most information also applies to using Lönn.
 
 
 ## Graphics
