@@ -2,30 +2,63 @@
 
 Come say hi on the [Celeste Discord:link:](https://discord.gg/6qjaePQ), and tell us what you're working on!
 
-Make sure to **check out the sidebar on the right** for a list of community-written guides, tutorials, and reference pages.
+Make sure to **check out the sidebar on the right** for the full list of community-written guides, tutorials, and reference pages.
 
-## Frequently Asked Questions
-- [Playing Mods](FAQ#playing-mods)
-- [Making Maps](FAQ#making-maps)
-- [Making Code Mods](FAQ#making-code-mods)
 
-If you run into issues while playing with Everest, make sure to read the [Common Crashes](common-crashes) page to see if a fix has been provided.
+# Using Everest
+- [Get Started with Mods](FAQ#playing-mods)
+- [Using Debug Mode](Debug-Mode)
 
-If you're having trouble *installing* Everest, check the [Install Issues](Everest-Install-Issues) page instead.
+## Troubleshooting
+- [Common Install Issues](Everest-Install-Issues)
+- [Fixes for Common Crashes](common-crashes)
 
-## The Essentials:
-- [Frequently Asked Questions](FAQ).
-- [How to use mods on PC:link:](https://everestapi.github.io/#installing-everest).
-- [How to make a map](First-Custom-Map) ([general guide](Custom-Maps)).
-- [How to make a texture pack/skin mod](Texture-Packs).
-- [How to modify the game's code](Making-Code-Mods).
-- [How to package your mod for release](Mod-Structure).
-- [How to add custom audio](Adding-Custom-Audio).
-- [What does Debug Mode do?](Debug-Mode)
 
-## [Other Useful Links](Useful-Links)
+# General Information
+- [Frequently Asked Questions](FAQ)
+- [Useful Links](Useful-Links)
 
-## Contributing
+
+# Creating Mods
+## Tutorials
+Step-by-step walkthroughs for new modders that guide you through creating your first mod:
+- [Making A Simple Custom Map](First-Custom-Map)
+
+
+## Guides
+General, unopinionated checklists that consolidate the information you need:
+- [Mod Setup](Mod-Setup) (Required for all types of mods)
+- [Custom Maps](Custom-Maps)
+- [Texture Packs](Texture-Packs)
+- [Custom Audio](Adding-Custom-Audio)
+- [Lua Cutscenes:link:](https://github.com/EverestAPI/ModResources/wiki/Lua-Cutscenes-Recipe-Book) (Simple cutscenes written in Lua)
+- [Code Mods](Making-Code-Mods) (Written in C#)
+- [Lönn Plugins:link:](https://github.com/CelestialCartographers/Loenn/wiki/Plugin-Structure)
+
+
+## Reference
+Technical descriptions and informational lists:
+- [The `everest.yaml` File](everest.yaml-Setup)
+- [Generated Dialog Keys](Generated-Dialog-Keys)
+- [Vanilla Audio IDs](Audio-ID-Dump)
+- **Custom Maps**
+  - [Tileset Format Reference](Tileset-Format-Reference)
+- **Code Mods**
+  - [Mod Settings](Mod-Settings)
+  - [Everest Events](Everest-Events)
+
+### Vanilla Reference
+While some of the vanilla map and entity configuration is available in the game files, some is either hardcoded or in a different format from what Everest supports.
+The following pages contain data exported from vanilla into the format supported by Everest:
+- [Vanilla Map Metadata](Vanilla-Metadata)
+- [Vanilla Decal Registry](Vanilla-DecalRegistry)
+
+<!-- 
+## Explanations
+Deep dives into the "why" and "how" of modding Celeste:
+-->
+
+# Contributing
 
 We are always looking for people to help contribute to this wiki!
 
