@@ -23,6 +23,7 @@ Make sure to **check out the sidebar on the right** for the full list of communi
 ## Tutorials
 Step-by-step walkthroughs for new modders that guide you through creating your first mod:
 - [Making A Simple Custom Map](First-Custom-Map)
+- [Replacing A Texture in Celeste](Replacing-A-Texture)
 
 
 ## Guides

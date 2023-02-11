@@ -4,7 +4,8 @@
 [**Useful Links**](Useful-Links)  
 
 ## Tutorials
-[**Your First Custom Map**](First-Custom-Map)
+[**Your First Custom Map**](First-Custom-Map)  
+[**Your First Texture Pack**](Replacing-A-Texture)  
 
 ## Guides
 [**Mod Setup**](Mod-Setup)  
