@@ -32,18 +32,11 @@
 
 ## Getting started for mapping
 
-To get started and playtest your map quickly, you can just save your map as a bin file in your Mods folder next to Celeste (`Mods/mymap.bin`). It will appear as "uncategorized" in-game.
-
-But you will need to get a folder structure for your mod as soon as:
-- you want to publish your map, and want to package it in a zip
-- or, you need to have custom dialogue, graphics, audio, etc.
-
-To do that:
-- create a directory named after your mod in the Mods folder, for example `Mods/yourmod`
-- drop your map inside it, in `Mods/yourmodname/Maps/yournickname/campaignname/1-yourmap.bin`
+- Create a directory named after your mod in the Mods folder, for example `Mods/yourmod`
+- Drop your map inside it, in `Mods/yourmodname/Maps/yournickname/campaignname/1-yourmap.bin`
   - a "campaign" is a group of maps in chapter select. For example, vanilla Celeste is a campaign with 11 chapters (counting Prologue and Epilogue).
   - the `1-` prefix in the bin name will be useful if you want to make a campaign with multiple chapters.
-- create the `Mods/yourmod/Dialog` directory (:warning: not Dialogue) and create a file named English.txt in it. Add those lines to it:
+- Create the `Mods/yourmod/Dialog` directory (:warning: not Dialogue) and create a file named English.txt in it. Add those lines to it:
 ```
 yournickname_campaignname= Your Campaign Name
 yournickname_campaignname_1_yourmap= Your Map Name
@@ -63,6 +56,13 @@ Now, your map should show up in-game in its own category, and have the name you 
 Replace 3000 with the version of Everest you're using, and YourModName with your mod name (it should be unique, and you should not change it once your map is published).
 
 You are now ready to go and you will be able to add more folders / files to `Mods/yourmod` when you will need to!
+
+To get started and playtest your map quickly, you can also just save your map as a bin file in your Mods folder next to Celeste (`Mods/mymap.bin`). It will appear as "uncategorized" in-game. This is not recommended if you have any plans to share or publish your map, but can be occasionally useful for one-off tests.
+
+You will need to get a folder structure for your mod as soon as:
+- you want to publish your map, and want to package it in a zip
+- or, you need to have custom dialogue, graphics, audio, etc.
+- you want to take advantage of automatic reloading when saving the map
 
 ## Getting started for code modding
 
