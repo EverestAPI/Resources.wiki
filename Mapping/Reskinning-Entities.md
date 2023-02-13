@@ -88,6 +88,7 @@ Existing helpers provide more reskinnable entities:
   - Swap Blocks
   - Kevins
   - Stars effect
+  - Crumble Platforms
 - [Lunatic Helper](https://gamebanana.com/gamefiles/11682):
   - Starfield effect with custom particles
 
