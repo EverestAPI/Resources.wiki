@@ -57,6 +57,7 @@ Here is a list of public ModInterop APIs (feel free to add or update your own):
 - [BGswitch](https://github.com/CommunalHelper/BGswitch#api)
 - [Cavern Helper](https://github.com/CommunalHelper/CavernHelper#api)
 - [Communal Helper](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs)
+- Collab Utils 2 - [Lobby utility methods](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/LobbyHelper.cs) and [custom heart sprite bank access](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/UI/InGameOverworldHelper.cs) (see at the bottom of both classes)
 - [Frost Helper](https://github.com/JaThePlayer/FrostHelper/blob/master/Code/FrostHelper/API/API.cs)
 - [Gravity Helper](https://gist.github.com/swoolcock/c0d2a708a393c2c762ad8abf614a941b)
 - [Head 2 Head](https://github.com/corkr900/Head2Head/wiki/API-Reference)
