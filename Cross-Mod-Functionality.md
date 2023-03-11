@@ -45,12 +45,16 @@ public static class CommunalHelperImports {
   public static Func<int> GetDreamTunnelDashState;
 }
 
+// MyMod.Module.Load
+using MonoMod.Utils;
+typeof(CommunalHelperImports).ModInterop();
+
 // MyMod.Entity
 bool inDreamTunnelState = player.StateMachine.State == (CommunalHelperImports.GetDreamTunnelDashState?.Invoke() ?? -1);
 ```
 Communal Helper exports the field as a method, which lets our mod import it as a delegate. We can then use some logic to return a default value if Communal Helper was not loaded and the delegate is null, but otherwise we can call the delegate to get the original field. 
 
-ℹ️  To use a ModInterop API, you should add an **optional dependency** for the mod with the version that the interface was added. In the above example, `GetDreamTunnelDashState` was added in Communal Helper 1.13.3, so that would be the minimum version we use in our everest.yaml.
+ℹ️  To use a ModInterop API, you should add an **optional dependency** (hard dependency is fine) for the mod with the version that the interface was added.  In the above example, `GetDreamTunnelDashState` was added in Communal Helper 1.13.3, so that would be the minimum version we use in our everest.yaml.
 
 Here is a list of public ModInterop APIs (feel free to add or update your own):
 - [Achievement Helper](https://github.com/Brokemia/AchievementHelper/blob/master/AchievementHelperExports.cs)
