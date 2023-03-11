@@ -98,14 +98,54 @@ If you added extra models, you should add their textures in this directory: for 
 
 ## Mountain/Moon Models
 
-You can customize the mountain 3D models that are displayed when your map is selected, by defining a custom model directory in your map meta.yaml:
+You can customize the mountain 3D models that are displayed when your map is selected.
+*   You can find the vanilla mountain models in the `Content/Overworld` folder. If you need to add more models than there are in vanilla in the overworld, you can add them in the same folder, naming them `extra0.obj`, `extra1.obj`, etc.
+
+1. Learn low poly modelling in **Blender**, [this tutorial](https://www.youtube.com/watch?v=1jHUY3qoBu8) might be helpful.
+
+
+2. Make a new file in Blender and import the default mountain model, you can do this by going to `File > Import > OBJ` and opening it (it’s located in `Content/Overworld` relative to Celeste.exe)
+
+
+3. Delete the camera, light and default cube, then select all the imported models and press M to move them to a new collection, then press the `white_check_mark` button by the newly created collection to hide the default mountain.
+
+
+4. **Model** your mountain, you can toggle the normal mountain on and off for size reference using the white_check_mark next to the normal mountain’s collection.
+
+
+5. **Texturing**. Here are a few things to keep in mind: you can only use **one texture file** (there is an exception to this rule that will be seen later), **any light and shadow has to be baked into the texture file** (hopefully there should be some tutorials for this out there), as Celeste doesn’t render it. It's not sure if you need to have the image be squared. You can also use the same method used in the video if you don’t really care about light and shadow on your mountain.
+
+    5.5. If you can't fit all your models onto one texture, you can **split** your model into multiple .obj files, each with it's own texture.
+
+
+6.  Once you feel done with modelling and such, Select your model(s), go into edit mode and select everything with A, then press Control + T to **triangulate** your model.
+
+
+7. Once you are done with all the previous steps, **save** your blend file, then delete everything you don’t want to import into Celeste. Go to `File > Export > OBJ` and export your file to `Mods/YourMod/Mountain/yourname/campaignname/mountain.obj`
+
+    7.5. Any extra models would be `buildings.obj` or `extra0.obj`, `extra1.obj`, etc.
+
+
+8. **Export/Copy** the texture file you’re using to `Mods/YourMod/Graphics/Atlases/Mountain/yourname/campaignname/mountain_0.png`
+
+    8.5 Replace the `0` in `mountain_0.png with `1` or `2` if you want your mountain to have a different texture depending on the **State** of the mountain.  Any extra models would be buildings_0.png or extra0_0.png, extra10.png, etc.
+
+
+9. (optional) If you want a **custom skybox**, the original is located in `Graphics/Atlases/Mountain/skybox.png` if you need a reference. When you've made one, place it in `Mods/YourMod/Graphics/Atlases/Mountain/yourname/campaignname/skybox_0.png`.
+
+    9.5 Replace the `0` in `skybox_0.png` with `1` or `2` if you want your skybox to have a different texture depending on the State of the mountain.
+
+
+10. Define a custom model directory in your map meta.yaml:
 ```yaml
 Mountain:
     MountainModelDirectory: Mountain/yourname/campaignname
 ```
-After defining that, you can drop your custom objects in `Mods/yourmod/Mountain/yourname/campaignname`.
 
-You can find the vanilla mountain models in the Content/Overworld folder. If you need to add more models than there are in vanilla in the overworld, you can add them in the same folder, naming them `extra0.obj`, `extra1.obj`, etc.
+11. Drop your custom objects in `Mods/yourmod/Mountain/yourname/campaignname`.
+
+
+Once you are done with all previous steps, copy [this .obj file](https://cdn.discordapp.com/attachments/889040896539131926/889046584476717076/nothing.obj) to `Mods/YourMod/Mountain/yourname/campaignname/whateverobjfilesyourenotusing` (*you can check by going to `Content/Overworld` and using whatever .obj files you don't already have in your mod.).
 
 ℹ️ Be sure to use models using triangles for their faces; some display issues might occur otherwise.
 
