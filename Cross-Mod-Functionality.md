@@ -89,9 +89,7 @@ EverestModuleMetadata communalHelper = new() {
   Version = new Version(1, 13 ,3)
 };
 
-if (Everest.Loader.TryGetDependency(communalHelper, out _) {
-  communalHelperLoaded = true;
-}
+communalHelperLoaded = Everest.Loader.DependencyLoaded(communalHelper);
 
 // MyModule.Entity
 if (communalHelperLoaded) {
