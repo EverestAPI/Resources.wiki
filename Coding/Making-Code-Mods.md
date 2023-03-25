@@ -246,7 +246,7 @@ After doing that, you can access and set the fields/properties you want on `some
 Sprite vanillaSprite = strawberrySeedData.Get<Sprite>("sprite"); // gets someStrawberrySeedObject.sprite
 strawberrySeedData.Set("sprite", modSprite);    // changes someStrawberrySeedObject.sprite
 ```
-Invoke private mehtods
+You can also invoke private methods:
 ```cs
 strawberrySeedData.Invoke("OnGainLeader");
 strawberrySeedData.Invoke("OnPlayer", player);
