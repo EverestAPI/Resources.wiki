@@ -99,7 +99,7 @@ It is also possible to add and play custom animations without adding them to a S
 
 This method uses the Atlas to retrieve the sprite, then allows for the addition of loops and animations within the code:  
 ```cs
-Sprite mySprite = new Sprite(GFX.Game, "sprite/folder");
+Sprite mySprite = new Sprite(GFX.Game, "sprite/folder/");
 mySprite.AddLoop("loopID", "path", delayFloat); // Add an animation
 mySprite.Play("loopID"); // Play that animation
 ```
