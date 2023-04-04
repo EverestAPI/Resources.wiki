@@ -20,7 +20,7 @@ This page assumes that you have already set up [Everest:link:](https://everestap
 # Mod setup
 Follow the [Mod Setup Tutorial](Mod-Setup) to set up your mod.
 
-Create the following folders inside your mod folder. The `Maps` folder should be next to the `everest.yaml` file:
+Create the following folders inside your mod folder. The `Graphics` folder should be next to the `everest.yaml` file:
 ```
 Celeste
 - Mods
