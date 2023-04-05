@@ -73,7 +73,7 @@ Example: `MAPAUTHOR_MAPNAME_JUMPDIALOG_1` instead of `Jump1`
 
 These Attributes can be completely left out, which is useful when an Entity does only display text, and not a Dialogue Box, for Example.
 
-The rest of the Dialogue is the actual lines of text that will appear ingame when the ID is called. Here, text commands can also be used. To see a list of some available commands for modifying the displaying of text ingame and what exactly they do, check the top of the Vanilla `English.txt`. Other Commands are used throughout the game but aren't documented, like `*` which makes the displayed text shake. Be sure that you don't use the `trigger` command though, as it heavily hardcoded. If you are in dire need of more advanced Cutscenes, check [Cruor's Lua Cutscenes Mod.](https://gamebanana.com/gamefiles/10788)
+The rest of the Dialogue is the actual lines of text that will appear ingame when the ID is called. Here, text commands can also be used. To see a list of some available commands for modifying the displaying of text ingame and what exactly they do, check the top of the Vanilla `English.txt`. Other Commands are used throughout the game but aren't documented, like `*` which makes the displayed text shake. Be sure that you don't use the `trigger` command though, as it heavily hardcoded. If you are in dire need of more advanced Cutscenes, check [Cruor's Lua Cutscenes Mod.](https://gamebanana.com/mods/53678)
 
 If you want to translate your text into another Language, create the same ID in the corresponding Language's Dialogue File. What text will be displayed, depends on the currently selected Language.
 
