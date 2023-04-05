@@ -156,7 +156,7 @@ Once you are done with all previous steps, copy [this .obj file](https://cdn.dis
 For a different background music and ambience to play when the player selects your map, use this in your map meta.yaml:
 ```yaml
 Mountain:
-    BackgroundMusic: event:/max480/test_music
+    BackgroundMusic: event:/maddie480/test_music
     BackgroundAmbience: event:/env/amb/06_lake
 ```
 Note that both are optional: if you want custom music but the default ambience, you can omit `BackgroundAmbience`.
