@@ -86,7 +86,7 @@ Read the [Stylegrounds](Adding-Stylegrounds) guide.
 1. Check for a wiki page that covers it (check the sidebar too!):  
    [Dialog](Adding-Custom-Dialogue), [Tilesets](Custom-Tilesets), [Portraits](Custom-Portraits), [Music/Audio](Adding-Custom-Audio)
 2. Make sure to check the [Mod Structure](Mod-Structure) and [Map Metadata](Map-Metadata) pages too
-3. Look for an existing [custom entity](https://max480.ovh/celeste/custom-entity-catalog) that does what you want
+3. Look for an existing [custom entity](https://maddie480.ovh/celeste/custom-entity-catalog) that does what you want
 4. Ask in the `#modding_help` channel on the [Celeste Discord](https://discord.gg/6qjaePQ)
 
 ## What are "Flags"?
