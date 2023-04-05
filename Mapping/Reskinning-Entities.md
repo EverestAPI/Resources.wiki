@@ -78,34 +78,34 @@ You're all set! Now, if you place a Theo crystal, it should use your custom text
 If an entity is not reskinnable out of the box and not in Sprites.xml, you might need to make a code mod to reskin it. Ask around on Discord if you are unsure if a code mod is necessary to reskin your entity.
 
 Existing helpers provide more reskinnable entities:
-- [Frost Helper](https://gamebanana.com/gamefiles/9201):
+- [Frost Helper](https://gamebanana.com/mods/53647):
   - Spinners
   - Springs
   - Zip Movers
-- [Maddie's Helping Hand](https://gamebanana.com/gamefiles/11423):
+- [Maddie's Helping Hand](https://gamebanana.com/mods/53687):
   - Touch Switch and Switch Gate _icons_. Switch gate _blocks_ are reskinnable out of the box (see first part)
   - Refills (for custom particle colors, or for using different sprites in the same map)
   - Swap Blocks
   - Kevins
   - Stars effect
   - Crumble Platforms
-- [Lunatic Helper](https://gamebanana.com/gamefiles/11682):
+- [Lunatic Helper](https://gamebanana.com/mods/53692):
   - Starfield effect with custom particles
 
 Some helpers also allow you to **recolor** entities:
-- [Frost Helper](https://gamebanana.com/gamefiles/9201):
+- [Frost Helper](https://gamebanana.com/mods/53647):
   - Fire Barriers
   - Rising Lava
   - Dream Blocks
-- [Pandora's Box](https://gamebanana.com/gamefiles/9518):
+- [Pandora's Box](https://gamebanana.com/mods/53651):
   - Water
   - Waterfalls
   - Dust bunnies
-- [Lunatic Helper](https://gamebanana.com/gamefiles/11682):
+- [Lunatic Helper](https://gamebanana.com/mods/53692):
   - Starfield effect
   - Stardust effect
-- [Maddie's Helping Hand](https://gamebanana.com/gamefiles/11423):
+- [Maddie's Helping Hand](https://gamebanana.com/mods/53687):
   - Sandwich Lava
   - Blackhole effect
-- [Shroom Helper](https://gamebanana.com/gamefiles/11588):
+- [Shroom Helper](https://gamebanana.com/mods/53691):
   - Petals effect
