@@ -232,7 +232,7 @@ public void CreateSubmenuExampleEntry(TextMenu menu, bool inGame) {
 
 The first parameter of `OuiGenericMenu.Goto` is a delegate called to go back to the parent menu (in this case, Mod Options). The second parameter is an arbitrary parameter array you'll be able to access from your submenu with the `parameters` local variable.
 
-⚠️ This doesn't work for in-game submenus (hence the `!inGame` check in the example code). If you need an in-game submenu, ask max480#4596 on Discord, Extended Variants has those.
+⚠️ This doesn't work for in-game submenus (hence the `!inGame` check in the example code). If you need an in-game submenu, ask maddie480#4596 on Discord, Extended Variants has those.
 
 ## Making a custom Mod Options section
 
