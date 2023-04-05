@@ -167,7 +167,7 @@ Interlude chapters are typically chapters that lack collectibles and significant
 
 ## Respawn Wipes
 
-These are the short transition animations that play when the player is respawning after death. If you want to use your own custom wipes, you'll need a sequence of 1920x1080 black and white images, which can then be converted into a wipe at [this site](https://max480.ovh/celeste/wipe-converter).
+These are the short transition animations that play when the player is respawning after death. If you want to use your own custom wipes, you'll need a sequence of 1920x1080 black and white images, which can then be converted into a wipe at [this site](https://maddie480.ovh/celeste/wipe-converter).
 
 ## Bloom Base and Strength
 
@@ -224,4 +224,4 @@ A semi-comprehensive list of the features that can be overridden is as follows:
 - CoreMode
 
 
-_If any of this information is incorrect, feel free to correct it and to shout at max480 on Discord._
+_If any of this information is incorrect, feel free to correct it and to shout at maddie480#4596 on Discord._
