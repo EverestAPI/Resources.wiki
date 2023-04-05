@@ -112,9 +112,9 @@ If you happen to have Japanese, Chinese or Korean dialogue in particular, you mi
 
 ### Using the online tool
 
-To make the process simpler, you can use [this online tool](https://max480.ovh/celeste/font-generator) in order to generate custom fonts or to get missing Japanese, Chinese or Korean characters.
+To make the process simpler, you can use [this online tool](https://maddie480.ovh/celeste/font-generator) in order to generate custom fonts or to get missing Japanese, Chinese or Korean characters.
 
-Feel free to ping max480#4596 on [the Celeste Discord](https://discord.gg/celeste) if the generated font does not work properly.
+Feel free to ping maddie480#4596 on [the Celeste Discord](https://discord.gg/celeste) if the generated font does not work properly.
 
 ### Manually using BMFont
 
