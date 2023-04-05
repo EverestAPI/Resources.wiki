@@ -137,13 +137,13 @@ Once you built a bank with your custom audio, drop the .bank and .guids.txt file
 
 ### Adding Custom Tutorial Ghosts
 
-You can record a tutorial with, for example, [Kayden's Commands](https://gamebanana.com/gamefiles/10271). Open the debug console, type `start_rec`, do the action to record, then type `stop_rec`. You'll find the result in `Content/Tutorials/CustomPlaybacks/latestCustomRecording.bin`.
+You can record a tutorial with, for example, [Kayden's Commands](https://gamebanana.com/mods/53671). Open the debug console, type `start_rec`, do the action to record, then type `stop_rec`. You'll find the result in `Content/Tutorials/CustomPlaybacks/latestCustomRecording.bin`.
 
 Move this file to `Mods/yourmod/Tutorials/yournickname/yourcampaignname/tutorial.bin`. Then, place a "player playback" and set its tutorial to `yournickname/yourcampaignname/tutorial`. The ghost will now replay the action you recorded!
 
 ## Using Helper Mods
 
-When making maps, you can use helper mods: you can find the list [on GameBanana, under the Game files category](https://gamebanana.com/gamefiles/games/6460). Just install one of them as you would install any other mod and restart Lönn to access the entities/triggers it provides.
+When making maps, you can use helper mods: you can find the list [on GameBanana, under the Helpers category](https://gamebanana.com/mods/cats/5081). Just install one of them as you would install any other mod and restart Lönn to access the entities/triggers it provides.
 
 When you use something from a helper, you must _add a dependency_ to this helper, to be sure that people that play your map also have it installed. To do that:
 - open the helper's zip, and open its everest.yaml. You should see something like this:
