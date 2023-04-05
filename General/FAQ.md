@@ -92,7 +92,7 @@ Read the [Stylegrounds](Adding-Stylegrounds) guide.
 ## What are "Flags"?
 <a id="flags"></a>
 In short, a session flag is something that can be enabled or disabled.  
-When starting a level, all flags start disabled and can be turned on/off with flag triggers, some custom entities, and within [Lua Cutscenes](https://gamebanana.com/gamefiles/10788).  
+When starting a level, all flags start disabled and can be turned on/off with flag triggers, some custom entities, and within [Lua Cutscenes](https://gamebanana.com/mods/53678).  
 Flags are particularly useful for two things: 
 1. When you enable a flag it stays enabled until the player exits or restarts your level so you can use it to make something happen only once.
 2. Many things react to flags being enabled or disabled, like flag switch gates or stylegrounds, which makes it possible to easily create new interactions between different helpers.
