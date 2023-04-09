@@ -31,7 +31,7 @@ Celeste
 ```
 
 # Accessing vanilla textures
-Vanilla textures are available in the [Graphics Dump:link:](). Download it and [extract](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc) it somewhere **not in your game files**.
+Vanilla textures are available in the [Graphics Dump:link:](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet). Download it and [extract](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc) it somewhere **not in your game files**.
 
 ## Navigating the graphics dump
 In Celeste, graphics are separated into multiple [Atlases](https://en.wikipedia.org/wiki/Texture_atlas) based on where they are used.
@@ -65,7 +65,7 @@ Within your mod's `Graphics/` folder, create a file called `Sprites.xml`. This m
     - Sprites.xml
 ```
 
-While most vanilla assets will be completely replaced by adding a file to a mod with the same relative path, [some files will be merged together]() by Everest across all mods.
+While most vanilla assets will be completely replaced by adding a file to a mod with the same relative path, some files will be merged together by Everest across all mods.
 This includes the "global" `Sprites.xml` file (one located directly in the `Graphics/` folder), which means that we only need to include the sprite definitions that we intend to overwrite.
 
 Copy the vanilla Bumper sprite definition provided below into your `Sprites.xml` file.
