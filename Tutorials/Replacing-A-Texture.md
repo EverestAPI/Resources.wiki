@@ -65,7 +65,7 @@ Within your mod's `Graphics/` folder, create a file called `Sprites.xml`. This m
     - Sprites.xml
 ```
 
-While most vanilla assets will be completely replaced by adding a file to a mod with the same relative path, some files will be merged together by Everest across all mods.
+While most vanilla assets will be completely replaced by adding a file to a mod with the same relative path, [some files will be merged together]() by Everest across all mods.
 This includes the "global" `Sprites.xml` file (one located directly in the `Graphics/` folder), which means that we only need to include the sprite definitions that we intend to overwrite.
 
 Copy the vanilla Bumper sprite definition provided below into your `Sprites.xml` file.
