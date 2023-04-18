@@ -25,10 +25,13 @@ Every Everest code mod starts out as a C# (.NET Framework) class library targeti
 
 ## Templates
 The simplest way to set up a code mod is using a template.
-Some community created options include:
-- [CelesteMod.Templates - `swoolcock`:link:](https://github.com/swoolcock/CelesteModTemplate) (for use with the dotnet cli - `dotnet new --install CelesteMod.Templates`)
-- [Everest Code Mod Template - `coloursofnoise`:link:](https://github.com/coloursofnoise/TemplateMod)
-- [aridai's Celeste Code Mod Template - `aridai-shi`:link:](https://github.com/aridai-shi/CelesteCodeModTemplate)
+The best available template is [the CelesteMod.Templates dotnet template](https://github.com/swoolcock/CelesteModTemplate) created by Samah/swoolcock. To install the template, run `dotnet new --install CelesteMod.Templates` in a terminal. To create a new mod, navigate to your Celeste/Mods folder in a terminal and run
+```shell
+mkdir MyCoolMod
+cd MyCoolMod
+dotnet new celestemod
+```
+You can further customize how to create the mod using command line arguments as documented in the README.
 
 ## Manual Setup
 
