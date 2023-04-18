@@ -236,7 +236,7 @@ DynamicData strawberrySeedData = new DynamicData(someStrawberrySeedObject);
 // For performance, it is recommended to use DynamicData.For() to create the dynamicData once, and reuse it each time it is required.
 DynamicData strawberrySeedData = DynamicData.For(someStrawberrySeedObject);
 ```
-if you just want to access a static field/property/mehtod
+if you just want to access a static field/property/method
 ```cs
 DynamicData inputData = new DynamicData(typeof(Input));
 ```
