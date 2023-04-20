@@ -51,7 +51,7 @@ Instead of just padding and center inner layers, any number of fill layers can b
 ```
 Custom mask scan width/height can be set with attributes on the Tileset node:
 ```xml
-<Tileset scanWidth="5" scanHeight"5">
+<Tileset scanWidth="5" scanHeight="5">
 ```
 
 The `y` filter can be used in a mask to mean "any tile that isn't this one".  
