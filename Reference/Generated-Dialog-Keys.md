@@ -53,7 +53,7 @@ poem_MyName_MyExampleMod_MyMap= POEM NAME HERE
 
 ### Intro Postcard
 ```
-postcard_MyName_MyExampleMod_MyMap= POSTCARD TEXT HERE
+MyName_MyExampleMod_MyMap_postcard= POSTCARD TEXT HERE
 ```
 
 
