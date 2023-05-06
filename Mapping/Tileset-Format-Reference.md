@@ -1,5 +1,5 @@
-# Tileset Format
-Vanilla tilesets are comprised of a series of "Masks": descriptions of the configuration of surrounding tiles that are used to pick the texture for a tile.
+![Visual guide for the mask attribute.]# Tileset Format
+Vanilla tilesets are comprised of a series of "Masks": descriptions of the configuration of surrounding tiles that are used to pick the texture for a tile ([Here](https://cdn.discordapp.com/attachments/429775352295063563/1092193896357953536/tileset.gif) is a visual guide for the mask attribute, made by tobyaaa).
 
 A tileset xml node is structured as follows:
 ```xml
