@@ -53,7 +53,7 @@ Event | Raised By | Notes
 `OnExit`(Level level, LevelExit exit, LevelExit.Mode mode, Session session, HiresSnow snow) | Celeste.LevelExit.LevelExit
 `OnComplete`(Level level) | Celeste.Level.RegisterAreaComplete
 
-## Level Loader
+## LevelLoader
 Event | Raised By | Notes
 --- | --- | ---
 `OnLoadingThread`(Level level) | Celeste.LevelLoader.LoadingThread
