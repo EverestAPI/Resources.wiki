@@ -16,7 +16,7 @@ private void Your_OnLoadLevel_Method(Level level, Player.IntroTypes playerIntro,
 - [Celeste](#celeste)
 - [Main Menu](#mainmenu)
 - [Level](#level)
-- [LevelLoader](#levelload)
+- [LevelLoader](#levelloader)
 - [Player](#player)
 - [Input](#input)
 - [Journal](#journal)
