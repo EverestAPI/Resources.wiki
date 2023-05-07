@@ -16,6 +16,7 @@ private void Your_OnLoadLevel_Method(Level level, Player.IntroTypes playerIntro,
 - [Celeste](#celeste)
 - [Main Menu](#mainmenu)
 - [Level](#level)
+- [LevelLoader](#levelload)
 - [Player](#player)
 - [Input](#input)
 - [Journal](#journal)
@@ -52,6 +53,10 @@ Event | Raised By | Notes
 `OnExit`(Level level, LevelExit exit, LevelExit.Mode mode, Session session, HiresSnow snow) | Celeste.LevelExit.LevelExit
 `OnComplete`(Level level) | Celeste.Level.RegisterAreaComplete
 
+## Level Loader
+Event | Raised By | Notes
+--- | --- | ---
+`OnLoadingThread`(Level level) | Celeste.LevelLoader.LoadingThread
 
 ## Player
 Event | Raised By | Notes
