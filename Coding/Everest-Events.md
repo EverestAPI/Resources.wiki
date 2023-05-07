@@ -48,6 +48,7 @@ Event | Raised By | Notes
 `OnTransitionTo`(Level level, LevelData next, Vector2 direction) | Celeste.Level.TransitionTo
 `OnLoadEntity`(Level level, LevelData levelData, Vector2 offset, EntityData entityData) | Celeste.Level.LoadCustomEntity
 `OnLoadBackdrop`(MapData map, BinaryPacker.Element child, BinaryPacker.Element above) | Celeste.Mapdata.LoadCustomBackdrop
+`OnLoadingThread`(Level level) | LevelLoader.LoadingThread
 `OnLoadLevel`(Level level, Player.IntroTypes playerIntro, bool isFromLoader) | Celeste.Level.LoadLevel
 `OnEnter`(Session session, bool fromSaveData) | Celeste.LevelEnter.Go | As of Everest 1436, is called on ctrl+f5
 `OnExit`(Level level, LevelExit exit, LevelExit.Mode mode, Session session, HiresSnow snow) | Celeste.LevelExit.LevelExit
