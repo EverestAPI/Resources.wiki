@@ -183,7 +183,7 @@ Entries marked as (unused) don't have any sound associated to them.
 40. **glitch** (used in tileset: scifi)
 41. (unused)
 42. **internet café**
-43. **cloud** (used in inexistent tileset "o"
+43. **cloud**
 44. **moon** (used in tileset: lostlevels)
 
 </details>
