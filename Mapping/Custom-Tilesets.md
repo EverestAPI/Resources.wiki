@@ -141,49 +141,49 @@ Entries marked as (unused) don't have any sound associated to them.
 <summary>Click to expand Tileset Sound IDs</summary>
 
 0. null
-1. asphalt
-2. car
-3. dirt
-4. snow
-5. wood
-6. bridge
-7. girder
-8. brick
-9. traffic block
+1. **asphalt**
+2. **car**
+3. **dirt** (used in tilesets: dirt, core)
+4. **snow** (used in tilesets: snow, summit)
+5. **wood**
+6. **bridge**
+7. **girder** (used in tileset: girder)
+8. **brick** (used in tilesets: tower, stone, cement, rock, woodStoneEdges, poolEdges, templeA, templeB, cliffsideAlt, reflection, summitNoSnow)
+9. **traffic block**
 10. (unused)
-11. dreamblock inactive
-12. dreamblock active
-13. resort wood
-14. resort roof
-15. resort platforms
-16. resort basement
-17. resort laundry
-18. resort boxes
-19. resort books
-20. resort forcefield
-21. resort clutterswitch
-22. resort elevator
-23. cliffside snow
+11. **dreamblock inactive**
+12. **dreamblock active**
+13. **resort wood** (used in tileset: wood)
+14. **resort roof**
+15. **resort platforms**
+16. **resort basement**
+17. **resort laundry**
+18. **resort boxes**
+19. **resort books**
+20. **resort forcefield**
+21. **resort clutterswitch**
+22. **resort elevator**
+23. **cliffside snow** (used in tileset: cliffside)
 24. (unused)
-25. cliffside grass
+25. **cliffside grass** (used in tileset: deadgrass)
 26. (unused)
-27. cliffside whiteblock
-28. gondola
+27. **cliffside whiteblock**
+28. **gondola**
 29. (unused)
 30. (unused)
 31. (unused)
-32. glass
-33. grass
+32. **glass**
+33. **grass** (used in tileset: grass)
 34. (unused)
-35. cassette block
-36. core ice
-37. core rock
+35. **cassette block**
+36. **core ice**
+37. **core rock**
 38. (unused)
 39. (unused)
-40. glitch
+40. **glitch** (used in tileset: scifi)
 41. (unused)
-42. internet café
-43. cloud
-44. moon
+42. **internet café**
+43. **cloud** (used in inexistent tileset "o"
+44. **moon** (used in tileset: lostlevels)
 
 </details>
