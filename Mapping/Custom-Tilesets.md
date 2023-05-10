@@ -186,4 +186,37 @@ Entries marked as (unused) don't have any sound associated to them.
 43. **cloud**
 44. **moon** (used in tileset: lostlevels)
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Tileset ID | Tileset Name | Sound ID | Sound Name
+-- | -- | -- | --
+1 | dirt | 3 | dirt
+3 | snow | 4 | soft snow
+4 | girder | 7 | metal girder
+5 | tower | 8 | brick
+6 | stone | 8 | brick
+7 | cement | 8 | brick
+8 | rock | 8 | brick
+9 | wood | 13 | resort wood
+a | wood stone edges | 8 | brick
+b | cliffside | 23 | cliffside snow
+c | pool edges | 8 | brick
+d | temple A | 8 | brick
+e | temple B | 8 | brick
+f | cliffside Alt | 8 | brick
+g | reflection | 8 | brick
+h | grass | 33 | reflection grass
+i | summit | 4 | soft snow
+j | summit No Snow | 8 | brick
+k | core | 3 | dirt
+l | deadgrass | 25 | dry grass
+m | lostlevels | 44 | moon
+n | scifi | 40 | glitch
+o | {was never used} | 43 | cloud
+
+<!--EndFragment-->
+</body>
+</html>
 </details>
