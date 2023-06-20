@@ -43,7 +43,7 @@ To place this, move the camera to where you want the cursor to be, then copy the
 *   `ShowCore` decides whether the Core Heart should be shown on the Mountain.
 *   `Rotate` decides whether the camera should rotate around the Mountain.
 
-**If you just want to copy the coordinates of a vanilla chapter, have a look at the values defined in `Content/Overworld/AreaViews.xml`.**
+**If you just want to copy the coordinates of a vanilla chapter, have a look at the [Vanilla Metadata Reference](Vanilla-Metadata).**
 
 ## Disabling the Snow
 
