@@ -17,7 +17,7 @@ Most properties have attributes which let you configure them. Some attributes mu
 * `bool` - a value that must be true or false, e.g. `safe="true"`
 * `frames` - a list of frames using sprite animation format, e.g. `frames="0,1,3-5,6*3"` or `frames="0,1,3,4,5,6,6,6"` (equivalent)
 
-For now, there's no official way to customise the frames an animated decal uses explicitly (by default it will just use all frames available in order); see the [scared property](#scared) for a workaround.
+For now, there's no official way to customise the frames an animated decal uses explicitly (by default it will just use all frames available in order); see the [`<scared>` property](#scared) for a workaround.
 
 Everest currently supports these properties:
 * `<banner>` Makes the decal wave left-to-right in a [sine](https://en.wikipedia.org/wiki/Sine_wave) pattern. The effect divides the decal into horizontal "slices" and then moves each slice to make the entire decal look like it's waving. Used in vanilla for curtains, flowers, grass, etc.
