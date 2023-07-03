@@ -17,6 +17,8 @@ Most properties have attributes which let you configure them. Some attributes mu
 * `bool` - a value that must be true or false, e.g. `safe="true"`
 * `frames` - a list of frames using sprite animation format, e.g. `frames="0,1,3-5,6*3"` or `frames="0,1,3,4,5,6,6,6"` (equivalent)
 
+For now, there's no official way to customise the frames an animated decal uses explicitly (by default it will just use all frames available in order); see the [scared property](#scared) for a workaround.
+
 Everest currently supports these properties:
 * `<banner>` Makes the decal wave left-to-right in a [sine](https://en.wikipedia.org/wiki/Sine_wave) pattern. The effect divides the decal into horizontal "slices" and then moves each slice to make the entire decal look like it's waving. Used in vanilla for curtains, flowers, grass, etc.
   * `speed(float)` - the speed of the wave (default: `1.0`).
@@ -139,7 +141,7 @@ Everest currently supports these properties:
   * `width(int)` and `height(int)` - the dimensions of the static mover (default: `16`).
   * Note that some solid entities, e.g. crumble blocks, may not work with static mover decals. 
   * Static mover decals attached to persistent solids like dash blocks will get removed when they do.
-* `<scared>` Makes a decal play certain animations depending on how close a player is to it. Used for certain plants in Farewell.
+* `<scared>` <a id="scared" /> Makes a decal play certain animations depending on how close a player is to it. Used for certain plants in Farewell.
   * `hideRange(int)` - if the player gets within `hideRange` pixels, "hide" the decal (default: `32`).
   * `showRange(int)` - if the player moves further away than `showRange` pixels while we're hiding, "show" the decal (default: `48`).
   * `idleFrames(frames)`: the animation that loops while we're not hiding (default: `"0"`).
@@ -147,6 +149,7 @@ Everest currently supports these properties:
   * `hiddenFrames(frames)`: the animation that loops while we're hiding (default: `"0"`).
   * `showFrames(frames)`: the animation that plays when the player moves further than `showRange` (default: `"0"`).
   *  You can optionally use `range(int)` instead of `hideRange` and `showRange` if you want them to be the same value.
+  * You can use `<scared hideRange="0" showRange="0" idleFrames="...">` to make a decal always play the frames in `idleFrames`, as a workaround for the lack of an official way of doing that.
 * `<light>` Adds a vertex light to the decal.
   * `offsetX(float)` and `offsetY(float)` - the offset of the light from the center of the decal in pixels (default: `0`).
   * `color(string)` - the color of the light as a hex string (default: `ffffff` which converts to white).
