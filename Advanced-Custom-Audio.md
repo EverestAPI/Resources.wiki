@@ -208,6 +208,7 @@ To add progression using transitions to your custom music:
       <img src="https://cdn.discordapp.com/attachments/711541942554722325/851016301526646824/unknown.png" width="40%">
 
      _Note: while you can use values like 0.00-0.00 or 1.00-1.00, the extra .05 on the slider acts as a buffer in the case of occasional rounding errors. This buffer is not needed for the final Transition._
+     _Note: make sure you don't accidentally double click on any Transition marker, which will make a º symbol appear after its name and can cause issues. 
 
     c. Repeat the above steps for all Transitions.
 
