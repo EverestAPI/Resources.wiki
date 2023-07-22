@@ -302,7 +302,7 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 
 2. Convert that bpm to milliseconds and then take the ms value that corresponds with 1/16 to get your 16th note value (https://tuneform.com/tools/time-tempo-bpm-to-milliseconds-ms)
 
-3. Splice up the audio into (inset that amount of milliseconds) segments. You can do this in audacity, there are tutorials out there.
+3. Splice up the audio into (inset that amount of milliseconds) segments. You can do this in audacity, there are tutorials out there, but it's basically creating labels (Tools>Regular Interval Labels>Create labels based on Label Interval), and going to File>Export>Export Multiple.
 
 4. Save each one as an audio file of some sort, and then import them into your FMOD project.
 
