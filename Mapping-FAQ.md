@@ -15,6 +15,7 @@ Click Room at the top, and then Add.
 
 ### How often are collab maps?
 There isn't a set schedule, but generally every 3-6 months. Don't complain if there isn't one.
+Collabs, contests and other projects are usually listed [here](https://maddie480.ovh/celeste/collab-contest-list). You can also ask in the [Celeste discord](https://discord.com/invite/celeste).
 
 ### How do I add room transitions?
 Add one player entity per room entrance / exit.
