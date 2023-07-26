@@ -37,7 +37,7 @@ Celeste
 ```
 
 # Setting up Lönn
-Launch Lönn, and select the `Celeste.exe` file in your Celeste install folder when prompted.
+Launch Lönn, and select the `Celeste.exe` file (or `Celeste.dll` if you're on the core branch) in your Celeste install folder when prompted.
 
 By default, Lönn opens the vanilla Summit map. **DO NOT EDIT IT**. Select `File` -> `New` in the menu to create a new map.
 
