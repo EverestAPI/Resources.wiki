@@ -6,6 +6,7 @@
   - [**Can I mod a Steam Deck?**](#can-i-mod-a-steam-deck)
   - [**Which PC versions can be modded?**](#which-pc-versions-can-be-modded)
   - [**How can I backup my save data?**](#how-can-i-backup-my-savedata)
+  - [**What's .NET Core Everest?**](#whats-net-core-everest)
 
 - [**Making Maps**](#making-maps)
   - [**What do I need to start making maps?**](#what-do-you-use-to-make-maps)
@@ -18,6 +19,7 @@
   - [**How do I look at Celeste's code?**](#what-are-you-using-to-look-at-celestes-code)
   - [**How do I modify Celeste's code?**](#what-are-you-using-to-modify-celestes-code)
   - [**How do I create a code mod?**](#how-do-i-start-making-code-mods)
+  - [**Why can't I build my code mod after an update to Core?**](#why-cant-i-build-my-code-mod-after-an-update-to-core)
 
 
 # Playing Mods
@@ -53,6 +55,24 @@ Note that on Windows there are actually two versions of the game available, XNA 
 Make a copy of the `Saves` folder.  
 For the platform-specific location of this folder, look [here](https://www.pcgamingwiki.com/wiki/Celeste#Save_game_data_location).
 
+## What's .NET Core Everest?
+As some readers might already know, Celeste is written in C#, which is one language in the .NET ecosystem.
+The base game, in addition to previous versions of Everest, used to run on an older .NET runtime called .NET Framework.
+.NET Core Everest however, as the name implies, runs a more modern runtime, simply called ".NET" (which used to be called .NET Core - blame MS for not being able to properly name things).
+
+Switching runtimes offers numerous advantages; see the following (paraphrased) list of advantages from the initial announcement:
+> **For players:**
+> - full backwards compatibility with mods
+> - `core`-branch Windows installs run as 64 bit instead of 32 bit processes. **This means that the 4GB memory limit is no longer present, Celeste can now take advantage of all the RAM in your system!**
+> - **big performance improvements on all platforms: load times have been reported as being up to halved** (first starts may take longer because Everest needs to rebuild the relinker cache)**
+> 
+> **For modders:**
+> - ability to use up-to-date cross-platform tooling to for your mods, including debuggers
+> - access to modern .NET API improvements like e.g. fast `Span`s
+> - `reorg` MonoMod is being used instead of the old legacy MonoMod, increasing performance and stability of hooks
+> - full technical consistency across all platforms. Mods made on one platforms should now always work on all other platforms out of the box, instead of sometimes encountering API differences / other compatibility issues
+
+Note that at the time of writing, .NET Core Everest is still in alpha, and as such mods which take advantage of some of these newer features can not be used with stable/beta/dev Everest versions.
 
 # Making Maps
 
@@ -110,3 +130,6 @@ Everest uses [MonoMod](https://github.com/MonoMod/MonoMod), which allows methods
 
 ## How do I start making code mods?
 [Set up your code mod](Code-Mod-Setup), then try [modifying vanilla code](Making-Code-Mods), making [custom entities](Custom-Entities-and-Triggers), or [writing your own cutscenes](Creating-Custom-Events). This wiki assumes an existing knowledge of the C# programming language. 
+
+## Why can't I build my code mod after an update to Core?
+Older Code mods need to be migrated to properly work on .NET Core versions of Everest - see [the migration guide](Code-Mod-Core-Migration-Guide) for details on how to do this.
