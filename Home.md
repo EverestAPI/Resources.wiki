@@ -34,6 +34,7 @@ General, unopinionated checklists that consolidate the information you need:
 - [Custom Audio](Adding-Custom-Audio)
 - [Lua Cutscenes:link:](https://github.com/EverestAPI/ModResources/wiki/Lua-Cutscenes-Recipe-Book) (Simple cutscenes written in Lua)
 - [Code Mods](Making-Code-Mods) (Written in C#)
+  - [Core Migration Guide](Code-Mod-Core-Migration-Guide) (How to migrate an older code mod so it works on .NET Core Everest)
 - [Lönn Plugins:link:](https://github.com/CelestialCartographers/Loenn/wiki/Plugin-Structure)
 
 
