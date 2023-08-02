@@ -15,11 +15,12 @@
 
 - Everest: https://everestapi.github.io/
 - Visual Studio 2015 or newer or another IDE with C# language support, or the cross-platform [dotnet cli:link:](https://docs.microsoft.com/en-us/dotnet/core/tools/). You need to have the .NET Framework >=4.5.2 targeting pack installed. If you are using Visual Studio 2022 (latest), either install the [.NET Framework 4.5.2 Targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=42637) manually or install the .NET Framework 4.6 targeting pack and make your library target that instead (if you are using a template, this may require manually editing the `TargetFramework` in your .csproj file).
+  - for Core Everest-only mods, the .NET 7.0 SDK is required instead, which can be found [here](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 
 
 ----
 
-Every Everest code mod starts out as a C# (.NET Framework) class library targeting the .NET Framework 4.5.2 (same as Celeste itself).
+Every Everest code mod starts out as a C# class library targeting the .NET Framework 4.5.2 (same as Celeste itself) or .NET 7.0 (the modern successor of .NET Framework) for Core mods. Core mods provide access to all modern C# features as well as a lot of other advantages, but are only supported by .NET Core Everest builds - **this means that such mods are incompatible with stable/beta/dev Everest versions as of now!**
 
 ----
 
@@ -31,9 +32,11 @@ mkdir MyCoolMod
 cd MyCoolMod
 dotnet new celestemod
 ```
-You can further customize how to create the mod using command line arguments as documented in the README.
+To create a Core mod, add the `--Core` option to the end of the `dotnet new` command. You can further customize how to create the mod using command line arguments as documented in the README.
 
 ## Manual Setup
+
+**NOTE: This guide does not cover how to set up a non-Core mod on a Core Everest install. Please use the above template in this case.**
 
 This setup doesn't require NuGet or git, but if you're a Windows user, you'll need to switch to the OpenGL branch. Linux and macOS users are already using FNA. **Everest will relink your mod from FNA to XNA at runtime.**
 - In Steam, right-click the game in your library, select "Properties" and select the `opengl` "beta".
@@ -46,7 +49,7 @@ After the update has finished, make sure to reinstall Everest.
 
 - Open your C# IDE (f.e. Visual Studio 2015).
 - Create a new project.
-- In the top bar, select `.NET Framework 4.5.2`
+- In the top bar, select `.NET Framework 4.5.2` (or `.NET 7.0` for Core mods)
 - In the left bar, select `Installed` > `Visual C#`
 - Select the template `Class Library` or `Class Library (.NET Framework)` (**not** `Standard`, `Core`, `Portable`, `Universal Windows`, ...).
 - Create your mod in Celeste/Mods
@@ -55,7 +58,7 @@ The dialog should look similar to this:
 
 ![1-newproj](https://user-images.githubusercontent.com/1200380/55094149-1a7a3f80-50b6-11e9-89bc-939573f4b578.png)
 
-- Create a new `everest.yaml` text file with the following content:
+- Create a new `everest.yaml` text file with the following content (replace `Name: Everest` with `Name: EverestCore` for Core mods):
 
 ```yaml
 - Name: YourMod
@@ -83,7 +86,7 @@ For more info about the mod structure, the `everest.yaml` format, how to add ext
 
 ![2-refs](https://user-images.githubusercontent.com/1200380/55094153-1bab6c80-50b6-11e9-8135-2d484d589ab4.png)
 
-You'll find most of those references as dlls in your Celeste installation directory. "Celeste" is Celeste.exe itself.
+You'll find most of those references as dlls in your Celeste installation directory. "Celeste" is Celeste.exe itself for non-Core mods.
 
 ----
 
@@ -104,7 +107,7 @@ Make sure to select all those references, right-click > "Properties" and set "Co
 <h5>IMPORTANT</h5>
 <p>
 
-If you want to maintain cross-platform compatibility, make sure to only use .NET Framework system libraries (dependencies, not namespaces) from this list.
+If you want to maintain cross-platform compatibility for non-Core mods, make sure to only use .NET Framework system libraries (dependencies, not namespaces) from this list. Core mods have no restrictions related to what APIs they can safely access.
 - System
 - System.Configuration
 - System.Core
