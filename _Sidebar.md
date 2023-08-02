@@ -65,7 +65,7 @@
 [**Understanding Input**](Understanding-Input)  
 [**Logging**](Logging)  
 [**Cross-Mod Functionality**](Cross-Mod-Functionality)  
-[**Recommended Practices**](Recommended-Practices-and-Pitfalls)
+[**Recommended Practices**](Recommended-Practices-and-Pitfalls)  
 [**Core Migration Guide**](Code-Mod-Core-Migration-Guide)
 
 ## Code Additions
