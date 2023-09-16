@@ -33,23 +33,25 @@ Of course, a mod must first create the API for others to use it. Consider reachi
 
 Here is an example using an excerpt from the [Communal Helper API](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs) vs. how we could use it in another mod:
 ```csharp
-// Communal Helper Interop
+// Interop exports provided by Communal Helper
 [ModExportName("CommunalHelper.DashStates")]
 public static class DashStates {
   public static int GetDreamTunnelDashState() => DreamTunnelDash.StDreamTunnelDash;
 }
 
-// MyMod.Module
+// Create this class in your project
 [ModImportName("CommunalHelper.DashStates")]
 public static class CommunalHelperImports {
   public static Func<int> GetDreamTunnelDashState;
 }
 
-// MyMod.Module.Load
+// Add this using statement to your module's class file
 using MonoMod.Utils;
+
+// Add this call to your module's Load() method
 typeof(CommunalHelperImports).ModInterop();
 
-// MyMod.Entity
+// Using the import
 bool inDreamTunnelState = player.StateMachine.State == (CommunalHelperImports.GetDreamTunnelDashState?.Invoke() ?? -1);
 ```
 Communal Helper exports the field as a method, which lets our mod import it as a delegate. We can then use some logic to return a default value if Communal Helper was not loaded and the delegate is null, but otherwise we can call the delegate to get the original field. 
