@@ -3,7 +3,7 @@ This tutorial is designed to help people who are interested in making code mods,
 
 The first step to start coding is to choose and set up an IDE, but what is an IDE? IDE stands for Integrated Development Environment, it can be thought of similar to choosing a word processor like google docs vs. Microsoft word, or an image editor like Photoshop vs. Aseprite. While both google docs and word take the same input, your text, what they can do with that, and how they achieve that varies, for example word might have a font google docs doesn't, and google docs saves your work in your google account, IDE's are the same concept, for this tutorial we will show how to setup visual studio, but most modern C# IDE's will work as well
 # Section 2 Installing Visual Studio
-First go to the [Visual Studio download page](https://visualstudio.microsoft.com/downloads/)and select community edition
+First go to the [Visual Studio download page](https://visualstudio.microsoft.com/downloads/) and select community edition
 
 This will automatically start downloading the installer for Visual Studio
 for celeste modding you will need to install [this](https://www.microsoft.com/en-us/download/details.aspx?id=42637), for a more detailed installation tutorial look [here](https://learn.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2022)
