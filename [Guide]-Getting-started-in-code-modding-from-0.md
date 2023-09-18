@@ -356,7 +356,7 @@ now we just gotta give it a sprite
 
 make that sprite animate
 
-<img width="1221" alt="Screenshot 2023-09-19 063805" src="https://github.com/EverestAPI/Resources/assets/6924513/a094990c-b37a-4aac-a8a5-d4c53dfda99a">
+![image](https://github.com/EverestAPI/Resources/assets/6924513/82824107-2c0f-42e3-9207-a548582c9ceb)
 
 
 and boom, its all done go here to see the github of this entity
