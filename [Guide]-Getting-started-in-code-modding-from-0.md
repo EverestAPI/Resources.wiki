@@ -361,8 +361,9 @@ make that sprite animate
 
 and boom, its all done go here to see the github of this entity
 
+![Goomba](https://github.com/EverestAPI/Resources/assets/6924513/123dab72-13c8-4773-a309-63830f3fb04a)
 
 # Section 6 Understanding some C# concepts that will help you
 This section is a reference explaining all the C# concepts you will use in this tutorial
 
-![Goomba](https://github.com/EverestAPI/Resources/assets/6924513/123dab72-13c8-4773-a309-63830f3fb04a)
+
