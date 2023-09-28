@@ -325,7 +325,7 @@ While messing with this I notice it's hard to jump on, so I look at the hitboxes
 
 <img width="548" alt="Screenshot 2023-09-19 043331" src="https://github.com/EverestAPI/Resources/assets/6924513/44dbf498-65e3-4ad6-a559-0f51ec437f59">
 
-Now it's working how I want, except it doesn't interact with walls, and I can't find anything that does, so I ask on the Celeste Modding Discord, and they tell me about a couple functions called `OnGround()` and `MoveH()`
+Now it's working how I want, except it doesn't interact with walls, and I can't find anything that does, a good resource to use when you can't figure something out is to ask on the Celeste Modding Discord, so I poste in #code_modding , and they tell me about a couple functions called `OnGround()` and `MoveH()`
 
 <img width="466" alt="Screenshot 2023-09-19 062924" src="https://github.com/EverestAPI/Resources/assets/6924513/c768dcd9-6a20-4d68-b473-8febc67fedd5">
 
