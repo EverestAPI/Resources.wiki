@@ -27,7 +27,8 @@ Understanding how parameters interact with the game's code and their purpose in 
 
 **Parameters** can be found along the top of the event next to ``Timeline``. They are essentially just tags with a name and a value between two numbers that can be changed at will. These names should be distinct and describe a certain function or purpose within the game. When added to an event, knobs will appear above them that can be turned to mimic how the game will change that parameter's value, and if you hit play on the event, the resulting effects on the audio will be applied in real time.
 
-<img src="https://cdn.discordapp.com/attachments/711541942554722325/877761651196178442/unknown.png" width="50%">
+
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/cf13cbba-0b9e-4774-961a-b637ba35e2bd" width="50%">
 
 If you have followed the [Adding Custom Audio](https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio) page, then you have already implemented a basic parameter: ``fade``:
 * You created a curve that changed the volume of the event based on the value of ``fade``, where a value of 1 corresponded to 0 dB (full volume) and a value of 0 corresponded to -∞ dB (no volume). In FMOD, this is referred to as **automation**, and many different properties of an event and its audio can be controlled in this way.
@@ -40,7 +41,7 @@ Other common examples of these interactions include:
 * The ``Music Layer 1`` box in the Lönn Room Config tells FMOD to change the value of the parameter specifically named ``layer1`` for the music currently present in that room from 0 to 1 (same for Layer 2, Layer 3, etc).
 * If you go to the event ``music/menu/level_select`` in FMOD Studio, click on the ``moon`` tab and expand the ``main`` and ``moon`` audio tracks, you can see that their volume is automated to be the inverse of each other, meaning when one is active, the other is silent, and they will cross-fade into each other. In-game, when Farewell is selected and the overworld changes, the game code changes the value of the parameter named ``moon`` from 0 to 1, and thus the music changes. You can simulate this yourself in FMOD Studio by playing with the ``moon`` knob at the top.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/877773766778814524/unknown.png" width="45%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/becb16a5-77b6-4474-8c07-9f3216c1894b" width="45%">
 
 The vanilla triggers and options built into Lönn have strict definitions for the parameter names that they are set to adjust, and do not take custom arguments. If you're looking to use custom parameters that don't fit these definitions, some community-made helpers provide more flexible triggers that allow you to input whatever parameter name you like, e.g. [Shroom Helper's](https://gamebanana.com/mods/53691) Multilayer Music Fade Trigger and [Communal Helper's](https://gamebanana.com/mods/53697) Music Param Trigger.
 
@@ -81,7 +82,7 @@ To add layers to your custom music:
 
 1. Start by separating each of your audio files into Audio Tracks, with each Track containing all the audio files you want for a certain layer. Here, I have three audio files that I want to act as layers, so I’ve split them into _Layer 1 - base_, _Layer 2 - percussion_, and _Layer 3 - peak_.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845190320358817792/unknown.png" width="75%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/89f59668-f255-42e3-9574-fad399671705" width="75%">
 
 2. Create _layer_ parameters:
 
@@ -89,45 +90,45 @@ To add layers to your custom music:
 
     b. Select New Folder at the bottom of the window to create a new preset folder for your project. Use a unique name like `yournickname_mapname`. 
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845199832587304970/unknown.png" width="40%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/51d356a2-a64a-4251-90d6-977419479bef" width="40%">
 
       * You can also create subfolders in here if you would like to apply layers to separate pieces of custom music in your map and have them all housed under the one project folder.
 
     c. Select New Parameter at the bottom of the window to begin creating _layerX_ parameters in the `yournickname_mapname` folder, where _X_ is the layer number. Copy the values and syntax exactly as in the screenshot below. You need a _layerX_ parameter for each Audio Track that you created previously, so repeat this process for as many as you need.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845202185372696586/unknown.png" width="45%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/6008e352-5a22-45a2-b46f-22f943b4f59e" width="45%">
       
    _Note: while you can re-use_ layer _parameters from vanilla or from other projects/events, these layer parameters may apply slightly different effects to what you're looking for, so it is recommended to create a fresh set of_ layer _parameters for each project and for each event in that project. If you'd like to use a vanilla set, I recommend using the ones in ``music > lvl6 > main > layer1/layer2/layer3``._
 
 3. Add the _layer_ parameters to your event by clicking the plus sign in the tabs at the top (next to Timeline) to open the parameter selection menu. Scroll to the preset folder you setup in the previous step, and add all of the _layerX_ parameters you created.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845205378819031101/unknown.png" width="50%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/748268cb-935f-449c-9820-d87d43ba5ae2" width="50%">
 
 4. Add Volume Automation to the appropriate layer:
 
     a. Right click the volume knobs on each Audio Track and select Add Automation. Don’t mess with the volume just yet.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845207963370258432/unknown.png" width="40%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/f929aaf2-3bcd-422c-9ead-094542da49fe" width="40%">
 
     b. Click on the _layer1_ tab, and click the small white triangle underneath the name of your first Audio Track. This should bring up the Volume tab and a straight, dotted red line.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845208280992972810/unknown.png" width="85%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/b542afde-0134-4c0e-8bbe-cf87c6dc102b" width="85%">
 
     c. Click on this line to create a point, and drag that point all the way down to the bottom left corner at -∞ dB. Then, click on the line to create another point, and drag that point all the way to the top right corner at 0 dB. 
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845522273065893919/unknown.png" width="85%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/342d7d1c-8184-4c3b-8fe9-96966d9c94c1" width="85%">
 
       * You can leave the curve straight, or move the diamond in the middle to make the curve steeper/shallower, which will affect the rate at which the music increases in volume as the parameter value for this layer increases in-game. Nearly all vanilla tracks have a steeper curve, as it makes music changes a little bit smoother and less jarring.
 
     d. If you need to adjust the peak volume of the layer from 0 dB so that it mixes better and cannot do so with the source content outside of FMOD, go back to the Timeline, select the asset (the blue rectangle), and then adjust the volume using the knob that appears at the bottom left of the window:
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/877794364095606824/unknown.png" width="50%">
+      <img src="(https://github.com/EverestAPI/Resources/assets/52103563/a513a927-046d-4ec8-adc7-cfb51d69bf73" width="50%">
 
    Now, when Layer 1 is called by the game (e.g. through the Lönn room config window, music layer triggers, etc) this Audio Track will increase from silent (-∞ dB) to the peak volume you specified, and will decrease back to silent in areas it is designated to be turned off.
 
 5. Repeat Step 4 for the other Audio Tracks to set them up as their own layers, i.e. in _layer2_, adjust the volume curve for your Layer 2 Audio Track, etc. Don’t touch the volume curve of an Audio Track outside of its _layerX_ parameter, they should remain dotted (this just means that the volume is being controlled by something elsewhere).
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/877792747459870751/unknown.png" width="70%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/f9ee026b-79e9-4858-9a73-5cc240929d99" width="70%">
 
 And that should be it! An easy way to confirm that the layers are set up correctly without going in-game is by turning the _layer1/layer2/etc_ knobs above the parameter list while the event is playing. Higher values should increase the volume of a particular layer and vice versa, while not affecting the volume of other layers. I strongly recommend that you read the next sub-section [Adjusting Layer Seek Speed](#adjusting-layer-seek-speed) to properly polish off your audio, but it is optional.
 
@@ -141,7 +142,7 @@ To implement this in your own layer parameters:
 
 2. When you select one of your _layerX_ parameters, some extra settings will appear at the bottom of the window. The dial labelled Seek Speed is what we're looking to adjust. The lower the value, the longer it takes for the layer volume to move along the volume curve you set out previously (both up and down the curve), and vice versa. Most vanilla layers have a seek speed of 0.25/s.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845533337485312021/unknown.png" width="45%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/b96a3c21-8e48-43c7-a020-1aa252aebe69" width="45%">
 
    _Optional_: you can set different values for seek speed up and down the volume curve by turning on Asymmetric, where _Ascending_ affects the speed at which the volume increases, and _Descending_ affects the speed at which the volume decreases. This may be useful if, for example, you would like a layer to swiftly rise in volume when triggered, but fade out at a much slower rate when turned off. An example of this can be found in _layer3_ of the vanilla event ``music/lvl4/main`` - turn the knob up on layer3 and you will see it takes around 6 seconds to increase to full volume, but when turning the knob back down, it takes well over 10 seconds to fully turn off. This layer3 parameter has an Ascending seek speed of 0.20/s and a Descending seek speed of 0.11/s.
 
@@ -167,15 +168,15 @@ To add progression using transitions to your custom music:
 
 1. Start with making the loop regions for each progression section of your track. Hopefully your music will loop nicely within each progression point as well as transition nicely into the next, as you need to be mindful of both scenarios when it comes for it to actually play in game. Here, I have seven audio files that make up the whole song, and I'd like to loop the files named ``2``, ``4``, ``5``, ``6``, and ``7`` while having `1` act as an intro and `3` act as a non-looping transition (I've staggered the loop regions in the Logic Track section for visual clarity, but this is not strictly necessary).
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845550363989508116/unknown.png" width="70%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/a34dcad5-7d0e-4b7e-9c10-f0e1132df06d" width="70%">
 
 2. Set down Destination Markers at the exact points that you want the playhead to move towards when the progression value is increased and the previous loop is finished. Right click the upper black region to add them. Call them whatever you want, but it's probably best to keep things simple and just refer to them as Section 1, 2, etc. I've created five sections - Section 1 contains the intro (`1`) and the first loop (`2`), Section 2 contains the non-looping transition (`3`) and the second loop (`4`), Section 3 contains the third loop (`5`) and so on.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845552790926524446/unknown.png" width="70%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/35750076-8347-4bd0-a987-8f2997f4f06a" width="70%">
 
 3. Once your Destination Markers are set, right click the upper black region once more, and use `Add Transition To` to add Transitions to each of those Destination Markers. The Transition to Section 1 should be placed right at the beginning of the event, with the other Transitions placed just after that (they can be in-line horizontally, but they all must be after the initial Transition). Do not use Transition Regions, they serve a different and more niche purpose.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845553067642716180/unknown.png" width="70%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/cc181b31-5fe0-4ef6-b39e-330f1d1b055b" width="70%">
 
 4. Create a _progress_ parameter:
 
@@ -183,29 +184,29 @@ To add progression using transitions to your custom music:
 
     b. Select New Folder at the bottom of the window to create a new preset folder for your project. Use a unique name like `yournickname_mapname`. 
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845554706898092072/unknown.png" width="40%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/b68e2761-fa9b-4609-9acb-70881bbd044f" width="40%">
 
       * You can also create subfolders in here if you would like to apply progress to separate pieces of custom music in your map and have them all housed under the one project folder.
 
     c. Select New Parameter at the bottom of the window to create a _progress_ parameter in the `yournickname_mapname` folder. You want the `Maximum` value to be 1 less than the number of Sections you set previously, so since I set 5 Sections in total, my maximum value is 4. Copy the rest of the values and syntax exactly as in the screenshot below. You only need one _progress_ parameter for the whole Event.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845555247514124308/unknown.png" width="45%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/e3a5c2b7-73d3-4060-9521-35c65478a0bf" width="45%">
       
    _Note: while you can re-use_ progress _parameters from vanilla or from other projects/events, these_ progress _parameters may not have a sufficient maximum value for your needs and may also apply certain effects that you do not want, so it is recommended to create a fresh_ progress _parameter for each project and for each event in that project._
 
 5. Add the _progress_ parameter you just created to your Event by clicking the plus sign in the tabs at the top (next to Timeline) to open the parameter selection menu, scroll to the preset folder you set-up in the previous step, and select that _progress_ parameter.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845557665089454090/unknown.png" width="70%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/9e771e1d-2976-4fba-824c-945e76a71f8c" width="70%">
 
 6. Specify the progression value for each Transition:
 
     a. Go back to the Timeline, and select a Transition. The box at the bottom with _Add trigger conditions_ will appear. Select Add Condition, Add Parameter Condition, and then select that _progress_ parameter you just added to your Event.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845558388766933052/unknown.png" width="40%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/f2b31ae3-122c-4e80-b025-6dec7ebbdd65" width="40%">
 
     b. You can now set the progression value for this specific Section of music here by moving the slider. Section 1 should have a progression value of 0.00-0.05 because it comes first, Section 2 should have a progression value of 1.00-1.05 and so on. The Transition to your last Section should have a value of _max-max_, where _max_ is the Maximum value you set when creating the progress parameter, e.g. in my Event the progression value for the Transition to Section 5 is 4.00-4.00.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/851016301526646824/unknown.png" width="40%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/94674aad-cf0d-4a89-aac4-344cba274ff5" width="40%">
 
      _Note: while you can use values like 0.00-0.00 or 1.00-1.00, the extra .05 on the slider acts as a buffer in the case of occasional rounding errors. This buffer is not needed for the final Transition._
      _Note: make sure you don't accidentally double click on any Transition marker, which will make a º symbol appear after its name and can cause issues. 
@@ -214,7 +215,7 @@ To add progression using transitions to your custom music:
 
 7. Similarly to Step 6, select a Loop Region and the same box at the bottom will appear. Follow the same process to add the _progress_ parameter as a condition for the Loop Regions, __however__, the value you set must encompass the entire range of progress values for that particular Section. This means that for the Loop Region in Section 1, the value range should be set to 0.00-0.95, for Section 2 set it to 1.00-1.95, etc. The Loop Region in the last Section does not need to have the _progress_ parameter applied to it as there are no further sections of the track to progress to, so you can leave that one as is.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845561505416347658/unknown.png" width="40%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/5615bd3b-d55f-4494-86c8-fc2b0fe03e0b" width="40%">
 
 And that should be it! Use those progression values in the Lönn room config window, and the music should now progress according to the logic you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing to mimic how the progression value would increase in-game.
 
@@ -222,7 +223,7 @@ And that should be it! Use those progression values in the Lönn room config win
 
 The use of progression through volume automation is tricky to define, but the best way to understand its ideal use is to look at the vanilla event ``music/lvl7/main``. This event contains multiple audio tracks that are essentially the same melody but with different instruments to represent each of the areas in Summit. Turning the ``progress`` knob at the top of the window while the event is playing will smoothly bring in the next audio track while fading out the previous one, and this is done through volume automation (the same concept used to add the ``fade`` parameter). You can see this by clicking on the ``progress`` tab and expanding each audio track (click the small white triangle underneath the track name), where a volume curve is setup to change in direct correlation with the value of ``progress`` along the top:
 
-<img src="https://cdn.discordapp.com/attachments/711541942554722325/883917439480524821/unknown.png" width="55%">
+<img src="https://github.com/EverestAPI/Resources/assets/52103563/d1a34612-8fe0-4ad9-9849-463e30cecf96" width="55%">
 
 Frankly, this setup is very similar to the use of [layers](#adding-layers-to-music) in other events, but it does allow for more precise control over the speed and volume of each audio track as they fade in and out, and the source audio is arranged differently to how layers are typically arranged. This approach is also one way to add more than four layers to your music to circumvent the limitation of only four layer options being provided in Lönn's Room Config window.
 
@@ -230,7 +231,7 @@ To add progression using volume automation to your custom music:
 
 1. Start by separating each of your audio files into Audio Tracks, with each Track containing all the audio files you want for a certain progression point. Here, I have three audio files that I want to progress between, so I’ve split them into _Section 1_, _Section 2_, and _Section 3_.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/883920539813568532/unknown.png" width="75%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/5bbf1170-dfde-4576-9497-a908eeb0d1fc" width="75%">
 
 2. Create a _progress_ parameter:
 
@@ -238,40 +239,40 @@ To add progression using volume automation to your custom music:
 
     b. Select New Folder at the bottom of the window to create a new preset folder for your project. Use a unique name like `yournickname_mapname`. 
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845554706898092072/unknown.png" width="40%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/1c483ee9-b7d3-4261-8e3b-82d1cfc916fd" width="40%">
 
       * You can also create subfolders in here if you would like to apply progress to separate pieces of custom music in your map and have them all housed under the one project folder.
 
     c. Select New Parameter at the bottom of the window to create a _progress_ parameter in the `yournickname_mapname` folder. You want the `Maximum` value to be the same as the number of Sections you setup previously, so since I set 3 Sections in total, my maximum value is 3. Copy the rest of the values and syntax exactly as in the screenshot below. You only need one _progress_ parameter for the whole Event.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/883921444797546496/unknown.png" width="45%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/aa5d8b90-d94b-446a-907f-a5b3ccb87b6f" width="45%">
       
    _Note: while you can re-use_ progress _parameters from vanilla or from other projects/events, these_ progress _parameters may not have a sufficient maximum value for your needs and may also apply certain effects that you do not want, so it is recommended to create a fresh_ progress _parameter for each project and for each event in that project._
 
 3. Add the _progress_ parameter you just created to your Event by clicking the plus sign in the tabs at the top (next to Timeline) to open the parameter selection menu, scroll to the preset folder you set-up in the previous step, and select that _progress_ parameter.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/883922064363380817/unknown.png" width="70%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/2b623fd6-e776-4a53-8619-ef1f453d9171" width="70%">
 
 4. Add Volume Automation to the appropriate section:
 
     a. Right click the volume knobs on each Audio Track and select Add Automation. Don’t mess with the volume just yet.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/883924254628921364/unknown.png" width="40%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/ada09a14-7cbf-4dd5-b8d1-0a2ed28f33a3" width="40%">
 
     b. Click on the _progress_ tab, and click the small white triangle underneath the names of each Audio Track. This should bring up their Volume tabs and straight, dotted red lines.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/883924648511807561/unknown.png" width="85%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/733ab1cf-abbd-491c-ba61-063c273c4d3a" width="85%">
 
     c. You can now match specific values of the ``progress`` parameter to certain volume points for each section by clicking on the dotted lines and dragging the points to align with the values at the top of the window, just below the Timeline/progress tabs. There are no specific rules to where you set these points, it's entirely up to you. Here I've decided that I want only Section 1 to be audible at ``progress`` = 0, to fade out Section 1 and fade in Section 2 as ``progress`` is increased to 1, to fade out Section 2 and fade in Section 3 as ``progress`` is increased to 2, and to fade out Section 3 but bring in both Section 1 and 2 as ``progress`` is increased to 3.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/883993745949851668/unknown.png" width="85%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/3709851c-3415-4ffd-8644-9dad85c1177f" width="85%">
 
       * You can zoom in using the ``]`` key to more accurately line a point up with the desired ``progress`` value. Zoom out using ``[``. 
       * You can leave the curves straight, or move the diamond in the middle to make the curve steeper/shallower, which will affect the rate at which the music increases in volume as the parameter value for progress increases in-game. Nearly all vanilla tracks have a steeper curve, as it makes music changes a little bit smoother and less jarring.
 
     d. If you need to adjust the peak volume of a particular section from 0 dB so that it mixes better and cannot do so with the source content outside of FMOD, go back to the Timeline, select the asset (the blue rectangle), and then adjust the volume using the knob that appears at the bottom left of the window:
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/883926868678565888/unknown.png" width="50%">
+      <img src="https://github.com/EverestAPI/Resources/assets/52103563/c9189d0a-84a6-4cf6-b1ea-a821a3bd5b57" width="50%">
 
 And that should be it! Use those progression values in the Lönn room config window, and the various Sections should now fade in and out according to the volume automation curves you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing - you should see the knobs on the left for each Audio Track be increased/decreased depending on your setup, and the changes in music will be reflected in real time. I strongly recommend that you read the next sub-section [Adjusting Progression Seek Speed](#adjusting-progression-seek-speed) to properly polish off your audio, but it is optional.
 
@@ -285,7 +286,7 @@ To implement this in your own ``progress`` parameter:
 
 2. When you select your ``progress`` parameter, some extra settings will appear at the bottom of the window. The dial labelled Seek Speed is what we're looking to adjust. The lower the value, the longer it takes to progress along the volume curve you set out previously (both up and down the curve), and vice versa. The ``progress`` parameter in vanilla's Summit music has a seek speed value of 0.50/s, but play around with different values to see what suits your music best.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/883998722638368808/unknown.png" width="45%">
+   <img src="https://github.com/EverestAPI/Resources/assets/52103563/c327d6b8-46b9-4b3a-9261-6b22ae92c354" width="45%">
 
    _Optional_: you can set different values for seek speed up and down the volume curve by turning on Asymmetric, where _Ascending_ affects the speed at which the volume increases, and _Descending_ affects the speed at which the volume decreases. I don't personally see this being useful for progress, it's much more suitable for layers in my eyes, but if it suits your audio then go for it.
 
