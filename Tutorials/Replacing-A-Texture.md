@@ -48,7 +48,7 @@ In the `Gameplay/` folder you created [earlier](#mod-setup), create the followin
 ```
 :information_source: This must match the folder structure of the graphics dump *exactly*.
 
-Download [this image file ![decal replacement](https://cdn.discordapp.com/attachments/850184494220312646/1073864741140832256/sign_under_construction.png)](https://cdn.discordapp.com/attachments/850184494220312646/1073864741140832256/sign_under_construction.png) (provided courtesy of `@juno (raine)#3540`) and move it into the `1-forsakencity` folder. Make sure that the image file is named `sign_under_construction.png`. You may need to [turn on file extensions](FAQ#how-do-i-see-file-extensions) to verify this.
+Download [this image file ![decal replacement](https://files.gamebanana.com/bitpit/sign_under_construction.png)](https://files.gamebanana.com/bitpit/sign_under_construction.png) (provided courtesy of `@juno (raine)#3540`) and move it into the `1-forsakencity` folder. Make sure that the image file is named `sign_under_construction.png`. You may need to [turn on file extensions](FAQ#how-do-i-see-file-extensions) to verify this.
 
 Now open (or restart) Celeste and enter the very first room of Forsaken City to see your new texture. If it does not show up in place of the "under construction" sign, please create a post in the `#modding_help` channel of the [Celeste Discord](https://discord.gg/celeste).
 <!-- 
