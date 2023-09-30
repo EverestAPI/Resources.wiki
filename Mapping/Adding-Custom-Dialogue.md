@@ -4,7 +4,7 @@ It is also important to restart your game whenever you add or move your dialogue
 **Note:**  
 If you're using Notepad++, you can import a custom user defined language for Celeste Dialog .txt files.  
 Thanks to iSkLz on the Celeste Discord server for creating and publishing this file!  
-[Celeste_Dialogs.xml](https://cdn.discordapp.com/attachments/429775260108324865/800351539793231882/Celeste_Dialogs.xml)
+[Celeste_Dialogs.xml](https://files.gamebanana.com/bitpit/celeste_dialogs.xml)
 
 # Table of Contents
 
@@ -127,7 +127,7 @@ First, make sure your dialog file is saved using the **UTF-8-BOM** encoding. You
 In order to feed the game with extra characters, you will have to generate pictures of them and a fnt file that describes them:
 
 - Download [BMFont](http://www.angelcode.com/products/bmfont/).
-- Load [a configuration matching what the game expects](https://cdn.discordapp.com/attachments/445236692136230943/691037491112706138/celeste.bmfc), using Options > Load configuration.
+- Load [a configuration matching what the game expects](https://files.gamebanana.com/bitpit/celeste.bmfc), using Options > Load configuration.
 - Select **Options > Font settings**, then select the font matching your language (you might have to download and install them first, [Noto fonts are available here](https://www.google.com/get/noto/)):
   - Chinese: Noto Sans CJK SC Medium
   - Japanese: Noto Sans CJK JP Medium
@@ -157,7 +157,7 @@ When the game starts up, you should see something similar to this in the console
 You might be interested by this if you want a "custom font" language, or want to translate Celeste to a language with a different alphabet. The procedure is very similar to the one from the previous section:
 
 - Download [BMFont](http://www.angelcode.com/products/bmfont/).
-- Load [a configuration matching what the game expects](https://cdn.discordapp.com/attachments/445236692136230943/691037491112706138/celeste.bmfc), using Options > Load configuration.
+- Load [a configuration matching what the game expects](https://files.gamebanana.com/bitpit/celeste.bmfc), using Options > Load configuration.
 - Select **Options > Font settings**, then select the font you want.
 - Select **Edit > Clear all chars from font** then **Edit > Select chars from file**, then pick your dialog file. This will make sure all characters used in your dialog file, and only them, are exported.
 - Select **Options > Save bitmap font as**, then save your file with a unique name (`mynickname_mymodname.fnt`). You should get a fnt file and a few png files as a result (`mynickname_mymodname_0.png`, `mynickname_mymodname_1.png`...)
@@ -173,4 +173,4 @@ When the game starts up, you should see something similar to this in the console
 [PixelFont] => mod font file from CelesteInComicSans
 ```
 
-For a working language mod with a custom font, check [this example mod](https://cdn.discordapp.com/attachments/445236692136230943/690582152399552542/CelesteInComicSans.zip). It gives you Celeste in Comic Sans. Yeah, I know.
+For a working language mod with a custom font, check [this example mod](https://files.gamebanana.com/bitpit/celesteincomicsans.zip). It gives you Celeste in Comic Sans. Yeah, I know.
