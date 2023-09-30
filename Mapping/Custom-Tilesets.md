@@ -11,15 +11,15 @@ The template below can be copied and edited in a standard image editor. Note tha
 
 Here is an annotated version of the template:
 
-![annotated jade template](https://cdn.discordapp.com/attachments/477074702662369280/861229502225973258/unknown.png)
+![annotated jade template](https://files.gamebanana.com/bitpit/annotated_better_template.png)
 
 #### Using the vanilla template
 
-Because of this template's relative complexity, it is only recommended you use it if you are editing an existing tileset. If for some reason you do wish to make a custom tileset with it, the template can be found [here](https://cdn.discordapp.com/attachments/477074702662369280/861241706715283467/template.png).
+Because of this template's relative complexity, it is only recommended you use it if you are editing an existing tileset. If for some reason you do wish to make a custom tileset with it, the template can be found [here](https://files.gamebanana.com/bitpit/vanilla_template.png).
 
 Here is an annotated version of the template:
 
-![annotated vanilla template](https://cdn.discordapp.com/attachments/663507492529111057/664207894480289792/unknown.png)
+![annotated vanilla template](https://files.gamebanana.com/bitpit/annotated_vanilla_template.png)
 
 
  
@@ -33,7 +33,7 @@ Celeste stores information about each tileset in an xml file, which can be opene
 
 
 ### Step 1 - Making your own xml
-* [Download the vanilla ForegroundTiles.xml](https://cdn.discordapp.com/attachments/477074702662369280/861244263076462642/ForegroundTiles.xml) (alternatively find it in your Celeste folder -> Content -> Graphics) 
+* [Download the vanilla ForegroundTiles.xml](https://files.gamebanana.com/bitpit/foregroundtiles.xml) (alternatively find it in your Celeste folder -> Content -> Graphics) 
 * Go to `YourModFolder/Graphics`
 * Create new folders there (for example yournickname -> campaignname) to avoid naming conflicts
 * Paste the `ForegroundTiles.xml` file into the new folder
