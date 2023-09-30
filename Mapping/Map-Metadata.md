@@ -122,7 +122,7 @@ You will find the vanilla scarf in the graphics dump (check the [Useful Links](U
 
 You can change the chapter card (the card that shows up when your chapter is selected, showing collected berries, deaths, etc):
 
-![image](https://cdn.discordapp.com/attachments/445236692136230943/749300899813261392/unknown.png)
+![image](https://github.com/EverestAPI/Resources/assets/52103563/abb42a35-1e2d-4562-84f7-93ca63782ee2)
 
 If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
 - if you want a chapter card specific to your campaign, drop the textures in `Mods/yourmod/Graphics/Atlases/Gui/areaselect/foldername/card.png`, `cardtop.png`, `card_golden.png` and `cardtop_golden.png`.
@@ -130,7 +130,7 @@ If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
 
 Here is an example setup for a map in `Mods/CardTestMod/Maps/SSM24/cardtest/test2.bin`, for both the campaign and the map itself:
 
-![image](https://cdn.discordapp.com/attachments/429775439423209472/748488914138038282/unknown.png)
+![image](https://github.com/EverestAPI/Resources/assets/52103563/c50a152f-6c1e-4e5c-8a19-70d6a10b73dc)
 
 You will find the vanilla chapter card in the graphics dump (check the [Useful Links](Useful-Links) page), in `Graphics/Atlases/Gui/areaselect`.
 
@@ -147,7 +147,7 @@ Replace `side` with A, B or C, and `roomname` with the name of the room the chec
 To add the mask over the checkpoint images, visit [Postcard](http://postcard.leo60228.space/mask). Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available below.
 
 For starters, download this mask. (using other masks from a graphics dump of Celeste is fine also)
-![](https://cdn.discordapp.com/attachments/429775352295063563/554859401651945472/mask.png)
+![](https://github.com/EverestAPI/Resources/assets/52103563/67df1050-b012-465c-a594-1866019dc7f3)
 
 Right click your original image in the layers tab and click Add Layer Mask.
 
@@ -157,7 +157,7 @@ In the layer tab be sure that the black part of the original image is selected (
 
 Use a tool like the Rectangle Select tool to get rid of the _floating selection layer_ by clicking anywhere in the editor - you should now see your image with the checkpoint mask on it.
 
-![](https://cdn.discordapp.com/attachments/429775352295063563/554849542827278346/how2GIMPmask.gif)
+![](https://github.com/EverestAPI/Resources/assets/52103563/f42b660d-e7e4-4188-ac62-58f2304af0bc)
 
 ## Interlude Chapters
 
