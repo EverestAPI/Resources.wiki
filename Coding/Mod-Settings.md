@@ -214,7 +214,7 @@ namespace Celeste.Mod.Example {
 
 This will create a menu looking like this:
 
-![Submenu screenshot](https://cdn.discordapp.com/attachments/445236692136230943/701768339126747216/unknown.png)
+![Submenu screenshot](https://github.com/EverestAPI/Resources/assets/52103563/e0482a27-20d2-482a-880b-1865d9c147b6)
 
 After that, you have to create a button in Mod Options to access this screen. You can do so by adding this to your settings class:
 
