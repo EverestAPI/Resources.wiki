@@ -12,7 +12,7 @@ Inside the `Mods` folder, create a new folder for your mod with a unique name.
 
 
 Create a text file, then rename it to `everest.yaml`. Ensure that there is not an additional `.txt` extension by enabling file extensions the File Explorer:
-![hide file extensions](https://cdn.discordapp.com/attachments/445236692136230943/709705613692895302/windows_10_file_name_extensions_checkbox.png)
+![hide file extensions](https://github.com/EverestAPI/Resources/assets/52103563/16365d75-53a7-4afb-919a-88c9d92331d4)
 
 Open the `everest.yaml` file in a text editor. There may be a warning that the file does not have an associated editor, select any text editor to use.
 
