@@ -20,6 +20,8 @@ Most properties have attributes which let you configure them. Some attributes mu
 * `frames` - a list of frames using sprite animation format, e.g. `frames="0,1,3-5,6*3"` or `frames="0,1,3,4,5,6,6,6"` (equivalent)
 
 Everest currently supports these properties:
+* `<animation>` Makes a decal play a looped animation.
+  * `frames(frames)`: the animation to play (default: `"0"`).
 * `<banner>` Makes the decal wave left-to-right in a [sine](https://en.wikipedia.org/wiki/Sine_wave) pattern. The effect divides the decal into horizontal "slices" and then moves each slice to make the entire decal look like it's waving. Used in vanilla for curtains, flowers, grass, etc.
   * `speed(float)` - the speed of the wave (default: `1.0`).
   * `amplitude(float)` - the peak of the wave at its strongest point (default: `1.0`).
@@ -141,8 +143,6 @@ Everest currently supports these properties:
   * `width(int)` and `height(int)` - the dimensions of the static mover (default: `16`).
   * Note that some solid entities, e.g. crumble blocks, may not work with static mover decals. 
   * Static mover decals attached to persistent solids like dash blocks will get removed when they do.
-* `<animation>` Makes a decal play a looped animation.
-  * `frames(frames)`: the animation to play (default: `"0"`).
 * `<scared>` <a id="scared" /> Makes a decal play certain animations depending on how close a player is to it. Used for certain plants in Farewell.
   * `hideRange(int)` - if the player gets within `hideRange` pixels, "hide" the decal (default: `32`).
   * `showRange(int)` - if the player moves further away than `showRange` pixels while we're hiding, "show" the decal (default: `48`).
