@@ -78,6 +78,7 @@
     *   [Jellyfish](#jellyfish)
     *   [Crumble Wall On Rumble](#crumble-wall-on-rumble)
     *   [Glass Blocks](#glass-blocks)
+    *   [Bird Path](#bird-path)
     *   [Other Entities:](#other-entities)
 *   [Triggers:](#triggers)
     *   [Light Fade](#light-fade)
@@ -468,6 +469,10 @@ These blocks will crumble if a Rumble trigger is activated that has nodes encomp
 ### Glass Blocks
 
 Unused in vanilla Celeste, these blocks sport a wobbling starry texture and have the same contact noises as Starjump Blocks. By default, adjacent Glass Blocks will merge visually, similarly to Starjump Blocks and Floaty Space Blocks.
+
+### Bird Path
+
+When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an odd number of nodes or the game will crash.
 
 ## Other Entities:
 
