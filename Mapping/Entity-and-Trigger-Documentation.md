@@ -472,7 +472,7 @@ Unused in vanilla Celeste, these blocks sport a wobbling starry texture and have
 
 ### Bird Path
 
-When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an odd number of nodes or the game will crash.
+When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an even number of nodes (not counting the entity itself) or the game will crash.
 
 ## Other Entities:
 
