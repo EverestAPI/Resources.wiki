@@ -15,26 +15,50 @@ _These settings will move the camera 6 tiles right (so the player will be more n
 
 # Common camera triggers
 
-## Camera Offset
+## Camera Offset Triggers
 It **pans the camera** vertically and horizontally. It will override both values.
 
-## Smooth Camera Offset
+## Smooth Camera Offset Triggers
 **Progressively pans the camera** in a direction (from old to new offset) so it doesn't have a cut when you enter the trigger.
-## Camera Catchup Speed
+## Camera Catchup Speed Triggers
 It is useful for **areas with a lot of speed** (like double block boosts or chained ultras). It is in **Maddie's Helping Hand**.
-## Camera Offset Borders
+## Camera Offset Border Triggers
 Prevents a certain area to be seen (in one or both axis). Make sure that they're not in a transition.
-## Camera (Advanced) Target
+## Camera (Advanced) Target Triggers
 It **locks the camera in a node** with more or less intensity (with a value of 1 it will be static, with <1 it will  follow the player, with >1 it will quickly become static), **useful for** (semi)**enclosed spaces** where you're always inside the trigger.
-## Flag cameras
-Flag versions of most triggers also exist in **Maddie's Helping Hand**, useful for **backtrack or complex**/non-linear **routings**. There is also a multiflag camera trigger (**Viv Helper**) for even more complex things.
+## Flag Camera Triggers
+Flag versions of most triggers also exist in **Maddie's Helping Hand**, useful for **backtrack or complex**/non-linear **routings**. There is also a Multiflag camera target trigger in **Viv Helper** for even more complex things.
 ## Zoom
-You can also **zoom in** the camera easily with **Extended Variants** or **Frost Helper**. Note that it is not currently possible to zoom out the camera more than the default zoom.
+You can also **zoom in** the camera easily with **Extended Variants** or **Frost Helper** (Eased Camera Zoom Trigger). Note that it is not currently possible to zoom out the camera more than the default zoom.
 
-# Notes:
-The presence of some entities, like killboxes or badeline bosses, can also lock the camera in a certain direction or node under certain conditions, so if you're having issues check if you placed any of those.
+## Other triggers
+
+### Change/Fade Camera Angle Trigger
+TODO - Found in **AvBday Helper**.
+### Momentum Camera Offset Trigger
+TODO - Found in **Furry Helper**.
+### Camera Target Corner Trigger
+TODO - Found in **Honly Helper**.
+### Camera Target Crossfade Trigger
+TODO - Found in **Honly Helper**.
+### One Way Camera Trigger
+These triggers have several options. They can optionally **prevent** the player **from going off-camera** (with invisible barriers and killboxes), and can **block the camera** from going in certain direction(s) while you are inside. It also **accepts flags** to start having effect. Found in **Maddie's Helping Hand**.
+### Reel Camera
+TODO - Found in **Saladim Helper**.
+### Smoothie Camera Target Trigger
+TODO - Found in **Sardine7**.
+
+
+# Notes
+
+The presence of some entities can lock the camera under certain conditions, so if you're having issues check if you placed any of those.
+* Badeline Bosses lock the camera horizontally, and don't allow you to see to the right of them. So if you enter a room with a Badeline Boss from the right, you will probably have issues.
+* Badeline Boosts have a Camera Lock option that makes the camera unable to pan away from the entity.
+
+
 There's a few rare cases where the camera can make certain specific mechanics to behave different. For example, the hitbox of the spinners unload when they are not visible. A popular example is the final room of Ultra Difficult (from Spring Collab):  
+
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/01657052-c6e4-4b85-a588-c4ee98ee8d06" width="400" />  
 
-_Madeline just clipped through these spinners harmlessly._
+_Madeline just clipped through these spinners harmlessly because they were not inside the camera on the previous frame._
 
