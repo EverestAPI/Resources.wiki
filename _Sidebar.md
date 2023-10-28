@@ -42,6 +42,7 @@
 [**Overworld Customisation**](Overworld-Customisation)  
 [**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
 [**Custom Entity List**:link:](https://maddie480.ovh/celeste/custom-entity-catalog)  
+[**Camera**](Camera)  
 [**Ahorn Scripts**](Ahorn-Scripts)  
 
 ## Graphics
