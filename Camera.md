@@ -44,7 +44,10 @@ TODO - Found in **Honly Helper**.
 ### One Way Camera Trigger
 These triggers have several options. They can optionally **prevent** the player **from going off-camera** (with invisible barriers and killboxes), and can **block the camera** from going in certain direction(s) while you are inside. It also **accepts flags** to start having effect. Found in **Maddie's Helping Hand**.
 ### Reel Camera
-TODO - Found in **Saladim Helper**.
+This entity can have any number of nodes. It will move the camera in the specified order of nodes, with a specified delay for each time it moves. It has an option to wait before moving, and another option to set x and y offsets when all movements are finished. Found in **Saladim Helper**.
+
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/5a106442-3cff-455b-9b39-5c162d93cf9f" width="500" />  
+
 ### Smoothie Camera Target Trigger
 TODO - Found in **Sardine7**.
 
@@ -52,8 +55,9 @@ TODO - Found in **Sardine7**.
 # Notes
 
 The presence of some entities can lock the camera under certain conditions, so if you're having issues check if you placed any of those.
-* Badeline Bosses lock the camera horizontally, and don't allow you to see to the right of them. So if you enter a room with a Badeline Boss from the right, you will probably have issues.
+* Badeline Bosses lock the camera horizontally, and don't allow you to see to the right of them. So if you enter a room with a Badeline Boss from the right, the camera will be locked to the left.
 * Badeline Boosts have a Camera Lock option that makes the camera unable to pan away from the entity.
+* Dream Boosters with path from Communal Helper also lock the camera in the entity.
 
 
 There's a few rare cases where the camera can make certain specific mechanics to behave different. For example, the hitbox of the spinners unload when they are not visible. A popular example is the final room of Ultra Difficult (from Spring Collab):  
