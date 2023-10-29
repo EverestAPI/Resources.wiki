@@ -52,12 +52,13 @@ This entity can have any number of nodes. It will move the camera in the specifi
 TODO - Found in **Sardine7**.
 
 
-# Notes
+# Camera interactions
 
 The presence of some entities can lock the camera under certain conditions, so if you're having issues check if you placed any of those.
 * Badeline Bosses lock the camera horizontally, and don't allow you to see to the right of them. So if you enter a room with a Badeline Boss from the right, the camera will be locked to the left.
 * Badeline Boosts have a Camera Lock option that makes the camera unable to pan away from the entity.
 * Dream Boosters with path from Communal Helper also lock the camera in the entity.
+* Killboxes lock the camera vertically, so they look like the bottom of the screen. If you have a spawn point near a killbox, you can adjust the Y offset.
 
 
 There's a few rare cases where the camera can make certain specific mechanics to behave different. For example, the hitbox of the spinners unload when they are not visible. A popular example is the final room of Ultra Difficult (from Spring Collab):  
