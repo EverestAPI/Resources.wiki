@@ -3,7 +3,7 @@
 * [Intro](#intro)
 * [Common Camera Triggers](#common-camera-triggers)
   * [More Camera Triggers](#more-camera-triggers)
-* [Notes](#notes)
+* [Camera Interactions](#camera-interactions)
 
 # Intro
 A common "rule" is that the camera should usually allow the player to see 2 thirds of the screen in the direction they're travelling in any direction. You can set an offset for each room, but there are also useful camera triggers.
@@ -52,7 +52,7 @@ This entity can have any number of nodes. It will move the camera in the specifi
 TODO - Found in **Sardine7**.
 
 
-# Camera interactions
+# Camera Interactions
 
 The presence of some entities can lock the camera under certain conditions, so if you're having issues check if you placed any of those.
 * Badeline Bosses lock the camera horizontally, and don't allow you to see to the right of them. So if you enter a room with a Badeline Boss from the right, the camera will be locked to the left.
