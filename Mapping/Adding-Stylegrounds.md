@@ -1,25 +1,13 @@
 # What are Stylegrounds?
 
 **Stylegrounds** are backgrounds and effects you can add to your map. 
-This tutorial explains the _entire_ Stylegrounds menu and how you are able to add your own backgrounds to your mod.
-
-# How to add custom stylegrounds
-
-To add your custom background, you must first have a proper mod structure, you can find the tutorial for that [here](Mod-Structure).
-
-The file structure should look like this:
-
-Mods > yourmod > Graphics > Atlases > Gameplay > bgs > uniquefoldername > yourstyleground.png
-
-If you add a new background image, it will appear in the list in Ahorn immediately. If you make an update to the image, however, it won't appear in the window until you restart Ahorn.
-
-:information_source: Note that stylegrounds appear bottom to top from the window - so if you want one infront of another, move it _lower_ down the menu.
+This tutorial explains the _entire_ Stylegrounds menu in Lönn and how you are able to add your own backgrounds to your mod.
 
 ## Table Of Contents
 <details>
 <summary>Click to expand Table of Contents</summary>
 
-*   [Parallax](#parallax)
+*   [Parallax Options](#parallax)
     *   [Texture](#texture)
     *   [Only](#only)
     *   [Exclude](#exclude)
@@ -37,7 +25,7 @@ If you add a new background image, it will appear in the list in Ahorn immediate
         *   [Loop X & Y](#loop-x--y)
         *   [Flip X & Y](#flip-x--y-checkboxes)
 
-*   [Effect](#effect)
+*   [Effect Types](#effect)
     *   [Blackhole](#blackhole)
     *   [BossStarField](#bossstarfield)
     *   [CoreStarsFG](#corestarsfg)
@@ -61,21 +49,44 @@ If you add a new background image, it will appear in the list in Ahorn immediate
 
 # The Stylegrounds menu
 
-The Stylegrounds menu is divided into two sections, **Parallax** and **Effect**.
+The stylegrounds menu is initially empty, and stylegrounds must be added using the _New_ button for the remaining buttons in the styleground window to function. This button will add the type of styleground picked from the dropdown to the button's left. If the dropdown is set to _Based on Current_, the selected styleground will be effectively duplicated.
 
-## Parallax
+Most settings in a styleground will reset to their default values on pressing _New_, and should thus be set after adding the styleground. To register changes to a styleground, press the _Update_ button. If you don't do this, the changes will be lost if you close the styleground window or select a different styleground.
 
-The **Parallax** section may seem complicated at first, but it's actually quite easy to use and get used to.
-Below is an image of what it looks like, followed by explanations of each of the parameters in order.
+Stylegrounds Can be deleted with the _Remove_ button, and using the _Move Up_ and _Move Down_ will change which stylegrounds render above others.
+
+:information_source: Note that stylegrounds appear bottom to top from the window - so if you want one in front of another, move it _lower_ down the menu.
+
+
+## How to add custom stylegrounds
+
+To add a custom parallax image, you must first have a proper mod structure, you can find the tutorial for that [here](Mod-Structure).
+
+The file structure should look like this:
+
+Mods > yourmod > Graphics > Atlases > Gameplay > bgs > uniquefoldername > yourstyleground.png
+
+Once you have done this, you will be able to type that filepath (starting at bgs/...) into the **Texture** parameter of a parallax styleground. Celeste does not load new textures after the game has loaded, so you will need to close and reopen (ctrl+f5, if debug mode is enabled, will do this quickly) for the game to recognize an added or changed texture.
+
+# Parallax stylegrounds
+
+The most common styleground type is the **Parallax**, which is a single image that can be given the appearance of depth. Due to this, we will cover this styleground type in depth, and the rest separately.
+
+The **Parallax** styleground's many options may be overwhelming at first, but most are quite simple; there's just a lot of them.
+Below is an image of what they look like, followed by explanations of each of the parameters in order.
 ![Parallax Window](https://user-images.githubusercontent.com/64371989/80315026-5c177580-87f5-11ea-96fa-82edf32c95d8.png)
 
 ### Texture
 
-In this parameter, you pick the actual image file that the parallax will use. Typically, you should only use background textures from the vanilla game (bgs/[number]) or ones you've inserted into your own mod, as using backgrounds from other mods will add unnecessary dependencies. There also four other backgrounds that you can freely use at the bottom of the list: _purplesunset_, _darkswamp_, _mist_ and _northernlights_.
+In this parameter, you pick the actual image file that the parallax will use. Typically, you should only use background textures from the vanilla game (bgs/[number]) or ones you've inserted into your own mod, as using backgrounds from other mods will add unnecessary dependencies. There also four other backgrounds that you can freely use which are not in the _bgs_ folder at all: _purplesunset_, _darkswamp_, _mist_ and _northernlights_.
+
+Lönn does not at the time of this writing contain a dropdown for Parallax texture selection. Instead, the entire filepath (starting at bgs/... ) must be typed in manually.
+
+:information_source: Because the styleground path is rooted to the _Graphics/Atlases/Gameplay_ folder, it is technically possible to set this parameter to textures outside the _bgs_ folder, including decals, player sprites or frames from entities. However, in most cases this is not particularly useful.
 
 ### Only
 
-This and the following parameter are where you pick the rooms your background will appear in. The internal room names that appear on the left in the main Ahorn window should be used, separated by commas but _not_ spaces if you want multiple (for example, "a1,b1,b2"). The * can be used as a character stand-in, allowing you to include multiple rooms at once (for example, "a-*" will count every room that begins with "a-").
+This and the following parameter are where you pick the rooms your background will appear in. The internal room names that appear on the left in the main Lönn window should be used, separated by commas but _not_ spaces if you want multiple (for example, "a1,b1,b2"). The * can be used as a character stand-in, allowing you to include multiple rooms at once (for example, "a-*" will count every room that begins with "a-").
 
 ### Exclude
 
@@ -83,18 +94,22 @@ This follows the same format as the Only parameter, but it force-excludes rooms 
 
 ### Tag
 
-This is a pretty important section if you wish to code. More about it in the Effect section of this tutorial.
+This parameter is often used by code mods which apply code effects to specific stylegrounds.
+If you put **blackhole** in the Tag section of a styleground (parallax or otherwise), that styleground will appear in the background whenever the player touches a Moon Glitch Background Trigger.
+
 
 ### Flag & Not Flag
 
-If you use the Flag trigger, you can make this background appear using that trigger instead of it just appearing. You can put literally anything you ant in there, but it's very important to make it unique, so to do that, you can just add your username in the flag name. **Leave this section empty if you don't plan on using Flag triggers.**
+If you use the Flag trigger, you can make this background appear using that trigger instead of always being visible in its rooms. You can put literally anything you want in there, but should be unique within your map; if something else in the map uses the same flag, it may interfere with this. **Leave this section empty if you don't plan on using Flag triggers.**
+
+:information_source: To make stylegrounds toggle with the map's core mode, assign _cold_ to the Flag parameter of the stylegrounds which will be active in cold core mode, as this flag is automatically controlled by the core mode. Make sure those stylegrounds are in front of the ones used for hot mode, though.
 
 You can use the Flag trigger and the flag you set in the Not Flag section to make the background disappear.
 **Leave this section empty if you don't plan on using Flag triggers.**
 
 ### Blend Mode
 
-This decides in what way your background will blend with the other effects and backgrounds. **additive** will add the colors of the image to any images below it, which is typically unwanted unless there is nothing but black below the image. **alphablend** will instead attempt to blend the layer colors together, which is more useful for adding transparency.
+This decides in what way your background will blend with the other effects and backgrounds. **additive** will add the colors of the image to any images below it, creating a strange ghostly overlay unless the image behind it is black. **alphablend** will instead attempt to blend the layer colors together. This is the option that is typically used.
 
 ### Colour
 
@@ -110,7 +125,9 @@ If ticked, the background will go from being transparent to the Alpha you set wh
 
 ### Foreground Checkbox
 
-If ticked, your image will appear in front of the gameplay layer. For background images, this should obviously be unticked, but it can be used for effects like mist in either the foreground or background. If you tick this, be sure to set the alpha value low so the gameplay is visible!
+If ticked, your image will appear in front of the gameplay layer. For background images, this should obviously be unticked, but it can be used for effects like transparent mist or a silhouette obstructing a minimal amount of the screen. If you tick this, be sure that the gameplay is still visible!
+
+This option can also be easily changed by pressing _Move To foreground_ or _Move to background_ in the list of buttons below the styleground parameters.
 
 ### Instant In and Out Checkboxes
 
@@ -137,50 +154,40 @@ These parameters set the speed at which the background image will scroll _on its
 
 #### Loop X & Y
 
-If Loop X is ticked, the background will loop horizontally.
+If Loop X is ticked, the background will loop horizontally. For example, if your parallax is a line of trees, ticking this will ensure the trees do not abruptly stop after it scrolls a short distance.
 If Loop Y is ticked, the background will loop vertically.
 
 #### Flip X & Y Checkboxes
 
 If ticked, these will flip the background image horizontally and vertically, respectively.
 
-## Effect
+# Effects
 
-The **Effect** section is pretty small and very easy to learn. Below is an image of what it looks like, followed by explanations of each of the parameters in order.![Effect Window](https://user-images.githubusercontent.com/64371989/80316399-dba94280-87fd-11ea-9b8d-66ba9a42e55d.png)
+The remainder of the types of stylegrounds (typically grouped together under the term "Effects") either have few parameters or reuse those in the Parallax styleground. What follows is a short description of each effect, as well as each of its parameters if any. Many helper mods include customizable (or all new) styleground effects, but those will not be covered here.
 
-### Name
+The **Name**, **Rooms**, **Exclude**, **Flag**, **Not Flag**, **Foreground**, and **Tag** options are present on all effects, and behave precisely the same as the parameters of the same names in Parallax stylegrounds.
 
-The effect you want to add.
+## Effects Reference
+:information_source: Some effects take up the entire screen, effectively neutralizing any stylegrounds behind them.
 
-### Rooms, Exclude, Flag, Not Flag and Foreground Checkbox
-
-These are identical to the parameters of the same names in the Parallax tab.
-
-### Tag
-
-Same as the Tag section in the Parallax tab.
-If you pick the black hole effect and put **blackhole** in the Tag section, the black hole will appear in the background whenever the player touches a Moon Glitch Background Trigger.
-
-# Effects Reference
-:information_source: Some effects take up the entire screen, effectively neutralizing any stylegrounds behind them. To put a styleground in front of an effect, set the styleground to foreground, update, then set it back to background.  
-:information_source: Several settings may reset to default values on pressing add, and should be set after adding the effect
+:information_source: While effects generally do not have an option for alpha, they can still be made transparent: due to an oversight in the game's code, if an effect is directly in front of a Parallax styleground with its **Blend Mode** set to **Additive**, that effect will also recieve additive blending. This can be useful when dealing with effects that take up the entire screen.
 
 ### Blackhole
 The black hole in farewell.  
-Use with the `blackhole strength trigger` to achieve the pink black hole with more particles used in Reconciliation.  
-Shows wind but should not be the only indicator of wind.  
+The `blackhole strength trigger` is a companion trigger to this effect, changing all blackholes in the map to versions with pinker color and more particles. This is used in the Reconciliation checkpoint of Farewell.  
+This effect does move with wind, and thus indicate it, but it is generally best practice not to make this effect the only styleground indicating wind.  
 Takes up the whole screen.
 
 ### BossStarfield
 The background for the badeline bossfight in Reflection.  
-Particles move horizontally across the screen if the room's width is less than or equal to its height; otherwise, the particles move primarily vertically.  
+This effect's particles move horizontally across the screen if the room's width is less than or equal to its height; otherwise, the particles move primarily vertically.  
 Takes up the whole screen.
 
 ### CoreStarsFG
-White particles from the screen wrap bit at the end of Core.
+White particles from the screen wrap section at the end of Core.
 
 ### Godrays
-Red diamonds move down the screen.  
+Transparent red diamonds move down the screen.  
 Used in Reflection.
 
 ### Heatwave
@@ -195,16 +202,16 @@ The aurora borealis seen in the very beginning of Reflection.
 Takes up the whole screen.
 
 ### DreamStars
-Green squares rise from the bottom of the screen.  
-Unused ingame.
+Hollow cyan squares rise from the bottom of the screen.  
+As a scrapped concept for Farewell, this effect is unused in the base game.
 
 ### Petals
-Pink petals at the end of Reflection.
+Pink petals seen at the end of Reflection.
 
 ### Planets
 The pink and green starfish in the background during the first few checkpoints of Farewell. The amount field starts out waaay too high for most rooms, resulting in overlapping starfish; Lower this down to at most single digits for most rooms.  
-:information_source: The size field shows only the options big or small; however, this can be replaced with any set of numbered stylegrounds from the root bgs/10. this means you can set size to things like blackhole/particles for the  long pink particles from the blackhole effect, or planets/small/planets/big for actual planets (unused ingame).  
-:information_source: if this effect is just above a styleground with blend mode set to additive, this effect will also be set to have additive blend mode.
+
+:information_source: The size field shows only the options big or small; however, this can be replaced with any set of numbered stylegrounds from the root bgs/10. this means you can set size to things like blackhole/particles for the  long pink particles from the blackhole effect, or planets/small/planets/big for actual planets (unused ingame). 
 
 ### Rain
 The rain at the start of Farewell.
@@ -213,14 +220,15 @@ The rain at the start of Farewell.
 Exactly the same as [MirrorFG](#mirrorfg) but a pinkish red color.
 
 ### SnowFG
-White/blue particles fly across the screen.  
+White and blue particles fly across the screen.  
 Used in Forsaken City and Celestial Resort along with [SnowBG](#snowbg).
 
 ### SnowBG
 Same as above, but using darker blue colors.
 
 ### Stardust
-Pink & green particles in farewell, move with the wind.
+Pink & green particles in farewell.
+This effect changes with the wind direction. It is best practice to include either this effect or [Windsnow](#windsnow) in any rooms with wind.
 
 ### Starfield
 The moving ribbon of stars used in the first part of farewell.
@@ -232,8 +240,7 @@ Takes up the whole screen.
 
 ### Tentacles
 Tentacles like those in Reflection.  
-Setting the side field to down or up will crash the game. This may be useful for emulating something like last screen of the Badeline bossfight in Reflection, where the tentacles move smoothly.  
-This effect is not used ingame - the entity is used instead.
+Setting the side field to down or up will crash the game. This may be useful for emulating something like last screen of the Badeline bossfight in Reflection, where the tentacles move smoothly. However, this effect is not used in the base game - the entity with the same name is used instead.
 
 ### Windsnow
-Used to indicate wind in Golden Ridge.
+Used to indicate wind in Golden Ridge. It is best practice to include either this effect or [Stardust](#stardust) in any rooms with wind.
