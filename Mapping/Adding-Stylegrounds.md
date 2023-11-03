@@ -66,7 +66,7 @@ The file structure should look like this:
 
 Mods > yourmod > Graphics > Atlases > Gameplay > bgs > uniquefoldername > yourstyleground.png
 
-Once you have done this, you will be able to type that filepath (starting at bgs/...) into the **Texture** parameter of a parallax styleground. Celeste does not load new textures after the game has loaded, so you will need to close and reopen (ctrl+f5, if debug mode is enabled, will do this quickly) for the game to recognize an added or changed texture.
+Once you have done this, you will be able to type that filepath (starting at bgs/...) into the **Texture** parameter of a parallax styleground.
 
 # Parallax stylegrounds
 
