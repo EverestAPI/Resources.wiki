@@ -1,5 +1,5 @@
 # Welcome to the [Everest:link:](https://everestapi.github.io) Wiki!
-a
+
 Come say hi on the [Celeste Discord:link:](https://discord.gg/6qjaePQ), and tell us what you're working on!
 
 Make sure to **check out the sidebar on the right** for the full list of community-written guides, tutorials, and reference pages.
