@@ -56,6 +56,18 @@ poem_MyName_MyExampleMod_MyMap= POEM NAME HERE
 MyName_MyExampleMod_MyMap_postcard= POSTCARD TEXT HERE
 ```
 
+### B-Side Remix Name
+```
+MyName_MyExampleMod_MyMap_remix= REMIX NAME TEXT HERE
+```
+
+### B-Side Remix Artist Name
+```
+MyName_MyExampleMod_MyMap_remix_artist= REMIX ARTIST NAME TEXT HERE
+```
+
+
+
 
 
 # Code Mods
