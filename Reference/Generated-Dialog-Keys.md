@@ -65,7 +65,7 @@ MyName_MyExampleMod_MyMap_remix= REMIX NAME TEXT HERE
 ```
 MyName_MyExampleMod_MyMap_remix_artist= REMIX ARTIST NAME TEXT HERE
 ```
-
+(Note that for the B-Side remix name and artist name to show up, your map must be marked as a B-Side map)
 
 
 
