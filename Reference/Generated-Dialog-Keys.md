@@ -44,7 +44,7 @@ MyName_MyExampleMod_MyMap= MAP NAME HERE
 ```
 MyName_MyExampleMod_MyMap_CheckpointRoomName= CHECKPOINT NAME HERE
 ```
-To rename the `START` checkpoint, use `start` as the "CheckpointRoomName".
+To rename the `START` checkpoint, use `A_start` (or `B_start` if your map is a B-Side) as the "CheckpointRoomName".
 
 ### Poem Name
 ```
