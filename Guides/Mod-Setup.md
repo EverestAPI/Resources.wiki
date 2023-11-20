@@ -11,7 +11,7 @@ Inside the `Mods` folder, create a new folder for your mod with a unique name.
 **:information_source: For the purposes of this tutorial, the placeholder "MyExampleMod" will be used for the name of the mod.**
 
 
-Create a text file, then rename it to `everest.yaml`. Ensure that there is not an additional `.txt` extension by enabling file extensions the File Explorer:
+Create a text file, then rename it to `everest.yaml`. Ensure that there is not an additional `.txt` extension by enabling file extensions in File Explorer:
 ![hide file extensions](https://github.com/EverestAPI/Resources/assets/52103563/16365d75-53a7-4afb-919a-88c9d92331d4)
 
 Open the `everest.yaml` file in a text editor. There may be a warning that the file does not have an associated editor, select any text editor to use.
