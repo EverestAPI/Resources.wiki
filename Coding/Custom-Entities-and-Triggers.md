@@ -16,7 +16,7 @@ To create a custom entity (objects you can place in a map), create a class that 
 class SidewaysJumpThru : Entity { ... }
 ```
 
-Triggers are simply an extension of the  Entity class, so using the `[CustomEntity]` annotation works for them too (just extend `Monocle.Trigger` instead of `Entity`).
+Triggers are simply an extension of the  Entity class, so using the `[CustomEntity]` annotation works for them too (just extend `Celeste.Trigger` instead of `Monocle.Entity`).
 
 You have to define a constructor for the game to be able to build your entity. The allowed signatures for this constructor are, in order of precedence:
 * `public MyEntity(EntityData data, Vector2 offset, EntityID id)`
