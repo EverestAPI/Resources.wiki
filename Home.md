@@ -1,6 +1,6 @@
-# Welcome to the [Everest:link:](https://everestapi.github.io) Wiki!
+# Welcome to the [Everest :link:](https://everestapi.github.io) Wiki!
 
-Come say hi on the [Celeste Discord:link:](https://discord.gg/6qjaePQ), and tell us what you're working on!
+Come say hi on the [Celeste Discord :link:](https://discord.gg/6qjaePQ), and tell us what you're working on!
 
 Make sure to **check out the sidebar on the right** for the full list of community-written guides, tutorials, and reference pages.
 
@@ -32,10 +32,10 @@ General, unopinionated checklists that consolidate the information you need:
 - [Custom Maps](Custom-Maps)
 - [Texture Packs](Texture-Packs)
 - [Custom Audio](Adding-Custom-Audio)
-- [Lua Cutscenes:link:](https://github.com/EverestAPI/ModResources/wiki/Lua-Cutscenes-Recipe-Book) (Simple cutscenes written in Lua)
+- [Lua Cutscenes :link:](https://github.com/EverestAPI/ModResources/wiki/Lua-Cutscenes-Recipe-Book) (Simple cutscenes written in Lua)
 - [Code Mods](Making-Code-Mods) (Written in C#)
   - [Core Migration Guide](Code-Mod-Core-Migration-Guide) (How to migrate an older code mod so it works on .NET Core Everest)
-- [Lönn Plugins:link:](https://github.com/CelestialCartographers/Loenn/wiki/Plugin-Structure)
+- [Lönn Plugins :link:](https://github.com/CelestialCartographers/Loenn/wiki/Plugin-Structure)
 
 
 ## Reference
@@ -67,15 +67,15 @@ We are always looking for people to help contribute to this wiki!
 Feel free to add Tutorials, reference guides, or anything else you might think is needed.
 After adding a page, please add it to the Sidebar under the relevant category, or add a new category if necessary.
 
-Where possible, we are trying to update old pages and create new pages following the system described [here:link:](https://documentation.divio.com/).
+Where possible, we are trying to update old pages and create new pages following the system described [here :link:](https://documentation.divio.com/).
 
-If you want to modify this wiki using git, follow the instructions [here:link:](https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2), [bundle:link:](https://git-scm.com/docs/git-bundle) your changes and ping an Everest Team member to get them added.  
-If you plan on moving or renaming files, please use [`git filter-repo --path-rename`:link:](https://github.com/newren/git-filter-repo) to change their paths in history. GitHub wikis cannot handle renamed files. For prominent pages that may be linked to often, keep the original page with a link to the renamed one.  
+If you want to modify this wiki using git, follow the instructions [here :link:](https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2), [bundle :link:](https://git-scm.com/docs/git-bundle) your changes and ping an Everest Team member to get them added.  
+If you plan on moving or renaming files, please use [`git filter-repo --path-rename` :link:](https://github.com/newren/git-filter-repo) to change their paths in history. GitHub wikis cannot handle renamed files. For prominent pages that may be linked to often, keep the original page with a link to the renamed one.  
 Note that all relative links to other wiki pages should be treated as if all files are in the same folder.
 
 If you are working on a page, add it to the [In Progress](#in-progress) section of this article.
 
-For any questions, join the celeste [Discord:link:](https://discord.gg/6qjaePQ) and ask under #modding_help
+For any questions, join the celeste [Discord :link:](https://discord.gg/6qjaePQ) and ask under #modding_help
 
 ## In Progress
 
