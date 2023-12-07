@@ -581,7 +581,7 @@ These platforms will begin to fall as soon as you stand on one. Jump or fall off
 
 ### Snowball
 
-The ~~infuriating~~ obstacles of the last subchapter, of Golden Ridge, Cliff Face. They're enabled by entering the [Snowballs](#snowballs--wind-attack) trigger. They spawn 10 pixels past the right edge of the screen, unless Madeline is 64 pixels before the right edge of the screen. They kill the player upon contact, unless the player jumps on top of them; this will destroy the snowball and let Madeline bounce off it.
+The ~~infuriating~~ obstacles of the last subchapter of Golden Ridge, Cliff Face. They're enabled by entering the [Snowballs](#snowballs--wind-attack) trigger. They spawn 10 pixels past the right edge of the screen, unless Madeline is 64 pixels before the right edge of the screen. They kill the player upon contact, unless the player jumps on top of them; this will destroy the snowball and let Madeline bounce off it.
 
 ![snowball](https://github.com/EverestAPI/Resources/assets/49392266/430ba548-cc5b-427a-b1e1-0d1c64a1eca8)
 
