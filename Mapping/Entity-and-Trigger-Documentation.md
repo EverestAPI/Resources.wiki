@@ -138,7 +138,7 @@ This is the way Badeline helps out Madeline by literally giving her a boost. If 
 
 ### Badeline Boss
 
-It places a Badeline Boss entity wherever the initial mode is set, and it will move to its nodes once the player hits her. Though it has a big hitbox, it will try to move slightly away from the player once they get close. While it moves from node to node, it can break [Dash Blocks](#dash-block) and can activate [Falling Blocks](#falling-block) set to Final Boss or [Moving Blocks](#moving-block--badeline-block). Each node can have a different attack pattern.
+It places a Badeline Boss entity wherever the initial mode is set, and it will move to its nodes once the player hits her. It has a big hitbox, and will try to move slightly away from the player once they get close, though that movement is purely visual. While it moves from node to node, it can break [Dash Blocks](#dash-block) and can activate [Falling Blocks](#falling-block) set to Final Boss or [Moving Blocks](#moving-block--badeline-block). Each node can have a different attack pattern.
 
 <details>
 
@@ -194,7 +194,7 @@ It places a Badeline Boss entity wherever the initial mode is set, and it will m
 
 ### Badeline Chaser
 
-They have the same hitbox as the player and follow the player's movement 1.55 seconds behind. If there are more than one, the others follow behind 0.4 seconds before the one in front of it. They ignore otherwise solid entities if they ever cross their paths. Where they are placed only determines where they appear at first; they always move towards where the player started moving.
+Their hitbox is smaller than the player's and follow the player's movement 1.55 seconds behind. If there are more than one, the others follow behind 0.4 seconds before the one in front of it. They ignore otherwise solid entities if they ever cross their paths. Where they are placed only determines where they appear at first; they always move towards where the player started moving.
 
 ![badeline-chasers](https://github.com/EverestAPI/Resources/assets/49392266/0d2a4b54-d3a8-4cd9-8643-71ee714926a9)
 
@@ -214,7 +214,7 @@ Bonfires, such as the one Madeline lights up during the ending cutscene of Forsa
 
 Often called bubbles because of their appearance. Once the player enters one, after a delay of 15 frames or pressing dash, the player will boost forwards in whichever direction they were holding, around the distance of a regular dash (6 tiles), at a speed of 240 pps. During this state, the player can either jump off if directly touching the ground, wallbounce if touching a wall, break [Dash Blocks](#dash-block), or (impossible in vanilla, but possible with custom maps) activate Kevins or go through Dream Blocks.
 
-If set to Red, the bubble will keep going indefinitely instead of breaking after 6 tiles, and can even transition through screens, unless the player dies, hits an otherwise solid object, or dashes out. Wind affects the trajectory of these boosters.
+If set to Red, the bubble will keep going indefinitely instead of breaking after 6 tiles, and can even transition through screens, unless the player dies, interacts with another object or solid, or dashes out. Wind affects the trajectory of these boosters.
 
 ![green-booster](https://github.com/EverestAPI/Resources/assets/49392266/ac5e7c0b-7917-4181-b0bd-2f8b2dcc9a37)
 ![red-booster](https://github.com/EverestAPI/Resources/assets/49392266/59b72843-89b5-45fc-84d6-977a17a6e814)
@@ -241,7 +241,7 @@ These entities are what is used to gate a B side of a level. Upon collection, th
 
 ### Cassette Block
 
-These blocks pop in and out of the background into solid blocks to the tempo of the music. Any entity attached to it will appear and disappear with the block. There are 4 colors available. The order for appearance is Pink, Blue, Bright Sun, and Malachite. Any [spikes](#spikes) attached to them will become the color of the block they are attached to. If two blocks of the same color are next to each other, their appearances and hitboxes will "merge". If the player jumps off of a Cassette Block as it pops in, they will jump even higher than normal.
+These blocks pop in and out of the background into solid blocks to the tempo of the music. Any entity attached to it will appear and disappear with the block. There are 4 colors available. The order for appearance is Pink, Blue, Bright Sun, and Malachite. Any [spikes](#spikes) attached to them will become the color of the block they are attached to. If two blocks of the same color are next to each other, they will become visually connected. If the player jumps off of a Cassette Block as it pops in, they will jump even higher than normal.
 
 ![cassette-block](https://github.com/EverestAPI/Resources/assets/49392266/e3bc7a44-5df9-4e06-9620-d57c23d3d563)
 
