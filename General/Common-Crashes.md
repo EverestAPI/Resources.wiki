@@ -85,6 +85,14 @@ Ensure that Steam is running, restart it if necessary.
 Can be caused by an outdated Everest version.  
 Update Everest to the latest version through Olympus.
 
+## `System.ComponentModel.Win32Exception: SELinux execheap probe failed! Please ensure Everest has this permission, then try again`
+This occurs due to a permission error on Linux systems running [SELinux](https://en.wikipedia.org/wiki/Security-Enhanced_Linux), such as Fedora. To resolve this, use the following steps to allow Celeste to have the permissions it needs:
+1. Open a terminal window on the computer the crash happened on and run `sudo cat /var/log/audit/audit.log | grep execheap | grep Celeste`
+2. If you see an output like `type=AVC msg=audit(1702580366.688:3126): avc:  denied  { execheap } for  pid=353681 comm="Celeste" ...`, then continue with these steps. If you get an error or no output, follow the instructions [below](#reporting-issues) to report the issue.
+3. Run `sudo cat /var/log/audit/audit.log | grep execheap | grep Celeste | sudo audit2allow -M everest_core_fix`
+4. Run `sudo semodule -i everest_core_fix.pp`
+After following these steps, try launching Celeste again. If the issue is not resolved, please [report](#reporting-issues) this on Discord. 
+
 <br/>
 
 # Reporting Issues
