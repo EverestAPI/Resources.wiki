@@ -150,7 +150,7 @@ Now that we know what everything does, let's start making our own!
 # Section 5 Making a Custom Goomba
 **So the first thing you have to think about when making a custom entity is, is asking yourself, does this already exist?, a quick way to check is** [**the custom entity list**](https://maddie480.ovh/celeste/custom-entity-catalog)
 
-if it doesn't, or it doesn't work the way you need, either ask the creator if they can add the feture you want, or make your own!
+if it doesn't, or it doesn't work the way you need, either ask the creator if they can add the feature you want, or make your own!
 
 For this example I want to make a goomba, I want it to move left until it hits a wall, then it moves right, you can jump on it to kill it, so first I check the custom entity list, press ctrl+f and search goomba, see that it's not there, and decide I'm gonna make it.
 
