@@ -32,6 +32,7 @@
 [**Environment Variables**](Environment-Variables)  
 [**Install Issues**](Everest-Install-Issues)  
 [**Common Crashes**](common-crashes)  
+[**Latency Guide**](Everest-Core-Latency-Guide)) 
 [**everest.yaml Setup**](everest.yaml-Setup)  
 
 ## Mapping
