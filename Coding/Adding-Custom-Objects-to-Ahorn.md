@@ -42,7 +42,8 @@ The string (in quotes) should be the name of your [Custom Entity](Custom-Entitie
 The Entity/Trigger constructor can take any number of arguments, which are then accessible from the EntityData object that is passed to your C# object's constructor.
 Depending on the Type of the argument, it will automatically be displayed in the configuration panel for your entity/trigger within Ahorn.
 
-**Note:** if one of your attributes is a float (`Number`), be sure to give it a float default value as well. That is, instead of using `foo::Number=2`, use `foo::Number=2.0`.
+> [!NOTE]
+> If one of your attributes is a float (`Number`), be sure to give it a float default value as well. That is, instead of using `foo::Number=2`, use `foo::Number=2.0`.
 
 ## Placing
 ### Placement
@@ -98,7 +99,9 @@ This makes the "texture" attribute a dropdown where you can select "wood", "drea
 
 The "surfaceIndex" attribute is a dropdown as well, with values "Default", "Null", "Asphalt", "Car" and "Dirt". The difference is that selecting "Dirt" will set the "surfaceIndex" attribute to 3. This is a way to show more easily understandable options to the user ("Dirt" is more explicit than "3").
 
-**Note**: Maple already defines some lists for the base game (surface sound IDs, spike directions, position modes for triggers, etc). They are defined [here](https://github.com/CelestialCartographers/Maple/blob/master/src/enums.jl). You can directly use them if needed:
+> [!NOTE]
+> Maple already defines some lists for the base game (surface sound IDs, spike directions, position modes for triggers, etc). They are defined [here](https://github.com/CelestialCartographers/Maple/blob/master/src/enums.jl).  
+> You can directly use them if needed:
 ```julia
 Ahorn.editingOptions(entity::MyEntity) = Dict{String, Any}(
   "surfaceIndex" => Maple.tileset_sound_ids
