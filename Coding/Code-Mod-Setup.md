@@ -2,38 +2,55 @@
 
 * [Project setup](#project-setup)
   * [Prerequisites](#prerequisites)
-  * [Templates](#templates)
-  * [Manual Setup](#manual-setup)
 * [Module class](#module-class)
 * [Mod settings, session and save data](#mod-settings-session-and-save-data)
 
+<!--
+  Commenting this and the appropriate article out: I've seen anyone have to resort to the manual code mod setup.
+  I'm not going to delete it just in case, plus it would be a huge waste.
+  If you feel that the manual setup really needs to be brought back, go right ahead - but let us know in #modding_dev or somewhere else.
 
+  - Snip (19.12.2023)
+
+  * [Manual Setup](#manual-setup)
+-->
 
 # Project setup
 
 ## Prerequisites
 
-- Everest: https://everestapi.github.io/
-- Visual Studio 2015 or newer or another IDE with C# language support, or the cross-platform [dotnet cli:link:](https://docs.microsoft.com/en-us/dotnet/core/tools/). You need to have the .NET Framework >=4.5.2 targeting pack installed. If you are using Visual Studio 2022 (latest), either install the [.NET Framework 4.5.2 Targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=42637) manually or install the .NET Framework 4.6 targeting pack and make your library target that instead (if you are using a template, this may require manually editing the `TargetFramework` in your .csproj file).
-  - for Core Everest-only mods, the .NET 7.0 SDK is required instead, which can be found [here](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+- [Everest](https://everestapi.github.io/)
+- An IDE with C# language support, such as:
+  - [Visual Studio](https://visualstudio.microsoft.com/)
+  - [JetBrains Rider](https://www.jetbrains.com/rider/) *(paid)*
+  - [Visual Studio Code](https://code.visualstudio.com) with the [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension
+  - or other
+- [.NET 7.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 
+Celeste is written in C# and runs on .NET Framework 4.5.2. Modern Everest versions convert Celeste to run on .NET 7.0, the modern successor to .NET Framework. This means every Everest code mod starts out as a C# class library targeting .NET 7.0 (Core mods) or .NET Framework 4.5.2 (Legacy mods). Core mods provide access to all modern C# features as well as a lot of other advantages, but are only supported by .NET Core Everest builds - **this means that such mods are incompatible with Everest versions below 4465.**
 
-----
+> [!IMPORTANT]
+> Everest uses [semantic versioning](https://semver.org/).  
+> This means that version numbers follow the format of `MAJOR.MINOR.PATCH`, and that **changing the major version WILL break mods depending on your code mod.**
+> 
+> So, if a mod depends on YourMod 1.3.5:
+> - installing YourMod 1.0.x won't work
+> - installing YourMod 1.3.0 won't work
+> - installing YourMod 1.3.5 will work (of course)
+> - installing YourMod 1.6.x will work
+> - **installing YourMod 2.0.x won't work**. The user will have to get YourMod 1.3.x or above instead.
 
-Every Everest code mod starts out as a C# class library targeting the .NET Framework 4.5.2 (same as Celeste itself) or .NET 7.0 (the modern successor of .NET Framework) for Core mods. Core mods provide access to all modern C# features as well as a lot of other advantages, but are only supported by .NET Core Everest builds - **this means that such mods are incompatible with stable/beta/dev Everest versions as of now!**
+The simplest way to set up a code mod is using [the CelesteMod.Templates dotnet template](https://github.com/swoolcock/CelesteModTemplate), created by Samah/swoolcock.
 
-----
-
-## Templates
-The simplest way to set up a code mod is using a template.
-The best available template is [the CelesteMod.Templates dotnet template](https://github.com/swoolcock/CelesteModTemplate) created by Samah/swoolcock. To install the template, run `dotnet new --install CelesteMod.Templates` in a terminal. To create a new mod, navigate to your Celeste/Mods folder in a terminal and run
+To install the template, run `dotnet new install CelesteMod.Templates` in a terminal.  
+To create a new mod, navigate to your `Celeste/Mods` folder in a terminal and run the following commands:
 ```shell
 mkdir MyCoolMod
 cd MyCoolMod
 dotnet new celestemod
 ```
-To create a Core mod, add the `--Core` option to the end of the `dotnet new` command. You can further customize how to create the mod using command line arguments as documented in the README.
 
+<!--
 ## Manual Setup
 
 > [!NOTE]
@@ -48,7 +65,7 @@ Note that it is not necessary to *play* on the OpenGL version to use mods, so a 
 
 After the update has finished, make sure to reinstall Everest.
 
-- Open your C# IDE (f.e. Visual Studio 2015).
+- Open your C# IDE. For tutorial purposes, the IDE used here will be Visual Studio.
 - Create a new project.
 - In the top bar, select `.NET Framework 4.5.2` (or `.NET 7.0` for Core mods)
 - In the left bar, select `Installed` > `Visual C#`
@@ -102,6 +119,8 @@ You'll find most of those references as dlls in your Celeste installation direct
 </div>
 
 ----
+
+-->
 
 ## Module class
 
