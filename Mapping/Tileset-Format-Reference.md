@@ -1,4 +1,4 @@
-![Visual guide for the mask attribute.]# Tileset Format
+# Tileset Format
 Vanilla tilesets are comprised of a series of "Masks": descriptions of the configuration of surrounding tiles that are used to pick the texture for a tile ([Here](https://github.com/EverestAPI/Resources/assets/52103563/955c9434-19f5-4816-a01c-c0167b669011) is a visual guide for the mask attribute, made by tobyaaa).
 
 A tileset xml node is structured as follows:
@@ -90,4 +90,5 @@ To add an AnimatedTile to a tileset mask, add the `name` of the AnimatedTile to 
 ```
 Multiple AnimatedTiles can be added to a mask, separated by commas, and will be chosen from randomly.
 
-:information_source: AnimatedTiles are only displayed for terrain tiles by default, and will not show up on most tile entities (DashBlock, CoverupWall, etc...) 
+> [!NOTE]
+> AnimatedTiles are only displayed for terrain tiles by default, and will not show up on most tile entities (DashBlock, CoverupWall, etc...) 
