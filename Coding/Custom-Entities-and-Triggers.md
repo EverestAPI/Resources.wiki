@@ -61,7 +61,8 @@ public class TriggerSpikesOriginal : Entity {
 ```
 If no generator method is specified in the CustomEntity ID, Everest will look for a generator method named `Load`.
 
-ℹ️ Note that a generator method, if provided, will take precedence over any defined constructors. 
+> [!NOTE]
+> A generator method, if provided, will take precedence over any defined constructors. 
 
 ***
 
