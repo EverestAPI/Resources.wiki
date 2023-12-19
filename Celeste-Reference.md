@@ -74,7 +74,8 @@ They are also used in some checks such as `Entity.CollideCheck`.
 - `Persistent`: The entity will not be removed when transitioning to the next level.
 - `Global`: The entity will not be removed when transitioning to the next level, *or* when the level is unloaded.
 
-:warning: Only one of `PauseUpdate` and `FrozenUpdate` should be applied to an entity at a time.
+> [!IMPORTANT]
+> Only one of `PauseUpdate` and `FrozenUpdate` should be applied to an entity at a time.
 
 Tags can be added or removed using `Entity.AddTag` and `Entity.RemoveTag`, respectively.
 To check whether a tag or set of tags has been applied to an entity, use `Entity.TagCheck`.
