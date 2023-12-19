@@ -1,6 +1,7 @@
 Create a file named Portraits.xml in your Graphics folder (see [here](Mod-Structure) for how to set that up).
 
-ℹ️ If your `Portraits.xml` file is *not* in the top level of the Graphics folder (giving it a unique path is recommended for maps) then it needs to be added to your map's metadata. 
+> [!NOTE]
+> If your `Portraits.xml` file is *not* in the top level of the Graphics folder (giving it a unique path is recommended for maps) then it needs to be added to your map's metadata. 
 
 Follow this example, replacing {yourportrait} with the name of your portrait:
 ```xml
@@ -19,7 +20,8 @@ Follow this example, replacing {yourportrait} with the name of your portrait:
 ```
 
 `portrait_{yourportrait}` corresponds to `YOURPORTRAIT` in `[YOURPORTRAIT right normal]`
-- `path` indicates the folder within the Portraits atlas (`Graphics/Atlases/Portraits/`) :warning: Make sure to include the `/` at the end
+- `path` indicates the folder within the Portraits atlas (`Graphics/Atlases/Portraits/`)  
+  **Make sure to include the `/` at the end!**
 - `sfx` refers to the audio event used, and is appended to `event:/char/dialogue/`
 - `textbox` is the path to the textbox texture relative to `Graphics/Atlases/Portraits/textbox` 
 - `phonestatic` can be either "mom" or "ex" (Optional)
