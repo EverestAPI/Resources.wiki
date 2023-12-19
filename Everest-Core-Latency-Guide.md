@@ -49,6 +49,7 @@ This is because of multiple different reasons:
   This can mislead one into thinking that the actual game is outputting more frames and as such polling for inputs more often, same as with some other games.
   However, this is not the case - **the game still remains locked at a 60/61Hz physics and graphics frame rate!**
   These additional resources are in practice simply wasted busy-looping without any actual benefit.
+- For keyboard players using an **IME (Input Method Editor)**, there may be a small delay due to the way FNA handles keyboard inputs. This happens even if the IME is set to e.g. English. This can be avoided by completely disabling the IME when playing Celeste.
 
 ## Core Everest
 
@@ -63,6 +64,8 @@ This install is used for the "Restart into Vanilla"-feature on the title screen,
 Also important to note is that Everest applies these latency reduction patches to FNA vanilla installs as well.
 **This means that vanilla FNA installations contained within Everest Core installations also have the same reduced latency the modded install does!**
 As such we recommend that new users, if given the choice, use FNA for their vanilla install as well, by switching to FNA before installing Everest.
+
+Keyboard players using an **IME (Input Method Editor)** should disable the IME while playing Celeste (see above).
 
 In addition to this, Everest offers so called "Compatibility Modes" for people who want to tweak Everest's latency behavior to match what they are used to.
 While all compatibility modes are available irrespective of what framework is actually being used by the vanilla install, each one is only intended to work with the corresponding vanilla framework type.
