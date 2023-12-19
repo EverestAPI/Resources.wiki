@@ -22,8 +22,10 @@ You've got too many mods (including maps) installed, and your poor PC can't hand
 CrystalValley.zip
 Dadbod.zip
 ```
-  :information_source: *The mod you are trying to blacklist may already be in `blacklist.txt` with a `#` before it. Simply removing the `#` will cause the mod to be blacklisted.*
 * To uninstall a mod, just go to the Mods folder next to Celeste.exe, and delete the mod's zip/folder.
+
+> [!TIP]
+> The mod you are trying to blacklist may already be in `blacklist.txt` with a `#` before it. Simply removing the `#` will cause the mod to be blacklisted.
 
 If you are out of luck or don't have much RAM, you can make Everest only load textures when they are required. _Please note this can cause issues._ For that, open `Saves/modsettings-Everest.celeste` in a text editor (f.e. Notepad) and change `LazyLoading_Yes_I_Know_This_Can_Cause_Bugs` from `false` to `true`.
 
@@ -121,6 +123,8 @@ There are two ways of reporting issues:
 - If it was working previously, **list any changes you made** to your game since then.
 - Include **what you have done already** to try to fix it.
 - **Attach the `error_log.txt` and `log.txt`** (both located in your Celeste folder).  
- If you got the Catastrophic Error warning, then only the `log.txt` is needed.  
- :warning: *If you have restarted your game since the crash, your `log.txt` will have been reset.* Everest will automatically store past logs in the `LogHistory` folder, which is also in your Celeste folder.
+  If you got the Catastrophic Error warning, then only the `log.txt` is needed.
 - If this is an error you believe to be specific to a mod, **notify the mod author** if possible.
+> [!IMPORTANT]
+> If you have restarted your game since the crash, your `log.txt` will have been reset.  
+> Everest will automatically store past logs in the `LogHistory` folder, which is also in your Celeste folder.
