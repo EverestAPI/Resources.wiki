@@ -32,11 +32,11 @@
 
 ## Getting started for mapping
 
-- Create a directory named after your mod in the Mods folder, for example `Mods/yourmod`
+- Create a folder named after your mod in the Mods folder, for example `Mods/yourmod`
 - Drop your map inside it, in `Mods/yourmodname/Maps/yournickname/campaignname/1-yourmap.bin`
   - a "campaign" is a group of maps in chapter select. For example, vanilla Celeste is a campaign with 11 chapters (counting Prologue and Epilogue).
   - the `1-` prefix in the bin name will be useful if you want to make a campaign with multiple chapters.
-- Create the `Mods/yourmod/Dialog` directory (:warning: not Dialogue) and create a file named English.txt in it. Add those lines to it:
+- Create the `Mods/yourmod/Dialog` folder (:warning: not Dialogue) and create a file named English.txt in it. Add those lines to it:
 ```
 yournickname_campaignname= Your Campaign Name
 yournickname_campaignname_1_yourmap= Your Map Name
@@ -133,7 +133,7 @@ If you are code modding, you can access those textures in code as well: check [A
 
 _Check the [Audio: How Tos](Adding-Custom-Audio) to learn how to make a custom bank file._
 
-Once you built a bank with your custom audio, drop the .bank and .guids.txt file to the `Mods/yourmod/Audio` directory: `Mods/yourmod/Audio/yournickname_yourcampaignname.bank` and `.guids.txt`. Everest will load the bank, and you will be able to use events in it as background music in Lönn, or in code mods.
+Once you built a bank with your custom audio, drop the .bank and .guids.txt file to the `Mods/yourmod/Audio` folder: `Mods/yourmod/Audio/yournickname_yourcampaignname.bank` and `.guids.txt`. Everest will load the bank, and you will be able to use events in it as background music in Lönn, or in code mods.
 
 ### Adding Custom Tutorial Ghosts
 
@@ -209,7 +209,7 @@ _Optional Dependencies were added in Everest 2002._
 **Everest currently supports the following formats:**
 
 *   Mod `.zip`s: Best used when using other's mods or when uploading your mod somewhere.
-*   Mod subdirectories: Best used for prototyping mods on your own machine.
+*   Mod subfolders: Best used for prototyping mods on your own machine.
 
 A mod can't contain "submods", unless a code mod loads the "submods" dynamically.
 
@@ -271,7 +271,7 @@ All "supported" mod content can be loaded with the usual Celeste methods. For ex
 
 All "unsupported" mod content can be loaded by codemods via [`Everest.Content.Get*` (usage)](https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Mod/Everest/Everest.Content.cs).
 
-For content inside of `.zip`s and subdirectories, all mod content is directly contained in the `.zip` / subdirectory. For example, the mod `.zip` should directly contain a `Maps` directory. The `Maps` directory should not be in a `Content` subdirectory.
+For content inside of `.zip`s and subfolders, all mod content is directly contained in the `.zip` / subfolder. For example, the mod `.zip` should directly contain a `Maps` folder. The `Maps` folder should not be in a `Content` subfolder.
 
 For content in form of embedded resources inside of `.dlls`, all mod content requires a `Content\` path prefix Embedded resources normally don't have logical file paths in the traditional sense - the C# compiler mangles the filepath into something C#-friendly. **To fix content embedded into .dlls, set a logical name for all `Content\` `<EmbeddedResource>`s in your `.csproj`:**
 
@@ -279,7 +279,7 @@ For content in form of embedded resources inside of `.dlls`, all mod content req
       <LogicalName>Content\Dialog\English.txt</LogicalName>
     </EmbeddedResource>
 
-Additionally, for embedded resources, the C# compiler requires filepaths with `\` as the directory separator, but the content is accessed with `/` as the directory separator. **Everest replaces all `\` symbols with `/` symbols in embedded resource paths at runtime.**
+Additionally, for embedded resources, the C# compiler requires filepaths with `\` as the folder separator, but the content is accessed with `/` as the folder separator. **Everest replaces all `\` symbols with `/` symbols in embedded resource paths at runtime.**
 
 ### Metadata
 
