@@ -14,7 +14,8 @@ You'll need:
 
 _FMOD Studio is compatible with WINE._
 
-:information_source: **Don't modify and share modified music, sfx, ui and master banks.**
+> [!IMPORTANT]
+> **Don't modify and share modified music, sfx, ui and master banks.**
 
 If you have any further questions regarding audio mods, ask for help in the #modding_help channel on the Discord server.
 
@@ -124,4 +125,5 @@ If you would like to overwrite vanilla music/sounds, e.g. for use in a global sk
 
 4. You are now free to make whatever edits you like to the audio in this new Event. Once you're finished, follow Steps 9 and 10 above to build your mod's bank, export the GUIDs and add them to the Audio folder in your mod. If your mod is loaded by Everest and no other loaded mod tries to overwrite the same Event, you should now hear the changes in audio.
 
-⚠️ This process is only viable as of Everest version 3014, so be sure to set this as the minimum required version to install your mod in your everest.yaml. On versions below this, if two separate mods try to overwrite the same event, the game will crash.
+> [!WARNING]
+> This process is only viable as of Everest version 3014, so be sure to set this as the minimum required version to install your mod in your everest.yaml. On versions below this, if two separate mods try to overwrite the same event, the game will crash.
