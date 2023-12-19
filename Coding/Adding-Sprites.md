@@ -52,7 +52,7 @@ Ex: `Add(new Image(myTexture));`
 ## Using a SpriteBank File
 Spritebank files are xml files that group textures into sprites with animations and states. They cannot be modified dynamically.
 
-Most of the vanilla Gameplay sprites are stored in the `Sprites.xml` file in the `Graphics` folder for celeste. To add your own sprites, you will need to make a similar file in your own mod folder, also in a `Graphics` subfolder.
+Most of the vanilla Gameplay sprites are stored in the `Sprites.xml` file in the `Graphics` folder for Celeste. To add your own sprites, you will need to make a similar file in your own mod folder, also in a `Graphics` subfolder.
 
 A Spritebank file can also be created elsewhere within your mod, but it must be loaded separately by creating a new `SpriteBank` targeting the appropriate [Atlas](#atlases).
 
@@ -91,7 +91,8 @@ Add(mySprite); // Add the sprite Component to your entity
 mySprite.Play("animID") // Play an animation
 ```
 
-:information_source: If you have created your own SpriteBank separate from the main Gameplay sprites, replace `GFX.SpriteBank` with a reference to your SpriteBank.
+> [!NOTE]
+> If you have created your own SpriteBank separate from the main Gameplay sprites, replace `GFX.SpriteBank` with a reference to your SpriteBank.
 
 
 ## Creating Sprites in Code
