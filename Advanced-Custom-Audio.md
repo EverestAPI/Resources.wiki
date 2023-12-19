@@ -11,11 +11,11 @@ This page contains tutorials and explanations of the more advanced audio feature
 * [Adding Cassette Music](#adding-cassette-music)
 
 Planned/WIP:
-* Transition Regions and Quantized Intervals - _under [Progression using Transitions](#progression-using-transitions)_ (caeyo#0477)
-* Dynamic Ambience using Progress (caeyo#0477)
-* Effects - Reverb, Distortion, etc (caeyo#0477)
-* Snapshots (caeyo#0477)
-* Ensuring priority of Music Events - _under [Ensuring priority of Music Events](#ensuring-priority-of-music-events), mostly done._ (catapillie#1927)
+* Transition Regions and Quantized Intervals - _under [Progression using Transitions](#progression-using-transitions)_ (`@caeyo.`)
+* Dynamic Ambience using Progress (`@caeyo.`)
+* Effects - Reverb, Distortion, etc (`@caeyo.`)
+* Snapshots (`@caeyo.`)
+* Ensuring priority of Music Events - _under [Ensuring priority of Music Events](#ensuring-priority-of-music-events), mostly done._ (`@catapillie`)
 
 Feel free to contribute your own!
 
@@ -152,7 +152,7 @@ One thing to note is that once you edit the seek speed of a particular _layerX_ 
 
 ## Adding Progression to Music
 
-**Progression** is quite a versatile attribute in the Celeste FMOD project, and can be used in a few different ways. The sections below have generalised definitions of what each type of progression is used for (based on the vanilla Celeste implementation) in order to provide context for each, but put simply there is no easy answer for what type you use. How you go about implementing progression is going to depend directly on the audio you're working with or how you are composing, and it's not feasible to provide an exact template of which setup to use in any circumstance. Regardless, read the beginning of each section to see what's best suited to your desires, and if you're still unsure don't hesitate to ask around in the Celeste Discord for advice (please feel free to ping or DM caeyo#0477 (the author of this section) specifically if you're not getting suitable answers).
+**Progression** is quite a versatile attribute in the Celeste FMOD project, and can be used in a few different ways. The sections below have generalised definitions of what each type of progression is used for (based on the vanilla Celeste implementation) in order to provide context for each, but put simply there is no easy answer for what type you use. How you go about implementing progression is going to depend directly on the audio you're working with or how you are composing, and it's not feasible to provide an exact template of which setup to use in any circumstance. Regardless, read the beginning of each section to see what's best suited to your desires, and if you're still unsure don't hesitate to ask around in the Celeste Discord for advice (please feel free to ping or DM `@caeyo.` (the author of this section) specifically if you're not getting suitable answers).
 
 * [Progression using Transitions](#progression-using-transitions)
 * [Progression using Volume Automation](#progression-using-volume-automation)
@@ -296,9 +296,10 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 
 ## Adding Cassette Music
 
-:information_source:  This guide was not intended to be used as a wiki tutorial and is thus less in-depth than the others on this page; a more rigorous guide is being worked on but is not yet complete (due to the monster that is cassette music). If you get stuck at any point, don't hesitate to ask for help in the Celeste Discord, and feel free to ping or DM caeyo#0477 if you aren't getting satisfactory answers.
-
-:information_source: A script that can be imported into FMOD Studio to automate some of this process is available [here](https://gist.github.com/SomeoneSom/51860a3ff472d52d5142662fcca8d891).
+> [!NOTE]
+> This guide was not intended to be used as a wiki tutorial and is thus less in-depth than the others on this page; a more rigorous guide is being worked on but is not yet complete (due to the monster that is cassette music). If you get stuck at any point, don't hesitate to ask for help in the Celeste Discord, and feel free to ping or DM `@caeyo.` if you aren't getting satisfactory answers.
+>
+> A script that can be imported into FMOD Studio to automate some of this process is available [here](https://gist.github.com/SomeoneSom/51860a3ff472d52d5142662fcca8d891).
 
 1. Find the bpm of the song you will be using (vanilla songs are 90bpm)
 
