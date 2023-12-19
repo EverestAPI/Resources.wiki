@@ -25,7 +25,8 @@ If an Event Trigger is placed on the edge of a screen, it may be necessary to se
 Hooking [`EventTrigger.OnEventTrigger`](Everest-Events#EventTrigger) provides a way to execute nearly any action when an EventTrigger is entered.
 Simply check that the eventID matches the desired event, and return `true` if it does, to notify the game that an appropriate event has been found.
 
-:warning: While this can be a convenient way to test code, it is only recommended if there are no other predefined options.  
+> [!IMPORTANT]
+> While this can be a convenient way to test code, it is only recommended if there are no other predefined options.  
 For example, an `EventTrigger` could be used to set level flags, or end a level, but if no other behaviour is desired, a `FlagTrigger` or `CompleteAreaTrigger` is a better alternative.
 
 
@@ -63,7 +64,8 @@ public class MyEvent : Entity {
 ```
 If no generator method is specified in the CustomEvent ID, Everest will look for a generator method named `Load`.
 
-:information_source: Note that a generator method, if provided, will take precedence over any defined constructors. 
+> [!NOTE]
+> A generator method, if provided, will take precedence over any defined constructors. 
 
 
 ## `CutsceneEntity`
