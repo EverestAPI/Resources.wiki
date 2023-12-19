@@ -34,12 +34,14 @@ Celeste
         - MyExampleMod
 ```
 
-**:warning: "MyExampleMod" and "MyName" must be replaced with the name of your mod and your name/nickname**
+> [!IMPORTANT]
+> `MyExampleMod` and `MyName` must be replaced with the name of your mod and your name/nickname respectively.
 
 ## Creating your map
-Creating and editing your map happens in [Lönn:link:](https://github.com/CelestialCartographers/Loenn).
+Creating and editing your map happens in [Lönn :link:](https://github.com/CelestialCartographers/Loenn).
 
-**:warning: Every playable room *must* contain at least one Player Spawn Point entity.**
+> [!IMPORTANT]
+> Every playable room *must* contain at least one Player Spawn Point entity.
 
 
 ## Playtesting your map
@@ -47,7 +49,8 @@ If you have set up the folders for your map correctly (see [Mod Setup](#mod-setu
 
 From the Chapter Selection Screen (where you can navigate between different chapters), press the `Up` and `Down` arrows to switch between modded map campaigns, or press `Tab` to open a search menu.
 
-:information_source: It is recommended to enable [Debug Mode](debug-mode) and use the `~DEBUG~` save file (available from the main menu with Debug Mode enabled) when testing your map.
+> [!TIP]
+> It is recommended to enable [Debug Mode](debug-mode) and use the `~DEBUG~` save file (available from the main menu with Debug Mode enabled) when testing your map.
 
 
 ## Adding Custom Entities
@@ -55,13 +58,15 @@ Custom entites can be added to the game using "Helper" mods. Many helper mods ar
 
 To use a helper mod in your map, make sure you have it installed, reload Lönn, and any custom entities or triggers should automatically be loaded by the editor.
 
-**:warning: Keep track of the helper mods you use and add them to your `everest.yaml` file.** This will make sure that they are installed for anyone who wants to play your map:
+> [!IMPORTANT]
+> Keep track of the helper mods you use and add them to your `everest.yaml` file.  
+> This will make sure that they are installed for anyone who wants to play your map:
 ```yaml
 - Name: MyExampleMod
   Version: 1.0.0
   Dependencies:
-  - Name: Everest
-    Version: 1.3471.0
+  - Name: EverestCore
+    Version: 1.4465.0
   - Name: SomeOtherMod
     Version: 2.4.7
 ```
@@ -80,7 +85,9 @@ Celeste
 ```
 
 Within the dialog file, you can assign any text value to a "Dialog Key".  
-**:warning: Dialog Keys can only contain Alphanumeric characters (`A`-`Z` and `0`-`9`) and underscores (`_`).** Any other special characters, including spaces, should be replaced with underscores when used in a Dialog Key.
+> [!NOTE]
+> Dialog Keys can only contain Alphanumeric characters (`A`-`Z` and `0`-`9`) and underscores (`_`).  
+> Any other special characters, including spaces, should be replaced with underscores when used in a Dialog Key.
 
 For example:
 - `MyName/MyExampleMod` becomes `MyName_MyExampleMod`
@@ -92,7 +99,8 @@ For example, if your map name is displayed as `{MyName_MyExampleMod_MyMapName}` 
 ```
 MyName_MyExampleMod_MyMapName= My Map Name
 ```
-**:warning: There cannot be any whitespace between the Dialog Key and the equals sign (`=`).**
+> [!WARNING]
+> There cannot be any whitespace between the Dialog Key and the equals sign (`=`).
 
 
 ## Adding Custom Graphics
@@ -120,10 +128,11 @@ Celeste
         - Gameplay
 ```
 
-Within the `Gameplay` folder, custom decals should go in a `decals` folder, and stylegrounds should go in a `bgs` folder.
+Within the `Gameplay/` folder, custom decals should go in a `decals/` folder, and stylegrounds should go in a `bgs/` folder.
 
-**:information_source: When adding any custom assets to your map, make sure to include your name/nickname and the name of your mod in the path.** [This helps prevent conflicts with other mods](FAQ#conflicts).  
-In this case, decals would go in `decals/MyName/MyExampleMod`, and stylegrounds in `bgs/MyName/MyExampleMod`, with "MyName" and "MyExampleMod" replaced with your name/nickname and the name of the mod.
+> [!NOTE]
+> When adding any custom assets to your map, make sure to include your name/nickname and the name of your mod in the path. [This helps prevent conflicts with other mods](FAQ#conflicts).  
+> In this case, decals would go in `decals/MyName/MyExampleMod/`, and stylegrounds in `bgs/MyName/MyExampleMod/`, with "MyName" and "MyExampleMod" replaced with your name/nickname and the name of the mod.
 
 
 ### Entities (Vanilla and Modded)
@@ -147,13 +156,12 @@ A full reference for the UI elements that can be customized is available in the 
 ### Endscreens
 Endscreens must be defined in your map's `.meta.yaml` file. Please see the [Additional Metadata](#additional-metadata) section for details.
 
-
 ## Additional Metadata
 Custom Endscreens, your map's position on the overworld mountain, as well as some other customization for your map, need to be defined in your map's metadata. However, adding fields for every bit of customization to Lönn would be cluttered and very difficult to use.
 
-For these features, we can use a special metadata file that uses the [YAML:link:](https://en.wikipedia.org/wiki/YAML) format, similar to the `everest.yaml` file.
+For these features, we can use a special metadata file that uses the [YAML :link:](https://en.wikipedia.org/wiki/YAML) format, similar to the `everest.yaml` file.
 
-**This file must be placed next to your map `.bin` file. It must have the same name, but with the `.meta.yaml` extension instead of `.bin`.**
+This file must be placed next to your map `.bin` file. It must have the same name, but with the `.meta.yaml` extension instead of `.bin`.
 
 For example, a map file called `MyAwesomeMap.bin` would need a metadata file called `MyAwesomeMap.meta.yaml`.
 
