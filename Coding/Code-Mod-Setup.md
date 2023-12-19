@@ -36,7 +36,8 @@ To create a Core mod, add the `--Core` option to the end of the `dotnet new` com
 
 ## Manual Setup
 
-**NOTE: This guide does not cover how to set up a non-Core mod on a Core Everest install. Please use the above template in this case.**
+> [!NOTE]
+> This guide does not cover how to set up a non-Core mod on a Core Everest install. Please use the above template in this case.
 
 This setup doesn't require NuGet or git, but if you're a Windows user, you'll need to switch to the OpenGL branch. Linux and macOS users are already using FNA. **Everest will relink your mod from FNA to XNA at runtime.**
 - In Steam, right-click the game in your library, select "Properties" and select the `opengl` "beta".
@@ -69,18 +70,8 @@ The dialog should look similar to this:
       Version: 1.0.0
 ```
 
-----
-
-<div>
-<h5>NOTE</h5>
-<p>
-
-For more info about the mod structure, the `everest.yaml` format, how to add extra content and on how to zip up your mod, [read the mod structure page](Mod-Structure).
-
-</p>
-</div>
-
-----
+> [!NOTE]
+> For more info about the mod structure, the `everest.yaml` format, how to add extra content and on how to zip up your mod, [read the mod structure page](Mod-Structure).
 
 - Right-click your project's "References" and select "Add Reference...", then "Browse..." into your Celeste installation directory and setup your references like on the following screenshot (add the relevant references and remove extra ones that got added automatically):
 
@@ -88,38 +79,24 @@ For more info about the mod structure, the `everest.yaml` format, how to add ext
 
 You'll find most of those references as dlls in your Celeste installation directory. "Celeste" is Celeste.exe itself for non-Core mods.
 
-----
+> [!IMPORTANT]
+> Make sure to select all those references, right-click > "Properties" and set "Copy Local" to "False", or you will accidentally include copies of those files in your mod!
 
-<div>
-<h5>IMPORTANT</h5>
-<p>
-
-Make sure to select all those references, right-click > "Properties" and set "Copy Local" to "False", or you will accidentally include copies of those files in your mod!
-
-</p>
-</div>
-
-----
-
-----
-
-<div>
-<h5>IMPORTANT</h5>
-<p>
-
-If you want to maintain cross-platform compatibility for non-Core mods, make sure to only use .NET Framework system libraries (dependencies, not namespaces) from this list. Core mods have no restrictions related to what APIs they can safely access.
-- System
-- System.Configuration
-- System.Core
-- System.Data
-- System.Drawing (available, but behaves unpredictably)
-- System.Runtime.Serialization
-- System.Security
-- System.Xml
-- System.Xml.Linq
-
-This means: Microsoft.CSharp, System.Windows.Anything, System.IO.Compression and other libraries must be removed from your references.  
-For an up-to-date list, check the [list of precompiled MonoKickstart libraries:link:](https://github.com/flibitijibibo/MonoKickstart/tree/master/precompiled), as Celeste uses them for Linux / macOS.
+> [!WARNING]
+> If you want to maintain cross-platform compatibility for non-Core mods, make sure to only use .NET Framework system libraries (dependencies, not namespaces) from this list.  
+> Core mods have no restrictions related to what APIs they can safely access.
+> - `System`
+> - `System.Configuration`
+> - `System.Core`
+> - `System.Data`
+> - `System.Drawing` (available, but behaves unpredictably)
+> - `System.Runtime.Serialization`
+> - `System.Security`
+> - `System.Xml`
+> - `System.Xml.Linq`
+> 
+> This means: `Microsoft.CSharp`, `System.Windows.[anything]`, `System.IO.Compression` and other libraries must be removed from your references.  
+> For an up-to-date list, check the [list of precompiled MonoKickstart libraries :link:](https://github.com/flibitijibibo/MonoKickstart/tree/master/precompiled), as Celeste uses them for Linux / macOS.
 
 </p>
 </div>
@@ -132,19 +109,9 @@ For your mod to load, you **have** to create a class extending `EverestModule` i
 
 Your module class should look similar to the example.
 
-----
-
-<div>
-<h5>NOTE</h5>
-<p>
-
-This example only shows a subset of Everest's capabilities.  
-[**See `ExampleMod/ExampleModule` for more of what Everest can do.**:link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModule.cs)
-
-</p>
-</div>
-
-----
+> [!NOTE]
+> This example only shows a subset of Everest's capabilities.  
+> [**See `ExampleMod/ExampleModule` for more of what Everest can do.**:link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModule.cs)
 
 ```cs
 // Example usings.
@@ -217,21 +184,12 @@ Your settings class should look similar to the example.
 
 Save data and session classes are very similar, but inherit from `EverestModuleSaveData` / `EverestModuleSession` and the `Setting*` attributes are ignored.
 
-----
+> [!IMPORTANT]
+> **All entries must be properties**, unless you're overriding `Load/SaveSettings`, `Read/Write/Deserialize/SerializeSaveData` and `Read/Write/Deserialize/SerializeSession` to bypass YamlDotNet's restrictions.
 
-<div>
-<h5>NOTE</h5>
-<p>
-
-**All entries must be properties**, unless you're overriding `Load/SaveSettings`, `Read/Write/Deserialize/SerializeSaveData` and `Read/Write/Deserialize/SerializeSession` to bypass YamlDotNet's restrictions.
-
-This example only shows a subset of Everest's capabilities.  
-**See the [Mod Settings](Mod-Settings) wiki page and [`ExampleMod/ExampleModuleSettings`:link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModuleSettings.cs) for more of what can be done with mod settings.**
-
-</p>
-</div>
-
-----
+> [!NOTE]
+> This example only shows a subset of Everest's capabilities.  
+> **See the [Mod Settings](Mod-Settings) wiki page and [`ExampleMod/ExampleModuleSettings` :link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModuleSettings.cs) for more of what can be done with mod settings.**
 
 ```cs
 // Example usings.
