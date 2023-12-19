@@ -21,16 +21,9 @@ Here is an annotated version of the template:
 
 ![annotated vanilla template](https://files.gamebanana.com/bitpit/annotated_vanilla_template.png)
 
-
- 
-
-
-
 ## Getting the tileset to appear ingame
 
 Celeste stores information about each tileset in an xml file, which can be opened/edited with a regular text editor. By default your map will get tileset information from the vanilla xml, but you can configure it in the map editor to use a custom xml instead.
-
-
 
 ### Step 1 - Making your own xml
 * [Download the vanilla ForegroundTiles.xml](https://files.gamebanana.com/bitpit/foregroundtiles.xml) (alternatively find it in your Celeste folder -> Content -> Graphics) 
@@ -38,7 +31,9 @@ Celeste stores information about each tileset in an xml file, which can be opene
 * Create new folders there (for example yournickname -> campaignname) to avoid naming conflicts
 * Paste the `ForegroundTiles.xml` file into the new folder
 
-:warning: *Note when adding custom files, it is usually recommended to place them in 2 subfolders with your nickname _and_ your map / campaign name, to avoid conflicting with maps from other people but also to prevent your maps from conflicting with each other.*
+> [!NOTE]
+> Note when adding custom files, it is usually recommended to place them in 2 subfolders with your nickname _and_ your map / campaign name.  
+> This is to avoid conflicting with maps from other people but also to prevent your maps from conflicting with each other.
 
 ### Step 2 - Enabling 0x0ade's custom template
 
@@ -54,10 +49,14 @@ At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, co
 ```xml
 <Tileset id="w" copy="z" path="yournickname/campaignname/tilesetname" sound="8"/>
 ```
-* Replace `w` by the id you want, that is not one already used (so do not use 1, 3 to 9, G, a to o, y and z). **This id has to be 1 character long, which can be any valid Unicode character (note: some special characters that have a meaning in XML may be parsed incorrectly by Lönn when not escaped).**
+* Replace `w` by the id you want, that is not one already used (so do not use `1`, `3`-`9`, `G`, `a`-`o`, `y` and `z`).  
 * The `copy` value sets which template the tileset uses. **Use `y` for 0x0ade's template**, or use `z` for the vanilla template.
 * Replace `yournickname/campaignname/tilesetName` by your nickname, your map or campaign name, and what you want to call your tileset. Remember those names, you will need them in the next step.
 * Replace `8` by whatever sound you want (see [below](#Tileset-sound-IDs) for the list).
+
+> [!IMPORTANT]
+> The tileset ID has to be 1 character long.  
+> It can be any valid Unicode character, but some characters have a meaning in XML, and subsequently may be parsed incorrectly by Lönn if not escaped.
 
 Then, save and close the file.
 
@@ -75,7 +74,8 @@ Then, save and close the file.
 
 _Thanks Xaphan and Coffe for the tutorial!_
 
-:warning: _When entering file paths in Ahorn be sure to use forward slash (`/`) and not back slash (`\`)_
+> [!WARNING]
+> When entering file paths in Ahorn be sure to use forward slash (`/`) and not back slash (`\`)
 
 
 ## Adding custom debris
@@ -109,23 +109,23 @@ If you want to ignore every possible tile you can add: `ignores="*"`
 
 ## FAQ and common errors
 
-#### My tileset won't appear in ahorn!
-Double check the ForegroundTiles.xml path you put in ahorn is correct. 
+#### My tileset won't appear in Ahorn!
+Double check the ForegroundTiles.xml path you put in Ahorn is correct. 
 
 #### My tileset appears, but it's just a pink texture!
-Your xml has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the xml. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
+Your XML has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the XML. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
 Your file structure should look like this:
 ![image](https://user-images.githubusercontent.com/43452521/176455132-16daaa10-2f68-4db2-834c-80ec83e039a3.png)
 
-The corresponding path for the tileset in the xml file is then: `"Rain/Monochrome/Whitespace"`.
+The corresponding path for the tileset in the XML file is then: `"Rain/Monochrome/Whitespace"`.
 
 Replace `Rain` with your nickname, `Monochrome` with your campaign name and `Whitespace` with the name of the png file, minus the `.png` extension.
 
 
 
 
-#### When I enter the xml path into ahorn, it comes up with an error!
-Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
+#### When I enter the xml path into Ahorn, it comes up with an error!
+Most likely you accidentally messed up the formatting of the XML. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
 
 #### How do I add Background Tiles? 
 The same way as Foreground, except you use BackgroundTiles.xml instead of ForegroundTiles.xml, and you don't give them a sound parameter. It's also a good practice to name them in bgTilesetName.png format. 
