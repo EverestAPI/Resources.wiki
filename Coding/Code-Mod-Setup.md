@@ -40,7 +40,7 @@ Celeste is written in C# and runs on .NET Framework 4.5.2. Modern Everest versio
 > - installing YourMod 1.6.x will work
 > - **installing YourMod 2.0.x won't work**. The user will have to get YourMod 1.3.x or above instead.
 
-The simplest way to set up a code mod is using [the CelesteMod.Templates dotnet template](https://github.com/swoolcock/CelesteModTemplate), created by Samah/swoolcock.
+The simplest way to set up a code mod is using [the CelesteMod.Templates dotnet template](https://github.com/EverestAPI/CelesteModTemplate).
 
 To install the template, run `dotnet new install CelesteMod.Templates` in a terminal.  
 To create a new mod, navigate to your `Celeste/Mods` folder in a terminal and run the following commands:
