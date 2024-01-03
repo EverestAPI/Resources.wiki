@@ -21,7 +21,7 @@ The following sections are only relevant for existing mods, which might have to 
 ## Updating the template csproj
 
 > [!NOTE]
-> The following section assumes that you used [the CelesteMod.Templates dotnet template](https://github.com/swoolcock/CelesteModTemplate) created by Samah/swoolcock. If not, you will have to update the csproj on your own - see the later section for more details. Potentially consider switching to the template if you do not want to deal with the hassle of maintaining your own project structure.
+> The following section assumes that you used [the CelesteMod.Templates dotnet template :link:](https://github.com/swoolcock/CelesteModTemplate) created by Samah/swoolcock. If not, you will have to update the csproj on your own - see the later section for more details. Potentially consider switching to the template if you do not want to deal with the hassle of maintaining your own project structure.
 
 Projects created with a recent version of the CelesteMod.Templates dotnet template will automatically recognize .NET Core Everest installs, and automatically use legacyRef installs when available. If your project has been created before this update, follow the following steps:
 
