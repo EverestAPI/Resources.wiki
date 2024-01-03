@@ -76,6 +76,6 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
     Launches Celeste without Everest (not usable for speedruns).
 </pre>
 
-Headless mode currently crashes Everest ([#381](/EverestAPI/Everest/issues/381)).
+Headless mode currently crashes Everest ([#381 :link:](https://github.com/EverestAPI/Everest/issues/381)).
 
 For questions and feedback, please contact @coloursofnoise on the Celeste discord.
