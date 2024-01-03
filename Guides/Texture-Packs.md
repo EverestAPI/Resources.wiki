@@ -41,11 +41,11 @@ For textures, this path will always be in a subfolder of the `Graphics` folder c
 
 For example, to replace the Forsaken City level logo, you would place the replacement texture in `Mods/yourmodname/Graphics/Atlases/Gui/areas/city.png`.
 
-Examples of texture packs both with and without [SkinModHelper](#skinmodhelper) can be found on [GameBanana](https://gamebanana.com/mods/cats/11181).
+Examples of texture packs both with and without [SkinModHelper](#skinmodhelper) can be found on [GameBanana :link:](https://gamebanana.com/mods/cats/11181).
 
 **Please note that this will affect vanilla levels as well.** This is _not_ what you want if you need custom graphics specifically for your map.
 
-_(By the way, if you want to replace Madeline with some other character, you will need 817 sprites. If you do decide to attempt this, you can use the [SkinMod Checklist](https://docs.google.com/spreadsheets/d/1yQpj05TaNuI5rfxF4zCfg8Z9oX_XzihGwm94D2t5ZkE) to track your progress.)_
+_(By the way, if you want to replace Madeline with some other character, you will need 817 sprites. If you do decide to attempt this, you can use the [SkinMod Checklist :link:](https://docs.google.com/spreadsheets/d/1yQpj05TaNuI5rfxF4zCfg8Z9oX_XzihGwm94D2t5ZkE) to track your progress.)_
 
 
 ## Modifying Animation Data
@@ -63,8 +63,8 @@ A guide is available on the [Adding Custom Audio](Adding-Custom-Audio#overwritin
 
 
 ## SkinModHelper
-In order to make managing multiple installed skin mods easier, it is encouraged to configure them to make use of the [SkinModHelper mod](https://github.com/bigkahuna443/SkinModHelper). If you do so, make sure to add SkinModHelper as a dependency in your everest.yaml file.
+In order to make managing multiple installed skin mods easier, it is encouraged to configure them to make use of the [SkinModHelper mod :link:](https://github.com/bigkahuna443/SkinModHelper). If you do so, make sure to add SkinModHelper as a dependency in your everest.yaml file.
 
 This mod provides an in-game setting that can be used to easily toggle between skin mods, instead of requiring the player to disable and enable each mod to avoid conflicts.
 
-Documentation for setting up a mod with SkinModHelper is available on the [SkinModHelper GitHub](https://github.com/bigkahuna443/SkinModHelper/blob/dev/docs/guide/README.md).
+Documentation for setting up a mod with SkinModHelper is available on the [SkinModHelper GitHub :link:](https://github.com/bigkahuna443/SkinModHelper/blob/dev/docs/guide/README.md).
