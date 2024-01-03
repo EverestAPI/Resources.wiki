@@ -1,5 +1,5 @@
 This is a guide on how to define a custom event in a code mod. If you are not familiar with the C# language, or do not have prior experience 
-in making code mods for Celeste, [Lua Cutscenes](https://gamebanana.com/mods/53678) may be a more suitable option.  
+in making code mods for Celeste, [Lua Cutscenes :link:](https://gamebanana.com/mods/53678) may be a more suitable option.  
 If you are interested in making code mods but don't know how, read [Your First Code Mod](Your-First-Code-Mod) to get started.
 
 
