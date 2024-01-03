@@ -142,13 +142,13 @@ image
 and it is setting the starting animation to be "idle".
 After this it sets the justification, which is where is 0,0 on the sprite, on this current one 0.5,0.5 it will be halfway up the sprite's height, and halfway through its width at 1,1 it justifies in the top left, and 0,0 bottom right
 image
-> next it is making a new animation, with the id "Idle" which is what the sprite defaults to using, for understanding how to make animations check [here](https://github.com/EverestAPI/Resources/wiki/Adding-Sprites)
+> next it is making a new animation, with the id "Idle" which is what the sprite defaults to using, for understanding how to make animations check [here](Adding-Sprites)
 
 
 Now that we know what everything does, let's start making our own!
 
 # Section 5 Making a Custom Goomba
-**So the first thing you have to think about when making a custom entity is, is asking yourself, does this already exist?, a quick way to check is** [**the custom entity list**](https://maddie480.ovh/celeste/custom-entity-catalog)
+**So the first thing you have to think about when making a custom entity is, is asking yourself, does this already exist?, a quick way to check is** [**the custom entity list** :link:](https://maddie480.ovh/celeste/custom-entity-catalog)
 
 if it doesn't, or it doesn't work the way you need, either ask the creator if they can add the feature you want, or make your own!
 
