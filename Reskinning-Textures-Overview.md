@@ -4,7 +4,7 @@ This page gives an overview of how to reskin any texture in the game that isn't 
 
 These reskins will only apply to your map. If you want to reskin a texture globally (in vanilla and all other maps) see Texture Packs. (TODO add link)
 
-Every (non-coded) texture in the game can be found in [the Celeste graphics dump](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet)
+Every (non-coded) texture in the game can be found in [the Celeste graphics dump :link:](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet)
 
 ## Table of Contents
 * Decals
@@ -22,11 +22,11 @@ Every (non-coded) texture in the game can be found in [the Celeste graphics dump
 
 ## Decals
 
-Decals do not need to be retextured, as you can just add your own. Instructions for this are found on the [decal page](https://google.com) (TODO make page)
+Decals do not need to be retextured, as you can just add your own. Instructions for this are found on the [decal page :link:](https://google.com) (TODO make page)
 
 ## Tilesets
 
-Tilesets do not need to retextured, as you can just add your own. Instructions for this are found on the [tilesets page](https://github.com/EverestAPI/Resources/wiki/Custom-Tilesets)
+Tilesets do not need to retextured, as you can just add your own. Instructions for this are found on the [tilesets page](Custom-Tilesets)
 
 ## Stylegrounds
 
@@ -103,35 +103,35 @@ You're all set! Now, if you place a Theo crystal, it should use your custom text
 If an entity is not reskinnable with ahorn, and isn't in Sprites.xml, a code mod might be needed to reskin it. Most of these miscellaneous entities already have existing mods that allow you to reskin them. 
 
 Existing helpers provide more reskinnable entities:
-- [Frost Helper](https://gamebanana.com/mods/53647):
+- [Frost Helper :link:](https://gamebanana.com/mods/53647):
   - Spinners
   - Springs
   - Zip Movers
-- [Maddie's Helping Hand](https://gamebanana.com/mods/53687):
+- [Maddie's Helping Hand :link:](https://gamebanana.com/mods/53687):
   - Touch Switch and Switch Gate _icons_. Switch gate _blocks_ are reskinnable out of the box (see first part)
   - Refills (for custom particle colors, or for using different sprites in the same map)
   - Swap Blocks
   - Kevins
   - Stars effect
-- [Lunatic Helper](https://gamebanana.com/mods/53692):
+- [Lunatic Helper :link:](https://gamebanana.com/mods/53692):
   - Starfield effect with custom particles
 
 Some helpers also allow you to **recolor** entities:
-- [Frost Helper](https://gamebanana.com/mods/53647):
+- [Frost Helper :link:](https://gamebanana.com/mods/53647):
   - Fire Barriers
   - Rising Lava
   - Dream Blocks
-- [Pandora's Box](https://gamebanana.com/mods/53651):
+- [Pandora's Box :link:](https://gamebanana.com/mods/53651):
   - Water
   - Waterfalls
   - Dust bunnies
-- [Lunatic Helper](https://gamebanana.com/mods/53692):
+- [Lunatic Helper :link:](https://gamebanana.com/mods/53692):
   - Starfield effect
   - Stardust effect
-- [Maddie's Helping Hand](https://gamebanana.com/mods/53687):
+- [Maddie's Helping Hand :link:](https://gamebanana.com/mods/53687):
   - Sandwich Lava
   - Blackhole effect
-- [Shroom Helper](https://gamebanana.com/mods/53691):
+- [Shroom Helper :link:](https://gamebanana.com/mods/53691):
   - Petals effect
 
 ## Texture Packs
@@ -142,7 +142,7 @@ Some helpers also allow you to **recolor** entities:
 
 For example, to replace the Forsaken City level logo, you would place the replacement texture in `Mods/yourmodname/Graphics/Atlases/Gui/areas/city.png`.
 
-If you want an example of a "texture pack" of sorts, take a look at [Simpleste](https://gamebanana.com/mods/53640). It basically replaces every single texture in the game. ~~With squares and rectangles, but still.~~
+If you want an example of a "texture pack" of sorts, take a look at [Simpleste :link:](https://gamebanana.com/mods/53640). It basically replaces every single texture in the game. ~~With squares and rectangles, but still.~~
 
 **Please note that this will affect vanilla levels as well.** This is _not_ what you want if you need custom graphics specifically for your map.
 
