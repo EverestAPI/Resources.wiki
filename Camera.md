@@ -3,6 +3,7 @@
 * [Intro](#intro)
 * [Common camera triggers](#common-camera-triggers)
   * [Camera Offset Triggers](#camera-offset-triggers)
+  * [Smooth Camera Offset Triggers](#smooth-camera-offset-triggers)
   * [Camera Catchup Speed Triggers](#camera-catchup-speed-triggers)
   * [Camera Offset Border Triggers](#camera-offset-border-triggers)
   * [Camera (Advanced) Target Triggers](#camera-advanced-target-triggers)
