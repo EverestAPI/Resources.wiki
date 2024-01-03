@@ -1,7 +1,7 @@
 <!--TESTSKIP-->
-Celeste uses the [Monocle Engine](https://bitbucket.org/MattThorson/monocle-engine/src/default/), 
+Celeste uses the [Monocle Engine :link:](https://bitbucket.org/MattThorson/monocle-engine/src/default/), 
 an open-source game engine developed by Matt Thorson. For information on how the engine works, especially in
-relation to Celeste, see the [Monocle Reference](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference).
+relation to Celeste, see the [Monocle Reference](Monocle-Reference).
 
 This page is intended to be a reference for some of the classes and interfaces that are provided by Celeste,
 but that are not sufficiently self-explanatory/self-documenting.  
@@ -49,7 +49,7 @@ Be sure to check the rest of the wiki for more information.
 ## Drawing Text
 
 ### ActiveFont
-The `ActiveFont` class provides convenient access to the currently active [`PixelFont`](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference#PixelFont).
+The `ActiveFont` class provides convenient access to the currently active [`PixelFont`](Monocle-Reference#PixelFont).
 
 ## WaterInteraction
 Adding a `WaterInteraction` component to an entity will cause water to react its movement with sounds and particles.
@@ -65,7 +65,7 @@ Adding a `WindMover` component to an entity will cause the `move` delegate to be
 The `TalkComponent` adds an element to the entity, which triggers the `onTalk` action when interacted with.
 
 ## Tags
-The static `Tags` class provides a number of [BitTag](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference#BitTag) constants which are used to determine the how an entity is updated and rendered.  
+The static `Tags` class provides a number of [BitTag](Monocle-Reference#BitTag) constants which are used to determine the how an entity is updated and rendered.  
 They are also used in some checks such as `Entity.CollideCheck`.
 - `PauseUpdate`: The entity will still update if the game is paused.
 - `FrozenUpdate`: The entity will still update while the game is "frozen", such as when hearts, cassettes, or strawberry seeds are collected.
@@ -82,5 +82,5 @@ To check whether a tag or set of tags has been applied to an entity, use `Entity
 To check whether *only* a tag or set of tags has been applied to an entity, use `Entity.TagFullCheck`.
 
 ### TagsExt
-Contains [BitTag](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference#BitTag) constants that have been added by Everest.  
+Contains [BitTag](Monocle-Reference#BitTag) constants that have been added by Everest.  
 - `SubHUD`: This entity will be rendered by the (Everest added)`SubHudRenderer`, which renders content on top of gameplay, but below the `HudRenderer`.
