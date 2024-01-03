@@ -37,4 +37,4 @@ If it doesn't show up in your decals list, even after refreshing it, try to rest
 .bin maps are not recommended for public distribution, and it is recommended to use a .zip instead. If you would like to convert them automatically, you can use [Postcard :link:](http://postcard.leo60228.space/start). For more detailed information, check the [Mod Structure article](Mod-Structure).
 
 ### How do I add a checkpoint mask onto my custom checkpoints?
-[Postcard](http://postcard.leo60228.space/mask) can do this automatically. Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available on the [Map Metadata](Map-Metadata#checkpoint-images) page.
+[Postcard :link:](http://postcard.leo60228.space/mask) can do this automatically. Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available on the [Map Metadata](Map-Metadata#checkpoint-images) page.
