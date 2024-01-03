@@ -25,8 +25,8 @@
 
 ##### PREREQUISITES
 
-*   Everest: [Website](https://everestapi.github.io/)
-*   Zipping software, f.e. 7zip: [Website](http://7-zip.org/)
+*   Everest: [Website :link:](https://everestapi.github.io/)
+*   Zipping software, f.e. 7zip: [Website :link:](http://7-zip.org/)
 
 </div>
 
@@ -86,7 +86,7 @@ Replace:
 - YourModName with your mod name (it should be unique, and you should not change it once your map is published)
 - `Code/mymod.dll` with the path to your mod's DLL (for example, here, Everest would expect the DLL to be in `Mods/yourmod/Code/mymod.dll`).
 
-If you are making a helper, **pay particular attention to the version number**, since your mod is going to be used as a dependency: Everest uses [semantic versioning](https://semver.org/). It means that version numbers are on the format MAJOR.MINOR (or MAJOR.MINOR.PATCH), and that **changing MAJOR means you made a change that would break mods depending on your helper**, which you usually don't want.
+If you are making a helper, **pay particular attention to the version number**, since your mod is going to be used as a dependency: Everest uses [semantic versioning :link:](https://semver.org/). It means that version numbers are on the format MAJOR.MINOR (or MAJOR.MINOR.PATCH), and that **changing MAJOR means you made a change that would break mods depending on your helper**, which you usually don't want.
 
 So, if a mod depends on YourMod 1.3:
 - installing YourMod 1.0 won't work
@@ -137,13 +137,13 @@ Once you built a bank with your custom audio, drop the .bank and .guids.txt file
 
 ### Adding Custom Tutorial Ghosts
 
-You can record a tutorial with, for example, [Kayden's Commands](https://gamebanana.com/mods/53671). Open the debug console, type `start_rec`, do the action to record, then type `stop_rec`. You'll find the result in `Content/Tutorials/CustomPlaybacks/latestCustomRecording.bin`.
+You can record a tutorial with, for example, [Kayden's Commands :link:](https://gamebanana.com/mods/53671). Open the debug console, type `start_rec`, do the action to record, then type `stop_rec`. You'll find the result in `Content/Tutorials/CustomPlaybacks/latestCustomRecording.bin`.
 
 Move this file to `Mods/yourmod/Tutorials/yournickname/yourcampaignname/tutorial.bin`. Then, place a "player playback" and set its tutorial to `yournickname/yourcampaignname/tutorial`. The ghost will now replay the action you recorded!
 
 ## Using Helper Mods
 
-When making maps, you can use helper mods: you can find the list [on GameBanana, under the Helpers category](https://gamebanana.com/mods/cats/5081). Just install one of them as you would install any other mod and restart Lönn to access the entities/triggers it provides.
+When making maps, you can use helper mods: you can find the list [on GameBanana, under the Helpers category :link:](https://gamebanana.com/mods/cats/5081). Just install one of them as you would install any other mod and restart Lönn to access the entities/triggers it provides.
 
 When you use something from a helper, you must _add a dependency_ to this helper, to be sure that people that play your map also have it installed. To do that:
 - open the helper's zip, and open its everest.yaml. You should see something like this:
@@ -258,7 +258,7 @@ Mods must contain a [`everest.yaml` metadata file.](#metadata)
     *   Replacing existing texts not supported.
     *   `Dialog/English.txt` is always used when a dialog key cannot be found in another language.
 *   `Audio/*.bank` + `Audio/*.guids.txt`: Add new FMOD audio banks containing custom / replacement events.
-    *   Works with new banks created in the [Celeste FMOD project](https://www.fmod.com/download#demos)
+    *   Works with new banks created in the [Celeste FMOD project :link:](https://www.fmod.com/download#demos)
     *   Requires manually exported `GUIDs.txt`, renamed to `your bank name.guids.txt`
     *   To replace the game's events, assign any modified events to your new mod bank. Please avoid overriding the game's original banks.
 
@@ -269,7 +269,7 @@ Mods must contain a [`everest.yaml` metadata file.](#metadata)
 
 All "supported" mod content can be loaded with the usual Celeste methods. For example, a texture in an atlas can be accessed with the matching atlas.
 
-All "unsupported" mod content can be loaded by codemods via [`Everest.Content.Get*` (usage)](https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Mod/Everest/Everest.Content.cs).
+All "unsupported" mod content can be loaded by codemods via [`Everest.Content.Get*` (usage) :link:](https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Mod/Everest/Everest.Content.cs).
 
 For content inside of `.zip`s and subfolders, all mod content is directly contained in the `.zip` / subfolder. For example, the mod `.zip` should directly contain a `Maps` folder. The `Maps` folder should not be in a `Content` subfolder.
 
@@ -287,7 +287,7 @@ The `everest.yaml` file in your mod contains a list of all "module" names (ID), 
 
 If you've got no mod DLLs, leave that field out. If you've got multiple modules in separate DLLs, list them separately.
 
-**The version should match the [semver (semantic versioning) format](https://semver.org/):**
+**The version should match the [semver (semantic versioning) format :link:](https://semver.org/):**
 
 *   The MAJOR version must match to prevent breakages caused by API changes (f.e. API removals).
 *   The MINOR version must rise with each backwards-compatible API change (f.e. API additions). If the mod depends on a new version but an older version is installed, the mod won't load.
