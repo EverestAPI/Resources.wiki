@@ -39,4 +39,4 @@ Everest needs permission to make changes to your Celeste install, and that means
 Update Olympus. There should be a red :exclamation: on the Options and Updates panel when there’s an update, which you can then open and press `Install`.
 
 ## Still not working?
-Should you still have trouble with installing Everest, please join the [Celeste Discord](https://discord.gg/celeste) and upload the Olympus `log-sharp` file to the `#modding_help` channel.
+Should you still have trouble with installing Everest, please join the [Celeste Discord :link:](https://discord.gg/celeste) and upload the Olympus `log-sharp` file to the `#modding_help` channel.
