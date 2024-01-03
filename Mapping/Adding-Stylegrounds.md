@@ -7,7 +7,7 @@ This tutorial explains the _entire_ Stylegrounds menu in Lönn and how you are a
 <details>
 <summary>Click to expand Table of Contents</summary>
 
-*   [Parallax Options](#parallax)
+*   [Parallax stylegrounds](#parallax-stylegrounds)
     *   [Texture](#texture)
     *   [Only](#only)
     *   [Exclude](#exclude)
@@ -25,7 +25,7 @@ This tutorial explains the _entire_ Stylegrounds menu in Lönn and how you are a
         *   [Loop X & Y](#loop-x--y)
         *   [Flip X & Y](#flip-x--y-checkboxes)
 
-*   [Effect Types](#effect)
+*   [Effects](#effects)
     *   [Blackhole](#blackhole)
     *   [BossStarField](#bossstarfield)
     *   [CoreStarsFG](#corestarsfg)
