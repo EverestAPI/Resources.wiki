@@ -1,7 +1,7 @@
 ## Designing a tileset
 When creating a tileset, you can either use the vanilla template or the improved template by 0x0ade. If you're creating a tileset from scratch it is recommended you use 0x0ade's template. If you're editing an existing tileset you may have to use the vanilla template.
 
-It is also possible to [create your own template](https://github.com/EverestAPI/Resources/wiki/Tileset-Format-Reference), though that won't be discussed here.
+It is also possible to [create your own template](Tileset-Format-Reference), though that won't be discussed here.
 
 #### Using the improved template by 0x0ade
 
