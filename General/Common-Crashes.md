@@ -42,7 +42,7 @@ Either disable Viv's Helper and load the save, or reenable the mod the map is fr
 ### When alt-tabbing to/from Celeste
 
 It seems that Celeste sometimes crashes when its resolution changes while fullscreen, which happens when switching focus.
-You can try switching to the [FNA version](FAQ#user-content-pc) of the game, which fixes this due to different fullscreen behaviour.
+You can try switching to the [FNA version :link:](https://github.com/EverestAPI/Resources/wiki/FAQ#user-content-pc) of the game, which fixes this due to different fullscreen behaviour.
 
 ### Mentioning `at Celeste.Parallax..ctor`
 
