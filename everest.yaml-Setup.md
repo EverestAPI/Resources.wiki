@@ -1,6 +1,6 @@
 # What is an everest.yaml?
 
-An everest.yaml is a file within your mod that tells Everest information about your mod it needs to be able to load and run it. If you want to make sure your yaml is structured correctly, use the [everest.yaml Validator](https://maddie480.ovh/celeste/everest-yaml-validator). You can also find an example to get you started at the bottom of this page.
+An everest.yaml is a file within your mod that tells Everest information about your mod it needs to be able to load and run it. If you want to make sure your yaml is structured correctly, use the [everest.yaml Validator :link:](https://maddie480.ovh/celeste/everest-yaml-validator). You can also find an example to get you started at the bottom of this page.
 
 ## Name
 
@@ -8,7 +8,7 @@ This specifies the name of your mod internally so the update checker can identif
 
 ## Version
 
-The version number of your mod - this should usually start out at 1.0.0 and be incremented for every update you push. Typically, patches and hotfixes increment 1.0.X, minor changes increment 1.X.0, and large updates increment X.0.0. This isn't a hard rule though, and you are free to increment as you see fit. You can also read the [Semantic Versioning](https://semver.org/) guidelines if you wish.
+The version number of your mod - this should usually start out at 1.0.0 and be incremented for every update you push. Typically, patches and hotfixes increment 1.0.X, minor changes increment 1.X.0, and large updates increment X.0.0. This isn't a hard rule though, and you are free to increment as you see fit. You can also read the [Semantic Versioning :link:](https://semver.org/) guidelines if you wish.
 
 ## DLL
 
