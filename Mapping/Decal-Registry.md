@@ -214,7 +214,7 @@ will, before being applied, be sorted to:
 - `catapillie/gem`
 
 Note also that if two (or more) paths ending with `*` match the same decal, the most precise ones will always be applied last (see above).
-If any issue is encountered, or if you have feedback about this, feel free to mention @catapillie on the [Celeste Discord](https://discord.com/invite/6qjaePQ).
+If any issue is encountered, or if you have feedback about this, feel free to mention @catapillie on the [Celeste Discord :link:](https://discord.com/invite/6qjaePQ).
 
 ### Adding Custom Properties
 If you want to create a custom property, you need to create a [**Code Mod**](Code-Mod-Setup) and call the `AddPropertyHandler` method of the Decal Registry in your module's `Load` method. This will allow anyone to use the property as long as they have your mod installed. Note that property IDs need to be unique across all mods to avoid conflicts — it is recommended that you prepend your mod name to the property, e.g. `YourMod_propertyname`.
