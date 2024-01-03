@@ -74,7 +74,7 @@ This can be done using either of the methods described above.
 
 `CutsceneEntity` is an abstract class that contains two required methods:
 
-* `OnBegin(Level level)` should be used to set up the cutscene, and to add a new [`Coroutine`](Monocle-Reference#Coroutine) to execute the cutscene within.  
+* `OnBegin(Level level)` should be used to set up the cutscene, and to add a new [`Coroutine` :link:](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference#Coroutine) to execute the cutscene within.  
 * `OnEnd(Level level)` should be used to clean up after the coroutine has finished. If necessary, the `WasSkipped` field should be checked in case the cutscene was ended prematurely.
 
 `EndCutscene(Level level, bool removeSelf)` should be called at the end of the *coroutine*, to let the level know it has completed.
