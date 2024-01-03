@@ -42,7 +42,7 @@ Either disable Viv's Helper and load the save, or reenable the mod the map is fr
 ### When alt-tabbing to/from Celeste
 
 It seems that Celeste sometimes crashes when its resolution changes while fullscreen, which happens when switching focus.
-You can try switching to the [FNA version](https://github.com/EverestAPI/Resources/wiki/FAQ#user-content-pc) of the game, which fixes this due to different fullscreen behaviour.
+You can try switching to the [FNA version](FAQ#user-content-pc) of the game, which fixes this due to different fullscreen behaviour.
 
 ### Mentioning `at Celeste.Parallax..ctor`
 
@@ -88,7 +88,7 @@ Can be caused by an outdated Everest version.
 Update Everest to the latest version through Olympus.
 
 ## `System.ComponentModel.Win32Exception: SELinux execheap probe failed! Please ensure Everest has this permission, then try again`
-This occurs due to a permission error on Linux systems running [SELinux](https://en.wikipedia.org/wiki/Security-Enhanced_Linux), such as Fedora. To resolve this, use the following steps to allow Celeste to have the permissions it needs:
+This occurs due to a permission error on Linux systems running [SELinux :link:](https://en.wikipedia.org/wiki/Security-Enhanced_Linux), such as Fedora. To resolve this, use the following steps to allow Celeste to have the permissions it needs:
 1. Open a terminal window on the computer the crash happened on and run `sudo cat /var/log/audit/audit.log | grep execheap | grep Celeste`
 	-  This searches the SELinux logs for entries showing that it denied Celeste `execheap`, which is a permission that .NET needs to function properly.
 2. If you see an output like `type=AVC msg=audit(1702580366.688:3126): avc:  denied  { execheap } for  pid=353681 comm="Celeste" ...`, then continue with these steps. If you get an error or no output, follow the instructions [below](#reporting-issues) to report the issue.
@@ -106,12 +106,12 @@ There are two ways of reporting issues:
 
 ### Discord (preferred)
 - Join the Mt Celeste Climbers Association Discord:  
-[![Discord Invite](https://raw.githubusercontent.com/EverestAPI/Everest/dev/github/invite.png)](https://discord.gg/6qjaePQ)
+[![Discord Invite](https://raw.githubusercontent.com/EverestAPI/Everest/dev/github/invite.png) :link:](https://discord.gg/6qjaePQ)
 - Report your issue in the `#modding_help` channel, following the [checklist](#reporting-checklist).
 - Wait patiently for someone to help you.
 
 ### GitHub (only for issues with Everest itself, not with mods)
-- Create a New Issue on the [main Everest GitHub](https://github.com/EverestAPI/Everest/issues).
+- Create a New Issue on the [main Everest GitHub :link:](https://github.com/EverestAPI/Everest/issues).
 - Use a *descriptive title* (not just "Crash plz help").
 - Follow the [checklist](#reporting-checklist) to report your issue.
 
