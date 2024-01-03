@@ -1,5 +1,5 @@
 # Tileset Format
-Vanilla tilesets are comprised of a series of "Masks": descriptions of the configuration of surrounding tiles that are used to pick the texture for a tile ([Here](https://github.com/EverestAPI/Resources/assets/52103563/955c9434-19f5-4816-a01c-c0167b669011) is a visual guide for the mask attribute, made by tobyaaa).
+Vanilla tilesets are comprised of a series of "Masks": descriptions of the configuration of surrounding tiles that are used to pick the texture for a tile ([Here :link:](https://github.com/EverestAPI/Resources/assets/52103563/955c9434-19f5-4816-a01c-c0167b669011) is a visual guide for the mask attribute, made by tobyaaa).
 
 A tileset xml node is structured as follows:
 ```xml
@@ -40,7 +40,7 @@ These define the inner layers of the tileset, with `padding` describing one laye
 
 # Everest Features
 
-Everest adds a few new features to custom tilesets as described below from [this pull request](https://github.com/EverestAPI/Everest/pull/241).
+Everest adds a few new features to custom tilesets as described below from [this pull request :link:](https://github.com/EverestAPI/Everest/pull/241).
 
 Instead of just padding and center inner layers, any number of fill layers can be defined:
 
