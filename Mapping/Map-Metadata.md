@@ -3,7 +3,7 @@ Map metadata is information that defines how some level-wide characteristics sho
 
 ℹ️ Many of the simpler options are documented in Ahorn itself via tooltips, which you can view by hovering over the options name.
 
-ℹ️ The metadata for the vanilla maps is not stored like this. You can find a compilation in .meta.yaml format on the [**Vanilla Metadata**](https://github.com/EverestAPI/Resources/wiki/Vanilla-Metadata) page.
+ℹ️ The metadata for the vanilla maps is not stored like this. You can find a compilation in .meta.yaml format on the [**Vanilla Metadata**](Vanilla-Metadata) page.
 
 # Setting up a meta.yaml file
 To set up a meta.yaml file, either create a blank `mapname.meta.yaml`, or grab one from the example mod, and paste it into the same folder as your map's .bin file. Note the `mapname` part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your .bin file.
@@ -144,7 +144,7 @@ Mods/yourmodname/Graphics/Atlases/Checkpoints/**yournickname/campaignname/mapnam
 
 Replace `side` with A, B or C, and `roomname` with the name of the room the checkpoint is in, or `start` for the starting checkpoint.
 
-To add the mask over the checkpoint images, visit [Postcard](http://postcard.leo60228.space/mask). Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available below.
+To add the mask over the checkpoint images, visit [Postcard :link:](http://postcard.leo60228.space/mask). Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available below.
 
 For starters, download this mask. (using other masks from a graphics dump of Celeste is fine also)
 ![](https://github.com/EverestAPI/Resources/assets/52103563/67df1050-b012-465c-a594-1866019dc7f3)
@@ -167,7 +167,7 @@ Interlude chapters are typically chapters that lack collectibles and significant
 
 ## Respawn Wipes
 
-These are the short transition animations that play when the player is respawning after death. If you want to use your own custom wipes, you'll need a sequence of 1920x1080 black and white images, which can then be converted into a wipe at [this site](https://maddie480.ovh/celeste/wipe-converter).
+These are the short transition animations that play when the player is respawning after death. If you want to use your own custom wipes, you'll need a sequence of 1920x1080 black and white images, which can then be converted into a wipe at [this site :link:](https://maddie480.ovh/celeste/wipe-converter).
 
 ## Bloom Base and Strength
 
@@ -180,7 +180,7 @@ Alters how dark the map is, and ranges from 0.0 to 1.0, with 1.0 being the darke
 ## Colourgrades
 
 To create a colourgrade for yourself, you'll want to open up a copy of the `none.png` colourgrade from your Celeste installation, and either edit it manually or apply a colour filter to shift colours to appear closer to the colour of your filter (for example, if you wanted a colourgrade for an ice map, you might apply a blue filter). You should then export the image, give it an appropriate name (for our blue example, it might be `yournicknameblue`), and then place the exported image in `yourmodname/Graphics/ColorGrading/yourname/campaignname`. It should now appear as an option in the Colour Grade dropdown.
-You can also use [this page](https://lostinnowhere314.github.io/celeste-colorgrade-gen/) to generate your own colorgrades.
+You can also use [this page :link:](https://lostinnowhere314.github.io/celeste-colorgrade-gen/) to generate your own colorgrades.
 
 ### How Colourgrades work
 
