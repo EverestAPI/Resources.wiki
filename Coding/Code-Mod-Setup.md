@@ -19,18 +19,18 @@
 
 ## Prerequisites
 
-- [Everest](https://everestapi.github.io/)
+- [Everest :link:](https://everestapi.github.io/)
 - An IDE with C# language support, such as:
-  - [Visual Studio](https://visualstudio.microsoft.com/)
-  - [JetBrains Rider](https://www.jetbrains.com/rider/) *(paid)*
-  - [Visual Studio Code](https://code.visualstudio.com) with the [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension
+  - [Visual Studio :link:](https://visualstudio.microsoft.com/)
+  - [JetBrains Rider :link:](https://www.jetbrains.com/rider/) *(paid)*
+  - [Visual Studio Code :link:](https://code.visualstudio.com) with the [C# Dev Kit :link:](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension
   - or other
-- [.NET 7.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+- [.NET 7.0 SDK :link:](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 
 Celeste is written in C# and runs on .NET Framework 4.5.2. Modern Everest versions convert Celeste to run on .NET 7.0, the modern successor to .NET Framework. This means every Everest code mod starts out as a C# class library targeting .NET 7.0 (Core mods) or .NET Framework 4.5.2 (Legacy mods). Core mods provide access to all modern C# features as well as a lot of other advantages, but are only supported by .NET Core Everest builds - **this means that such mods are incompatible with Everest versions below 4465.**
 
 > [!IMPORTANT]
-> Everest uses [semantic versioning](https://semver.org/).  
+> Everest uses [semantic versioning :link:](https://semver.org/).  
 > This means that version numbers follow the format of `MAJOR.MINOR.PATCH`, and that **changing the major version WILL break mods depending on your code mod.**
 > 
 > So, if a mod depends on YourMod 1.3.5:
@@ -40,7 +40,7 @@ Celeste is written in C# and runs on .NET Framework 4.5.2. Modern Everest versio
 > - installing YourMod 1.6.x will work
 > - **installing YourMod 2.0.x won't work**. The user will have to get YourMod 1.3.x or above instead.
 
-The simplest way to set up a code mod is using [the CelesteMod.Templates dotnet template](https://github.com/EverestAPI/CelesteModTemplate).
+The simplest way to set up a code mod is using [the CelesteMod.Templates dotnet template :link:](https://github.com/EverestAPI/CelesteModTemplate).
 
 To install the template, run `dotnet new install CelesteMod.Templates` in a terminal.  
 To create a new mod, navigate to your `Celeste/Mods` folder in a terminal and run the following commands:
@@ -130,7 +130,7 @@ Your module class should look similar to the example.
 
 > [!NOTE]
 > This example only shows a subset of Everest's capabilities.  
-> [**See `ExampleMod/ExampleModule` for more of what Everest can do.**:link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModule.cs)
+> [**See `ExampleMod/ExampleModule` for more of what Everest can do.** :link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModule.cs)
 
 ```cs
 // Example usings.
