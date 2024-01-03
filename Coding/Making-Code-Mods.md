@@ -25,7 +25,7 @@ https://github.com/dnSpyEx/dnSpy
 https://github.com/icsharpcode/ILSpy (Windows only)  
 https://github.com/icsharpcode/AvaloniaILSpy (cross-platform)
 - Decompilation engine used by Visual Studio and [Visual Studio Code C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
-- Includes a commandline tool for decompiling assemblies: [ILSpyCMD](https://github.com/icsharpcode/ILSpy/tree/master/ICSharpCode.ILSpyCmd)
+- Includes a commandline tool for decompiling assemblies: [ILSpyCMD :link:](https://github.com/icsharpcode/ILSpy/tree/master/ICSharpCode.ILSpyCmd)
 
 All of the above programs (dnSpy, ILSpy, ILSpyCMD) can be used to export the decompiled source for the game, which can then be opened and browsed with any editor. This code is unlikely to compile without modifications, as the decompilation process is not perfect and some compiler-generated types are included directly.
 
@@ -113,7 +113,7 @@ IL_00c2: [...]
 ```
 
 [**List of all existing instructions** :link:](https://en.wikipedia.org/wiki/List_of_CIL_instructions)  
-A reference for what Operand type corresponds to each OpCode can be downloaded [here](https://github.com/EverestAPI/Resources/files/4774310/MonoCecilOpCodes.txt),
+A reference for what Operand type corresponds to each OpCode can be downloaded [here :link:](https://github.com/EverestAPI/Resources/files/4774310/MonoCecilOpCodes.txt),
 as described in [this stackoverflow post :link:](https://stackoverflow.com/a/7215711)
 
 In ILSpy and dnSpy, you can view the IL code by using this combo box on the top-left:
