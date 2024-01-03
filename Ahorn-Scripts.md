@@ -206,7 +206,7 @@ Credit to orbittwz, JaThePlayer, and coloursofnoise for the wonderful scripts.
 The following scripts are designed to be run directly in the Julia terminal, *not* the Ahorn debug console.  
 Most of these are not complete scripts, but snippets designed to pasted into the terminal in the desired sequence. A baseline knowledge of programming is highly recommended.
 
-To write your own scripts, reference the [Maple Source](https://github.com/CelestialCartographers/Maple).
+To write your own scripts, reference the [Maple Source :link:](https://github.com/CelestialCartographers/Maple).
 
 ## Setup
 In order to use Maple from any Julia terminal, it needs to be added to the global package scope:
@@ -254,4 +254,4 @@ for room in map.rooms
 end
 ```
 `startswith` can be replaced with `endswith` or `contains` as appropriate.  
-Supports [Regular Expressions](https://docs.julialang.org/en/v1/manual/strings/#Regular-Expressions) such as "any letter" (`r"[a-zA-Z]"`).
+Supports [Regular Expressions :link:](https://docs.julialang.org/en/v1/manual/strings/#Regular-Expressions) such as "any letter" (`r"[a-zA-Z]"`).
