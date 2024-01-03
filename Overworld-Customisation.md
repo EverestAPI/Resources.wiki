@@ -80,7 +80,7 @@ Mountain:
 
 - `FogColors` are the colors of the fog on the mountain, for each `State` (see [Map Position On The Mountain](#map-position-on-the-mountain)). 2 colors will be used by the game: the one for the state your custom mountain uses, and the first one (state 0) on the main menu. **Defining all the values isn't mandatory**: if you define less than 4 values, the others will be at their default. _This means if you're using state 0, you only need 1 value._
 - `StarFogColor` is the color of the fog in space.
-- `StarStreamColors` is the color of the "streams" visible behind the moon. [Check this image](https://github.com/EverestAPI/Resources/assets/52103563/4974c068-00ec-494e-af71-07647693d2af) to visualize what they are when set to red, green and blue. **You have to specify exactly 3 values** if you use this.
+- `StarStreamColors` is the color of the "streams" visible behind the moon. [Check this image :link:](https://github.com/EverestAPI/Resources/assets/52103563/4974c068-00ec-494e-af71-07647693d2af) to visualize what they are when set to red, green and blue. **You have to specify exactly 3 values** if you use this.
 - `StarBeltColors1` and `StarBeltColors2` are the colors of the small stars rotating around the moon. They are dispatched in 2 "belts" that are slightly misaligned between each other. **You can specify any number of colors for each one**, star colors will be picked randomly among the colors you give. If you give an empty array (`StarBeltColors1: []`), the star belt will be removed.
 
 ## Custom Textures
@@ -101,7 +101,7 @@ If you added extra models, you should add their textures in this directory: for 
 You can customize the mountain 3D models that are displayed when your map is selected.
 *   You can find the vanilla mountain models in the `Content/Overworld` folder. If you need to add more models than there are in vanilla in the overworld, you can add them in the same folder, naming them `extra0.obj`, `extra1.obj`, etc.
 
-1. Learn low poly modelling in **Blender**, [this tutorial](https://www.youtube.com/watch?v=1jHUY3qoBu8) might be helpful.
+1. Learn low poly modelling in **Blender**, [this tutorial :link:](https://www.youtube.com/watch?v=1jHUY3qoBu8) might be helpful.
 
 
 2. Make a new file in Blender and import the default mountain model, you can do this by going to `File > Import > OBJ` and opening it (it’s located in `Content/Overworld` relative to Celeste.exe)
@@ -145,7 +145,7 @@ Mountain:
 11. Drop your custom objects in `Mods/yourmod/Mountain/yourname/campaignname`.
 
 
-Once you are done with all previous steps, copy [this .obj file](https://files.gamebanana.com/bitpit/nothing.obj) to `Mods/YourMod/Mountain/yourname/campaignname/whateverobjfilesyourenotusing` (*you can check by going to `Content/Overworld` and using whatever .obj files you don't already have in your mod.).
+Once you are done with all previous steps, copy [this .obj file :link:](https://files.gamebanana.com/bitpit/nothing.obj) to `Mods/YourMod/Mountain/yourname/campaignname/whateverobjfilesyourenotusing` (*you can check by going to `Content/Overworld` and using whatever .obj files you don't already have in your mod.).
 
 ℹ️ Be sure to use models using triangles for their faces; some display issues might occur otherwise.
 
