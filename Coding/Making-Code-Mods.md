@@ -11,7 +11,7 @@
 * [Accessing private fields/properties/methods](#accessing-private-fieldspropertiesmethods)
 
 # Reading the game's code
-Reading the code for the vanilla game is made possible through the use of [Decompilers](https://en.wikipedia.org/wiki/Decompiler).
+Reading the code for the vanilla game is made possible through the use of [Decompilers :link:](https://en.wikipedia.org/wiki/Decompiler).
 There are a number of decompilers and ways to decompile available, with different benefits for each.
 
 ### dnSpy (Windows)
@@ -24,7 +24,7 @@ https://github.com/dnSpyEx/dnSpy
 ### ILSpy (Cross-Platform)
 https://github.com/icsharpcode/ILSpy (Windows only)  
 https://github.com/icsharpcode/AvaloniaILSpy (cross-platform)
-- Decompilation engine used by Visual Studio and [Visual Studio Code C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
+- Decompilation engine used by Visual Studio and [Visual Studio Code C# :link:](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
 - Includes a commandline tool for decompiling assemblies: [ILSpyCMD :link:](https://github.com/icsharpcode/ILSpy/tree/master/ICSharpCode.ILSpyCmd)
 
 All of the above programs (dnSpy, ILSpy, ILSpyCMD) can be used to export the decompiled source for the game, which can then be opened and browsed with any editor. This code is unlikely to compile without modifications, as the decompilation process is not perfect and some compiler-generated types are included directly.
