@@ -1,4 +1,4 @@
-For anyone with installation issues with Ahorn, please post your error logs in #modding_help, preferably the file or via a pasting service such as [https://hatebin.com/](https://hatebin.com/), and wait for help.
+For anyone with installation issues with Ahorn, please post your error logs in #modding_help, preferably the file or via a pasting service such as [https://hatebin.com/ :link:](https://hatebin.com/), and wait for help.
 The error log is located at `%localappdata%/Ahorn/error.log` on Windows and `~/.config/Ahorn/error.log` on Linux and Mac
 If you feel confident in your own ability to identify and resolve the issue, here are some common issues, and the potential solution to them.
 
