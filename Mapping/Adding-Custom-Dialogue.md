@@ -4,7 +4,7 @@ It is also important to restart your game whenever you add or move your dialogue
 **Note:**  
 If you're using Notepad++, you can import a custom user defined language for Celeste Dialog .txt files.  
 Thanks to iSkLz on the Celeste Discord server for creating and publishing this file!  
-[Celeste_Dialogs.xml](https://files.gamebanana.com/bitpit/celeste_dialogs.xml)
+[Celeste_Dialogs.xml :link:](https://files.gamebanana.com/bitpit/celeste_dialogs.xml)
 
 # Table of Contents
 
@@ -73,7 +73,7 @@ Example: `MAPAUTHOR_MAPNAME_JUMPDIALOG_1` instead of `Jump1`
 
 These Attributes can be completely left out, which is useful when an Entity does only display text, and not a Dialogue Box, for Example.
 
-The rest of the Dialogue is the actual lines of text that will appear ingame when the ID is called. Here, text commands can also be used. To see a list of some available commands for modifying the displaying of text ingame and what exactly they do, check the top of the Vanilla `English.txt`. Other Commands are used throughout the game but aren't documented, like `*` which makes the displayed text shake. Be sure that you don't use the `trigger` command though, as it heavily hardcoded. If you are in dire need of more advanced Cutscenes, check [Cruor's Lua Cutscenes Mod.](https://gamebanana.com/mods/53678)
+The rest of the Dialogue is the actual lines of text that will appear ingame when the ID is called. Here, text commands can also be used. To see a list of some available commands for modifying the displaying of text ingame and what exactly they do, check the top of the Vanilla `English.txt`. Other Commands are used throughout the game but aren't documented, like `*` which makes the displayed text shake. Be sure that you don't use the `trigger` command though, as it heavily hardcoded. If you are in dire need of more advanced Cutscenes, check [Cruor's Lua Cutscenes Mod :link:](https://gamebanana.com/mods/53678).
 
 If you want to translate your text into another Language, create the same ID in the corresponding Language's Dialogue File. What text will be displayed, depends on the currently selected Language.
 
@@ -100,7 +100,7 @@ To set an Object to use a set Dialog ID right click them in Lönn to open up the
 Here you will likely see `Dialog ID` or something of similar nature. Copy your ID into the field, click update, save your map and your changes should now be present ingame.
 
 Code Mods can also setup Custom Objects that allow for Custom Dialogue IDs to be used.
-If you want to use Custom Dialog in your own Code Mods, check [this page.](Character-Dialogues)
+If you want to use Custom Dialog in your own Code Mods, check [this page](Character-Dialogues).
 
 ## Custom Emotes
 
@@ -112,9 +112,9 @@ If you happen to have Japanese, Chinese or Korean dialogue in particular, you mi
 
 ### Using the online tool
 
-To make the process simpler, you can use [this online tool](https://maddie480.ovh/celeste/font-generator) in order to generate custom fonts or to get missing Japanese, Chinese or Korean characters.
+To make the process simpler, you can use [this online tool :link:](https://maddie480.ovh/celeste/font-generator) in order to generate custom fonts or to get missing Japanese, Chinese or Korean characters.
 
-Feel free to ping maddie480#4596 on [the Celeste Discord](https://discord.gg/celeste) if the generated font does not work properly.
+Feel free to ping maddie480 on [the Celeste Discord :link:](https://discord.gg/celeste) if the generated font does not work properly.
 
 ### Manually using BMFont
 
@@ -126,9 +126,9 @@ First, make sure your dialog file is saved using the **UTF-8-BOM** encoding. You
 
 In order to feed the game with extra characters, you will have to generate pictures of them and a fnt file that describes them:
 
-- Download [BMFont](http://www.angelcode.com/products/bmfont/).
-- Load [a configuration matching what the game expects](https://files.gamebanana.com/bitpit/celeste.bmfc), using Options > Load configuration.
-- Select **Options > Font settings**, then select the font matching your language (you might have to download and install them first, [Noto fonts are available here](https://www.google.com/get/noto/)):
+- Download [BMFont :link:](http://www.angelcode.com/products/bmfont/).
+- Load [a configuration matching what the game expects :link:](https://files.gamebanana.com/bitpit/celeste.bmfc), using Options > Load configuration.
+- Select **Options > Font settings**, then select the font matching your language (you might have to download and install them first, [Noto fonts are available here :link:](https://www.google.com/get/noto/)):
   - Chinese: Noto Sans CJK SC Medium
   - Japanese: Noto Sans CJK JP Medium
   - Korean: Noto Sans CJK KR Medium
@@ -156,8 +156,8 @@ When the game starts up, you should see something similar to this in the console
 
 You might be interested by this if you want a "custom font" language, or want to translate Celeste to a language with a different alphabet. The procedure is very similar to the one from the previous section:
 
-- Download [BMFont](http://www.angelcode.com/products/bmfont/).
-- Load [a configuration matching what the game expects](https://files.gamebanana.com/bitpit/celeste.bmfc), using Options > Load configuration.
+- Download [BMFont :link:](http://www.angelcode.com/products/bmfont/).
+- Load [a configuration matching what the game expects :link:](https://files.gamebanana.com/bitpit/celeste.bmfc), using Options > Load configuration.
 - Select **Options > Font settings**, then select the font you want.
 - Select **Edit > Clear all chars from font** then **Edit > Select chars from file**, then pick your dialog file. This will make sure all characters used in your dialog file, and only them, are exported.
 - Select **Options > Save bitmap font as**, then save your file with a unique name (`mynickname_mymodname.fnt`). You should get a fnt file and a few png files as a result (`mynickname_mymodname_0.png`, `mynickname_mymodname_1.png`...)
@@ -173,4 +173,4 @@ When the game starts up, you should see something similar to this in the console
 [PixelFont] => mod font file from CelesteInComicSans
 ```
 
-For a working language mod with a custom font, check [this example mod](https://files.gamebanana.com/bitpit/celesteincomicsans.zip). It gives you Celeste in Comic Sans. Yeah, I know.
+For a working language mod with a custom font, check [this example mod :link:](https://files.gamebanana.com/bitpit/celesteincomicsans.zip). It gives you Celeste in Comic Sans. Yeah, I know.
