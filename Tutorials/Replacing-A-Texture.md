@@ -1,6 +1,6 @@
 This tutorial involves creating a simple mod that replaces a texture within Celeste and packaging it to be ready for release.
 
-This page assumes that you have already set up [Everest:link:](https://everestapi.github.io).
+This page assumes that you have already set up [Everest :link:](https://everestapi.github.io).
 
 # Table of Contents:
 
@@ -31,10 +31,10 @@ Celeste
 ```
 
 # Accessing vanilla textures
-Vanilla textures are available in the [Graphics Dump:link:](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet). Download it and [extract](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc) it somewhere **not in your game files**.
+Vanilla textures are available in the [Graphics Dump :link:](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet). Download it and [extract :link:](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc) it somewhere **not in your game files**.
 
 ## Navigating the graphics dump
-In Celeste, graphics are separated into multiple [Atlases](https://en.wikipedia.org/wiki/Texture_atlas) based on where they are used.
+In Celeste, graphics are separated into multiple [Atlases :link:](https://en.wikipedia.org/wiki/Texture_atlas) based on where they are used.
 In this tutorial we will only be using on the `Gameplay` atlas, but other notable ones are the `Gui` atlas, for high-resolution overworld and UI textures, and the `Portraits` atlas for character dialog portraits.
 
 Open the graphics dump and navigate to `Graphics/Atlases/Gameplay/decals/1-forsakencity/`. In this folder there will be an number of `PNG` image files that are used for the decals specific to Chapter 1.
@@ -48,12 +48,12 @@ In the `Gameplay/` folder you created [earlier](#mod-setup), create the followin
 ```
 :information_source: This must match the folder structure of the graphics dump *exactly*.
 
-Download [this image file ![decal replacement](https://files.gamebanana.com/bitpit/sign_under_construction.png)](https://files.gamebanana.com/bitpit/sign_under_construction.png) (provided courtesy of `@juno (raine)#3540`) and move it into the `1-forsakencity` folder. Make sure that the image file is named `sign_under_construction.png`. You may need to [turn on file extensions](FAQ#how-do-i-see-file-extensions) to verify this.
+Download [this image file ![decal replacement](https://files.gamebanana.com/bitpit/sign_under_construction.png) :link:](https://files.gamebanana.com/bitpit/sign_under_construction.png) (provided courtesy of `@juno (raine)#3540`) and move it into the `1-forsakencity` folder. Make sure that the image file is named `sign_under_construction.png`. You may need to [turn on file extensions](FAQ#how-do-i-see-file-extensions) to verify this.
 
-Now open (or restart) Celeste and enter the very first room of Forsaken City to see your new texture. If it does not show up in place of the "under construction" sign, please create a post in the `#modding_help` channel of the [Celeste Discord](https://discord.gg/celeste).
+Now open (or restart) Celeste and enter the very first room of Forsaken City to see your new texture. If it does not show up in place of the "under construction" sign, please create a post in the `#modding_help` channel of the [Celeste Discord :link:](https://discord.gg/celeste).
 <!-- 
 # Editing sprite data
-Most complex animated sprites in Celeste are defined in [XML](https://en.wikipedia.org/wiki/XML) spritebank files.
+Most complex animated sprites in Celeste are defined in [XML :link:](https://en.wikipedia.org/wiki/XML) spritebank files.
 
 This tutorial will edit the sprite data for the "Bumper" entity.
 
