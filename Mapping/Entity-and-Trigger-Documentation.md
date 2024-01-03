@@ -311,7 +311,7 @@ If Fake is ticked, the Crystal Heart will appear gray, and will start the associ
 
 ### Crystal Spinner / Dust Bunny
 
-These are one of the most common obstacles used, especially from Celestial Resort through Farewell. Their hitboxes look like [this](https://github.com/EverestAPI/Resources/assets/52103563/86ea4472-77f4-4d74-8c40-1a77e72e06c0): they have a main, circular hitbox in the middle that's slightly smaller than the sprite, and a second, rectangular hitbox of 4 pixels of height and 16 of length, across the center.
+These are one of the most common obstacles used, especially from Celestial Resort through Farewell. Their hitboxes look like [this :link:](https://github.com/EverestAPI/Resources/assets/52103563/86ea4472-77f4-4d74-8c40-1a77e72e06c0): they have a main, circular hitbox in the middle that's slightly smaller than the sprite, and a second, rectangular hitbox of 4 pixels of height and 16 of length, across the center.
 
 If 2 Spinners are set close enough, they will connect visually by covering the space between them with special Background sprites which have no hitbox. Their colors can vary, but all their hitboxes are the same, including Dust spinners. Optimal spinner placement is using the grid. It is often preferred that spinners never overlap unless necessary.
 
