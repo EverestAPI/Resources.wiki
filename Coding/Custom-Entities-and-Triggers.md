@@ -1,5 +1,5 @@
 This is a guide on how to define a custom Entity or Trigger in a code mod. This is the part that needs to be written in C# 
- in Visual Studio, and then compiled into a .dll file. For information on integrating a _pre-existing_ Entity or Trigger with Lönn for use in maps, please see the [Lönn Wiki:link:](https://github.com/CelestialCartographers/Loenn/wiki).
+ in Visual Studio, and then compiled into a .dll file. For information on integrating a _pre-existing_ Entity or Trigger with Lönn for use in maps, please see the [Lönn Wiki :link:](https://github.com/CelestialCartographers/Loenn/wiki).
 
 ## Contents
 * Attributes
@@ -28,7 +28,7 @@ You have to define a constructor for the game to be able to build your entity. T
 
 To be able to place your entity in Lönn, you will also have to create a [**Lönn plugin**]() for it.
 <!--
-There are numerous examples of those on the [Spring Collab 2020 repo](https://github.com/EverestAPI/SpringCollab2020/tree/master/Ahorn). The `entities` and `triggers` folders contain the entity/trigger plugins, and the `lang` folder contains the tooltips for the different options. To make the link between the Ahorn plugin and your entity in code, the parts in bold have to match:
+There are numerous examples of those on the [Spring Collab 2020 repo :link:](https://github.com/EverestAPI/SpringCollab2020/tree/master/Ahorn). The `entities` and `triggers` folders contain the entity/trigger plugins, and the `lang` folder contains the tooltips for the different options. To make the link between the Ahorn plugin and your entity in code, the parts in bold have to match:
 
 Ahorn plugin:
 > @mapdef Trigger "**SpringCollab2020/NoRefillField**" NoRefillField(x::Integer, y::Integer, width::Integer=Maple.defaultTriggerWidth, height::Integer=Maple.defaultTriggerHeight)
@@ -94,7 +94,7 @@ This means "MyWater should be tracked exactly the same way as Water is". That wa
 - `CollideCheck<Water>()` will also check collisions with MyWater, making Madeline able to swim in your custom water
 - `Scene.Tracker.GetEntities<Water>()` also returns `MyWater` entities, etc.
 
-[Used here in Spring Collab 2020](https://github.com/EverestAPI/SpringCollab2020/blob/master/Entities/FlagToggleWater.cs).
+[Used here in Spring Collab 2020 :link:](https://github.com/EverestAPI/SpringCollab2020/blob/master/Entities/FlagToggleWater.cs).
 
 This is useful when developing an entity extending a tracked vanilla one, when the vanilla one has `[Tracked(false)]` making children not tracked by default.
 
@@ -117,4 +117,4 @@ For example, in vanilla:
 - golden berries are untracked and block normal collection
 - the moon berry is untracked and does not block normal collection 
 
-If your custom berry doesn't extend `Strawberry` and you want to have seeds behaving normally, you can have your custom berry implement `IStrawberrySeeded`, then use the `GenericStrawberrySeed` class instead of vanilla strawberry seeds. See [Glass Berry](https://github.com/EverestAPI/SpringCollab2020/blob/master/Entities/GlassBerry.cs) for an example.
+If your custom berry doesn't extend `Strawberry` and you want to have seeds behaving normally, you can have your custom berry implement `IStrawberrySeeded`, then use the `GenericStrawberrySeed` class instead of vanilla strawberry seeds. See [Glass Berry :link:](https://github.com/EverestAPI/SpringCollab2020/blob/master/Entities/GlassBerry.cs) for an example.
