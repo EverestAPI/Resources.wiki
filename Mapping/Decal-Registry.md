@@ -22,11 +22,11 @@ Most properties have attributes which let you configure them. Some attributes mu
 Everest currently supports these properties:
 * `<animation>` Makes a decal play a looped animation.
   * `frames(frames)`: the animation to play (default: `"0"`).
-* `<banner>` Makes the decal wave left-to-right in a [sine](https://en.wikipedia.org/wiki/Sine_wave) pattern. The effect divides the decal into horizontal "slices" and then moves each slice to make the entire decal look like it's waving. Used in vanilla for curtains, flowers, grass, etc.
+* `<banner>` Makes the decal wave left-to-right in a [sine :link:](https://en.wikipedia.org/wiki/Sine_wave) pattern. The effect divides the decal into horizontal "slices" and then moves each slice to make the entire decal look like it's waving. Used in vanilla for curtains, flowers, grass, etc.
   * `speed(float)` - the speed of the wave (default: `1.0`).
   * `amplitude(float)` - the peak of the wave at its strongest point (default: `1.0`).
   * `sliceSize(int)` - the height of each slice in pixels (default: `1`).
-  * `sliceSinIncrement(float)` - the amount to progress the wave function for each slice in [radians](https://en.wikipedia.org/wiki/Radian) (default: `1.0`). Keep small for a smoother wave, e.g. `0.05`.
+  * `sliceSinIncrement(float)` - the amount to progress the wave function for each slice in [radians :link:](https://en.wikipedia.org/wiki/Radian) (default: `1.0`). Keep small for a smoother wave, e.g. `0.05`.
   * `easeDown(bool)` - whether or not the strength of the wave should increase from the top-down instead of from the bottom-up (default: `false`).
   * `offset(float)` - the amount to shift the wave function in pixels (default: `0`).
   * `onlyIfWindy(bool)`: whether or not the decal should only wave when the wind is active (default: `false`).
