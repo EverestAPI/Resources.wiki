@@ -1,6 +1,6 @@
 This page will explain you how to change the appearance of entities **for your map only**. If you are working on a texture pack that should apply to the whole game, including vanilla maps, head to [How do I make a texture pack?](Texture-Packs)
 
-You should grab [the graphics dump](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet) to be able to use the vanilla sprites as a reference.
+You should grab [the graphics dump :link:](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet) to be able to use the vanilla sprites as a reference.
 
 The steps to follow depend on which entity you are trying to reskin.
 
@@ -78,34 +78,34 @@ You're all set! Now, if you place a Theo crystal, it should use your custom text
 If an entity is not reskinnable out of the box and not in Sprites.xml, you might need to make a code mod to reskin it. Ask around on Discord if you are unsure if a code mod is necessary to reskin your entity.
 
 Existing helpers provide more reskinnable entities:
-- [Frost Helper](https://gamebanana.com/mods/53647):
+- [Frost Helper :link:](https://gamebanana.com/mods/53647):
   - Spinners
   - Springs
   - Zip Movers
-- [Maddie's Helping Hand](https://gamebanana.com/mods/53687):
+- [Maddie's Helping Hand :link:](https://gamebanana.com/mods/53687):
   - Touch Switch and Switch Gate _icons_. Switch gate _blocks_ are reskinnable out of the box (see first part)
   - Refills (for custom particle colors, or for using different sprites in the same map)
   - Swap Blocks
   - Kevins
   - Stars effect
   - Crumble Platforms
-- [Lunatic Helper](https://gamebanana.com/mods/53692):
+- [Lunatic Helper :link:](https://gamebanana.com/mods/53692):
   - Starfield effect with custom particles
 
 Some helpers also allow you to **recolor** entities:
-- [Frost Helper](https://gamebanana.com/mods/53647):
+- [Frost Helper :link:](https://gamebanana.com/mods/53647):
   - Fire Barriers
   - Rising Lava
   - Dream Blocks
-- [Pandora's Box](https://gamebanana.com/mods/53651):
+- [Pandora's Box :link:](https://gamebanana.com/mods/53651):
   - Water
   - Waterfalls
   - Dust bunnies
-- [Lunatic Helper](https://gamebanana.com/mods/53692):
+- [Lunatic Helper :link:](https://gamebanana.com/mods/53692):
   - Starfield effect
   - Stardust effect
-- [Maddie's Helping Hand](https://gamebanana.com/mods/53687):
+- [Maddie's Helping Hand :link:](https://gamebanana.com/mods/53687):
   - Sandwich Lava
   - Blackhole effect
-- [Shroom Helper](https://gamebanana.com/mods/53691):
+- [Shroom Helper :link:](https://gamebanana.com/mods/53691):
   - Petals effect
