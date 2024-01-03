@@ -16,22 +16,22 @@ Before dealing with other mods, it's helpful to understand how Everest handles d
 In general, you want to limit the number of required dependencies your mod has to keep it lightweight and flexible.
 
 # Code Safety
-An important thing to note about Celeste modding is that the usual convention of [access modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers) to mark code as accessible or extensible does not apply. Just because a method is marked as `public` does not mean that it is safe to be used outside of the mod -- in many cases, the access modifiers are holdovers from the original game, which was not designed to be referenced from other assemblies. In the same way, marking a method as `private` does not mean another mod cannot access it. Tools like [reflection](#reflection) can be used to get around these restrictions.
+An important thing to note about Celeste modding is that the usual convention of [access modifiers :link:](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers) to mark code as accessible or extensible does not apply. Just because a method is marked as `public` does not mean that it is safe to be used outside of the mod -- in many cases, the access modifiers are holdovers from the original game, which was not designed to be referenced from other assemblies. In the same way, marking a method as `private` does not mean another mod cannot access it. Tools like [reflection](#reflection) can be used to get around these restrictions.
 
-Therefore, most implementations of cross-mod functionality are considered **unsafe**. Code defensively when possible and be prepared to make fixes if necessary. There is no guarantee that a method will always function the same way or even have the same signature, although for this reason it's recommended to avoid changing interfaces when possible. The exception is if the mod creator explicitly marks an interface as an [API](https://en.wikipedia.org/wiki/API), which essentially is a "contract" that guarantees the signature and function will not change. However, it's up to the mod creator to honor that contract.
+Therefore, most implementations of cross-mod functionality are considered **unsafe**. Code defensively when possible and be prepared to make fixes if necessary. There is no guarantee that a method will always function the same way or even have the same signature, although for this reason it's recommended to avoid changing interfaces when possible. The exception is if the mod creator explicitly marks an interface as an [API :link:](https://en.wikipedia.org/wiki/API), which essentially is a "contract" that guarantees the signature and function will not change. However, it's up to the mod creator to honor that contract.
 
 # Techniques
 Below are several different ways to implement cross-mod functionality, roughly in order from most to least recommended.
 
 ## Direct Addition
-It may seem obvious, but the easiest, safest way to implement any new feature involving another mod is to **add it to that mod**. If you just want to e.g. create an entity that is similar to another modded entity or slightly tweak an existing entity, try reaching out to the creator about adding it to their mod directly. Many older mods are maintained by the [Communal Helper organization](https://github.com/CommunalHelper#legacy-helper-project) and are open to contributions and requests. 
+It may seem obvious, but the easiest, safest way to implement any new feature involving another mod is to **add it to that mod**. If you just want to e.g. create an entity that is similar to another modded entity or slightly tweak an existing entity, try reaching out to the creator about adding it to their mod directly. Many older mods are maintained by the [Communal Helper organization :link:](https://github.com/CommunalHelper#legacy-helper-project) and are open to contributions and requests. 
 
 ## ModInterop
-[ModInterop](https://github.com/MonoMod/MonoMod/blob/master/README-ModInterop.md) is a MonoMod feature and the closest thing we have to an "official" API. One mod creates a set of methods to export, and then other mods can import them as delegates using `MonoMod.Interop`. If the dependency is disabled, the delegate will be null, otherwise you can invoke it to access the other mod's features without adding a direct dependency. 
+[ModInterop :link:](https://github.com/MonoMod/MonoMod/blob/master/README-ModInterop.md) is a MonoMod feature and the closest thing we have to an "official" API. One mod creates a set of methods to export, and then other mods can import them as delegates using `MonoMod.Interop`. If the dependency is disabled, the delegate will be null, otherwise you can invoke it to access the other mod's features without adding a direct dependency. 
 
 Of course, a mod must first create the API for others to use it. Consider reaching out to a mod creator about adding a ModInterop API if there are fields or methods that you need to access inside of your mod. You can also consider it for your own mod! Just remember, an **API is a contract**. Modders who use your API will expect it to work until at least the next major version of your mod. It's also recommended to document your API, at minimum with the version each method was added.
 
-Here is an example using an excerpt from the [Communal Helper API](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs) vs. how we could use it in another mod:
+Here is an example using an excerpt from the [Communal Helper API :link:](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs) vs. how we could use it in another mod:
 ```csharp
 // Interop exports provided by Communal Helper
 [ModExportName("CommunalHelper.DashStates")]
@@ -60,16 +60,16 @@ Communal Helper exports the field as a method, which lets our mod import it as a
 > To use a ModInterop API, you should add an **optional dependency** (hard dependency is fine) for the mod with the version that the interface was added.  In the above example, `GetDreamTunnelDashState` was added in Communal Helper 1.13.3, so that would be the minimum version we use in our everest.yaml.
 
 Here is a list of public ModInterop APIs (feel free to add or update your own):
-- [Achievement Helper](https://github.com/Brokemia/AchievementHelper/blob/master/AchievementHelperExports.cs)
-- [BGswitch](https://github.com/CommunalHelper/BGswitch#api)
-- [Cavern Helper](https://github.com/CommunalHelper/CavernHelper#api)
-- [Communal Helper](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs)
-- Collab Utils 2 - [Lobby utility methods](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/LobbyHelper.cs) and [custom heart sprite bank access](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/UI/InGameOverworldHelper.cs) (see at the bottom of both classes)
-- [Frost Helper](https://github.com/JaThePlayer/FrostHelper/blob/master/Code/FrostHelper/API/API.cs)
-- [Gravity Helper](https://github.com/swoolcock/GravityHelper/blob/develop/Source/GravityHelperExports.cs)
-- [Head 2 Head](https://github.com/corkr900/Head2Head/wiki/API-Reference)
-- [Speedrun Tool](https://github.com/DemoJameson/CelesteSpeedrunTool/blob/master/SpeedrunTool/Source/SpeedrunToolInterop.cs)
-- [Viv Helper](https://github.com/Viv-0/VivHelper/blob/master/_Code/Module,%20Extensions,%20Etc/VivHelperAPI.cs)
+- [Achievement Helper :link:](https://github.com/Brokemia/AchievementHelper/blob/master/AchievementHelperExports.cs)
+- [BGswitch :link:](https://github.com/CommunalHelper/BGswitch#api)
+- [Cavern Helper :link:](https://github.com/CommunalHelper/CavernHelper#api)
+- [Communal Helper :link:](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs)
+- Collab Utils 2 - [Lobby utility methods :link:](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/LobbyHelper.cs) and [custom heart sprite bank access :link:](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/UI/InGameOverworldHelper.cs) (see at the bottom of both classes)
+- [Frost Helper :link:](https://github.com/JaThePlayer/FrostHelper/blob/master/Code/FrostHelper/API/API.cs)
+- [Gravity Helper :link:](https://github.com/swoolcock/GravityHelper/blob/develop/Source/GravityHelperExports.cs)
+- [Head 2 Head :link:](https://github.com/corkr900/Head2Head/wiki/API-Reference)
+- [Speedrun Tool :link:](https://github.com/DemoJameson/CelesteSpeedrunTool/blob/master/SpeedrunTool/Source/SpeedrunToolInterop.cs)
+- [Viv Helper :link:](https://github.com/Viv-0/VivHelper/blob/master/_Code/Module,%20Extensions,%20Etc/VivHelperAPI.cs)
 
 ## Assembly Reference
 The most straightforward way to use a mod interface is to reference the other mod directly:
@@ -79,7 +79,7 @@ bool inDreamTunnelState = player.StateMachine.State == DreamTunnelDash.StDreamTu
 ```
 This is the same example as before, except it references the original field directly. Direct references are limited to `public` interfaces (or `protected` from a derived class). If you want to use something `private` or `internal`, you will need to use [reflection](#reflection).
 
-The code is simpler, but requires us to add an assembly reference for Communal Helper to the project. If your source is public, anyone who builds the project (including any autobuild workflow) will need the added dependency as well. Distributing a dependency directly is discouraged (and, depending on the license, illegal) unless you use a tool like [mono-cil-strip](https://man.archlinux.org/man/mono-cil-strip.1.en) to remove the source code but still allow building against the DLL. If the interface is changed in a future update, you will have to update your code and the stripped DLL.
+The code is simpler, but requires us to add an assembly reference for Communal Helper to the project. If your source is public, anyone who builds the project (including any autobuild workflow) will need the added dependency as well. Distributing a dependency directly is discouraged (and, depending on the license, illegal) unless you use a tool like [mono-cil-strip :link:](https://man.archlinux.org/man/mono-cil-strip.1.en) to remove the source code but still allow building against the DLL. If the interface is changed in a future update, you will have to update your code and the stripped DLL.
 
 > [!WARNING]
 > If your code references a dependency that isn't loaded, **the game will hard crash**.  
@@ -104,7 +104,7 @@ if (communalHelperLoaded) {
 Checking the status of the dependency in `MyModule.Load()` lets us use `communalHelperLoaded` as a wrapper for any references we make, since optional dependencies will load before our mod if enabled. Note that we can't reference Communal Helper directly in this if-statement -- methods are compiled fully as they are entered, so we can't invoke any method that contains a reference to another assembly until we pass the loaded check.
 
 ## Reflection
-[Reflection](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/reflection) is a tool that lets you dynamically create and use types, methods, etc. at runtime. ModInterop and [DynamicData](https://github.com/EverestAPI/Resources/wiki/Making-Code-Mods#accessing-private-fieldspropertiesmethods) use reflection internally.
+[Reflection :link:](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/reflection) is a tool that lets you dynamically create and use types, methods, etc. at runtime. ModInterop and [DynamicData](Making-Code-Mods#accessing-private-fieldspropertiesmethods) use reflection internally.
 
 You can use reflection to access things marked as `internal` or `private`, or even avoid direct assembly references entirely. However, non-public interfaces and implementation details have a high risk of changing, although reflection also allows you to add safeguards if an interface has changed. For example, if you use reflection to search for a method and it no longer exists, it will return null, which you can check for before calling the method.
 
@@ -125,4 +125,4 @@ bool inDreamTunnelState = player.StateMachine.State == MyModule.dreamTunnelDashS
 As you can see, this lets us access a field without any reference to the assembly at all, in a similar fashion to ModInterop. However, the code becomes more complex, more fragile, and less readable.
 
 ## Hooks
-It's also possible to add a manual IL hook to another mod using reflection, similar to the method described [here](https://github.com/EverestAPI/Resources/wiki/Making-Code-Mods#il-hooks). However, changing the behavior of another mod like this is generally discouraged. Users who install a mod usually want it to behave as described, so any external changes should be minimal and well-documented. It's also even more fragile than invoking a method with reflection, since it relies on both the signature and the IL remaining relatively stable.
+It's also possible to add a manual IL hook to another mod using reflection, similar to the method described [here](Making-Code-Mods#il-hooks). However, changing the behavior of another mod like this is generally discouraged. Users who install a mod usually want it to behave as described, so any external changes should be minimal and well-documented. It's also even more fragile than invoking a method with reflection, since it relies on both the signature and the IL remaining relatively stable.
