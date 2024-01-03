@@ -114,7 +114,7 @@
   * [Mini Textbox](#mini-textbox)
   * [Music](#music)
   * [Music Fade](#music-fade)
-  * [Oshiro (Spawn/Leave)](#oshiro-spawnleave)
+  * [Oshiro (Spawn/Leave)](#oshiro-spawn-leave)
   * [Respawn Target](#respawn-target)
   * [Refill (Disabled/Enabled)](#refill-disabledenabled)
   * [Rumble](#rumble)
