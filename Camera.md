@@ -1,8 +1,14 @@
 # Table of contents
 
 * [Intro](#intro)
-* [Common Camera Triggers](#common-camera-triggers)
-  * [More Camera Triggers](#more-camera-triggers)
+* [Common camera triggers](#common-camera-triggers)
+  * [Camera Offset Triggers](#camera-offset-triggers)
+  * [Camera Catchup Speed Triggers](#camera-catchup-speed-triggers)
+  * [Camera Offset Border Triggers](#camera-offset-border-triggers)
+  * [Camera (Advanced) Target Triggers](#camera-advanced-target-triggers)
+  * [Flag Camera Triggers](#flag-camera-triggers)
+  * [Zoom](#zoom)
+  * [Other triggers](#other-triggers)
 * [Camera Interactions](#camera-interactions)
 
 # Intro
