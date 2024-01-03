@@ -5,8 +5,8 @@ This page is parsed automatically to add links to the Custom Entity Catalog.
 Any additions must follow the specific structure of:
 
 ## ModName (Optional Alias)
-- [Label 1](https://www.linktoREADME.com)
-- [Label 2](https://www.linktootherREADME.com)
+- [Label 1 :link:](https://www.linktoREADME.com)
+- [Label 2 :link:](https://www.linktootherREADME.com)
 Additional Details
 
 "Label 1" and "Label 2" will be used to name the links on the Custom Entity Catalog.
