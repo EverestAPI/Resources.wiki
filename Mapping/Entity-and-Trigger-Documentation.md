@@ -116,7 +116,7 @@
   * [Music Fade](#music-fade)
   * [Oshiro (Spawn/Leave)](#oshiro-spawn-leave)
   * [Respawn Target](#respawn-target)
-  * [Refill (Disabled/Enabled)](#refill-disabledenabled)
+  * [Refill (Disabled/Enabled)](#refill-disabled-enabled)
   * [Rumble](#rumble)
   * [Snowballs](#snowballs--wind-attack)
   * [Stop Boost](#stop-boost)
