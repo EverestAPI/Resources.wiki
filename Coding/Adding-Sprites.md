@@ -1,5 +1,5 @@
 This is a tutorial for adding static or dynamic sprites to the game that can then be accessed from your code mod.  
-For questions and feedback, please contact @coloursofnoise on the [Celeste Discord](https://discord.gg/6qjaePQ).
+For questions and feedback, please contact @coloursofnoise on the [Celeste Discord :link:](https://discord.gg/6qjaePQ).
 
 # Table of Contents:
 ## Understanding the Atlas system
@@ -15,7 +15,7 @@ For questions and feedback, please contact @coloursofnoise on the [Celeste Disco
 ## Atlases
 Celeste stores its textures in Atlases, with each atlas being used for different aspects of the game.
 
-Celeste's textures were packed using [Crunch](https://github.com/ChevyRay/crunch) using the binary format, resulting in the `.meta` and `.data` files in the `Contents` folder. These graphics have been extracted [here](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet) in a process that preserved the original folder structure and may be freely used for Celeste modding.
+Celeste's textures were packed using [Crunch :link:](https://github.com/ChevyRay/crunch) using the binary format, resulting in the `.meta` and `.data` files in the `Contents` folder. These graphics have been extracted [here :link:](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet) in a process that preserved the original folder structure and may be freely used for Celeste modding.
 
 To load a texture into a preexisting atlas, follow the directions [here](Mod-Structure#file-layout) relating to pre-supported content mappings.
 
