@@ -1,5 +1,5 @@
-[Ahorn](https://github.com/CelestialCartographers/Ahorn) is a visual level maker and editor for Celeste, based on the 
-[Maple](https://github.com/CelestialCartographers/Maple) wrapper, written in Julia.  
+[Ahorn :link:](https://github.com/CelestialCartographers/Ahorn) is a visual level maker and editor for Celeste, based on the 
+[Maple :link:](https://github.com/CelestialCartographers/Maple) wrapper, written in Julia.  
 This tutorial will explain how to integrate your custom Entities and Triggers with Ahorn, in order to access and place them from within the editor.
 
 ## Contents
@@ -15,7 +15,7 @@ This tutorial will explain how to integrate your custom Entities and Triggers wi
 
 ## Setup
 Every distinct entity or trigger that you want to add to Ahorn needs to be defined in a `.jl` Julia language file within the `Ahorn` subfolder of your mod folder.
-Within the `Ahorn` folder, entities must be placed in an `entities` folder, and triggers in `triggers`. Additionally, a `lang` folder can be used to provide [tooltips](https://github.com/EverestAPI/SpringCollab2020/blob/master/Ahorn/lang/en_gb.lang) for various options.
+Within the `Ahorn` folder, entities must be placed in an `entities` folder, and triggers in `triggers`. Additionally, a `lang` folder can be used to provide [tooltips :link:](https://github.com/EverestAPI/SpringCollab2020/blob/master/Ahorn/lang/en_gb.lang) for various options.
 
 Every `.jl` file needs to start with the following code:
 ```julia
@@ -24,7 +24,7 @@ using ..Ahorn, Maple
 ```
 This, similarly to C#, defines a "namespace" for your entity/trigger, and imports the Ahorn and Maple libraries for use.
 
-Naming your module `YourModnameYourEntity` ensures that your module name will be unique across all mods. For example, [the Bubble Push Field entity in Spring Collab 2020](https://github.com/EverestAPI/SpringCollab2020/blob/master/Ahorn/entities/bubblePushField.jl) has a module named `SpringCollab2020BubblePushField`.
+Naming your module `YourModnameYourEntity` ensures that your module name will be unique across all mods. For example, [the Bubble Push Field entity in Spring Collab 2020 :link:](https://github.com/EverestAPI/SpringCollab2020/blob/master/Ahorn/entities/bubblePushField.jl) has a module named `SpringCollab2020BubblePushField`.
 
 ## Defining
 Defining a custom entity or trigger for Ahorn will always look similar to the following:
@@ -61,7 +61,7 @@ finalizer::Union{Function, Nothing}
 ```
 - `func` in most cases will be YourEntity or YourTrigger.
 - `placement` will be one of "point"(default), "rectangle", or "line", depending on which best suits your needs.  
-- `data` allows for placement-specific attributes to be added to the EntityData. This is useful if you want to have multiple placements with different "default values" for your entity. For example, [Ahorn uses this to allow placing moon berries and winged strawberries directly](https://github.com/CelestialCartographers/Ahorn/blob/master/src/entities/strawberry.jl#L12).
+- `data` allows for placement-specific attributes to be added to the EntityData. This is useful if you want to have multiple placements with different "default values" for your entity. For example, [Ahorn uses this to allow placing moon berries and winged strawberries directly :link:](https://github.com/CelestialCartographers/Ahorn/blob/master/src/entities/strawberry.jl#L12).
 - `finalizer` allows for adding a function that is run only when the entity is placed, or the preview is updated.
 
 Ex:
@@ -81,7 +81,7 @@ const placements = Ahorn.PlacementDict(
 ```
 
 ### Adding dropdown options
-In order to define dropdown menus for some attributes, you can define `Ahorn.editingOptions` for your entity (simplified example from [Jump Throughs in Ahorn](https://github.com/CelestialCartographers/Ahorn/blob/master/src/entities/jumpthru.jl#L21)):
+In order to define dropdown menus for some attributes, you can define `Ahorn.editingOptions` for your entity (simplified example from [Jump Throughs in Ahorn :link:](https://github.com/CelestialCartographers/Ahorn/blob/master/src/entities/jumpthru.jl#L21)):
 ```julia
 Ahorn.editingOptions(entity::Maple.JumpThru) = Dict{String, Any}(
   "texture" => String["wood", "dream", "temple", "templeB"],
@@ -100,7 +100,7 @@ This makes the "texture" attribute a dropdown where you can select "wood", "drea
 The "surfaceIndex" attribute is a dropdown as well, with values "Default", "Null", "Asphalt", "Car" and "Dirt". The difference is that selecting "Dirt" will set the "surfaceIndex" attribute to 3. This is a way to show more easily understandable options to the user ("Dirt" is more explicit than "3").
 
 > [!NOTE]
-> Maple already defines some lists for the base game (surface sound IDs, spike directions, position modes for triggers, etc). They are defined [here](https://github.com/CelestialCartographers/Maple/blob/master/src/enums.jl).  
+> Maple already defines some lists for the base game (surface sound IDs, spike directions, position modes for triggers, etc). They are defined [here :link:](https://github.com/CelestialCartographers/Maple/blob/master/src/enums.jl).  
 > You can directly use them if needed:
 ```julia
 Ahorn.editingOptions(entity::MyEntity) = Dict{String, Any}(
@@ -128,7 +128,7 @@ Other functions that can be overridden to affect the placement of your entity in
 ## Rendering
 The main way to set how your entity is displayed within Ahorn is by overriding the `Ahorn.render` function.
 This allows you to draw sprites, rectangles, lines, and other graphics through the 
-[Cairo](https://github.com/JuliaGraphics/Cairo.jl) graphics library for julia.
+[Cairo :link:](https://github.com/JuliaGraphics/Cairo.jl) graphics library for julia.
 
 Examples:
 ```julia
@@ -169,6 +169,6 @@ const placements = Ahorn.PlacementDict(
 end
 ```
 
-Many more examples of various custom Entity and Trigger files can be found in the [Spring Collab 2020 repo](https://github.com/EverestAPI/SpringCollab2020/tree/master/Ahorn).
+Many more examples of various custom Entity and Trigger files can be found in the [Spring Collab 2020 repo :link:](https://github.com/EverestAPI/SpringCollab2020/tree/master/Ahorn).
 
-For questions and feedback, please contact @coloursofnoise on the Celeste [Discord](https://discord.gg/6qjaePQ).
+For questions and feedback, please contact @coloursofnoise on the Celeste [Discord :link:](https://discord.gg/6qjaePQ).
