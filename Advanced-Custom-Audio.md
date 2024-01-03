@@ -1,4 +1,4 @@
-This page contains tutorials and explanations of the more advanced audio features in FMOD and Celeste. None of this is required if you just want to get custom audio into your mod. All the sections here can be read independently from one another, and no knowledge is assumed aside from what is taught in the [Adding Custom Audio](https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio) page, i.e. the basics of FMOD and custom audio (how to import audio files, re-route them into the right bus, adding loops, fade and modulation, adding the audio to your map, etc). 
+This page contains tutorials and explanations of the more advanced audio features in FMOD and Celeste. None of this is required if you just want to get custom audio into your mod. All the sections here can be read independently from one another, and no knowledge is assumed aside from what is taught in the [Adding Custom Audio](Adding-Custom-Audio) page, i.e. the basics of FMOD and custom audio (how to import audio files, re-route them into the right bus, adding loops, fade and modulation, adding the audio to your map, etc). 
 
 * [Understanding Parameters](#understanding-parameters)
 * [Ensuring priority of Music Events](#ensuring-priority-of-music-events)
@@ -30,7 +30,7 @@ Understanding how parameters interact with the game's code and their purpose in 
 
    <img src="https://github.com/EverestAPI/Resources/assets/52103563/cf13cbba-0b9e-4774-961a-b637ba35e2bd" width="50%">
 
-If you have followed the [Adding Custom Audio](https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio) page, then you have already implemented a basic parameter: ``fade``:
+If you have followed the [Adding Custom Audio](Adding-Custom-Audio) page, then you have already implemented a basic parameter: ``fade``:
 * You created a curve that changed the volume of the event based on the value of ``fade``, where a value of 1 corresponded to 0 dB (full volume) and a value of 0 corresponded to -∞ dB (no volume). In FMOD, this is referred to as **automation**, and many different properties of an event and its audio can be controlled in this way.
 * You could now adjust the volume of the music in-game using the Music Fade Trigger in Lönn. This is because when this trigger is entered by the player, the game tells FMOD "change the value of the parameter with the name ``fade`` from this value to that value". Because you specified in FMOD Studio that changing the value of ``fade`` should correspond to a change in volume according to the curve, the FMOD audio engine carries out that change in volume.
 
@@ -43,7 +43,7 @@ Other common examples of these interactions include:
 
    <img src="https://github.com/EverestAPI/Resources/assets/52103563/becb16a5-77b6-4474-8c07-9f3216c1894b" width="45%">
 
-The vanilla triggers and options built into Lönn have strict definitions for the parameter names that they are set to adjust, and do not take custom arguments. If you're looking to use custom parameters that don't fit these definitions, some community-made helpers provide more flexible triggers that allow you to input whatever parameter name you like, e.g. [Shroom Helper's](https://gamebanana.com/mods/53691) Multilayer Music Fade Trigger and [Communal Helper's](https://gamebanana.com/mods/53697) Music Param Trigger.
+The vanilla triggers and options built into Lönn have strict definitions for the parameter names that they are set to adjust, and do not take custom arguments. If you're looking to use custom parameters that don't fit these definitions, some community-made helpers provide more flexible triggers that allow you to input whatever parameter name you like, e.g. [Shroom Helper's :link:](https://gamebanana.com/mods/53691) Multilayer Music Fade Trigger and [Communal Helper's :link:](https://gamebanana.com/mods/53697) Music Param Trigger.
 
 ***
 
@@ -299,7 +299,7 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 > [!NOTE]
 > This guide was not intended to be used as a wiki tutorial and is thus less in-depth than the others on this page; a more rigorous guide is being worked on but is not yet complete (due to the monster that is cassette music). If you get stuck at any point, don't hesitate to ask for help in the Celeste Discord, and feel free to ping or DM `@caeyo.` if you aren't getting satisfactory answers.
 >
-> A script that can be imported into FMOD Studio to automate some of this process is available [here](https://gist.github.com/SomeoneSom/51860a3ff472d52d5142662fcca8d891).
+> A script that can be imported into FMOD Studio to automate some of this process is available [here :link:](https://gist.github.com/SomeoneSom/51860a3ff472d52d5142662fcca8d891).
 
 1. Find the bpm of the song you will be using (vanilla songs are 90bpm)
 
@@ -319,6 +319,6 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 
 8. When routing the song, save into music/cassette instead of music/tunes. If you copied one of the existing cassette songs it should already be routed here.
 
-9. Use the FMOD banks tutorial on the [Adding Custom Audio](https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio) page to make a bank file and export your files as normal.
+9. Use the FMOD banks tutorial on the [Adding Custom Audio](Adding-Custom-Audio) page to make a bank file and export your files as normal.
 
 10. In metadata in Lönn, set your cassette music like you would for normal music.
