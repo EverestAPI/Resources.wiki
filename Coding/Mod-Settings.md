@@ -6,7 +6,7 @@ public override Type SettingsType => typeof(ExampleModuleSettings);
 public static ExampleModuleSettings Settings => (ExampleModuleSettings) Instance._Settings;
 ```
 
-Now add any number of [**Properties**](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties) to your Settings class. Options will be generated based on the property [type](#property-types) and [attributes](#attributes).  
+Now add any number of [**Properties** :link:](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties) to your Settings class. Options will be generated based on the property [type](#property-types) and [attributes](#attributes).  
 
 Settings will be saved to and loaded from `Saves/modsettings-[modname].celeste`.
 
