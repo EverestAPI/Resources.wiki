@@ -1,6 +1,6 @@
 A list of all currently available arguments when running Celeste.exe from the command line. Most of these can also be entered into `everest-launch.txt` if you're using Everest to start the game with them enabled.
 
-Some arguments can also be set through [Environment Variables](https://github.com/EverestAPI/Resources/wiki/Environment-Variables).
+Some arguments can also be set through [Environment Variables](Environment-Variables).
 
 For commands with options, replace the brackets with the chosen option, e.g. `--graphics OpenGL`.
 
@@ -76,6 +76,6 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
     Launches Celeste without Everest (not usable for speedruns).
 </pre>
 
-Headless mode currently crashes Everest ([#381](https://github.com/EverestAPI/Everest/issues/381)).
+Headless mode currently crashes Everest ([#381](/EverestAPI/Everest/issues/381)).
 
 For questions and feedback, please contact @coloursofnoise on the Celeste discord.
