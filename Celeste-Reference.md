@@ -12,43 +12,43 @@ Be sure to check the rest of the wiki for more information.
 # Reference <!--markdown is a nightmare sometimes-->
 - [**Drawing Text**](#drawing-text) <!-- Visual -->
   - [**ActiveFont**](#activefont)
-  - [**FancyText**](#fancytext)
-- [**ButtonUI**](#buttonui)
-- [**VertexLight**](#vertexlight)
-- [**LightOcclude**](#lightocclude)
-- [**BloomPoint**](#bloompoint)
-- [**CustomBloom**](#custombloom)
-- [**GaussianBlur**](#gaussianblur)
-- [**MagicGlow**](#magicglow)
-- [**MirrorSurface**](#mirrorsurface)
-- [**MirrorReflection**](#mirrorreflection)
-- [**TileInterceptor**](#tileinterceptor)
-- [**Glitch**](#glitch)
-- [**ScreenWipe**](#screenwipe)
-- [**Ring**](#ring)
-- [**Input**](#input) <!-- Functional -->
-- [**Wiggler**](#wiggler)
-- [**Leader**](#leader)
-- [**Follower**](#follower)
-- [**Holdable**](#holdable)
-  - [**HoldableCollider**](#holdablecollider)
+  - **FancyText**
+- **ButtonUI**
+- **VertexLight**
+- **LightOcclude**
+- **BloomPoint**
+- **CustomBloom**
+- **GaussianBlur**
+- **MagicGlow**
+- **MirrorSurface**
+- **MirrorReflection**
+- **TileInterceptor**
+- **Glitch**
+- **ScreenWipe**
+- **Ring**
+- **Input** <!-- Functional -->
+- **Wiggler**
+- **Leader**
+- **Follower**
+- **Holdable**
+  - **HoldableCollider**
 - [**WaterInteraction**](#waterinteraction)
-- [**LevelEndingHook**](#levelendinghook)
-- [**PostUpdateHook**](#postupdatehook)
-- [**BeforeRenderHook**](#beforerenderhook)
-- [**TransitionListener**](#transitionlistener)
-- [**Pathfinder**](#pathfinder)
+- **LevelEndingHook**
+- **PostUpdateHook**
+- **BeforeRenderHook**
+- **TransitionListener**
+- **Pathfinder**
 - [**StaticMover**](#staticmover)
 - [**WindMover**](#windmover)
 - [**TalkComponent**](#talkcomponent)
 - [**Tags**](#tags)
   - [**TagsExt**](#tagsext)
-- [**SolidOnInvinciblePlayer**](#solidoninvincibleplayer) <!-- Accessibility -->
+- **SolidOnInvinciblePlayer** <!-- Accessibility -->
 
 ## Drawing Text
 
 ### ActiveFont
-The `ActiveFont` class provides convenient access to the currently active [`PixelFont`](Monocle-Reference#PixelFont).
+The `ActiveFont` class provides convenient access to the currently active [`PixelFont` :link:](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference#PixelFont).
 
 ## WaterInteraction
 Adding a `WaterInteraction` component to an entity will cause water to react its movement with sounds and particles.
@@ -64,7 +64,7 @@ Adding a `WindMover` component to an entity will cause the `move` delegate to be
 The `TalkComponent` adds an element to the entity, which triggers the `onTalk` action when interacted with.
 
 ## Tags
-The static `Tags` class provides a number of [BitTag](Monocle-Reference#BitTag) constants which are used to determine the how an entity is updated and rendered.  
+The static `Tags` class provides a number of [BitTag :link:](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference#BitTag) constants which are used to determine the how an entity is updated and rendered.  
 They are also used in some checks such as `Entity.CollideCheck`.
 - `PauseUpdate`: The entity will still update if the game is paused.
 - `FrozenUpdate`: The entity will still update while the game is "frozen", such as when hearts, cassettes, or strawberry seeds are collected.
@@ -81,5 +81,5 @@ To check whether a tag or set of tags has been applied to an entity, use `Entity
 To check whether *only* a tag or set of tags has been applied to an entity, use `Entity.TagFullCheck`.
 
 ### TagsExt
-Contains [BitTag](Monocle-Reference#BitTag) constants that have been added by Everest.  
+Contains [BitTag :link:](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference#BitTag) constants that have been added by Everest.  
 - `SubHUD`: This entity will be rendered by the (Everest added)`SubHudRenderer`, which renders content on top of gameplay, but below the `HudRenderer`.
