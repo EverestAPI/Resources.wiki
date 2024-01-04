@@ -45,10 +45,10 @@ The `Tracker` class provides an efficient way of accessing select entities and c
 
 
 :information_source: [Modified by Everest :link:](https://github.com/EverestAPI/Everest/blob/master/Celeste.Mod.mm/Patches/Monocle/Tracker.cs) 
-to include support for [`[TrackedAs]`](#TrackedAs) Attribute.
+to include support for [`[TrackedAs]`](#TrackedAs-link) Attribute.
 
 ### [`[Tracked]` :link:](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Util/Tracker.cs#L389)
-Marks an entity or component to be added to the [`Tracker`](#Tracker).
+Marks an entity or component to be added to the [`Tracker`](#Tracker-link).
 If `Inherited` is true, all classes that extend this one will also be tracked.
 
 ### [`[TrackedAs]` :link:](https://github.com/EverestAPI/Everest/blob/master/Celeste.Mod.mm/Patches/Monocle/Tracker.cs) 
@@ -70,7 +70,7 @@ The `BitTag` class allows for up to 32<!-- (limited by the size of an int)--> bi
 about conflics.
 
 ## [Coroutine :link:](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Components/Logic/Coroutine.cs)
-A coroutine is a [Component](#Component) that, once added to an [Entity](#Entity) will update alongside the entity and step through an IEnumerator object.
+A coroutine is a `Component` that, once added to an `Entity` will update alongside the entity and step through an IEnumerator object.
 It makes use of [Iteration Methods :link:](https://docs.microsoft.com/en-us/dotnet/csharp/iterators#enumeration-sources-with-iterator-methods)
 , where every time the coroutine is updated, it calls `MoveNext` on the IEnumerator.
 
@@ -108,24 +108,24 @@ The `length` parameter determines the number of vectors that are stored in `Valu
 ```csharp
 ParticleSystem(int depth, int maxParticles)
 ```
-A ParticleSystem is an entity that provides a way to only display a maximum number of [particles](#Particle) on screen at any moment, 
+A ParticleSystem is an entity that provides a way to only display a maximum number of [particles](#Particle-link) on screen at any moment, 
 removing the risk of overloading the game by trying to simulate too many particles at once.
 
 To add a particle to the system, either pass it to the `Add(Particle particle)` method, 
-or use one of the many `Emit(ParticleType particleType, ...)` methods to create them from a [ParticleType](#ParticleType) template.
+or use one of the many `Emit(ParticleType particleType, ...)` methods to create them from a [ParticleType](#ParticleType-link) template.
 
 :information_source: Each level in Celeste contains three ParticleSystems at different depths for background, foreground, and general particles.
 
 ### [Particle :link:](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Particles/Particle.cs)
 Particles are structs that contain information on an individual particle, as well as methods for updating and rendering it.
-In order to simulate a particle, it needs to have a ParticleType associated with it, which is done by passing it to a [ParticleType](#ParticleType)'s `Create` method.
+In order to simulate a particle, it needs to have a ParticleType associated with it, which is done by passing it to a [ParticleType](#ParticleType-link)'s `Create` method.
 
 ### [ParticleType :link:](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Particles/ParticleType.cs)
 ```csharp
 ParticleType() // Create a new ParticleType with default-initialized fields.
 ParticleType(ParticleType copyFrom) // Create a copy of the copyFrom ParticleType.
 ```
-A ParticleType represents a template from which [particles](#Particle) can be created.
+A ParticleType represents a template from which [particles](#Particle-link) can be created.
 
 ParticleTypes, once created, are stored in the static `ParticleType.AllTypes` field.
 
