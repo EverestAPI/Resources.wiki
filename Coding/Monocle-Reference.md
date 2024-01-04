@@ -11,15 +11,15 @@ The (incomplete) reference that follows is in no particular order, however they 
 - [**Function**](#Function)
 - [**Structure**](#Structure)
 - [**Reference**](#Reference) <!--markdown is a nightmare sometimes-->
-  - [**Engine**](#Engine) <!-- Structures -->
-  - [**Scene**](#Scene)
+  - **Engine** <!-- Structures -->
+  - **Scene**
   - [**Tracker**](#Tracker)
     - [**Tracked Attribute**](#Tracked)
     - [**TrackedAs Attribute**](#TrackedAs) :warning: **Everest only**
   - [**Pooler**](#Pooler)
     - [**Pooled Attribute**](#Pooled)
-  - [**Atlas**](#Atlas)
-  - [**Camera**](#Camera)
+  - **Atlas**
+  - **Camera**
   - [**BitTag**](#BitTag)
   - [**Coroutine**](#Coroutine) <!-- Functional -->
   - [**Alarm**](#Alarm)
