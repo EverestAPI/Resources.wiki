@@ -10,7 +10,7 @@ The (incomplete) reference that follows is in no particular order, however they 
 ## Contents
 - [**Function**](#Function)
 - [**Structure**](#Structure)
-- [**Reference**](#Reference) <!--markdown is a nightmare sometimes-->
+- **Reference** <!--markdown is a nightmare sometimes-->
   - **Engine** <!-- Structures -->
   - **Scene**
   - [**Tracker**](#Tracker-link)
