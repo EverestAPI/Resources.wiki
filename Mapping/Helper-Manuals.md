@@ -34,7 +34,7 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Triggers :link:](https://github.com/EverestAPI/ModResources/wiki/Contort-Triggers)
 
 ## DzhakeHelper
-- [Documentation :link:](https://github.com/Dzhake/DzhakeHelper/wiki)
+- [Wiki :link:](https://github.com/Dzhake/DzhakeHelper/wiki)
 
 ## FactoryHelper
 - [Documentation :link:](https://github.com/acsBenceTamas/Kayden-Fox-Celeste-Mods/blob/master/FactoryHelper/Readme.md)
