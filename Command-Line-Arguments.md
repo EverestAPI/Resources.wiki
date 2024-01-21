@@ -47,6 +47,9 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
 --debugger
     Launches Everest in an available debugger.
 
+--debugger-attach
+    Waits for a debugger to attach to the process, before launching Everest.
+
 --dump
     Dumps graphics into ModDUMP as they are loaded.
 
