@@ -32,5 +32,10 @@ Sets the directory where the `Saves` folder is located.
 
 *Value: path*
 
+## `EVEREST_SKIP_REQUEST_FOCUS_AFTER_SPLASH`
+Enables or disables requesting window focus after the game window shows up. When empty the focus request will only be triggered if the everest boot splash was enabled, but if its assigned to `1` or `0` the focus request will be performed/skipped regardless of the splash configuration, respectively.
+
+*Values: `1`, `0` or empty (default)
+
 # Other Variables
 Other libraries used by Everest and Celeste have their own environment variables that can be set to configure their behaviour. Any notable examples will be included here, but for a full reference please see the documentation for those libraries.
