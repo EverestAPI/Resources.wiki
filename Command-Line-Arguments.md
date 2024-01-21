@@ -38,7 +38,7 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
     Launches Everest without writing to a log.txt.
 
 --loglevel [level]
-    Dev branch-only: Changes the default printed log level (verbose will print all logs).
+    Changes the default printed log level (verbose will print all logs).
     options: error, warn, info, debug, verbose
 
 --debug
