@@ -64,6 +64,9 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
 
 --blacklist [file]
     Set the temporary mod blacklist file (combined with blacklist.txt).
+
+--disable-splash
+    Prevents the everest boot splash from appearing when the game is loading the main window.
 </pre>
 
 ## Deprecated Settings
