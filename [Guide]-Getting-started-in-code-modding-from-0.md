@@ -7,7 +7,7 @@ First go to the [Visual Studio download page :link:](https://visualstudio.micros
 
 This will automatically start downloading the installer for Visual Studio.
 For Celeste modding you will need to install [this :link:](https://www.microsoft.com/en-us/download/details.aspx?id=42637), for a more detailed installation tutorial look [here :link:](https://learn.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2022).
-Section 3 Set up the mod template
+# Section 3 Set up the mod template
 Once you have Visual Studio installed, You can follow this [guide](Code-Mod-Setup), or you can use this command `dotnet new celestemod --Samples`rather than what the guide says (you can open the console on Windows by pressing the Windows key and typing "cmd").
 Once that is all set up, if you are having difficulties with installing the template feel free to reach out on the [Celeste Discord :link:](https://discord.com/invite/celeste).
 
