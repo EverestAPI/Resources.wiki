@@ -42,13 +42,68 @@ Celeste is written in C# and runs on .NET Framework 4.5.2. Modern Everest versio
 
 The simplest way to set up a code mod is using [the CelesteMod.Templates dotnet template :link:](https://github.com/EverestAPI/CelesteModTemplate).
 
-To install the template, run `dotnet new install CelesteMod.Templates` in a terminal.  
-To create a new mod, navigate to your `Celeste/Mods` folder in a terminal and run the following commands:
-```shell
-mkdir MyCoolMod
-cd MyCoolMod
+### Windows
+
+First, you need to open your `Mods` folder in **Windows Terminal**. You can do that by i.e. opening Olympus, clicking on *Manage* under *Installations*, and then clicking on *Browse*. A **File Explorer** window should show up.
+
+Right click the `Mods` folder and click *Open in Terminal*.
+
+![Open in Terminal window](https://github.com/EverestAPI/Resources/assets/49392266/1acd0256-02f2-4af0-b6fc-25e45a8bb6ea)
+
+> [!NOTE]
+> If you don't have the *Open In Terminal* option, <kbd>Shift</kbd>+Right click the `Mods` folder and *Open PowerShell window here* instead.
+
+If you have never made a code mod before, you need to install the template. Enter the below into Terminal and press <kbd>Enter</kbd>.
+```
+dotnet new install CelesteMod.Templates
+```
+
+> [!TIP]
+> Remember to run `dotnet new update` every now and then, to make sure your code mod template is up to date.
+
+Then, to actually use the template, enter the following commands.  
+Remember to replace `MyCelesteMod` with your mod name.
+
+```powershell
+md MyCelesteMod
+cd MyCelesteMod
 dotnet new celestemod
 ```
+
+You should get an output similar to this:
+
+![Command output](https://github.com/EverestAPI/Resources/assets/49392266/9c5d57a4-7dd5-481c-8cd9-897e04a71553)
+
+Close the Terminal window.  
+Then, open the `MyCelesteMod` folder that is inside `Mods`.
+
+To open the mod project, double click the solution (`.sln`) file.
+
+### Linux/MacOS
+
+Open Terminal.
+
+If you have never made a code mod before, you need to install the template. Enter the below into Terminal and press <kbd>Enter</kbd>.
+```
+dotnet new install CelesteMod.Templates
+```
+
+> [!TIP]
+> Remember to run `dotnet new update` every now and then, to make sure your code mod template is up to date.
+
+Then, to actually use the template, navigate to your `Celeste/Mods` folder with `cd`, and enter the commands below.  
+Remember to replace `MyCelesteMod` with your mod name.
+
+```sh
+mkdir MyCelesteMod
+cd MyCelesteMod
+dotnet new celestemod
+```
+
+Close the Terminal window.  
+Then, open the `MyCelesteMod` folder that is inside your `Mods` folder.
+
+To open the mod project, double click the solution (`.sln`) file.
 
 <!--
 ## Manual Setup
