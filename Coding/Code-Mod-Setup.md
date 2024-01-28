@@ -79,7 +79,7 @@ Then, open the `MyCelesteMod` folder that is inside `Mods`.
 
 To open the mod project, double click the solution (`.sln`) file.
 
-### Linux/MacOS
+### Linux/macOS
 
 Open Terminal.
 
