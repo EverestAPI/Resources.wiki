@@ -1,6 +1,6 @@
 This tutorial involves creating a very simple custom map, and packaging it to be ready for release.
 
-This page assumes that you have already set up [Everest:link:](https://everestapi.github.io).
+This page assumes that you have already set up [Everest :link:](https://everestapi.github.io).
 
 # Table of Contents:
 
@@ -21,7 +21,7 @@ This page assumes that you have already set up [Everest:link:](https://everestap
 </details>
 
 # Required software
-Install [Lönn:link:](https://github.com/CelestialCartographers/Loenn) through [Olympus:link:](https://everestapi.github.io/#installing-everest), or by downloading and extracting (un-zipping) the latest [GitHub Release:link:](https://github.com/CelestialCartographers/Loenn/releases).
+Install [Lönn :link:](https://github.com/CelestialCartographers/Loenn) through [Olympus :link:](https://everestapi.github.io/#installing-everest), or by downloading and extracting (un-zipping) the latest [GitHub Release :link:](https://github.com/CelestialCartographers/Loenn/releases).
 
 # Mod setup
 Follow the [Mod Setup Tutorial](Mod-Setup) to set up your mod.
@@ -71,7 +71,7 @@ Launch Everest using the [DEBUG save file](Debug-Mode#the-debug-save) and naviga
 
 Find your map and open it. It will currently be displayed as `MyName_MyExampleMod_MyMap` in the `MyName_MyExampleMod` campaign. These issues will be addressed [later in this tutorial](#changing-the-name).
 
-If you encounter any errors when trying to load the map, post them in the `#modding_help` channel of the [Celeste Discord:link:](https://discord.gg/celeste).
+If you encounter any errors when trying to load the map, post them in the `#modding_help` channel of the [Celeste Discord :link:](https://discord.gg/celeste).
 
 
 # Adding more rooms
@@ -130,7 +130,7 @@ A level can be ended using a `Complete Area` trigger, or with a `Crystal Heart` 
 The standard way of preventing the player from returning to a previous room is to place an `Invisible Barrier` just off-screen of the room you want the player to stay in. The barrier will only be loaded when they enter the room, so it will not prevent them from leaving the previous room.
 
 ## What's ____ called?
-If you're unsure what an entity is called, make sure to check the vanilla [Entity and Trigger List:link:](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation) and the [Custom Entity List:link:](https://maddie480.ovh/celeste/custom-entity-catalog) for modded entities.
+If you're unsure what an entity is called, make sure to check the vanilla [Entity and Trigger List :link:](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation) and the [Custom Entity List :link:](https://maddie480.ovh/celeste/custom-entity-catalog) for modded entities.
 
 
 ### Make sure to check out the sidebar of this wiki for many more resources!
