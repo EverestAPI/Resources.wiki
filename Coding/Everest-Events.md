@@ -45,6 +45,7 @@ Event | Raised By | Notes
 --- | --- | ---
 `OnPause`(Level level, int startIndex, bool minimal, bool quickReset) | Celeste.Level.Pause
 `OnCreatePauseMenuButtons`(Level level, TextMenu menu, bool minimal) | Celeste.Level.Pause
+`OnUnpause`(Level level) | Celeste.Level.Pause
 `OnTransitionTo`(Level level, LevelData next, Vector2 direction) | Celeste.Level.TransitionTo
 `OnLoadEntity`(Level level, LevelData levelData, Vector2 offset, EntityData entityData) | Celeste.Level.LoadCustomEntity
 `OnLoadBackdrop`(MapData map, BinaryPacker.Element child, BinaryPacker.Element above) | Celeste.Mapdata.LoadCustomBackdrop
