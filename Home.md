@@ -98,7 +98,3 @@ https://github.com/EverestAPI/Everest/pull/325
 
 ### CustomTextVignette Improvements
 https://github.com/EverestAPI/Everest/pull/531
-
-### Unpause Everest Event
-https://github.com/EverestAPI/Everest/pull/558  
-(should be added to the [Everest Events](Everest-Events) page)
