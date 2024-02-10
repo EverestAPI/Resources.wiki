@@ -21,7 +21,8 @@ Settings will be saved to and loaded from `Saves/modsettings-[modname].celeste`.
   - [**SettingName**](#SettingName)
   - [**SettingSubText**](#SettingSubText)
   - [**SettingSubHeader**](#SettingSubHeader)
-  - [**SettingNeedsRelauch**](#SettingNeedsRelauch)
+  - [**SettingSubMenu**](#SettingSubMenu)
+  - [**SettingNeedsRelaunch**](#SettingNeedsRelaunch)
   - [**SettingRange**](#SettingRange)
   - [**SettingNumberInput**](#SettingNumberInput)
   - [**SettingMaxLength**](#SettingMaxLength)
@@ -31,7 +32,9 @@ Settings will be saved to and loaded from `Saves/modsettings-[modname].celeste`.
   - [**YamlIgnore**](#YamlIgnore)
 - [**Custom Entries**](#custom-entries)
   - [**Making a custom entry for a property**](#making-a-custom-entry-for-a-property)
-  - [**Creating a Mod Options submenu**](#creating-a-mod-options-submenu)
+  - [**Creating submenus**](#creating-submenus)
+  - [**Dynamic settings (settings created at runtime)**](#dynamic-settings-settings-created-at-runtime)
+  - [**Creating a full-screen submenu**](#creating-a-full-screen-submenu)
   - [**Making a custom Mod Options section**](#making-a-custom-mod-options-section)
 
 # Property Types
@@ -111,11 +114,19 @@ Adding the `SettingSubHeader` attribute to a property will add a subheader befor
 
 ℹ️ Requires Everest version 3505 or later.
 
-## SettingNeedsRelauch
+## SettingSubMenu
+```csharp
+[SettingSubMenu]
+```
+
+Adding the `SettingSubMenu` attribute to a **nested class** (not a property) will show properties inside that class as a submenu, if there is a property that is an instance of that class.    
+For more information, see [**Creating submenus**](#creating-submenus) below.
+
+## SettingNeedsRelaunch
 ```csharp
 [SettingNeedsRelaunch]
 ```
-Adding the `SettingNeedsRelauch` attribute to a property will show a warning that a relaunch is required for changes to take effect.
+Adding the `SettingNeedsRelaunch` attribute to a property will show a warning that a relaunch is required for changes to take effect.
 
 ## SettingRange
 ```csharp
@@ -258,7 +269,7 @@ After that, they will show up as soon as the user opens the settings menu.
 
 If you have settings of various types, just change the type of the dictionary to e.g. `<string, object>`, and perform type checks in the foreach loop: create TextMenu.OnOff settings if `value is bool`, TextMenu.Slider if `value is int` and so on.
 
-## Creating a fullscreen submenu
+## Creating a full-screen submenu
 
 You can create a submenu that is displayed full-screen by creating a class like this:
 
