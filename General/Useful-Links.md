@@ -5,9 +5,9 @@
 
 Ask for advice, get help with issues, show your stuff off, or just hang out.
 
-### [Everest Twitter Account :link:](https://twitter.com/EverestAPI)
-Make sure to follow it to stay up-to-date on modding-related news.  
-Ping 0x0ade#1584, Flagpole1up#3457, or Lilium#0864 in the Discord server if you want to get something promoted on there.
+### [Olympus News :link:](https://maddie480.ovh/celeste/olympus-news)
+Modding-related news are displayed on the main menu of Olympus. You can also subscribe to [the RSS feed](https://maddie480.ovh/celeste/olympus-news.xml) to stay updated.
+Ping ppnyan, touhoe or cellularautomaton in the Discord server if you want to get something promoted on there.
 
 
 ## Modding
