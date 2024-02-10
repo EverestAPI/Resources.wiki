@@ -118,9 +118,7 @@ Feel free to ping maddie480 on [the Celeste Discord :link:](https://discord.gg/c
 
 ### Manually using BMFont
 
-First, make sure your dialog file is saved using the **UTF-8-BOM** encoding. You can specify the encoding in the Save As dialog in Notepad:
-
-![Save as UTF-8-BOM in Notepad](https://media.discordapp.net/attachments/445236692136230943/883310666096709702/notepad20210825222450.png)
+First, make sure your dialog file is saved using the **UTF-8-BOM** encoding. You can specify the encoding in the Save As dialog in Notepad.
 
 #### Adding characters to the game's font
 
