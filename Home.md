@@ -92,9 +92,5 @@ Links to relevant source-code, commits, or PRs should be included.
 ### MapData Processor
 https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Mod/Module/EverestMapDataProcessor.cs
 
-### EverestModuleSettings SubMenus
-https://github.com/EverestAPI/Everest/pull/325  
-(should be added to the [Mod Settings](Mod-Settings) page)
-
 ### CustomTextVignette Improvements
 https://github.com/EverestAPI/Everest/pull/531
