@@ -194,9 +194,74 @@ public void CreateToggleBetween40And50Entry(TextMenu menu, bool inGame) {
 
 This code creates an on/off switch for an integer option. If the switch is off, `ToggleBetween40And50` is set to 40, and if the switch is on, `ToggleBetween40And50` is set to 50.
 
-## Creating a Mod Options submenu
+## Creating submenus
 
-You can create a Mod Options submenu by creating a class like this:
+You can easily group related settings into submenus, for a cleaner look.  
+Just create a nested class storing those settings, and then create a named instance of it. For example:
+
+```csharp
+// Use [SettingName(...)] on this if you want to specify the name shown in a Dialog file instead
+public SubMenuOne SubmenuDisplayNameGoesHere { get; set; } = new SubMenuOne();
+
+[SettingSubMenu]
+public class SubMenuOne
+{
+    // All settings inside this class will show up inside the submenu
+    public bool SettingOne { get; set; } = true;
+
+    [SettingRange(0, 100, LargeRange = true)]
+    public int SettingTwo { get; set; } = 10;
+}
+```
+
+This will create a submenu with an arrow next to it.  
+Once pressed, the options "pop out", and moving up/down now moves inside the submenu, looping back up once you reach the last submenu item.  
+Pressing back moves you back to the original menu.
+
+## Dynamic settings (settings created at runtime)
+
+You can also use a custom creator method to create dynamic settings.  
+These can appear inside a submenu (example below), but they don't have to; you can also place the dummy entry and its Create...Entry() method outside of a nested submenu class.
+
+```csharp
+// Used to actually store the dynamic settings
+// SettingIgnore make Everest hide it, but it will still load/save the settings automatically
+[SettingIgnore]
+public SortedDictionary<string, bool> DynamicSettings { get; set; } = [];
+
+// Use [SettingName(...)] on this if you want to specify the name shown in a Dialog file instead
+[YamlIgnore]
+public DynamicSettingsMenu SubmenuDisplayNameGoesHere { get; set; }
+
+[SettingSubMenu]
+public class DynamicSettingsMenu
+{
+    // The Create...Entry method just below replaces this one item with whatever you add in the method
+    [YamlIgnore]
+    public bool DynamicSettingsDummy { get; set; } = true;
+
+    // Don't make this static no matter what your IDE says; Everest only looks for instance methods
+    public void CreateDynamicSettingsDummyEntry(TextMenuExt.SubMenu subMenu, bool inGame)
+    {
+        // Add a bunch of boolean settings
+        foreach (var (setting, value) in YourModule.Settings.DynamicSettings)
+        {
+            subMenu.Add(new TextMenu.OnOff(setting, value).Change(newValue =>
+                YourModule.Settings.DynamicSettings[setting] = newValue));
+        }
+    }
+}
+```
+
+Elsewhere in the code, add the settings you want to the DynamicSettings dictionary with their default value.  
+After that, they will show up as soon as the user opens the settings menu.
+
+If you have settings of various types, just change the type of the dictionary to e.g. `<string, object>`, and perform type checks in the foreach loop: create TextMenu.OnOff settings if `value is bool`, TextMenu.Slider if `value is int` and so on.
+
+## Creating a fullscreen submenu
+
+You can create a submenu that is displayed full-screen by creating a class like this:
+
 ```cs
 using Celeste.Mod.UI;
 
@@ -232,7 +297,9 @@ public void CreateSubmenuExampleEntry(TextMenu menu, bool inGame) {
 
 The first parameter of `OuiGenericMenu.Goto` is a delegate called to go back to the parent menu (in this case, Mod Options). The second parameter is an arbitrary parameter array you'll be able to access from your submenu with the `parameters` local variable.
 
-⚠️ This doesn't work for in-game submenus (hence the `!inGame` check in the example code). If you need an in-game submenu, ask maddie480#4596 on Discord, Extended Variants has those.
+⚠️ This doesn't work for in-game submenus (hence the `!inGame` check in the example code).  
+If you need an in-game submenu, look at the examples in the sections above. If you absolutely need a *full-screen* in-game submenu, [ExtendedVariantMode](https://github.com/maddie480/ExtendedVariantMode) has those, but it takes a fair bit of code (hundreds of lines).    
+Ask maddie480#4596 on Discord.
 
 ## Making a custom Mod Options section
 
