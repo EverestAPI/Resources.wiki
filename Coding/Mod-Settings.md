@@ -164,7 +164,7 @@ If there is no default binding set the button or key to 0.
 ```csharp
 [SettingInGame(bool inGame)]
 ```
-Adding the `SettingInGame` attribute to a property will set whether the option is displayed in the in-game pause menu
+Adding the `SettingInGame` attribute to a property will set whether the option is displayed in the in-game pause menu.
 
 ## SettingIgnore
 ```csharp
@@ -211,8 +211,7 @@ You can easily group related settings into submenus, for a cleaner look.
 Just create a nested class storing those settings, and then create a named instance of it. For example:
 
 ```csharp
-// Use [SettingName(...)] on this if you want to specify the name shown in a Dialog file instead
-public SubMenuOne SubmenuDisplayNameGoesHere { get; set; } = new SubMenuOne();
+public SubMenuOne SubmenuName { get; set; } = new SubMenuOne();
 
 [SettingSubMenu]
 public class SubMenuOne
@@ -231,18 +230,17 @@ Pressing back moves you back to the original menu.
 
 ## Dynamic settings (settings created at runtime)
 
-You can also use a custom creator method to create dynamic settings.  
-These can appear inside a submenu (example below), but they don't have to; you can also place the dummy entry and its Create...Entry() method outside of a nested submenu class.
+You can use a custom creator method to create dynamic settings.  
+These can appear inside a submenu (example below), but they don't have to; you can also place the dummy entry and its `Create...Entry()` method outside of a nested submenu class.
 
 ```csharp
 // Used to actually store the dynamic settings
-// SettingIgnore make Everest hide it, but it will still load/save the settings automatically
+// SettingIgnore makes Everest hide it, but it will still load/save the settings automatically
 [SettingIgnore]
 public SortedDictionary<string, bool> DynamicSettings { get; set; } = [];
 
-// Use [SettingName(...)] on this if you want to specify the name shown in a Dialog file instead
 [YamlIgnore]
-public DynamicSettingsMenu SubmenuDisplayNameGoesHere { get; set; }
+public DynamicSettingsMenu SubmenuName { get; set; }
 
 [SettingSubMenu]
 public class DynamicSettingsMenu
