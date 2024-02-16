@@ -6,7 +6,7 @@
 Ask for advice, get help with issues, show your stuff off, or just hang out.
 
 ### [Olympus News :link:](https://maddie480.ovh/celeste/olympus-news)
-Modding-related news are displayed on the main menu of Olympus. You can also subscribe to [the RSS feed](https://maddie480.ovh/celeste/olympus-news.xml) to stay updated.
+Modding-related news are displayed on the main menu of Olympus. You can also subscribe to [the RSS feed :link:](https://maddie480.ovh/celeste/olympus-news.xml) to stay updated.
 Ping ppnyan, touhoe or cellularautomaton in the Discord server if you want to get something promoted on there.
 
 
