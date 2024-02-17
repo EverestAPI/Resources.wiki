@@ -9,6 +9,7 @@ This page contains tutorials and explanations of the more advanced audio feature
   * [Progression using Volume Automation](#progression-using-volume-automation)
     * [Adjusting Progression Seek Speed](#adjusting-progression-seek-speed)
 * [Adding Cassette Music](#adding-cassette-music)
+* [Adding Tileset Custom Sounds](#adding-tileset-custom-sounds)
 
 Planned/WIP:
 * Transition Regions and Quantized Intervals - _under [Progression using Transitions](#progression-using-transitions)_ (`@caeyo.`)
@@ -322,3 +323,19 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 9. Use the FMOD banks tutorial on the [Adding Custom Audio](Adding-Custom-Audio) page to make a bank file and export your files as normal.
 
 10. In metadata in Lönn, set your cassette music like you would for normal music.
+
+### Adding tileset custom sounds
+
+1. In FMOD, make a copy of the following four events: ``footstep``, ``grab``, ``handhold`` and ``landing``. You can find them in the ``char>madeline`` folder.
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/8ab62fd1-904b-4830-a746-05b2b5d0e88c" width="55%">
+
+2. Move the four events to your own folder, for example, ``TilesetTutorial``. Do NOT rename the events.
+
+3. Add the audios you want in the four events. It will be easier if you reuse any unused ``surface_index`` IDs (like "26") (you can check them [here :link:](https://github.com/EverestAPI/Resources/wiki/Custom-Tilesets#Tileset-sound-IDs)). Just make sure that you use the same ID for the four events.
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/9601672e-f804-4b15-acd4-70e7114679e4" width="30%">
+
+4. Build your bank(s) and save them and the GUIDs as usual, put them in ``YourMod/Audio`` folder.
+
+5. Now open your ``ForegroundTiles.xml``. When you define a tileset you can add the attribute ``soundPath`` to specify your own events.
+We put the four events in ``TilesetTutorial`` before, so if we see in our guids that the path of one of the events is ``event:/SomeMod/TilesetTutorial/footstep``, we will write ``soundPath="event:/SomeMod/TilesetTutorial" sound="26"`` in our tileset definition, and Everest will automatically find the four events from TilesetTutorial.
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/ec74fa41-95c6-4393-b55c-0e048dae40a3" width="75%">
