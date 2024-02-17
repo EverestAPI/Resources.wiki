@@ -10,6 +10,7 @@ This page contains tutorials and explanations of the more advanced audio feature
     * [Adjusting Progression Seek Speed](#adjusting-progression-seek-speed)
 * [Adding Cassette Music](#adding-cassette-music)
 * [Adding Tileset Custom Sounds](#adding-tileset-custom-sounds)
+* [Adding Effects](#adding-effects)
 
 Planned/WIP:
 * Transition Regions and Quantized Intervals - _under [Progression using Transitions](#progression-using-transitions)_ (`@caeyo.`)
@@ -327,7 +328,7 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 ### Adding tileset custom sounds
 
 1. In FMOD, make a copy of the following four events: ``footstep``, ``grab``, ``handhold`` and ``landing``. You can find them in the ``char>madeline`` folder.
-<img src="https://github.com/EverestAPI/Resources/assets/109972200/8ab62fd1-904b-4830-a746-05b2b5d0e88c" width="55%">
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/8ab62fd1-904b-4830-a746-05b2b5d0e88c" width="60%">
 
 2. Move the four events to your own folder, for example, ``TilesetTutorial``. Do NOT rename the events.
 
@@ -339,3 +340,27 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 5. Now open your ``ForegroundTiles.xml``. When you define a tileset you can add the attribute ``soundPath`` to specify your own events.
 We put the four events in ``TilesetTutorial`` before, so if we see in our guids that the path of one of the events is ``event:/SomeMod/TilesetTutorial/footstep``, we will write ``soundPath="event:/SomeMod/TilesetTutorial" sound="26"`` in our tileset definition, and Everest will automatically find the four events from TilesetTutorial.
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/ec74fa41-95c6-4393-b55c-0e048dae40a3" width="75%">
+
+### Adding Effects
+
+Effects have a lot of interesting applications. For example, lowering the Mid and High Frequencies of an Equalizer can simulate being underwater. 
+
+1. Open any event in FMOD Studio.
+
+2. Create a new Parameter by opening a new tab. You can tweak it later if you want by going to Window>Preset Browser.
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/a21ce747-bb8f-469e-9e0c-f57471568370" width="20%">
+
+3. In the bottom part of the window, click on the + Sign, and select any effects. For example, Delay.
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/9cf5c1dd-b664-4fcf-a0a0-029986472ca1" width="30%">
+
+4. You can automate any parameters from your effect. For example, the Wet Level from the Delay controls how much of this effect is applied to the sound. So -∞dB means no Delay, and 0dB means that the Delay volume will be the default.
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/033b02a7-ebf3-413e-96b6-a5f582dc7d3a" width="30%">
+
+In the same way you can automate the level of a song in a layer, you can control the Wet Level through a parameter. 
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/625699ce-a7db-470c-96e9-59aa98328b7b" width="40%">
+
+5. Build your bank(s) and save them and the GUIDs as usual, put them in ``YourMod/Audio`` folder.
+
+6. In Lönn, you can control how these parameters that control your effects interact with the game.
+For example, while the player is inside this little cave, there will be a bit of reverberation.
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/60c7233a-e6d0-4ddd-a3ab-b67aa3683d28" width="35%">
