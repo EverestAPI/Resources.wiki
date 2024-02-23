@@ -97,7 +97,7 @@ Copy the vanilla Bumper sprite definition provided below into your `Sprites.xml`
 Since you already have the `everest.yaml` set up for your mod, all that is needed to package it is to compress it into a zip archive.
 
 :warning: Make sure to zip the *contents* of your mod folder, not the folder itself
-![Archive the mod folder](https://media.discordapp.net/attachments/482966716352299040/1011002493607608340/zip.png)
+![Archive the mod folder](https://maddie480.ovh/img/zip.png)
 
 :warning: Don't keep a zipped version of your mod alongside the folder version, since it will cause issues with asset conflicts. Only zip your mod to send it to others.
 
