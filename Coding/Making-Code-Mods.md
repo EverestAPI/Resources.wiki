@@ -229,7 +229,22 @@ Note that building an IL hook manually is also useful to hook orig_* methods and
 
 # Accessing private fields/properties/methods
 
-In order to access a private field/property/method in a class, you can use [DynamicData :link:](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs). For that, create or retrieve the cached DynamicData object, passing it the object you want the access the fields of:
+In order to access a private field/property/method in a class, you can use the [CelesteMod.Publicizer package :link:](https://nuget.org/packages/CelesteMod.Publicizer). Simply update your reference to the `Celeste.dll` inside your `.csproj` **and rebuild the project**.
+
+> [!IMPORTANT]
+> Your IDE might complain about not finding the Celeste types. This can usually be resolved by just restarting it / invalidating it's cache.
+
+Then you can simply access everything as if it were public:
+
+```cs
+Sprite vanillaSprite = someStrawberrySeedObject.sprite;
+someStrawberrySeedObject.sprite = modSprite;
+```
+
+You might realize that some parts are still not public. Those are part of Everest and are intentionally left alone, to avoid mods depending on Everest-internal behaviour.
+
+
+Alternativly, you can use [DynamicData :link:](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs). For that, create or retrieve the cached DynamicData object, passing it the object you want the access the fields of:
 ```cs
 DynamicData strawberrySeedData = new DynamicData(someStrawberrySeedObject);
 
@@ -253,3 +268,6 @@ strawberrySeedData.Invoke("OnPlayer", player);
 ```
 
 DynamicData can also be used to **"attach" data to any object**. This is done by simply writing to a field that doesn't actually exist in the object `strawberrySeedData.Set("nonExistentField", 42)`. You can then get this field back with `strawberrySeedData.Get<int>("nonExistentField")`. This can be used, for example, to save some data in a hook on an entity, and get it back later when the hook is executed again / in another hook.
+
+> [!NOTE]
+> DynamicData is slower performance-wise and more annoying to use, so you'll probably want to use the publicizer in most cases.
