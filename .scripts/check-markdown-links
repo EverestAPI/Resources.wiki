@@ -25,8 +25,8 @@ FILENAME=
 check_external_links() {
 	local external_links
 	mapfile -t external_links < <(echo "${LINKS[@]}" | \
-		grep --line-number --extended-regexp '^https?://.+' | \
-		grep --invert-match --extended-regexp '^https://stackoverflow.com/.+' )
+		grep --invert-match --extended-regexp '^https://stackoverflow.com/.+' | \
+		grep --line-number --extended-regexp '^https?://.+' )
 	
 	if [[ -v external_links[@] ]]; then
 		#shellcheck disable=2016
