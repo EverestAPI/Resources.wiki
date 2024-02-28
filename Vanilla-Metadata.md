@@ -347,7 +347,7 @@ Modes:
     Inventory: Default
     HeartIsEnd: true
     SeekerSlowdown: false
-  - AudioState: # B side
+  - AudioState: # C side
       Music: event:/music/remix/03_resort
       Ambience: event:/env/amb/03_exterior
     Inventory: Default
