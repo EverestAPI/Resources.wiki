@@ -132,7 +132,7 @@
 
 ### Badeline Boost
 
-This is the way Badeline helps out Madeline by literally giving her a boost. If placed individually, it will activate the "final boost", used to transition into the next checkpoint in the Summit vanilla chapters. If it's noded, it will move to the next node once the player activates the one previous to it. These boosts have a set distance, but it can be interrupted with a dash. Final Boosts boost Madeline upwards indefinitely until they either go through a screen transition or hit a [Stop Boost](#stop-boost) trigger or [Summit Background Manager](#summit-background-manager). "Lock Camera" makes it so the game will always keep it on the screen once it is in it.
+This is how Badeline can help out Madeline by literally giving her a boost. If placed individually, it will activate the "final boost" used to transition into the next checkpoint in the Summit vanilla chapters. If it's noded, it will move to the next node once the player activates the one previous to it. These boosts have a set distance but can be interrupted with a dash. Final Boosts boost Madeline upwards indefinitely until they either go through a screen transition or hit a [Stop Boost](#stop-boost) trigger or [Summit Background Manager](#summit-background-manager). "Lock Camera" makes it so the game will always keep it on the screen once it is in it.
 
 ![badeline-boost](https://github.com/EverestAPI/Resources/assets/49392266/cc68e447-4cca-498c-a0c7-ac9ce1bf1b77)
 
@@ -200,13 +200,13 @@ Their hitbox is smaller than the player's and follow the player's movement 1.55 
 
 ### Bird Path
 
-When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an even number of nodes (not counting the entity itself) or the game will crash.
+When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an even number of nodes (not counting the entity itself), or the game will crash.
 
 ![bird-path](https://github.com/EverestAPI/Resources/assets/49392266/6d75052c-e380-432d-820a-342a76255aed)
 
 ### Bonfire / Campfire
 
-Bonfires, such as the one Madeline lights up during the ending cutscene of Forsaken city. They can be set to Unlit, Lit or Smoking. The flames will be green if the player is dreaming.
+Bonfires, such as the one Madeline lights up during the ending cutscene of Forsaken City. They can be set to Unlit, Lit, or Smoking. The flames will be green if the player is dreaming.
 
 ![campfire](https://github.com/EverestAPI/Resources/assets/49392266/facaabcd-8ca1-43b7-b331-b936a1c65f7d)
 
@@ -221,7 +221,7 @@ If set to Red, the bubble will keep going indefinitely instead of breaking after
 
 ### Bounce Block / Core Block
 
-If the Core mode is None or Hot, when the player grabs on or lands on top, it will retract a bit, and "bounce" towards where the player is in relation to its center, marked by the diamond center, giving a boost to the player only if they jump when it's "bouncing", and it will break after this. It will reform after 96 frames (1.6 seconds) unless the player is inside it when it is supposed to reform, in which case it will not reappear until the player exits where it reforms, after which it will reform immediately.
+If the Core mode is None or Hot, when the player grabs on or lands on top, it will retract a bit, and "bounce" towards where the player is in relation to its center, marked by the diamond center, giving a boost to the player only if they jump when it's "bouncing", and it will break after this. It reforms after 96 frames (1.6 seconds) unless the player is inside, delaying its reappearance until the player exits, and then it reforms immediately.
 
 If the core mode is Cold, it will instead start sinking very slowly for about 1.25 seconds before collapsing, and it reforms after 96 frames (1.6 seconds).
 
@@ -235,13 +235,13 @@ The player can interact with them, which "bumps" the player in the opposite dire
 
 ### Cassette
 
-These entities are what is used to gate a B side of a level. Upon collection, the game will stop, play a cutscene, and then move the player through the nodes until it reaches the last one, where the bubble pops, and the player is free to move. Collecting it will disable all cassette blocks from alternating.
+These entities are used to gate a B-side of a level. Upon collection, the game will stop, play a cutscene, and then move the player through the nodes until it reaches the last one, where the bubble pops and the player is free to move. Collecting it will disable all cassette blocks from alternating.
 
 ![cassette](https://github.com/EverestAPI/Resources/assets/49392266/7d888c51-b2fa-458c-b3e4-2afbf51dccfd)
 
 ### Cassette Block
 
-These blocks pop in and out of the background into solid blocks to the tempo of the music. Any entity attached to it will appear and disappear with the block. There are 4 colors available. The order for appearance is Pink, Blue, Bright Sun, and Malachite. Any [spikes](#spikes) attached to them will become the color of the block they are attached to. If two blocks of the same color are next to each other, they will become visually connected. If the player jumps off of a Cassette Block as it pops in, they will jump even higher than normal.
+These blocks pop in and out of the background into solid blocks to the tempo of the music. Any entity attached to it will appear and disappear with the block. There are 4 colors available. The order of appearance is Pink, Blue, Bright Sun, and Malachite. Any [spikes](#spikes) attached to them will become the color of the block they are attached to. If two blocks of the same color are next to each other, they will become visually connected. If the player jumps off a Cassette Block as it pops in, they will jump higher than normal.
 
 ![cassette-block](https://github.com/EverestAPI/Resources/assets/49392266/e3bc7a44-5df9-4e06-9620-d57c23d3d563)
 
@@ -253,7 +253,7 @@ These rectangles make it so once a chaser enters through it, it will stop on its
 
 ### Cloud and Fragile Cloud
 
-The player can jump on these clouds, and if they press jump, they will get boosted even more. If they are fragile, they are pink, and a single bounce or jumping off will break it, giving dash back in both cases. Fragile Clouds reappear after 2.5 seconds. Regular clouds have a hitbox that is 32 pixels wide; small ones have a hitbox of 26 pixels.
+The player can jump on these clouds, and if they press jump, they will get boosted even more. If they are fragile, they are pink, and a single bounce or jumping off will break them, giving a dash back in both cases. Fragile Clouds reappear after 2.5 seconds. Regular clouds have a hitbox that is 32 pixels wide; small ones have a hitbox of 26 pixels.
 
 ![cloud](https://github.com/EverestAPI/Resources/assets/49392266/bc3f03a7-cb86-483d-bb81-de7f69b30246)
 ![fragile-cloud](https://github.com/EverestAPI/Resources/assets/49392266/524b3788-4935-4b05-86cc-77e801e52d71)
@@ -262,11 +262,11 @@ The player can jump on these clouds, and if they press jump, they will get boost
 
 There are 3 types of clutter blocks, each one with its Clutter Switch. Clutter Blocks on their own serve to block off paths or form platforms.
 
-Once a Clutter Switch is activated, all the clutter blocks tied to it will collect, clearing anything it was blocking. Clutter Switch presses remain until the chapter ends or is reset. If there isn't a Clutter Cabinet in the room, then activating a Clutter Switch will cause the game to crash.
+Once a Clutter Switch is activated, all the clutter blocks tied to it will collect, clearing anything it was blocking. Clutter Switch presses remain until the chapter ends or is reset. If there isn't a Clutter Cabinet in the room, activating a Clutter Switch will cause the game to crash.
 
 Clutter Cabinets are where all clutter blocks get sucked into once a Clutter Switch is activated.
 
-Clutter Doors are what is used to block the player off a path once a specific Clutter Switch has been activated. In the vanilla, Oshiro opens these up, but only opens the ones you haven't done yet.
+Clutter Doors block the player off a path once a specific Clutter Switch has been activated. In vanilla, Oshiro opens these up, but only the ones you haven't done yet.
 
 ![clutter-blocks](https://github.com/EverestAPI/Resources/assets/49392266/4623ff3f-8de8-4f4b-ae2e-20afd4978c4c)
 ![clutter-cabinet](https://github.com/EverestAPI/Resources/assets/49392266/b9a5b1d5-d4d8-4710-afb0-1faf3ee98d02)
@@ -275,11 +275,11 @@ Clutter Doors are what is used to block the player off a path once a specific Cl
 
 ### Condition Block
 
-These work in a way similar to [Exit Blocks](#exit-block), but they only become solid once their condition is met. These conditions can be linked to keys, strawberries, or buttons. The way the condition is set up is `room name:entity id`, and once the game recognizes the specific type of entity with the specified id in the specified room is collected, it becomes solid. In order to prevent softlocks, it's recommended the Condition Block extends over the transition, so it's not already solid when the player transitions, but rather, is inside it, which prevents it from closing until the player exits its hitbox.
+These work similarly to [Exit Blocks](#exit-block) but only become solid once their condition is met. These conditions can be linked to keys, strawberries, or buttons. The way the condition is set up is `room name:entity id`, and once the game recognizes the specific type of entity with the specified id in the specified room is collected, it becomes solid. To prevent softlocks, it's recommended that the Condition Block extends over the transition, so that it's not already solid when the player transitions but rather is inside it, preventing it from closing until the player exits its hitbox.
 
 ### Core Mode Toggle
 
-These double heart-shaped switches change the Core mode from Hot to Cold and/or vice versa. It can be set to only change to Cold, only change to Hot, or both. If it's set to only change to one, it'll disable if it is on that Core mode, even if set by another Switch. If set to both, it will be able to change between the two core modes back and forth, but it can only be used again after its 1 second cooldown has passed. All change the Core Mode immediately, changing all entities affected by Core mode. If "Persistent" is checked, deaths will not return the Core mode back to what it was originally, but rather stay the same.
+These double heart-shaped switches change the Core mode from Hot to Cold and/or vice versa. It can be set to only change to Cold, only change to Hot, or both. If it's set to only change to one, it'll disable if it is on that Core mode, even if set by another Switch. If set to both, it will be able to change between the two core modes back and forth, but it can only be used again after its 1-second cooldown has passed. All change the Core Mode immediately, changing all entities affected by Core mode. If "Persistent" is checked, deaths will not return the Core mode back to what it was originally, but rather stay the same.
 
 ![core-mode-toggle](https://github.com/EverestAPI/Resources/assets/49392266/dd789e0c-8289-45c2-81b0-6f9af91122b0)
 
@@ -289,7 +289,7 @@ Exactly the same as [Fake Walls](#fake-wall), except that it will not disappear 
 
 ### Crumble Block
 
-These platforms begin to crumble as soon as you interact with them (whether landing or grabbing). If you land on them, they disappear after 0.6 seconds (36 frames) or immediately after jumping, dashing, or sliding off. If you grab its side, it will always disappear after a timeout of 1 second, time during which you can still jump on or off it. They regenerate after 2 seconds.
+These platforms begin to crumble as soon as you interact with them (whether landing or grabbing). If you land on them, they disappear after 0.6 seconds (36 frames) or immediately after jumping, dashing, or sliding off. If you grab its side, it will always disappear after a timeout of 1 second, during which you can still jump on or off it. They regenerate after 2 seconds.
 
 ![crumble-block](https://github.com/EverestAPI/Resources/assets/49392266/0e8a3538-7d87-4b26-a797-c8cf0ddce596)
 
@@ -301,27 +301,27 @@ These blocks will crumble if a [Rumble](#rumble) trigger is activated that has n
 
 ### Crystal Heart
 
-The more serious collectibles. When the player touches it, they will bounce off and gives back dashes. Dashing into it or throwing a [Theo Crystal](#theo-crystal) at it will make it shatter, and the player will collect it after a short cutscene, after which the player is frozen in place and the Chapter's Crystal Heart Poem line appears on the screen. The player can still die during this collection cutscene, which will not count as having collected it.
+The more serious collectibles. When the player touches it, they will bounce off and restore dashes. Dashing into it or throwing a [Theo Crystal](#theo-crystal) at it will make it shatter, and the player will collect it after a short cutscene, after which the player is frozen in place and the Chapter's Crystal Heart Poem line appears on the screen. The player can still die during this collection cutscene, which will not count as having collected it.
 
 In the vanilla A-sides, Crystal Hearts are usually very hidden or hard to reach. In the vanilla B- and C-sides as well as Core, they are used as the chapter's end. The player can only collect one of them per side of a level, regardless of if there are more placed through the map. In the metadata menu, there is an option to make the collection of a Crystal Heart count as the chapter's end, similar to the Core or B/C-sides.
 
-If Fake is ticked, the Crystal Heart will appear gray, and will start the associated scene from Chapter 9 when collected. Shortly into the scene, the dialog ID specified by the Fake Heart Dialog parameter will play, and after that finishes, the heart graphic will shatter, and the dialog ID specified by the Keep Going Dialog parameter will play.
+If Fake is ticked, the Crystal Heart will appear gray and will start the associated scene from Chapter 9 when collected. Shortly into the scene, the dialog ID specified by the Fake Heart Dialog parameter will play, and after that finishes, the heart graphic will shatter, and the dialog ID specified by the Keep Going Dialog parameter will play.
 
 ![crystal-heart](https://github.com/EverestAPI/Resources/assets/49392266/d8336ed1-677b-47cb-97b2-7fd0c17e4f24)
 
 ### Crystal Spinner / Dust Bunny
 
-These are one of the most common obstacles used, especially from Celestial Resort through Farewell. Their hitboxes look like [this :link:](https://github.com/EverestAPI/Resources/assets/52103563/86ea4472-77f4-4d74-8c40-1a77e72e06c0): they have a main, circular hitbox in the middle that's slightly smaller than the sprite, and a second, rectangular hitbox of 4 pixels of height and 16 of length, across the center.
+These are some of the most common obstacles used, especially from Celestial Resort through Farewell. Their hitboxes look like [this :link:](https://github.com/EverestAPI/Resources/assets/52103563/86ea4472-77f4-4d74-8c40-1a77e72e06c0): they have a main, circular hitbox in the middle that's slightly smaller than the sprite, and a second, rectangular hitbox of 4 pixels of height and 16 of length, across the center.
 
 If 2 Spinners are set close enough, they will connect visually by covering the space between them with special Background sprites which have no hitbox. Their colors can vary, but all their hitboxes are the same, including Dust spinners. Optimal spinner placement is using the grid. It is often preferred that spinners never overlap unless necessary.
 
-If two spinners placed one above the other with grid alignment, the space between the two spinners is just enough (4 pixels) for a player to demodash between the two. If "Attach to solid" is marked, it will move with other moving entities if any. If there is a regular spinner and another next to it with attached marked, they will not connect.
+If two spinners are placed one above the other with grid alignment, the space between the two spinners is just enough (4 pixels) for a player to demodash between the two. If "Attach to solid" is marked, it will move with other moving entities, if any. If there is a regular spinner and another next to it with attached marked, they will not connect.
 
 ![dust-bunnies](https://github.com/EverestAPI/Resources/assets/49392266/fe0bbacd-8797-44d9-8631-38650ce11733)
 
 ### Dash Block
 
-Blocks that break with a dash or other special conditions. The entities or conditions that can break one are: a player's dash, moving [Kevin](#kevin--crush-block) blocks, falling [Falling Blocks](#falling-block), or the player whilst inside of a [Booster](#booster-green--red) of either color.
+Blocks that break with a dash or other special conditions. The entities or conditions that can break one are: a player's dash, moving [Kevin](#kevin--crush-block) blocks, falling [Falling Blocks](#falling-block), or the player while inside of a [Booster](#booster-green--red) of either color.
 
 If "Can Dash" is disabled, the player's dash can't break the block anymore, but everything else can. Marking "Permanent" means that the block will remain broken once destroyed, even after a respawn; having it unmarked will make the block reappear after every respawn. "Blending" means that, if it is in contact with Foreground tiles, it will appear to be part of the wall.
 
@@ -337,7 +337,7 @@ These switches activate once the player dashes into it, or is activated by a [Th
 
 These are the Blocks that appear all throughout Old Site/Summit 1000M. Although their outlines appear to be moving and flowing, their hitboxes are always the same. They are solid, so the player can climb on and walk on them. When the player dashes into it, they go through in whichever direction they entered until they come out through the other side. The player can go through Foreground tiles in this state, but if they collide with a hitbox that kills, they will still die, and if there are solid tiles where the player comes out, they will be "crushed" and die (unless it's another dream block, in which case they will keep going).
 
-If the player holds the opposite direction they are going and hold grab, when they come out of the block, they will hold onto it (assuming there aren't spikes on the other side), unless it is only one tile wide and the player was dashing horizontally, in which case they will not grab. The player can jump out of dream blocks, and they can also hyper out of them, which consumes the player's dash.
+If the player holds the opposite direction they are moving and hold grab, when they come out of the block, they will hold onto it (if there are no spikes on the other side), unless it is only one tile wide and the player was dashing horizontally, in which case they will not grab. The player can jump out of dream blocks, and they can also hyper out of them, which consumes the player's dash.
 
 Dream Blocks can be noded, and, if so, the Dream Block will follow the node and move back and forth slowly. Marking "Fast moving" will make it move faster. Marking "One use" will make the Dream Block disappear after the player comes out of it, but since this disappearing lacks an animation, it is rarely used. Setting the inventory to OldSite will freeze the Dream Blocks when the chapter starts, a state during which they can't be dashed through and don't move. They will unfreeze when the player activates a Dream Mirror or a trigger that changes the player's inventory.
 
@@ -361,21 +361,21 @@ These entities appear to be solid walls from afar but have no solid hitbox. Once
 
 ### Falling Block
 
-These blocks, as their name implies, fall upon interaction. If you land on top or hold on to its side, it falls after 0.6 seconds (36 frames), and if you let go or fall off, it falls immediately with a speed of 160 pps. They can break [Dash Blocks](#dash-block), and keep falling until offscreen, or until they collide with Foreground tiles or other solid entities. If what they landed on moves or falls from under them, they will continue falling. One can also disable "climb fall" so that it can only by activated from the top or other entities such as [Kevins](#kevin--crush-block). It can also be used for [Badeline Boss](#badeline-boss), where they fall only after Badeline is hit in a specified node.
+These blocks, as their name implies, fall upon interaction. If you land on top or hold on to its side, it falls after 0.6 seconds (36 frames), and if you let go or fall off, it falls immediately with a speed of 160 pps. They can break [Dash Blocks](#dash-block), and keep falling until offscreen or until they collide with Foreground tiles or other solid entities. If what they landed on moves or falls from under them, they will continue falling. One can also disable "climb fall" so that it can only be activated from the top or other entities such as [Kevins](#kevin--crush-block). It can also be used for [Badeline Boss](#badeline-boss), where they fall only after Badeline is hit in a specified node.
 
 ![falling-block](https://github.com/EverestAPI/Resources/assets/49392266/1b9ff6d6-792f-4b97-8445-ed28fcc546a6)
 
 ### Feather
 
-Once the player touches it, they will enter a state where the player will stay in continuous movement until it times out after 2 seconds or the player lands, grabs a wall, dashes out, or dies; touching another one resets the timer. After being collected, it reappears after 3 seconds. The feather is considered one of the hardest mechanics to control consistently (at least for players without much experience) because they take analog inputs for movement. Their movement is influenced by wind.
+Once the player touches it, they will enter a state where the player will stay in continuous movement until it times out after 2 seconds or the player lands, grabs a wall, dashes out, or dies; touching another one resets the timer. After being collected, it reappears after 3 seconds. Feathers are considered one of the hardest mechanics to control consistently (at least for players without much experience) because they take analog inputs for movement. Their movement is influenced by wind.
 
-If shielded, they become enclosed in a bubble, which the player can bounce on, which refills dash, or can dash against to break the shield, and grab the feather. If "One Use" is marked, it will not reappear once it's been used.
+If shielded, they become enclosed in a bubble, which the player can bounce on and refill the dash, or can dash against to break the shield and grab the feather. If "One Use" is marked, it will not reappear once used.
 
 ![feather](https://github.com/EverestAPI/Resources/assets/49392266/93c33286-34b7-4c6e-b48d-e673e392a93c)
 
 ### Fire Barrier / Ice Block
 
-These entities become active depending on the Core mode. Fire Barriers appear if the Core mode is set to Hot, while Ice Blocks appear while it's set to Cold. They kill the player on all sides, but they have a solid hitbox inside of their killbox, meaning the player can perform wall jumps or even wallbounces off of it (as long as they are around 1-3 pixels away from the block).
+These entities become active depending on the Core mode. Fire Barriers appear if the Core mode is set to Hot, while Ice Blocks appear if it's set to Cold. They kill the player on all sides, but they have a solid hitbox inside of their killbox, meaning the player can perform wall jumps or even wallbounces off of it (as long as they are around 1-3 pixels away from the block).
 
 ![fire-barrier](https://github.com/EverestAPI/Resources/assets/49392266/264069d6-f563-4a60-b125-d7133468eed3)
 ![ice-block](https://github.com/EverestAPI/Resources/assets/49392266/a0c3a99b-f161-4109-935d-13dfc3793cb1)
@@ -403,15 +403,15 @@ Unused in vanilla Celeste, these blocks sport a wobbling starry texture and have
 
 ### Golden Block
 
-Unused in vanilla Celeste. Originally designated for the Farewell [Golden Strawberry](#golden-strawberry), but have been relegated in favor of the final [Badeline Boost](#badeline-boost) golden room. They slide into place from the bottom, if Madeline carries a [Golden Strawberry](#golden-strawberry) and is closer than 80 pixels from their left side. They sink when stood upon, similarly to Starjump Blocks.
+Unused in vanilla Celeste. Originally designated for the Farewell [Golden Strawberry](#golden-strawberry), but have been relegated in favor of the final [Badeline Boost](#badeline-boost) golden room. They slide into place from the bottom if Madeline carries a [Golden Strawberry](#golden-strawberry) and is closer than 80 pixels from their left side. They sink when stood upon, similarly to Starjump Blocks.
 
 ![golden-block](https://github.com/EverestAPI/Resources/assets/49392266/84f3ec7f-34f5-41f9-8998-be942d7feb06)
 
 ### Golden Strawberry
 
-These work almost the same as strawberries in the sense of being useless collectibles. However, these ones are usually located above the player when the chapter starts (given they have previously cleared it at least once before), and can only be collected with a [Golden Strawberry Collection](#golden-berry-collection) trigger, usually found at the end of a level. If the player dies with one, they will be returned to where the strawberry was collected, resetting the level timer if it was placed in the first room.
+These work almost the same as strawberries in the sense of being useless collectibles. However, these ones are usually located above the player when the chapter starts (given they have previously cleared it at least once before). They can only be collected with a [Golden Strawberry Collection](#golden-berry-collection) trigger, usually found at the end of a level. If the player dies with one, they will be returned to where the strawberry was collected, resetting the level timer if placed in the first room.
 
-If Winged, it will try to fly away when the player dashes, like regular strawberries. If it's Winged No Dash, the golden strawberry will only spawn if the player hasn't dashed at all during the entire level. If used, it's typically found at the end of a level, like in vanilla Forsaken City A.
+If Winged, it will try to fly away when the player dashes, like regular winged strawberries. If it's Winged No Dash, the golden strawberry will only spawn if the player hasn't dashed at all during the entire level. If used, it's typically found at the end of a level, like in vanilla Forsaken City A-Side.
 
 ![golden-strawberry](https://github.com/EverestAPI/Resources/assets/49392266/a21b49e9-a188-4cc6-abe3-a640de567397)
 
@@ -423,7 +423,7 @@ Hanging lamps from Old Site. They sway a bit when dashed through.
 
 ### Heart Door
 
-These are the gates blocking progress into Chapter 8, its B- and C-side, and the latter two thirds of Chapter 9. The Requires parameter determines the number of [Crystal Hearts](#crystal-heart) the player needs to have collected to open the gate. If Start Hidden is ticked, the gate will be hidden at first, and come crashing down when the player gets within 12 tiles of it horizontally. The falling Heart Door will destroy any [Dash Blocks](#dash-block) in its way, and is the only thing that can kill the player in Assist Mode.
+These are the gates blocking progress into Chapter 8, its B- and C-side, and the latter two-thirds of Chapter 9. The Requires parameter determines the number of [Crystal Hearts](#crystal-heart) the player needs to have collected to open the gate. If Start Hidden is ticked, the gate will be hidden at first, and come crashing down when the player gets within 12 tiles of it horizontally. The falling Heart Door will destroy any [Dash Blocks](#dash-block) in its way, and is the only thing that can kill the player in Assist Mode.
 
 ![heart-gate](https://github.com/EverestAPI/Resources/assets/49392266/442f7690-7065-491c-bac2-2cfe7761db13)
 
@@ -445,7 +445,7 @@ Just what they sound like: they block the player, as they are solid, but they ar
 
 ### Jellyfish
 
-Jellyfish are carryable in the same way as [Theo Crystals](#theo-crystal), but are much floatier, allowing Madeline to slowly glide downwards while holding one. The downward speed can be slightly decreased by holding up, and increased by holding down. Like Theo Crystals, Jellyfish can activate [Touch Switches](#touch-switch) and [Dash Switches](#dash-switch), and if dashed into, they give a noticeable boost in the dash direction. If upward wind is present, the jellyfish will float upwards by default, even when Madeline is holding one. If Tutorial is ticked, the jellyfish will display a tutorial box showing how to hold it, and if Bubble is ticked, it will spawn on a fragile lace platform and will not fall down until Madeline grabs it. Finally, if a Jellyfish touches a [Seeker Barrier](#seeker-barrier), it will disintegrate, not respawning until the room is reset.
+Jellyfish are carryable like [Theo Crystals](#theo-crystal) but are much floatier, allowing Madeline to slowly glide downwards while holding one. The downward speed can be slightly decreased by holding up and increased by holding down. Like Theo Crystals, Jellyfish can activate [Touch Switches](#touch-switch) and [Dash Switches](#dash-switch), and if dashed into, they give a noticeable boost in the dash direction. If upwards wind is present, the jellyfish will float upwards by default, even when Madeline is holding one. If Tutorial is ticked, the jellyfish will display a tutorial box showing how to hold it, and if Bubble is ticked, it will spawn on a fragile lace platform and will not fall down until Madeline grabs it. Finally, if a Jellyfish touches a [Seeker Barrier](#seeker-barrier), it will disintegrate, not respawning until the room is reset.
 
 ![jellyfish](https://github.com/EverestAPI/Resources/assets/49392266/35224ad0-0214-4df4-8884-0d343b072f1a)
 
@@ -457,15 +457,15 @@ These platforms found throughout the game enable the player to cross through its
 
 ### Kevin / Crush Block
 
-Even though the code calls them Crush Blocks, everyone calls them Kevins in honor to Kevin from PowerupAudio, who provided the sounds used when they activate. Kevins can have one, or both of the two axes of movement active. If the player dashes into one of Kevin's active axes, he will start moving in that direction at 240 pps indefinitely, breaking [Dash Blocks](#dash-block) and ignoring [Spinners](#crystal-spinner--dust-bunny), until it collides with something solid. If the Kevin collides with a [Falling Block](#falling-block), it will fall. Once it stops, it will attempt to return to its original position following the same path it took to get there. His movement can be interrupted at any point by hitting another of his not already active "enabled" axes or sides, and it will move on that direction.
+Even though the code calls them Crush Blocks, everyone calls them Kevins in honor of Kevin from PowerupAudio, who provided the sounds used when they activate. Kevins can have one or both of the two axes of movement active. If the player dashes into one of Kevin's active axes, it will start moving in that direction at 240 pps indefinitely, breaking [Dash Blocks](#dash-block) and ignoring [Spinners](#crystal-spinner--dust-bunny) until it collides with something solid. If the Kevin collides with a [Falling Block](#falling-block), it will fall. Once it stops, it will attempt to return to its original position following the same path it took to get there. His movement can be interrupted at any point by hitting another of his not already active "enabled" axes or sides, and it will move in that direction.
 
-If "Chillout" is marked, Kevin will start moving upon activation, but once it closes into the nearest solid object, it will start decelerating and will come to a stop, and will remain there; its movement cannot be interrupted. If a Chillout Kevin is longer than 6 tiles in any direction, the game considers it "giant" and becomes hardcoded to only move right, regardless of whether both axes are enabled.
+If "Chillout" is marked, Kevin will start moving upon activation, but once it approaches the nearest solid object, it will start decelerating, stop, and remain there; its movement cannot be interrupted. If a Chillout Kevin is longer than 6 tiles in any direction, the game considers it "giant" and it becomes hardcoded to only move right, regardless of whether both axes are enabled.
 
 ![kevin](https://github.com/EverestAPI/Resources/assets/49392266/4e518910-e594-488b-91d8-6d9fa6059090)
 
 ### Key
 
-Once you collect one, it will remain with you unless you use it, even if you die. They serve no other purpose than open a [Lock Block](#lock-block).
+Once you collect one, it will remain with you unless you use it, even if you die. They can only open a [Lock Block](#lock-block).
 
 ![key](https://github.com/EverestAPI/Resources/assets/49392266/7b5b2bb1-f112-4632-8066-a9270cbf9a91)
 
@@ -477,21 +477,21 @@ Lightning is a hazard with a completely solid hitbox, as opposed to that of [Cry
 
 ### Lightning Breaker Box
 
-When dashed into twice, these boxes will vanish and kill any [Lightning](#lightning) entities present in the room. The first hit will not refresh the player's dash, but the second hit will. The Music and Music Progress parameters are used to modify the music when the breaker box is destroyed, and when the Flag box is ticked, the breaker box will activate the lightning disabling flag when destroyed, permanently removing any lightning entities from the map that don't have the Per Level box ticked. Finally, if Flip X is ticked, the sprite of the breaker box will be flipped horizontally.
+When dashed into twice, these boxes will vanish and kill any [Lightning](#lightning) entities in the room. The first hit will not refresh the player's dash, but the second hit will. The Music and Music Progress parameters are used to modify the music when the breaker box is destroyed. When the Flag box is ticked, the breaker box will activate the lightning disabling flag when destroyed, permanently removing any lightning entities from the map that don't have the Per Level box ticked. Finally, if Flip X is ticked, the sprite of the breaker box will be flipped horizontally.
 
 ![lightning-breaker-box](https://github.com/EverestAPI/Resources/assets/49392266/d2ee008e-340a-4f2e-a918-e19e8600e9ed)
 
 ### Lock Block
 
-These doors can only be opened with a Key, once you get close enough. Once it's opened, it will remain that way, even if you die.
+These doors can only be opened with a Key and will open once you get close enough. Once it's opened, it will remain that way, even if you die.
 
 ![lock-block](https://github.com/EverestAPI/Resources/assets/49392266/bfac7f2a-443d-4720-9f24-86cf0301288c)
 
 ### Move Block
 
-These blocks start moving in the direction their middle arrow states with a speed of 60 pps. They move at a constant speed. If "Fast Moving" is true, they will instead move at 75 pps. If set to "Steerable", one or two of its sides (those perpendicular to the arrow) can be grabbed or stood on and that way the player can somewhat direct the block (the player can move the block sideways while going up or down, or up and down when going sideways) by using the player's directional inputs.
+These blocks start moving in the direction their middle arrow states with a speed of 60 pps. They move at a constant speed. If "Fast Moving" is true, they will instead move at 75 pps. If set to "Steerable", one or two of its sides (those perpendicular to the arrow) can be grabbed or stood on, allowing the player can somewhat direct the block (the player can move the block sideways while going up or down, or up and down when going sideways) by using the directional inputs.
 
-If it hits a solid object, the player has 9 frames to steer it away in order to keep it going; otherwise, it will collapse after 12 frames. After they collapse, they regenerate at their original position after 3 seconds.
+If it hits a solid object, the player has 9 frames to steer it away to keep it going; otherwise, it will collapse after 12 frames. After they collapse, they regenerate at their original position after 3 seconds.
 
 ![move-block](https://github.com/EverestAPI/Resources/assets/49392266/ec75c747-87ea-4fe7-b938-2e4b989de9b6)
 
@@ -503,20 +503,20 @@ These blocks move from their original position to their node and back upon being
 
 ### Moving or Spinning Blade, Dust Bunny and Star
 
-They follow across a set path, whether it be circular or a straight line back and forth. Their hitbox is the same as that of a spinner, except circular ones lack the second rectangular hitbox. If the center of a circular moving blade is inside of a moving entity, the spinning blade will move with it. Setting to "Dust" or "Star" will only change its appearance.
+They follow across a set path, whether it be circular or a straight line back and forth. Their hitbox is the same as that of a spinner, except circular ones lack the second rectangular hitbox. If the center of a circular moving blade is inside a moving entity, the spinning blade will move with it. Setting to "Dust" or "Star" will only change its appearance.
 
 ![moving-dust-bunny](https://github.com/EverestAPI/Resources/assets/49392266/cd14fc4a-8659-41d6-9579-732ca6354955)
 ![rotating-dust-bunny](https://github.com/EverestAPI/Resources/assets/49392266/5faff606-e9cf-4f5c-b87a-447af988d4dc)
 
 ### Moving Platform
 
-These platforms move back and forth between its original position and its node, within regular intervals. Standing on it will not change its speed, but it will make it sink around 2 pixels.
+These platforms move back and forth between its original position and its node, at regular intervals. Standing on it will not change its speed, but it will make it sink around 2 pixels.
 
 ![moving-platform](https://github.com/EverestAPI/Resources/assets/49392266/4662d43a-6c71-488a-bd7d-840fa19f1950)
 
 ### Oshiro Boss
 
-Activated through a trigger, Oshiro spawns on the left side of the screen, and follows the player across the vertical axis. After a period of time (set), it will lock, and charge forwards. During this time, it has a hitbox that kills, but the player can jump on his head, which will immediately neutralize him, and will give a dash back. After it goes offscreen, either after a charge or a jump on top, it will reappear.
+Activated through a trigger, Oshiro spawns on the left side of the screen and follows the player across the vertical axis. After a set period of time, it will lock and charge forwards. During this time, it has a lethal hitbox, but the player can jump on his head, which will immediately neutralize him, and will give a dash back. After it goes offscreen, either after a charge or a jump on top, it will reappear.
 
 In A-sides, there is a pattern for how long it takes to lock and charge after respawning: 1 second, 2 seconds, 3 seconds, 2 seconds, 3 seconds. In B-sides and C-sides, it is always 1 second.
 
@@ -532,13 +532,13 @@ The current spawn point will not automatically update without a transition or tr
 
 ### Pufferfish
 
-Pufferfish are launching entities that can be bounced on from above to send them downward by about 8 tiles, and can be bounced upwards/sideways by springs. Additionally, if the player enters the marked radius around the bottom half of the pufferfish, it will explode, launching them away from it, and will then respawn after 2.5 seconds. Similarly to [Bumpers](#bumper), the player will be boosted further if they hold the direction they'll be launched in when the pufferfish explodes. If the Right parameter is ticked, the pufferfish will face to the right, but this is only a visual change.
+Pufferfish are launching entities that can be bounced on from above to send them downward by about 8 tiles and can be bounced upwards/sideways by springs. Additionally, if the player enters the marked radius around the bottom half of the pufferfish, it will explode, launching them away from it, and then will respawn after 2.5 seconds. Similarly to [Bumpers](#bumper), the player will be boosted further if they hold the direction they'll be launched in when the pufferfish explodes. If the Right parameter is ticked, the pufferfish will face to the right, but this is only a visual change.
 
 ![pufferfish](https://github.com/EverestAPI/Resources/assets/49392266/e408958a-cedf-459b-8eb7-203a6b7e2f14)
 
 ### Refill
 
-These crystals refill the player's dash and stamina. If you run out of stamina while still having your dash and touch one, you'll use it, and refill only your stamina. If you dash through one or touch it after having dashed, you'll refill stamina and dash. If you have two dashes, only using one dash will still consume the refill, and using both dashes will refill both dashes, unless the second dash is a temporary one from a two-dash refill. Marking "One Use" will make it not reappear after being used until a respawn or a screen transition. Marking "Two Dash" will give Madeline a one-use second dash upon collection. They respawn after 2.5 seconds.
+These crystals refill the player's dash and stamina. If you run out of stamina while still having your dash and touch one, you'll use it, refilling the stamina. If you dash through one or touch it after having dashed, you'll refill your stamina and dash. If you have two dashes, only using one dash will still consume the refill, and using both dashes will refill both dashes, unless the second dash is temporary from a two-dash refill. Marking "One Use" will make it not reappear after being used until a respawn or a screen transition. Marking "Two Dash" will give Madeline a one-use second dash upon collection. They respawn after 2.5 seconds.
 
 ![refill](https://github.com/EverestAPI/Resources/assets/49392266/98261548-90e6-4989-9006-986281adb085)
 ![double-refill](https://github.com/EverestAPI/Resources/assets/49392266/9a050339-c8ac-4b54-b933-e60938a53b44)
@@ -553,21 +553,21 @@ If the camera ever pans upwards, the lava will continue rising offscreen. If the
 
 ### Sandwich Lava / Ice
 
-If set to a screen, Lava will appear on the bottom and the top of the screen. The top and the bottom will rise at the same pace as regular rising lava. If the Core mode is set to Cold, the lava will freeze over, and will start descending at a similar pace as rising Ice, but downwards. This basically forces the player to keep moving forward and activating the different [Core Mode Toggles](#core-mode-toggle) to avoid the lava rising too high or ice sinking too low.
+If set to a screen, Lava will appear on the bottom and the top of the screen. The top and the bottom will rise at the same pace as regular rising lava. If the Core mode is set to Cold, the lava will freeze over, and will start descending at a similar pace as rising Ice, but downwards. This forces the player to keep moving forward and activating the different [Core Mode Toggles](#core-mode-toggle) to avoid the lava rising too high or ice sinking too low.
 
 ![sandwich-ice](https://github.com/EverestAPI/Resources/assets/49392266/2f0cffa1-0965-452b-8b15-a04eaba9e8d7)
 
 ### Seeker
 
-The monsters from the mirror. Once they spot the player, they will lock in and charge in. It usually charges in a straight line, but it can curve out if the player moves. If a charging Seeker collides with a [Temple Cracked Block](#temple-cracked-block), it will break. Seekers can also collect [Touch Switches](#touch-switch). A Seeker will ignore the player if it is inside of a [Seeker Barrier](#seeker-barrier), which Seekers can't cross.
+The monsters from the mirror. Once they spot the player, they will lock in and charge in. It usually charges in a straight line but can curve out if the player moves. If a charging Seeker collides with a [Temple Cracked Block](#temple-cracked-block), it will break. Seekers can also collect [Touch Switches](#touch-switch). A Seeker will ignore the player if it is inside a [Seeker Barrier](#seeker-barrier), which Seekers can't cross.
 
-The player can jump on top of these Seekers, which makes them fall some distance, change appearance and become intangible for about 2.65 seconds, after which it returns to normal with a short shockwave which can break nearby [Temple Cracked Blocks](#temple-cracked-block), propel [Theo Crystals](#theo-crystal), and give a momentum boost to the player. It can be killed by crushing it (but it respawns if the player dies or leaves the screen). If it ever loses sight of the player, it will return to its original position.
+The player can jump on top of these Seekers, which makes them fall some distance, change appearance, and become intangible for about 2.65 seconds, after which they return to normal with a short shockwave that can break nearby [Temple Cracked Blocks](#temple-cracked-block), propel [Theo Crystals](#theo-crystal), and give a momentum boost to the player. It can be killed by crushing it (but it respawns if the player dies or leaves the screen). If it ever loses sight of the player, it will return to its original position.
 
 ![seeker](https://github.com/EverestAPI/Resources/assets/49392266/c982c2d4-a935-43e2-82ab-cbac1b00a387)
 
 ### Seeker Barrier
 
-These translucent barriers have a fluid outline but their hitboxes are even. If two or more Seeker Barriers are next to each other they will "merge". As it blocks Seekers from moving through them, it creates safe places for the player. If a Seeker is placed inside of a Seeker Barrier, it will be completely immobile, but it can still be jumped on. Seeker Barriers also cause [Jellyfish](#jellyfish) to disintegrate upon touching it.
+These translucent barriers have a fluid outline, but their hitboxes are even. If two or more Seeker Barriers are next to each other, they will "merge". As it blocks Seekers from moving through them, it creates safe places for the player. If a Seeker is placed inside a Seeker Barrier, it will be completely immobile, but it can still be jumped on. Seeker Barriers also cause [Jellyfish](#jellyfish) to disintegrate upon touching it.
 
 The camera can pan sideways without a problem, but if the camera pans upwards, the lava/ice will stick to the camera, as it's not programmed to scroll vertically. All screens of the Core in the vanilla game that use this have a screen height of 23 tiles, the default.
 
@@ -575,13 +575,13 @@ The camera can pan sideways without a problem, but if the camera pans upwards, t
 
 ### Sinking Platform
 
-These platforms will begin to fall as soon as you stand on one. Jump or fall off and it will rise until it reaches its original position or until activated again. If you land and immediately jump off of one while it is rising, you will gain extra vertical momentum.
+These platforms will begin to fall as soon as you stand on one. When you jump or fall off, it will rise until it reaches its original position or until activated again. If you land and immediately jump off of one while it is rising, you will gain extra vertical momentum.
 
 ![sinking-platform](https://github.com/EverestAPI/Resources/assets/49392266/1838ca67-9679-411c-8224-5af82afb7611)
 
 ### Snowball
 
-The ~~infuriating~~ obstacles of the last subchapter of Golden Ridge, Cliff Face. They're enabled by entering the [Snowballs](#snowballs--wind-attack) trigger. They spawn 10 pixels past the right edge of the screen, unless Madeline is 64 pixels before the right edge of the screen. They kill the player upon contact, unless the player jumps on top of them; this will destroy the snowball and let Madeline bounce off it.
+The ~~infuriating~~ obstacles of the last subchapter of Golden Ridge, Cliff Face. They're enabled by entering the [Snowballs](#snowballs--wind-attack) trigger. They spawn 10 pixels past the right edge of the screen, unless Madeline is 64 pixels before the right edge of the screen. They kill the player upon contact unless the player jumps on top of them; this will destroy the snowball and let Madeline bounce off it.
 
 ![snowball](https://github.com/EverestAPI/Resources/assets/49392266/430ba548-cc5b-427a-b1e1-0d1c64a1eca8)
 
@@ -607,7 +607,7 @@ Apart from looking cool, they sink a little if you stand on them, unless "Sinks"
 
 Your regular fun but useless collectibles. If winged, it flies upward on dash, but it can still be collected while it is flying away. After grabbing a strawberry, you have to land on "safe ground" (FG tiles, most stationary solid objects, or water) for at least 9 frames to collect it.
 
-If you add nodes to them, strawberry seeds will appear. If you touch the ground for more than 9 frames, or jump or dash while on the ground, you will lose any seeds you are carrying. (You can, however, touch the ground and then walk off within 9 frames to keep them.) If all seeds are collected together, the strawberry itself will appear, and remain until collected, even if the player dies.
+If you add nodes to them, strawberry seeds will appear. If you touch the ground for more than 9 frames, or jump or dash while on the ground, you will lose any seeds you are carrying. (However, you can touch the ground and then walk off within 9 frames to keep them.) If all seeds are collected together, the strawberry itself will appear and remain until collected, even if the player dies.
 
 If Moon is ticked, it will become the secret Moon Berry from Chapter 9. However, this won't work with winged or noded strawberries.
 
@@ -627,13 +627,13 @@ This entity manages the Summit launch cutscenes; when Madeline passes through it
 
 ### Summit Checkpoint
 
-In essence, they are glorified mid-screen spawn point markers. Once the player is standing near it, it'll trigger a change of spawn point, so one needs to place spawn points near each one. Two Checkpoints can have the same number, but it has no purpose unless branching paths exist. The number set on their configuration window is what shows in-game. It is recommended to only use these when it is not possible to backtrack, since they can only be activated once.
+In essence, they are glorified mid-screen spawn point markers. Once the player is standing near it, it'll trigger a change of spawn point, so one needs to place spawn points near each one. Two Checkpoints can have the same number, but it has no purpose unless branching paths exist. The number set on their configuration window is what shows in-game. It is recommended to use these only when it should not be possible to backtrack, since they can only be activated once.
 
 ![summit-checkpoint](https://github.com/EverestAPI/Resources/assets/49392266/924652fa-1fa5-4c91-bc8d-93a453d6aaac)
 
 ### Swap Block
 
-These blocks move from their original position to their node when the player uses their dash. It moves with a speed of 360 pps. It has a timeout of 0.8 seconds, and once it completes this timeout, it will return to its original position (regardless of if it reaches its node or not). Dashing again resets this timeout. If the node of a given swap block is too far away, it's possible that it times out before it reaches the node, meaning it won't reach it unless the player dashes again, resetting the timeout and giving the block time to reach it.
+These blocks move from their original position to their node when the player uses their dash. It moves with a speed of 360 pps. It has a timeout of 0.8 seconds, and once it completes this timeout, it will return to its original position (regardless of whether it reaches its node or not). Dashing again resets this timeout. If the node of a given swap block is too far away, it may time out before it reaches the node, meaning it won't reach it unless the player dashes again, resetting the timeout and giving the block time to reach it.
 
 ![swap-block](https://github.com/EverestAPI/Resources/assets/49392266/a4353c74-f54b-4798-b3d2-898bd0c37c3b)
 
@@ -651,13 +651,13 @@ These red blocks can only be broken if a [Seeker](#seeker) dashes into it. If co
 
 ### Temple Gate
 
-These gates have different modes, all which act slightly different. Closebehind makes the Temple Gate close once the player is to the right of it, and remains closed even after respawns. CloseBehindAlways close the gate once the player is on the right side, but it opens on respawns. NearestSwitch opens when the nearest [Dash Switch](#dash-switch) is activated. TouchSwitches opens when all [Touch Switches](#touch-switch) have been collected (combined with Persistent, it will remain open even after respawns). HoldingTheo turns it yellowish and only opens if a Theo Crystal is near it, and it will close if the [Theo Crystal](#theo-crystal) is far from it, which is usually used to prevent the player from reaching the end of a screen without the [Theo Crystal](#theo-crystal) (which the game really dislikes).
+These gates have different modes, all of which act slightly differently. Closebehind makes the Temple Gate close once the player is to the right of it, and remains closed even after respawns. CloseBehindAlways close the gate once the player is on the right side, but it opens on respawns. NearestSwitch opens when the nearest [Dash Switch](#dash-switch) is activated. TouchSwitches opens when all [Touch Switches](#touch-switch) have been collected (combined with Persistent, it will remain open even after respawns). HoldingTheo turns it yellowish and only opens if a Theo Crystal is near it, and it will close if the [Theo Crystal](#theo-crystal) is far from it, which is usually used to prevent the player from reaching the end of a screen without the [Theo Crystal](#theo-crystal) (which the game really dislikes).
 
 ![temple-gate](https://github.com/EverestAPI/Resources/assets/49392266/5f86bb34-79ad-48e8-b8c3-7fe1ed378b30)
 
 ### Theo Crystal
 
-The result of Theo entering the mirror, showing how he feels, frozen in place. The player must carry the crystal to the end of the room in order to proceed. Theo is invulnerable to [Seekers](#seeker) (which will merely bounce off), [Spikes](#spikes) and [Spinners](#crystal-spinner--dust-bunny) while inside this Crystal. However, if he falls offscreen or is crushed, he dies, which in turn kills the player as well. While holding the Crystal, the player loses the ability to climb up or hold on walls. Theo can also collect [Touch Switches](#touch-switch), press [Dash Switches](#dash-switch), and open HoldingTheo [Temple Gates](#temple-gate).
+The result of Theo entering the mirror, showing how he feels, frozen in place. The player must carry the crystal to the end of the room to proceed. Theo is invulnerable to [Seekers](#seeker) (which will merely bounce off), [Spikes](#spikes) and [Spinners](#crystal-spinner--dust-bunny) while inside this Crystal. However, if he falls offscreen or is crushed, he dies, which in turn kills the player as well. While holding the Crystal, the player loses the ability to climb up or hold on walls. Theo can also collect [Touch Switches](#touch-switch), press [Dash Switches](#dash-switch), and open HoldingTheo [Temple Gates](#temple-gate).
 
 ![theo-crystal](https://github.com/EverestAPI/Resources/assets/49392266/ec671502-93b2-4398-8fe2-ab8e643aea27)
 
@@ -669,7 +669,7 @@ These Switches are activated by simply touching them or getting near enough. If 
 
 ### Trigger Spikes / Dust
 
-A surface covered with trigger spikes will become deadly after the player has touched it. At first, it's harmless, but if the player touches it, it gets covered in spikes or dust once the player leaves its hitbox. It is safe as long as the player is standing inside of it, however, since it is not on a timer.
+A surface covered with trigger spikes will become deadly after the player has touched it. At first, it's harmless, but if the player touches it, it gets covered in spikes or dust once the player leaves its hitbox. It is safe as long as the player is standing inside it because it is not on a timer.
 
 ![trigger-dust](https://github.com/EverestAPI/Resources/assets/49392266/7c127fc2-48ad-41ad-a7da-9504a39ea241)
 
@@ -684,7 +684,7 @@ When the Core mode is set to Cold, or the entity has "Not Core Mode" set, it wil
 
 ### Water
 
-Though its outline is dynamic, it has an even hitbox. While swimming, the player will ignore all gravity and any other kind of acceleration, all directional inputs having the same speed. If you dash while swimming, you'll immediately refill, even if you dash and exit the water, unless the water is one tile deep. There is no air gauge, so you can stay underwater indefinitely. It ignores gravity, so any water placed in the air will stay there.
+Though its outline is dynamic, it has an even hitbox. While swimming, the player will ignore all gravity and any other kind of acceleration, with all directional inputs having the same speed. If you dash while swimming, you'll immediately refill, even if you dash and exit the water, unless the water is one tile deep. There is no air gauge, so you can stay underwater indefinitely. It ignores gravity, so any water placed in the air will stay there.
 
 ![water](https://github.com/EverestAPI/Resources/assets/49392266/18d347c2-6c3a-4832-b423-89295dffb7ba)
 
@@ -708,7 +708,7 @@ Activated by triggers, it pushes the player in the opposite direction depending 
   * Normal: switches every 3 seconds.
   * Fast: switches every 2 seconds.
 * **Alternating:** always uses 40 pps (normal).
-  * Blow wind for 3 seconds with 2 second pauses, switching between left and right after each pause.
+  * Blow wind for 3 seconds with 2-second pauses, switching between left and right after each pause.
 * **LeftGemsOnly:** blows left at 40 pps (normal) if the player is holding strawberry seeds
 
 ![wind](https://github.com/EverestAPI/Resources/assets/49392266/2423552a-9a1e-46b4-9e2b-e3292d761b4f)
@@ -731,7 +731,7 @@ This trigger forces the camera to move a certain amount of space specified, movi
 
 ### Camera Target
 
-This trigger will move the camera towards the top left corner of the node. Lerp strength determines how much the camera will move towards the node, so if it's set to 0, it won't move. It depends on a position mode to work as well. Marking X only or Y only will make the camera only move in the axes marked. The camera offset resets upon leaving the trigger.
+This trigger will move the camera towards the top left corner of the node. Lerp strength determines how much the camera will move towards the node, so if it's set to 0, it won't move. It depends on the position mode to work as well. Marking only X or Y will make the camera move only in the axes marked. The camera offset resets upon leaving the trigger.
 
 ### Change Respawn
 
@@ -739,7 +739,7 @@ Sets the player's spawn point to the closest [Player](#player-spawn-point) objec
 
 ### Detach Followers
 
-This trigger will detach any entities following the player ([Strawberries](#strawberry), [Golden Strawberries](#golden-strawberry), [Keys](#key)), and move them to its node position. Evidence suggests that carrying a [Jellyfish](#jellyfish) into a detach followers trigger will crash the game.
+This trigger will detach any entities following the player ([Strawberries](#strawberry), [Golden Strawberries](#golden-strawberry), [Keys](#key)), and move them to their node position. Evidence suggests that carrying a [Jellyfish](#jellyfish) into a detach followers trigger will crash the game.
 
 ### Event
 
@@ -751,7 +751,7 @@ Causes any [Golden Strawberries](#golden-strawberry) the player is holding to co
 
 ### Light Fade
 
-These triggers will make exactly what their name implies: make the light fade. When setting it up, Light Fade from indicates what level of light fade to force when entering the trigger, and Light Fade to indicates the level when exiting the trigger. Both are based on values from 0 to 1 (including decimals), 0 being full light, and 1 being full darkness. The position mode determines in which order to take the information it's given, meaning that if the position is set backwards relative to how the trigger will be used, it will work incorrectly.
+These triggers do exactly what their name implies: make the light fade. When setting it up, Light Fade indicates what level of light fade to force when entering the trigger, and Light Fade indicates the level when exiting the trigger. Both are based on values from 0 to 1 (including decimals), 0 being full light, and 1 being full darkness. The position mode determines in which order to take the information it's given, meaning that if the position is set backwards relative to how the trigger will be used, it will work incorrectly.
 
 ### Lookout Blockers
 
@@ -783,11 +783,11 @@ Acts like a [Change Respawn](#change-respawn) with a node, but only when the pla
 
 ### Refill (Disabled / Enabled)
 
-If "State" is set to true, touching it will disable the player regaining their dash upon touching ground. Otherwise, it disables this effect.
+If "State" is set to true, touching it will disable the player from regaining their dash upon touching the ground. Otherwise, it disables this effect.
 
 ### Rumble
 
-Entering this trigger will cause all [Crumble Wall on Rumble](#crumble-wall-on-rumble) entities positioned between the trigger's nodes to crumble. The trigger only checks for the entities' horizontal position - the targeted entities will crumble regardless of their vertical position.
+Entering this trigger will cause all [Crumble Wall on Rumble](#crumble-wall-on-rumble) entities between the trigger's nodes to crumble. The trigger only checks for the entities' horizontal position - the targeted entities will crumble regardless of their vertical position.
 
 ### Snowballs / Wind Attack
 
