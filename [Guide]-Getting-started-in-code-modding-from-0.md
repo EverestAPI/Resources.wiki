@@ -18,7 +18,7 @@ To open your mod open the Example `Mod.csproj`.
 You should see this:
 <img width="1280" alt="Screenshot 2023-09-19 004250" src="https://github.com/EverestAPI/Resources/assets/6924513/f3f1960e-5dc9-4b34-b2ee-2526ad8a71f9">
 
-this side bar contains all the files that you have access to in your ccode, take note of dependencies, it contains the source code for celeste decompiled, so if you need an example of how celeste did something you can find it here:
+this side bar contains all the files that you have access to in your code, take note of dependencies, it contains the source code for celeste decompiled, so if you need an example of how celeste did something you can find it here:
 
 <img width="223" alt="Screenshot 2023-09-19 004728" src="https://github.com/EverestAPI/Resources/assets/6924513/d8d4684d-16dc-496b-b464-67b196fe2a89">
 <img width="217" alt="Screenshot 2023-09-19 005054" src="https://github.com/EverestAPI/Resources/assets/6924513/75eb252f-1b64-4aca-8377-d1527e64240b">
@@ -175,7 +175,7 @@ Next I copy paste the sample entity to get a base for making my goomba
 
 
 
-Then I change the class, initializer and '[CustomEntity("Example_Mod/Goomba")]' so they all are my entitie's name "Goomba"
+Then I change the class, initializer and '[CustomEntity("Example_Mod/Goomba")]' so they all are my entity's name "Goomba"
 
 <img width="643" alt="Screenshot 2023-09-19 024919" src="https://github.com/EverestAPI/Resources/assets/6924513/d1640925-8c25-4ece-8ba9-fbfbc105b874">
 
@@ -192,8 +192,6 @@ Now I think about if there is anything in Celeste similar to a goomba so I can s
 Now because I am using this for reference, I pin the tab so I can check back quickly by clicking on it from the top.
 
 <img width="1068" alt="Screenshot 2023-09-19 025611" src="https://github.com/EverestAPI/Resources/assets/6924513/73b08355-1ec3-4150-81ee-a14dea4cbf12">
-
-<img width="1068" alt="Screenshot 2023-09-19 025611" src="https://github.com/EverestAPI/Resources/assets/6924513/d3fe5299-ca77-41a4-b198-800b1e4e0dad">
 
 Then I start making my own update function for my goomba, the update function is an override, so this will run instead of whatever is in the default entity's update function, so we add base.Update(); so that it runs the default update function, then our code:
 
