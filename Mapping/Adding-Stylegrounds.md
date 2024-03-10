@@ -75,7 +75,7 @@ Mods
             ↳ yourstyleground.png
 ```
 
-Once you have done this, you will be able to type that file path (starting at `bgs/...`) into the **Texture** parameter of a parallax styleground.
+Once you have done this, you will be able to type that file path (starting at `bgs/...`) *without the `.png` part* into the **Texture** parameter of a parallax styleground.
 
 # Parallax stylegrounds
 
