@@ -42,14 +42,19 @@ You can also **zoom in** the camera easily with **Extended Variants** or **Frost
 
 ### Change/Fade Camera Angle Trigger
 TODO - Found in **AvBday Helper**.
+
 ### Momentum Camera Offset Trigger
 TODO - Found in **Furry Helper**.
+
 ### Camera Target Corner Trigger
 TODO - Found in **Honly Helper**.
+
 ### Camera Target Crossfade Trigger
 TODO - Found in **Honly Helper**.
+
 ### One Way Camera Trigger
 These triggers have several options. They can optionally **prevent** the player **from going off-camera** (with invisible barriers and killboxes), and can **block the camera** from going in certain direction(s) while you are inside. It also **accepts flags** to start having effect. Found in **Maddie's Helping Hand**.
+
 ### Reel Camera
 This entity can have any number of nodes. It will move the camera in the specified order of nodes, with a specified delay for each time it moves. It has an option to wait before moving, and another option to set x and y offsets when all movements are finished. Found in **Saladim Helper**.
 
@@ -57,6 +62,11 @@ This entity can have any number of nodes. It will move the camera in the specifi
 
 ### Smoothie Camera Target Trigger
 TODO - Found in **Sardine7**.
+
+### Camera Entity Target
+This camera will follow any entities instead of Madeline. For example, in the image below it will track TheoCrystal after the flag theoFlag is activated, so it will look like you're playing as him. The Lerp just determines the strength. Note that it has a hardcoded offset of 1.5, -2 px so that Theo is exactly centered. Found in **Random Stuff Helper**.
+
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/b85c773a-35e5-4162-a56a-d8fe76a8ea79" width="400" />
 
 
 # Camera Interactions
