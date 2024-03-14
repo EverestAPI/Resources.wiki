@@ -95,7 +95,7 @@ Then, to actually use the template, navigate to your `Celeste/Mods` folder with 
 Remember to replace `MyCelesteMod` with your mod name.
 
 ```sh
-mkdir MyCelesteMod
+md MyCelesteMod
 cd MyCelesteMod
 dotnet new celestemod
 ```
