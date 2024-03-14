@@ -64,8 +64,8 @@ dotnet new install CelesteMod.Templates
 Then, to actually use the template, enter the following commands.  
 Remember to replace `MyCelesteMod` with your mod name.
 
-```powershell
-md MyCelesteMod
+```batch
+mkdir MyCelesteMod
 cd MyCelesteMod
 dotnet new celestemod
 ```
