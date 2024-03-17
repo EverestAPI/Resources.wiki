@@ -1,4 +1,4 @@
-This page details how to customise the overworld for your map. Note that you will need a meta.yaml file - see the Map Metadata page to set one up.
+This page details how to customise the overworld for your map. Note that you will need a meta.yaml file - see the [Map Metadata](Map-Metadata) page to set one up.
 
 # Table of Contents
 
