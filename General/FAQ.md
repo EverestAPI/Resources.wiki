@@ -72,7 +72,9 @@ Switching runtimes offers numerous advantages; see the following (paraphrased) l
 > - `reorg` MonoMod is being used instead of the old legacy MonoMod, increasing performance and stability of hooks
 > - full technical consistency across all platforms. Mods made on one platforms should now always work on all other platforms out of the box, instead of sometimes encountering API differences / other compatibility issues
 
-Note that at the time of writing, .NET Core Everest is still in alpha, and as such mods which take advantage of some of these newer features can not be used with stable/beta/dev Everest versions.
+Everest versions 4465 and above are running on .NET Core Everest, while 4449 and below are considered legacy. Make sure to update Everest if you haven't played for a while.
+
+If you encounter any issues, let us know in the `#modding_help` channel over at [official Celeste Discord server :link:](https://discord.gg/celeste)!
 
 # Making Maps
 
