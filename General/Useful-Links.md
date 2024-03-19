@@ -51,5 +51,7 @@ Ordered and structured in the same way as the vanilla graphics.
 ### [Community Asset Drive :link:](https://drive.google.com/drive/folders/1-Bb2gaw_7Qf0ITbEC-sQDbOugUJ9h1HE?usp=sharing)
 A database of community made tilesets, decals, stylegrounds, etc. Make sure to give credit where appropriate.
 
-### [Pixel Art Tutorials by Pedro :link:](https://lospec.com/pixel-art-tutorials/author/pedro-medeiros)
+<!-- Well, lospec.com/pixel-art-tutorials/author/pedro-medeiros seems to 404 now, so... -->
+
+### [Pixel Art Tutorials by Pedro :link:](https://www.patreon.com/collection/266583?view=condensed)
 Amazing resource for learning pixel art from the creator of the vanilla graphics.
