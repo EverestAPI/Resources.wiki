@@ -3,7 +3,16 @@
 ## [Required Software](Required-Software)
 
 ## Mod Setup
-After installing Everest, open the folder on your computer where Celeste is installed. This page has some information on how to find it if you are unsure: <https://www.pcgamingwiki.com/wiki/Glossary:Game_data#Installation_folder>
+After installing Everest, open the folder on your computer where Celeste is installed. You can do this in Olympus by clicking manage on the installation tab.
+![open celeste folder step 1](https://github.com/EverestAPI/Resources/assets/71840364/e6457a89-96bf-4e4b-9c06-f995dc7cb354)
+
+
+Then click browse on a particular celeste install. 
+![open celeste folder step 2](https://github.com/EverestAPI/Resources/assets/71840364/63f9d07b-55d7-4240-a82a-7aa2afbad570)
+
+You can also find the install location by following this guide: <https://www.pcgamingwiki.com/wiki/Glossary:Game_data#Installation_folder>
+
+
 
 You should find a folder there called `Mods`. This is where your mod will need to be in order for Everest to find it.
 
