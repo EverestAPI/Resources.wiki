@@ -4,11 +4,13 @@
 
 ## Mod Setup
 After installing Everest, open the folder on your computer where Celeste is installed. You can do this in Olympus by clicking manage on the installation tab.
-![open celeste folder step 1](https://github.com/EverestAPI/Resources/assets/71840364/e6457a89-96bf-4e4b-9c06-f995dc7cb354)
+![open celeste folder step 1 ](https://github.com/EverestAPI/Resources/assets/71840364/21afdc21-9d23-484b-b13d-b52e39fe80f7)
+
+
 
 
 Then click browse on a particular celeste install. 
-![open celeste folder step 2](https://github.com/EverestAPI/Resources/assets/71840364/63f9d07b-55d7-4240-a82a-7aa2afbad570)
+![open celeste folder step 2](https://github.com/EverestAPI/Resources/assets/71840364/9281f31e-0432-4002-97b4-e6d5c4de88f0)
 
 You can also find the install location by following this guide: <https://www.pcgamingwiki.com/wiki/Glossary:Game_data#Installation_folder>
 
