@@ -38,3 +38,6 @@ If it doesn't show up in your decals list, even after refreshing it, try to rest
 
 ### How do I add a checkpoint mask onto my custom checkpoints?
 [Postcard :link:](http://postcard.leo60228.space/mask) can do this automatically. Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available on the [Map Metadata](Map-Metadata#checkpoint-images) page.
+
+### How do I make objects like fireballs have more copies of themselves?
+These are called nodes. To create them, press N, and you can move them and delete them like normal objects.
