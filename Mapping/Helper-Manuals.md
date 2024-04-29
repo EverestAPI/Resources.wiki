@@ -25,6 +25,9 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## AltSidesHelper
 - [Documentation :link:](https://github.com/l-Luna/AltSidesHelper/blob/master/DOCUMENTATION.md)
 
+## bitsbolts
+- [Documentation :link:](https://codeberg.org/micycle/libbitsbolts/src/branch/main/Docs/index.md)
+
 ## CollabUtils2
 - [Documentation :link:](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/DOCUMENTATION.md)
 
