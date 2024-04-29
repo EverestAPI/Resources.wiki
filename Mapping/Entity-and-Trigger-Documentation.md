@@ -555,6 +555,8 @@ If the camera ever pans upwards, the lava will continue rising offscreen. If the
 
 If set to a screen, Lava will appear on the bottom and the top of the screen. The top and the bottom will rise at the same pace as regular rising lava. If the Core mode is set to Cold, the lava will freeze over, and will start descending at a similar pace as rising Ice, but downwards. This forces the player to keep moving forward and activating the different [Core Mode Toggles](#core-mode-toggle) to avoid the lava rising too high or ice sinking too low.
 
+The camera can pan sideways without a problem, but if the camera pans upwards, the lava/ice will stick to the camera, as it's not programmed to scroll vertically. All screens of the Core in the vanilla game that use this have a screen height of 23 tiles, the default.
+
 ![sandwich-ice](https://github.com/EverestAPI/Resources/assets/49392266/2f0cffa1-0965-452b-8b15-a04eaba9e8d7)
 
 ### Seeker
@@ -568,8 +570,6 @@ The player can jump on top of these Seekers, which makes them fall some distance
 ### Seeker Barrier
 
 These translucent barriers have a fluid outline, but their hitboxes are even. If two or more Seeker Barriers are next to each other, they will "merge". As it blocks Seekers from moving through them, it creates safe places for the player. If a Seeker is placed inside a Seeker Barrier, it will be completely immobile, but it can still be jumped on. Seeker Barriers also cause [Jellyfish](#jellyfish) to disintegrate upon touching it.
-
-The camera can pan sideways without a problem, but if the camera pans upwards, the lava/ice will stick to the camera, as it's not programmed to scroll vertically. All screens of the Core in the vanilla game that use this have a screen height of 23 tiles, the default.
 
 ![seeker-barrier](https://github.com/EverestAPI/Resources/assets/49392266/f436145e-d9f6-479d-91f7-6bdf0fdc0b5e)
 
