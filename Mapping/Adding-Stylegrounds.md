@@ -89,7 +89,9 @@ Below is an image of what they look like, followed by explanations of each of th
 
 In this parameter, you pick the actual image file that the parallax will use. Typically, you should only use background textures from the vanilla game (`bgs/[number]/`) or ones you've inserted into your own mod, as using backgrounds from other mods will add unnecessary dependencies. There also four other backgrounds that you can freely use which are not in the `bgs/` folder at all: `purplesunset`, `darkswamp`, `mist` and `northernlights`.
 
-Lönn does not at the time of this writing contain a dropdown for Parallax texture selection. Instead, the entire file path (starting at `bgs/...` ) must be typed in manually.
+Lönn does not at the time of this writing contain a dropdown for Parallax texture selection. Instead, the entire file path (starting at `bgs/...` ) must be typed in manually. 
+
+In the meantime, however, you can copy and paste vanilla styleground paths from the reference [found here.](https://styleground-picker.modded-celeste.com/)
 
 > [!NOTE]
 > Because the styleground path is rooted to the `Graphics/Atlases/Gameplay` folder, it is technically possible to set this parameter to textures outside the `bgs/` folder, including decals, player sprites or frames from entities. However, in most cases this is not particularly useful.
