@@ -83,7 +83,7 @@ The most common styleground type is the **Parallax**, which is a single image th
 
 The **Parallax** styleground's many options may be overwhelming at first, but most are quite simple; there's just a lot of them.
 Below is an image of what they look like, followed by explanations of each of the parameters in order.
-![Parallax Window](https://user-images.githubusercontent.com/64371989/80315026-5c177580-87f5-11ea-96fa-82edf32c95d8.png)
+![Loenn Parallax Styleground Menu](https://github.com/EverestAPI/Resources/assets/98420477/ab8bcc91-70b1-4be7-9804-1fbbc87d25b3)
 
 ### Texture
 
@@ -139,11 +139,11 @@ How transparent the image is, with 1 being opaque, and 0 completely invisible. U
 
 If ticked, the background will go from being transparent to the Alpha you set when you enter or leave the room it's in.
 
-### Foreground Checkbox
+### Move to Back/Foreground
 
-If ticked, your image will appear in front of the gameplay layer. For background images, this should obviously be unticked, but it can be used for effects like transparent mist or a silhouette obstructing a minimal amount of the screen. If you tick this, be sure that the gameplay is still visible!
+The _Move to foreground/background_ button controls which layer the styleground is displayed on. If it is on the foreground, it will appear in front of the gameplay layer. If it is in the background, it appears behind your map. So, foreground stylegrounds should only be used for things like overlays which do not obstruct the gameplay, such as mist. In Lönn, stylegrounds on the foreground are denoted by a checkmark next to their name in the list.
 
-This option can also be easily changed by pressing _Move To foreground_ or _Move to background_ in the list of buttons below the styleground parameters.
+In Ahorn (deprecated), this choice comes in the form of a checkbox.
 
 ### Instant In and Out Checkboxes
 
