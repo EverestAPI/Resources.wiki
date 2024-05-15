@@ -84,7 +84,7 @@ Choose "2D Event", hit Create, then close the Audio Bin window.
 
     - Press alt to move it with more precision. And to zoom in, drag the bar where the mouse is.
 
-    ![](https://github.com/aronh0neo/ImageUploads/blob/9391fa01dae6cafcd849530fc4979ce4036282d4/Screenshot%202024-05-15%20221722.png)
+    ![](https://github.com/aronh0neo/ImageUploads/blob/9391fa01dae6cafcd849530fc4979ce4036282d4/Screenshot%202024-05-15%202217222.png)
 
 9. Right-click your bank and press Build. When this is done, you will find your bank in `fmodstudio20000celeste-project/FMOD Studio Celeste Project/Build/Desktop`. 
    - Take **only** the .bank file that has the name of the bank you created earlier, for example `yournickname_mapname.bank` (**don't** take Master Bank.bank and other ones, those are the vanilla banks) and copy it to your mod's folder, in `Mods/yourmod/Audio`.
