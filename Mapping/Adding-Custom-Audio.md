@@ -82,6 +82,10 @@ Choose "2D Event", hit Create, then close the Audio Bin window.
 
     ![](https://github.com/EverestAPI/Resources/assets/52103563/f6598eb4-d58f-46d4-a5ef-c5d6234e289c)
 
+    - Press alt to move it with more precision. And to zoom in, drag the bar where the mouse is.
+
+    ![](https://github.com/aronh0neo/ImageUploads/blob/9391fa01dae6cafcd849530fc4979ce4036282d4/Screenshot%202024-05-15%20221722.png)
+
 9. Right-click your bank and press Build. When this is done, you will find your bank in `fmodstudio20000celeste-project/FMOD Studio Celeste Project/Build/Desktop`. 
    - Take **only** the .bank file that has the name of the bank you created earlier, for example `yournickname_mapname.bank` (**don't** take Master Bank.bank and other ones, those are the vanilla banks) and copy it to your mod's folder, in `Mods/yourmod/Audio`.
 
@@ -105,7 +109,7 @@ Type the path manually, it does not appear in the dropdown. That's normal!
 
 ## Custom Sounds
 
-The procedure to add custom **sounds** is similar to this, but sounds need to be redirected to another bus and you can skip the "make it loop" and "add a fade parameter" steps. For _gameplay_ sounds, use the `gameplay_sfx/game/general/yes_pause` bus.
+The procedure to add custom **sounds** is similar to this, but sounds need to be redirected to another bus and you can skip the "make it loop" and "add a fade parameter" steps. For _gameplay_ sounds, use the `gameplay_sfx/game/general/yes_pause` bus. And for _ambience_ sounds, use the `gameplay_sfx/ambience` bus.
 
 ## Overwriting Vanilla Events
 
