@@ -65,7 +65,7 @@ where:
 `filter` is the tileset ids to add to the filter.  
 `ignore` determines whether the ids are whitelisted or blacklisted.
 
- - (from testing it seems the y mask is currently a bit bugged and if you want it in you'll have to define it and also use a anti y mask, since you can't replace a already defined tile with a custom mask defined tile to my testing, try pasting this in and in the tile masks you want the y mask tiles to go put z in)
+ - (from testing it seems the y mask is currently a bit bugged and if you want it in you'll have to define it and also use an anti y mask, since you can't replace a already defined tile with a custom mask defined tile to my testing, try pasting this in and in the tile masks you want the y mask tiles to go over put z in)
  ```xml
    <define id="y" filter="*" ignore="false"/>
    <define id="z" filter="*" ignore="true"/>
