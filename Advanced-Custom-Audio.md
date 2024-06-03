@@ -11,6 +11,7 @@ This page contains tutorials and explanations of the more advanced audio feature
 * [Adding Cassette Music](#adding-cassette-music)
 * [Adding Tileset Custom Sounds](#adding-tileset-custom-sounds)
 * [Adding Effects](#adding-effects)
+* [Adding Portrait Custom Sounds](#adding-portrait-custom-sounds)
 
 Planned/WIP:
 * Transition Regions and Quantized Intervals - _under [Progression using Transitions](#progression-using-transitions)_ (`@caeyo.`)
@@ -364,3 +365,29 @@ In the same way you can automate the level of a song in a layer, you can control
 6. In Lönn, you can control how these parameters that control your effects interact with the game.
 For example, while the player is inside this little cave, there will be a bit of reverberation.
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/60c7233a-e6d0-4ddd-a3ab-b67aa3683d28" width="35%">
+
+### Adding portrait custom sounds
+
+1. Open FMOD and create a new folder inside char/dialogue. You will need to put all your portrait sfxs inside that folder.
+
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/6df4f59d-44ae-402a-817e-4723a4a5ea8a" width="15%">
+
+It is important that you create your audio events inside that folder because in the xml definition of your portrait, the sfx refers to the audio event used, and is appended to ``event:/char/dialogue/``
+
+
+2. If you need a simple event for a character with a single emotion, you can duplicate the ``ex`` event and put it inside your newly created folder. Copy a different event if your character is more complex.
+
+3. Delete the original notes in your event and replace them with your audio assets by dragging them to the correct place.
+
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/12ddfb3a-8166-48c1-8b1f-e57eca45550f" width="50%">
+
+4. Make sure that your event is routed correctly (it should if you copied a vanilla event). You can check it in the Mixer. It should be in ``gameplay_sfx>char>dialogue>speech>char/dialogue/mycharacters/mycoolcharacter``.
+
+5. Save, Build, Export GUIDs, and copy your .bank and your .guids as usual, in your Audio folder (Make sure your bank has a unique name).
+
+6. Open your Portraits.xml and in the definition of your custom portrait, add the attribute ``sfx=mycharacters/mycoolcharacter`` (because the path is relative to ``event:/char/dialogue/`` as mentioned in Step 1). Then, add the lines
+`<sfxs>`
+    `<normal index="1"/>`
+`</sfxs>`
+if you copied the ``ex`` event.
+For more complex characters, each group of animations (or expression) needs an assigned ``index`` in the ``sfxs`` element, which is used as the ``dialogue_portrait`` audio parameter. The ``dialogue_end`` audio param will be set to 1 if the audio is ending.
