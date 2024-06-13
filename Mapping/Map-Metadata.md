@@ -177,9 +177,9 @@ Bloom is a value that controls how much light static objects emit (like foregrou
 
 Alters how dark the map is, and ranges from 0.0 to 1.0, with 1.0 being the darkest. This helps you alter how dark your map is incrementally without simply enabling the "dark" option.
 
-## Colourgrades
+## Colorgrades
 
-To create a colourgrade for yourself, you'll want to open up a copy of the `none.png` colourgrade from your Celeste installation, and either edit it manually or apply a colour filter to shift colours to appear closer to the colour of your filter (for example, if you wanted a colourgrade for an ice map, you might apply a blue filter). You should then export the image, give it an appropriate name (for our blue example, it might be `yournicknameblue`), and then place the exported image in `yourmodname/Graphics/ColorGrading/yourname/campaignname`. It should now appear as an option in the Colour Grade dropdown.
+To create a colourgrade for yourself, you'll want to open up a copy of the `none.png` colourgrade from your Celeste installation, and either edit it manually or apply a colour filter to shift colours to appear closer to the colour of your filter (for example, if you wanted a colourgrade for an ice map, you might apply a blue filter). You should then export the image, give it an appropriate name (for our blue example, it might be `yournicknameblue`), and then place the exported image in `yourmodname/Graphics/ColorGrading/yourname/campaignname`. You can now enter the path for your colorgrade into the Color Grade field in your Map Metadata (for example, `yourname/campaignname/colorgrade`).
 You can also use [this page :link:](https://lostinnowhere314.github.io/celeste-colorgrade-gen/) to generate your own colorgrades.
 
 ### How Colourgrades work
