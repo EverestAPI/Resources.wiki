@@ -25,7 +25,7 @@ CompleteScreen:
         Images: [ "00" ]                      # default: [ ]
 ```
 * `Atlas` - the directory from which the endscreen will be loaded, relative to the `Atlases` folder. 
-  * In the above example, the game will look for `Mods/yourmodname/Graphics/Atlases/Endscreens/yournickname/campaignname/00.png`.
+  * In the above example, the game will look for `Mods/yourmodname/Graphics/Atlases/Endscreens/yourname/campaignname/00.png`.
   * It is recommended to use this `yourname/campaignname` pattern to avoid asset path conflicts (replacing `yourname` with your actual username, etc).
   * **All images** in the atlas folder are loaded at once, so don't include any unnecessary files.
 * `Layers->Type` - the layer type. Use `"layer"` for image layers and `"ui"` for the [title](#title) layer.
