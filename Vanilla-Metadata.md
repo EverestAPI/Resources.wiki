@@ -787,7 +787,7 @@ CompleteScreen:
 
 # The Summit
 ```yaml
-Icon: areas/summit
+Icon: areas/Summit
 Interlude: false
 # CassetteCheckpointIndex: 3 # specific to the map, automatically determined by Everest
 TitleBaseColor: ffd819
