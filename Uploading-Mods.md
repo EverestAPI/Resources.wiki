@@ -5,7 +5,7 @@ Gamebanana is the main website where celeste mods are uploaded
 ## Table of Contents:
 
 *    [Uploading a mod to gamebanana](#uploading-a-mod)
-*    [Adding and update to your mod](#updating-a-mod)
+*    [Adding an update to your mod](#updating-a-mod)
 
 
 ## [Uploading a mod to gamebanana](Uploading-A-Mod)
