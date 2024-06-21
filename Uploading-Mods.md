@@ -25,7 +25,7 @@ and set the mod version in the everest.yaml to 1.0.0.
 
 the auto downloader takes a bit to load but if it doesnt show up after 30 minutes or so then something went wrong in the packaging or everest.yaml.
 
-## [Adding and update to your mod](Updating-A-Mod)
+## [Adding an update to your mod](Updating-A-Mod)
 
 1. You first want to increase the mods' everest.yaml version by one.
 2. then go to the your mods' gamebanana page and in the Edit tab replace the map zip with your new one.
