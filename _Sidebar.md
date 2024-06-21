@@ -13,7 +13,7 @@
 [**Texture Packs**](Texture-Packs)  
 <!--[**Cutscenes**]()  
 [**Code Mods**]()  
-[**Publishing Mods**](Uploading Mods)  
+[**Publishing Mods**](Uploading-Mods)  
 
 ## How-To Guides
 
