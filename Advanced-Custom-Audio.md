@@ -6,6 +6,7 @@ This page contains tutorials and explanations of the more advanced audio feature
   * [Adjusting Layer Seek Speed](#adjusting-layer-seek-speed)
 * [Adding Progression to Music](#adding-progression-to-music)
   * [Progression using Transitions](#progression-using-transitions)
+    * [Transition Regions and Quantized Intervals](#transition-regions-and-quantized-intervals)
   * [Progression using Volume Automation](#progression-using-volume-automation)
     * [Adjusting Progression Seek Speed](#adjusting-progression-seek-speed)
 * [Adding Cassette Music](#adding-cassette-music)
@@ -221,6 +222,20 @@ To add progression using transitions to your custom music:
    <img src="https://github.com/EverestAPI/Resources/assets/52103563/5615bd3b-d55f-4494-86c8-fc2b0fe03e0b" width="40%">
 
 And that should be it! Use those progression values in the Lönn room config window, and the music should now progress according to the logic you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing to mimic how the progression value would increase in-game.
+
+---
+
+#### Transition Regions and Quantized Intervals
+
+When right clicking on the black bar you can add a transition region too, which is a transition but it can stretch over a region, it might not sync very well, so adding a fade out before it skips forward can help out in smoothing it.
+
+   <img src="https://github.com/EverestAPI/Resources/assets/173492925/2a22ac41-9eaa-440a-a8ba-af92097adb1f" width="40%">
+
+Transition regions also have the feature of Quantized Intervals, which draws a transition points in beat to the music, you'll have to have added a tempo marker before hand with the songs bpm, this will only sound smooth if the song it transitions to is also the same bpm.
+
+   <img src="https://github.com/EverestAPI/Resources/assets/173492925/42facb03-dd0d-4675-88ea-870cf11b90d9" width="40%">
+
+And it only transitions forward when the player goes over one of the drawn lines 
 
 ### Progression using Volume Automation
 
