@@ -134,6 +134,19 @@ Here is an example setup for a map in `Mods/CardTestMod/Maps/SSM24/cardtest/test
 
 You will find the vanilla chapter card in the graphics dump (check the [Useful Links](Useful-Links) page), in `Graphics/Atlases/Gui/areaselect`.
 
+## Chapter Panel Tab
+You can change the tab that appears below the CLIMB text:
+
+If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
+- if you want a tab specific to your campaign, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areaselect/foldername/tab.png` 
+- if you want a tab specific to one of your maps, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areaselect/foldername/mapname_tab.png`
+
+You can also change the backpack icon that appears on it:
+If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
+- if you want an icon specific to your campaign, drop it in `Mods/yourmod/Graphics/Atlases/Gui/menu/foldername/play.png` 
+- if you want an icon specific to one of your maps, drop it in `Mods/yourmod/Graphics/Atlases/Gui/menu/foldername/mapname_play.png`
+The B side and C side tape icons can be changed the same way by replacing `play` with `remix` or `rmx2` respectively.
+
 ## Checkpoint Images
 
 First you need to mask your checkpoint images to look like vanilla ones: [follow the instructions to do that here](Mapping-FAQ#how-do-i-add-a-checkpoint-mask-onto-my-custom-checkpoints).
