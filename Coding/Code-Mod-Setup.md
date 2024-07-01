@@ -103,7 +103,7 @@ dotnet new celestemod
 Close the Terminal window.  
 Then, open the `MyCelesteMod` folder that is inside your `Mods` folder.
 
-To open the mod project, double click the solution (`.sln`) file.
+To open the mod project, open the **folder** with Visual Studio Code (make sure you have the C# Dev Kit extension installed) or open the solution (`.sln`) file with your IDE.
 
 <!--
 ## Manual Setup
