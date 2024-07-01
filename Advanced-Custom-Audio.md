@@ -12,6 +12,7 @@ This page contains tutorials and explanations of the more advanced audio feature
 * [Adding Cassette Music](#adding-cassette-music)
 * [Adding Tileset Custom Sounds](#adding-tileset-custom-sounds)
 * [Adding Effects](#adding-effects)
+    * [AHDSR](#ahdsr)
 * [Adding Portrait Custom Sounds](#adding-portrait-custom-sounds)
 
 Planned/WIP:
@@ -380,6 +381,28 @@ In the same way you can automate the level of a song in a layer, you can control
 6. In Lönn, you can control how these parameters that control your effects interact with the game.
 For example, while the player is inside this little cave, there will be a bit of reverberation.
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/60c7233a-e6d0-4ddd-a3ab-b67aa3683d28" width="35%">
+
+#### AHDSR
+
+   Note: This is a WIP section.
+
+AHDSR stands for Attack, Hold, Decay, Sustain and Release. This is called an envelope and it describes how much the volume of a sound changes over time:
+- Attack is the time needed to initially start rising/lowering the level of the sound (to the peak value), in other words, how quickly the peack is reached.
+- Hold makes the volume to remain at the value set in the peak value.
+- Decay interpolates from the peak value to the sustain value.
+- Sustain is the level maintained.
+- Release changes the volume from the peak value to the final value.
+- Peak uses the value ramped from the initial value, it can be below or above it.
+
+A common example of use in Celeste is automating the songs so they can progressively start/end, and crossfade with a different song (changing the music smoothly).
+In order to do this, you can create automation for your Master audio in your event:
+
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/4efac4ac-153b-4e69-a12e-196de06285b2" width="35%">
+
+And then you can adjust the values in the bottom part. In this example, giving it a bit of Attack and some more Release will allow the song to fade out smoothly and fading in quickly but not instantly. It's also common to see AHDSR being used in instruments on multi-layered events.
+<img src="https://github.com/EverestAPI/Resources/assets/109972200/2c415538-1123-47bc-a23f-ec6a14d53133" width="40%">
+
+
 
 ### Adding portrait custom sounds
 
