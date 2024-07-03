@@ -32,7 +32,7 @@
 
 ## Getting started for mapping
 
-- Create a folder named after your mod in the Mods folder, for example `Mods/yourmod`
+- Create a folder named after your mod in the Mods folder, for example `Mods/yourmodname`
 - Drop your map inside it, in `Mods/yourmodname/Maps/yournickname/campaignname/1-yourmap.bin`
   - a "campaign" is a group of maps in chapter select. For example, vanilla Celeste is a campaign with 11 chapters (counting Prologue and Epilogue).
   - the `1-` prefix in the bin name will be useful if you want to make a campaign with multiple chapters.
