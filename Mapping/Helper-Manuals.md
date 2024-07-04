@@ -68,7 +68,7 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Documentation :link:](https://github.com/l-Luna/PrismaticHelper/blob/master/DOCUMENTATION.md)
 
 ## SkinModHelper
-- [Documentation :link:](https://github.com/bigkahuna443/SkinModHelper/blob/master/README.md)
+- [Documentation :link:](https://github.com/bigkahuna443/SkinModHelper/blob/dev/README.md)
 
 ## SkinModHelperPlus
 - [Documentation :link:](https://github.com/AAA1459/SkinModHelper/blob/dev/docs/guide/README.md)
