@@ -107,6 +107,13 @@ You may list several id's as follows: `ignores="a,b,c"`
 
 If you want to ignore every possible tile you can add: `ignores="*"`
 
+## Giving your tileset a display name
+
+Put the `displayName="tileset_name"` tag in your tileset
+```xml
+<Tileset id="1" copy="z" path="dirt" displayName="muddy dirt"/>
+```
+
 ## FAQ and common errors
 
 #### My tileset won't appear in Ahorn!
