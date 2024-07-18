@@ -1,3 +1,19 @@
+# Table of Contents:
+
+<details>
+<summary>Click to expand the Table of Contents</summary>
+
+*    [Designing a tileset](#designing-a-tileset)
+*    [Getting the tileset to appear ingame](#getting-the-tileset-to-appear-ingame)
+*    [Adding custom debris](#adding-custom-debris)
+*    [Making your tileset ignore other tiles](#making-your-tileset-ignore-other-tiles)
+*    [Giving your tileset a display name](#giving-your-tileset-a-display-name)
+*    [FAQ and common errors](#faq-and-common-errors)
+*    [Tileset Sound IDs](#tileset-Sound-ids)
+
+
+</details>
+
 ## Designing a tileset
 When creating a tileset, you can either use the vanilla template or the improved template by 0x0ade. If you're creating a tileset from scratch it is recommended you use 0x0ade's template. If you're editing an existing tileset you may have to use the vanilla template.
 
