@@ -739,7 +739,7 @@ Sets the player's spawn point to the closest [Player](#player-spawn-point) objec
 
 ### Detach Followers
 
-This trigger will detach any entities following the player ([Strawberries](#strawberry), [Golden Strawberries](#golden-strawberry), [Keys](#key)), and move them to their node position. Evidence suggests that carrying a [Jellyfish](#jellyfish) into a detach followers trigger will crash the game.
+This trigger will detach any [Strawberries](#strawberry) following the player and move them to its node position. Evidence suggests that carrying a [Jellyfish](#jellyfish) into a detach followers trigger will crash the game.
 
 ### Event
 
