@@ -10,7 +10,7 @@
 
 You'll need:
 - FMOD Studio **1.10.\*** (**Don't** use FMOD Studio 2.\*, as it is incompatible with Celeste and will break projects made in 1.\*. Also note that despite them being labeled as `unsupported` **you can still download these versions, and they should still work fine for you**.). You will find it on the [FMOD downloads page :link:](https://www.fmod.com/download) (you need to create an account, but the program is free).
-- The Celeste FMOD project: you will also find it on the [FMOD downloads page :link:](https://www.fmod.com/download), in the Learning Resources section. **Make sure to read the EULA.**
+- The Celeste FMOD project: you will also find it on the [FMOD downloads page :link:](https://www.fmod.com/download), in the Learning Resources section. **Make sure to read the [EULA](https://www.fmod.com/docs/2.02/studio/appendix-a-celeste.html#license).**
 
 _FMOD Studio is compatible with WINE._
 
