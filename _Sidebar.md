@@ -54,7 +54,6 @@
 [**Decal Registry**](Decal-Registry)  
 [**Chapter Complete Screen**](Chapter-Complete-Screen)  
 [**Custom Portraits**](Custom-Portraits)  
-[**Custom Colorgrades**](Custom-Colorgrades)  
 
 ## Audio
 [**Adding Custom Audio**](Adding-Custom-Audio)  
