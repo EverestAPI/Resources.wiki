@@ -34,11 +34,24 @@ Event | Raised By | Notes
 `OnShutdown`() | Celeste.Celeste.Main | Called just before the Main method exits
 
 
+## Everest
+Event | Raised By | Notes
+--- | --- | ---
+`OnLoadMod`(EverestModuleMetadata meta) | ‎Everest.Loader.LoadMod | Called when a mod finishes loading.
+`OnRegisterModule`(EverestModule module) | Everest.Register | Called when a mod is registered.
+
+
 ## MainMenu
 Event | Raised By | Notes
 --- | --- | ---
 `OnCreateButtons`(OuiMainMenu menu, List<MenuButton> buttons) | Celeste.OuiMainMenu.Added<br>Celeste.OuiMainMenu.RebuildMainAndTitle<br>Celeste.Settings.Reload | Used for adding new MenuButtons to the OuiMainMenu<br>Ex: [Everest.CoreModule :link:](https://github.com/EverestAPI/Everest/blob/be193a4e29a8f9d94971a5997d5caad08c5494bd/Celeste.Mod.mm/Mod/Core/CoreModule.cs#L159)
- 
+
+
+## LevelLoader
+Event | Raised By | Notes
+--- | --- | ---
+`OnLoadingThread`(Level level) | Celeste.LevelLoader.LoadingThread
+
 
 ## Level
 Event | Raised By | Notes
@@ -54,16 +67,25 @@ Event | Raised By | Notes
 `OnExit`(Level level, LevelExit exit, LevelExit.Mode mode, Session session, HiresSnow snow) | Celeste.LevelExit.LevelExit
 `OnComplete`(Level level) | Celeste.Level.RegisterAreaComplete
 
-## LevelLoader
-Event | Raised By | Notes
---- | --- | ---
-`OnLoadingThread`(Level level) | Celeste.LevelLoader.LoadingThread
 
 ## Player
 Event | Raised By | Notes
 --- | --- | ---
 `OnSpawn`(Player player) | Celeste.Player.Added
 `OnDie`(Player player) | Celeste.Player.Die
+`OnRegisterStates`(Player player) | Celeste.Player.PostCtor
+
+
+## Seeker
+Event | Raised By | Notes
+--- | --- | ---
+`OnRegisterStates`(Seeker seeker) | Celeste.Seeker constructor
+
+
+## AngryOshiro
+Event | Raised By | Notes
+--- | --- | ---
+`OnRegisterStates`(AngryOshiro oshiro) | Celeste.AngryOshiro constructor
 
 
 ## Input
@@ -141,8 +163,6 @@ Event | Raised By | Notes
 `OnEventTrigger`(EventTrigger trigger, Player player, string eventID) | EventTrigger.OnEnter| Added in Everest 1767
 
 
----
-
 ## CustomBirdTutorial
 Event | Raised By | Notes
 --- | --- | ---
@@ -174,6 +194,16 @@ private object OnParseCommand(string command) {
     return null;
 }
 ```
+
+
+## AssetReload
+Event | Raised By | Notes
+--- | --- | ---
+`OnBeforeReload`(bool silent) | Everest.AssetReloadHelper.Do
+`OnAfterReload`(bool silent) | Everest.AssetReloadHelper.Do
+`OnReloadLevel`(Level level) | Everest.AssetReloadHelper.ReloadLevel
+`OnReloadAllMaps`(Level level) | Everest.AssetReloadHelper.ReloadAllMaps
+
 
 ---
 
