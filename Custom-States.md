@@ -11,7 +11,6 @@ For example, to add a Player state:
 
 ```cs
 // in your EverestModule:
-
 public override void Load() {
   Everest.Events.Player.OnRegisterStates += RegisterPlayerState;
 }
