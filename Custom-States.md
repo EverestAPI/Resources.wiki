@@ -12,11 +12,11 @@ For example, to add a Player state:
 ```cs
 // in your EverestModule:
 
-internal static void Load() {
+public override void Load() {
   Everest.Events.Player.OnRegisterStates += RegisterPlayerState;
 }
 
-internal static void Unload() {
+public override void Unload() {
   Everest.Events.Player.OnRegisterStates -= RegisterPlayerState;
 }
 
