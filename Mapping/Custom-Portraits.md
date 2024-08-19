@@ -20,7 +20,7 @@ Follow this example, replacing all instances of `{yourportrait}` (including `{}`
 ```
 
 `portrait_{yourportrait}` corresponds to `YOURPORTRAIT` in `[YOURPORTRAIT right normal]`
-- `path` indicates the folder within the Portraits atlas (`Graphics/Atlases/Portraits/`)  
+- `path` indicates the folder within the Portraits atlas (`Graphics/Atlases/Portraits/`), not including `Graphics/Atlases/Portraits/`
   **Make sure to include the `/` at the end!**
 - `sfx` refers to the audio event used, and is appended to `event:/char/dialogue/`
 - `textbox` is the path to the textbox texture relative to `Graphics/Atlases/Portraits/textbox` 
