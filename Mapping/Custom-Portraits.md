@@ -3,7 +3,7 @@ Create a file named Portraits.xml in your Graphics folder (see [here](Mod-Struct
 > [!NOTE]
 > If your `Portraits.xml` file is *not* in the top level of the Graphics folder (giving it a unique path is recommended for maps) then it needs to be added to your map's metadata. 
 
-Follow this example, replacing {yourportrait} with the name of your portrait:
+Follow this example, replacing all instances of `{yourportrait}` (including `{`/`}`) with the name of your portrait:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Sprites>
@@ -27,7 +27,7 @@ Follow this example, replacing {yourportrait} with the name of your portrait:
 - `phonestatic` can be either "mom" or "ex" (Optional)
 - `glitchy` can be "true" or "false" (Optional)
 
-the `Center` tag is reccomended to center the portrait in the textbox
+the `Center` tag is recommended to center the portrait in the textbox
 
 There are three different prefixes that can be used for animation `id`s:
 - `begin`: played before the idle or talk animation
