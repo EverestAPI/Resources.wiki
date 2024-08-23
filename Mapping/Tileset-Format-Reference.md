@@ -77,7 +77,7 @@ AnimatedTiles are textures that can be added to a tileset mask, and are displaye
 To add AnimatedTiles to one of your map's tilesets, a similar process must be followed for setup:  
 - Retrieve the `AnimatedTiles.xml` file from `Content/Graphics/` in your Celeste folder.
 - Copy the `AnimatedTiles.xml` into the same folder you put your other tileset xmls.
-- In Ahorn, copy the path to your `AnimatedTiles.xml` into the "Animated Tiles" field in the Map Metadata window.
+- In the map editor, copy the path to your `AnimatedTiles.xml` into the "Animated Tiles" field in the Map Metadata window.
 
 AnimatedTiles can be added to the xml as follows:
 ```xml
