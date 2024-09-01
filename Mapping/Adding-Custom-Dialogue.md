@@ -104,7 +104,7 @@ If you want to use Custom Dialog in your own Code Mods, check [this page](Charac
 
 ## Custom Emotes
 
-Emotes are small images that you can use in-game in any place dialog is normally displayed. To add some, drop images in `Graphics/Atlases/Gui/emoji` in your mods folder. To then start using your new emote, simply write `:emote_name:` in your English.txt, where `emote_name` refers to the name of your emote file, minus the extension.
+Emotes are small images that you can use in-game in any place dialog is normally displayed. To add some, drop images in `Graphics/Atlases/Gui/emoji/yourusername/yourmodname/` in your mods folder. To then start using your new emote, simply write `:yourusername/yourmodname/emote_name:` in your English.txt, where `emote_name` refers to the name of your emote file, minus the extension.
 
 ## Custom Font Loading
 
