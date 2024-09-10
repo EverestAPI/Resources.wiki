@@ -19,6 +19,8 @@ Follow this example, replacing all instances of `{yourportrait}` (including `{}`
 </Sprites>
 ```
 
+**You do not need to copy the vanilla portraits, as they are always loaded.**
+
 `portrait_{yourportrait}` corresponds to `YOURPORTRAIT` in `[YOURPORTRAIT right normal]`
 - `path` indicates the folder within the Portraits atlas (`Graphics/Atlases/Portraits/`), not including `Graphics/Atlases/Portraits/`
   **Make sure to include the `/` at the end!**
