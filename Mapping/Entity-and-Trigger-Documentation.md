@@ -651,13 +651,19 @@ These red blocks can only be broken if a [Seeker](#seeker) dashes into it. If co
 
 ### Temple Gate
 
-These gates have different modes, all of which act slightly differently. Closebehind makes the Temple Gate close once the player is to the right of it, and remains closed even after respawns. CloseBehindAlways close the gate once the player is on the right side, but it opens on respawns. NearestSwitch opens when the nearest [Dash Switch](#dash-switch) is activated. TouchSwitches opens when all [Touch Switches](#touch-switch) have been collected (combined with Persistent, it will remain open even after respawns). HoldingTheo turns it yellowish and only opens if a Theo Crystal is near it, and it will close if the [Theo Crystal](#theo-crystal) is far from it, which is usually used to prevent the player from reaching the end of a screen without the [Theo Crystal](#theo-crystal) (which the game really dislikes).
+These gates have different modes, all of which act slightly differently.
+- `CloseBehindPlayer` closes once the player is on its right side, and remains closed even after respawns.
+- `CloseBehindPlayerAlways` closes once the player is on its right side, but it opens on respawns.
+- `CloseBehindPlayerAndTheo` closes once the player and the [Theo Crystal](#theo-crystal) are on its right side, but it opens on respawns.
+- `NearestSwitch` opens when the nearest [Dash Switch](#dash-switch) is activated.
+- `TouchSwitches` opens when all [Touch Switches](#touch-switch) have been collected. Combined with Persistent, it will remain open even after respawns.
+- `HoldingTheo` turns it yellowish and only opens if a [Theo Crystal](#theo-crystal) is nearby. Commonly used to prevent the player from reaching the end of a screen without the [Theo Crystal](#theo-crystal) (which the game really dislikes).
 
 ![temple-gate](https://github.com/EverestAPI/Resources/assets/49392266/5f86bb34-79ad-48e8-b8c3-7fe1ed378b30)
 
 ### Theo Crystal
 
-The result of Theo entering the mirror, showing how he feels, frozen in place. The player must carry the crystal to the end of the room to proceed. Theo is invulnerable to [Seekers](#seeker) (which will merely bounce off), [Spikes](#spikes) and [Spinners](#crystal-spinner--dust-bunny) while inside this Crystal. However, if he falls offscreen or is crushed, he dies, which in turn kills the player as well. While holding the Crystal, the player loses the ability to climb up or hold on walls. Theo can also collect [Touch Switches](#touch-switch), press [Dash Switches](#dash-switch), and open HoldingTheo [Temple Gates](#temple-gate).
+The result of Theo entering the mirror, showing how he feels, frozen in place. The player must carry the crystal to the end of the room to proceed. Theo is invulnerable to [Seekers](#seeker) (which will merely bounce off), [Spikes](#spikes) and [Spinners](#crystal-spinner--dust-bunny) while inside this Crystal. However, if he falls offscreen or is crushed, he dies, which in turn kills the player as well. While holding the Crystal, the player loses the ability to climb up or hold on walls. Theo can also collect [Touch Switches](#touch-switch), press [Dash Switches](#dash-switch), and open `HoldingTheo` [Temple Gates](#temple-gate).
 
 ![theo-crystal](https://github.com/EverestAPI/Resources/assets/49392266/ec671502-93b2-4398-8fe2-ab8e643aea27)
 
