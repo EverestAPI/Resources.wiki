@@ -1,5 +1,5 @@
 # Resources
-Templates, which are compatible with Skin Mod Helper+ - https://kuksattu.github.io/Celeste/SkinModTemplate/index.html
+Templates, which use Skin Mod Helper+ - https://kuksattu.github.io/Celeste/SkinModTemplate/index.html
 
 Skin Mod Helper+'s github page (with info how to make skinmod with SMH+) - https://github.com/AAA1459/SkinModHelper/
 
