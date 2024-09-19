@@ -51,6 +51,7 @@
 [**Tileset Format Reference**](Tileset-Format-Reference)  
 [**Stylegrounds**](Adding-Stylegrounds)  
 [**Reskinning Entities**](Reskinning-Entities)  
+[**Skinmods**](Skinmods)  
 [**Decal Registry**](Decal-Registry)  
 [**Chapter Complete Screen**](Chapter-Complete-Screen)  
 [**Custom Portraits**](Custom-Portraits)  
