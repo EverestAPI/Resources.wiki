@@ -71,7 +71,7 @@ poem_yournickname_campaigname_mapname_mapside= HeartText
 
 Replace the nickname and campaign name as you did above, the mapname with your maps .bin name minus the extension, and the mapside with either A, B, or C, before entering the text you want to display to the right, and then saving and reloading your map. 
 
-Do also note that if you want your level to end upon collecting the heart you'll need to navigate to the Map > Metadata > Mode section in Ahorn and toggle End Level on Heart.
+Do also note that if you want your level to end upon collecting the heart you'll need to navigate to the Map > Metadata > Mode section in Loenn and toggle End Level on Heart.
 
 ## Map Icon 
 
