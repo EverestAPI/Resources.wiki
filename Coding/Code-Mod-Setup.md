@@ -332,3 +332,9 @@ namespace Celeste.Mod.Example {
     }
 }
 ```
+
+## Code mod hot reloading
+
+For convenience, Everest features a setting that automatically reloads code mods ingame after they are built. It can be enabled by opening `modsettings-Everest.celeste` in your `Celeste/Saves` folder and setting the option `CodeReload_WIP` to `true`.
+
+Please note that this feature is a work in progress, so it may not work correctly for everything.
