@@ -44,7 +44,7 @@ In each example, the value on the right side of the equals sign (`=`) can be rep
 >           - 1-CaveIn.bin
 > ```
 >
-> If you wanted to add change the map name, you would put this in your English.txt:
+> If you wanted to change the map name, you would put this in your English.txt:
 > ```
 > SnipUndercover_IntoTheDepths_1_CaveIn= Cave In
 > ```
