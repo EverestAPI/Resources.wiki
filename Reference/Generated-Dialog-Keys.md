@@ -30,6 +30,25 @@ Celeste
 
 In each example, the value on the right side of the equals sign (`=`) can be replaced with whatever text you want your mod to display.
 
+> [!IMPORTANT]
+> When used as Dialog IDs, all spaces (` `), hyphens (`-`), forward slashes (`/`) and plus signs (`+`) **are replaced with underscores (`_`)**.
+> 
+> For example, assume the below structure:
+> ```
+> Celeste
+> - Mods
+>   - Expedition
+>     - Maps
+>       - SnipUndercover
+>         - IntoTheDepths
+>           - 1-CaveIn.bin
+> ```
+>
+> If you wanted to add change the map name, you would put this in your English.txt:
+> ```
+> SnipUndercover_IntoTheDepths_1_CaveIn= Cave In
+> ```
+
 ### Campaign Name
 ```
 MyName_MyExampleMod= CAMPAIGN NAME HERE
