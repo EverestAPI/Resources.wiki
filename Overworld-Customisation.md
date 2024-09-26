@@ -145,7 +145,7 @@ Mountain:
 11. Drop your custom objects in `Mods/yourmod/Mountain/yourname/campaignname`.
 
 
-Once you are done with all previous steps, copy [this .obj file :link:](https://files.gamebanana.com/bitpit/nothing.obj) to `Mods/YourMod/Mountain/yourname/campaignname/whateverobjfilesyourenotusing` (*you can check by going to `Content/Overworld` and using whatever .obj files you don't already have in your mod.).
+Once you are done with all previous steps, copy [this .obj file :link:](https://maddie480.ovh/resources/nothing.obj) to `Mods/YourMod/Mountain/yourname/campaignname/whateverobjfilesyourenotusing` (*you can check by going to `Content/Overworld` and using whatever .obj files you don't already have in your mod.).
 
 ℹ️ Be sure to use models using triangles for their faces; some display issues might occur otherwise.
 

@@ -27,22 +27,22 @@ The template below can be copied and edited in a standard image editor. Note tha
 
 Here is an annotated version of the template:
 
-![annotated jade template](https://files.gamebanana.com/bitpit/annotated_better_template.png)
+![annotated jade template](https://maddie480.ovh/img/annotated_better_template.png)
 
 #### Using the vanilla template
 
-Because of this template's relative complexity, it is only recommended you use it if you are editing an existing tileset. If for some reason you do wish to make a custom tileset with it, the template can be found [here :link:](https://files.gamebanana.com/bitpit/vanilla_template.png).
+Because of this template's relative complexity, it is only recommended you use it if you are editing an existing tileset. If for some reason you do wish to make a custom tileset with it, the template can be found [here :link:](https://maddie480.ovh/img/vanilla_template.png).
 
 Here is an annotated version of the template:
 
-![annotated vanilla template](https://files.gamebanana.com/bitpit/annotated_vanilla_template.png)
+![annotated vanilla template](https://maddie480.ovh/img/annotated_vanilla_template.png)
 
 ## Getting the tileset to appear ingame
 
 Celeste stores information about each tileset in an xml file, which can be opened/edited with a regular text editor. By default your map will get tileset information from the vanilla xml, but you can configure it in the map editor to use a custom xml instead.
 
 ### Step 1 - Making your own xml
-* [Download the vanilla ForegroundTiles.xml :link:](https://files.gamebanana.com/bitpit/foregroundtiles.xml) (alternatively find it in your Celeste folder -> Content -> Graphics) 
+* [Download the vanilla ForegroundTiles.xml :link:](https://maddie480.ovh/resources/foregroundtiles.xml) (alternatively find it in your Celeste folder -> Content -> Graphics) 
 * Go to `YourModFolder/Graphics`
 * Create new folders there (for example yournickname -> campaignname) to avoid naming conflicts
 * Paste the `ForegroundTiles.xml` file into the new folder
