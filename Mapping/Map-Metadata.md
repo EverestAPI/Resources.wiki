@@ -28,8 +28,8 @@ To set up a meta.yaml file, either create a blank `mapname.meta.yaml`, or grab o
   * [Respawn Wipes](#respawn-wipes)
   * [Bloom Base and Strength](#bloom-base-and-strength)
   * [Darkness Alpha](#darkness-alpha)
-  * [Colourgrades](#colourgrades)
-    * [How Colourgrades Work](#how-colourgrades-work)
+  * [Colorgrades](#colorgrades)
+    * [How Colorgrades Work](#how-colorgrades-work)
   * [Postcards](#postcards)
   * [Loading Vignette](#loading-vignette)
 * [Overriding Metadata](#overriding-metadata)
@@ -192,13 +192,13 @@ Alters how dark the map is, and ranges from 0.0 to 1.0, with 1.0 being the darke
 
 ## Colorgrades
 
-To create a colourgrade for yourself, you'll want to open up a copy of the `none.png` colourgrade from your Celeste installation, and either edit it manually or apply a colour filter to shift colours to appear closer to the colour of your filter (for example, if you wanted a colourgrade for an ice map, you might apply a blue filter). You should then export the image, give it an appropriate name (for our blue example, it might be `yournicknameblue`), and then place the exported image in `yourmodname/Graphics/ColorGrading/yourname/campaignname`. You can now enter the path for your colorgrade into the Color Grade field in your Map Metadata (for example, `yourname/campaignname/colorgrade`).
+To create a colorgrade for yourself, you'll want to open up a copy of the `none.png` colorgrade from your Celeste installation, and either edit it manually or apply a color filter to shift colors to appear closer to the color of your filter (for example, if you wanted a colorgrade for an ice map, you might apply a blue filter). You should then export the image, give it an appropriate name (for our blue example, it might be `yournicknameblue`), and then place the exported image in `yourmodname/Graphics/ColorGrading/yourname/campaignname`. You can now enter the path for your colorgrade into the Color Grade field in your Map Metadata (for example, `yourname/campaignname/colorgrade`).
 
 You can also use [this page :link:](https://lostinnowhere314.github.io/celeste-colorgrade-gen/) to generate your own colorgrades.
 
-### How Colourgrades work
+### How Colorgrades work
 
-Colourgrades are essentially a map for the game of what colours should be shown as to the player. This is represented as a 16x16x16 cube, split up to be a 256x16 2d image - ie each square that you see represents one layer of the cube. So if you wanted to change any instances of #000000 that appear on your screen to say, #fc4ee2, you would edit the topleftmost pixel to that colour, and you can repeat this for any colour represented. If a value isn't represented by the 4096 pixels, it will simply be interpolated between the nearest 4 pixels on the 2d image.
+Colorgrades are essentially a map for the game of what colors should be shown as to the player. This is represented as a 16x16x16 cube, split up to be a 256x16 2d image - ie each square that you see represents one layer of the cube. So if you wanted to change any instances of #000000 that appear on your screen to say, #fc4ee2, you would edit the topleftmost pixel to that color, and you can repeat this for any color represented. If a value isn't represented by the 4096 pixels, it will simply be interpolated between the nearest 4 pixels on the 2d image.
 
 ## Postcards
 
