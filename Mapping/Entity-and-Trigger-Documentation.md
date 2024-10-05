@@ -391,7 +391,7 @@ If the Core mode is Cold, or "Not Core Mode" is set, they freeze over, making th
 
 ### Floaty Space Block
 
-These blocks slowly hover up and down with a random offset, will sink slightly if Madeline stands on them, and if dashed into, they will briefly move in the direction of the dash before returning. Adjacent Floaty Space Blocks will automatically combine into a single connected block, and [Jump Through](#jump-through) Platforms and background tiles will stick to them.
+These blocks slowly hover up and down with a random offset, will sink slightly if Madeline stands on them, and if dashed into, they will briefly move in the direction of the dash before returning. Adjacent Floaty Space Blocks will automatically combine into a single connected block, and [Jump Through](#jump-through) Platforms will stick to them.
 
 ![floaty-space-block](https://github.com/EverestAPI/Resources/assets/49392266/5def736e-13e2-4c8f-9a24-1152dca95fbc)
 
