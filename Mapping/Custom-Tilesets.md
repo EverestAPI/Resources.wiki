@@ -65,14 +65,24 @@ At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, co
 ```xml
 <Tileset id="w" copy="z" path="yournickname/campaignname/tilesetname" sound="8"/>
 ```
-* Replace `w` by the id you want, that is not one already used (so do not use `1`, `3`-`9`, `G`, `a`-`o`, `y` and `z`).  
+* Replace `w` with any ID that isn't already used.
+  * `1`, `3`-`9`, `G`, `a`-`o` and `z` are reserved for vanilla tilesets.
+  * `y` is reserved for 0x0ade's template.
+  * `0` is reserved for air.
 * The `copy` value sets which template the tileset uses. **Use `y` for 0x0ade's template**, or use `z` for the vanilla template.
 * Replace `yournickname/campaignname/tilesetName` by your nickname, your map or campaign name, and what you want to call your tileset. Remember those names, you will need them in the next step.
 * Replace `8` by whatever sound you want (see [below](#Tileset-sound-IDs) for the list).
 
 > [!IMPORTANT]
-> The tileset ID has to be 1 character long.  
-> It can be any valid Unicode character, but some characters have a meaning in XML, and subsequently may be parsed incorrectly by Lönn if not escaped.
+> The tileset ID has to be 1 character long. However, it can be any character.  
+> You can use lowercase or uppercase letters, symbols, accented characters, or almost anything you can think of.  
+> Just make sure that the tileset ID isn't already used, because that will crash Celeste.
+>
+> If you'd like to know the specifics, the character can be any valid Unicode character in the [Basic Multilingual Plane](https://en.wikipedia.org/wiki/Plane_(Unicode)#Basic_Multilingual_Plane).  
+> This means characters between `U+0000` and `U+D7FF`, and between `U+E000` and `U+FFFF` are acceptable.  
+> *(and for the last time, no, you cannot put emoji as a tileset id, as they're not in that range.)*
+> 
+> Note that some characters have a meaning in XML, and thus may be parsed incorrectly by Lönn if not escaped.
 
 Then, save and close the file.
 
