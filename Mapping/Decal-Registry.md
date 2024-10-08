@@ -284,7 +284,7 @@ It is recommended to read the [official documentation](https://gist.github.com/A
 * `<frosthelper.rainbow>`.
 
 ### Jungle Helper
-* `<junglehelper.rainbow>`. It makes the decals rainbow.
+* `<jungleHelper_rainbow>`. It makes the decals rainbow.
 
 ### Sorbet Helper
 * `<sorbetHelper_lightCover>`. It is explained on the [Gamebanana page](https://gamebanana.com/mods/344736).
