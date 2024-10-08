@@ -10,6 +10,7 @@
   * [Frost Helper](#frost-helper)
   * [Jungle Helper](#jungle-helper)
   * [Sorbet Helper](#sorbet-helper)
+  * [Xaphan Helper](#xaphan-helper)
 
 ## What is the Decal Registry
 
@@ -286,3 +287,10 @@ It is recommended to read the [official documentation](https://gist.github.com/A
 
 ### Sorbet Helper
 * `<sorbetHelper_lightCover>`. It is explained on the [Gamebanana page](https://gamebanana.com/mods/344736).
+
+
+### Xaphan Helper
+* `<XaphanHelper_flagsHide>`. Shows/Hides a decal based on one or more flags.
+  * `flags(string)`. can be one or multiple flags separated by commas. If at least one flag specified is true, the decal will not be visible. For example: `flags="flag1,flag2"`.
+  * `room(string)`. Specify the room name where this will take effect. Allows you to have one decal in multiple rooms, but only have it be hidden in one specific room. Remove it completely to affect every room.
+  * `inverted(boolean)`. Inverts the behavior. If at least one flag specified is true, the decal will be visible, else it will not.
