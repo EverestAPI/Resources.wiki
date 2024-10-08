@@ -1,3 +1,18 @@
+# Table of contents
+
+* [What is the Decal Registry](#what-is-the-decal-registry)
+* [Everest Attributes](#everest-properties)
+* [Applying properties to multiple decals at once](#applying-properties-to-multiple-decals-at-once)
+* [Adding Custom Properties](#adding-custom-properties)
+* [Helper Properties](#helper-properties)
+  * [Brokemia Helper](#brokemia-helper)
+  * [Adam's Addons](#adams-addons)
+  * [Frost Helper](#frost-helper)
+  * [Jungle Helper](#jungle-helper)
+  * [Sorbet Helper](#sorbet-helper)
+
+## What is the Decal Registry
+
 Some decals in the game have hardcoded properties which cannot be replicated normally with custom decals. This is where the **Decal Registry** is useful.
 
 To start using it, first create a `DecalRegistry.xml` file in your Mod's root (next to the everest.yaml). An example file:
@@ -18,6 +33,8 @@ Most properties have attributes which let you configure them. Some attributes mu
 * `float` - a decimal number, e.g. `speed="0.4"`
 * `bool` - a value that must be true or false, e.g. `safe="true"`
 * `frames` - a list of frames using sprite animation format, e.g. `frames="0,1,3-5,6*3"` or `frames="0,1,3,4,5,6,6,6"` (equivalent)
+
+## Everest Properties
 
 Everest currently supports these properties:
 * `<animation>` Makes a decal play a looped animation.
@@ -170,7 +187,7 @@ Everest currently supports these properties:
   * Other Everest properties will automatically be adjusted based on the decal scale where necessary (e.g. offsets).
 * `<randomizeFrame>` Chooses a random starting frame for animated decals. No attributes.
 
-### Applying properties to multiple decals at once
+## Applying properties to multiple decals at once
 If you need have multiple decals in your mod that need the same properties, you can apply properties to all of them, without having to duplicate the same `<decal>` element. There are two ways to do so:
 
 * Using `/` at the end of the `path` attribute will select every decal that is located in the specified directory. Example:
@@ -216,7 +233,7 @@ will, before being applied, be sorted to:
 Note also that if two (or more) paths ending with `*` match the same decal, the most precise ones will always be applied last (see above).
 If any issue is encountered, or if you have feedback about this, feel free to mention @catapillie on the [Celeste Discord :link:](https://discord.com/invite/6qjaePQ).
 
-### Adding Custom Properties
+## Adding Custom Properties
 If you want to create a custom property, you need to create a [**Code Mod**](Code-Mod-Setup) and call the `AddPropertyHandler` method of the Decal Registry in your module's `Load` method. This will allow anyone to use the property as long as they have your mod installed. Note that property IDs need to be unique across all mods to avoid conflicts — it is recommended that you prepend your mod name to the property, e.g. `YourMod_propertyname`.
 
 Here is an example using the `depth` attribute implemented by Everest:
@@ -236,3 +253,36 @@ public static float GetScaledRadius(this Decal self, float radius);
 public static void ScaleRectangle(this Decal self, ref float x, ref float y, ref float width, ref float height);
 public static void ScaleRectangle(this Decal self, ref int x, ref int y, ref int width, ref int height);
 ```
+
+## Helper Properties
+These are the currently available helpers that add extra properties:
+
+### Brokemia Helper
+* `<BrokemiaHelper_cassetteAnimated>`.
+* `<BrokemiaHelper_playerMotion>`.
+
+It is recommended to read the [official documentation](https://github.com/EverestAPI/ModResources/wiki/Brokemia-Helper-Extra-Features) for more exhaustive explanations and examples.
+
+### Adam's Addons
+This helper adds multiple properties, including:
+* `<adamsaddons.rotate>`.
+* `<adamsaddons.oscillate>`.
+* `<adamsaddons.aim>`.
+* `<adamsaddons.pendulum>`.
+* `<adamsaddons.shake>`.
+* `<adamsaddons.move>`.
+* `<adamsaddons.randomize>`.
+* `<adamsaddons.fade>`.
+* `<adamsaddons.wobble>`.
+* `<adamsaddons.depthChange>`.
+
+It is recommended to read the [official documentation](https://gist.github.com/AdamKorinek/7e27d288701db5a0df095f756f0f8e9a) for more exhaustive explanations and examples.
+
+### Frost Helper
+* `<frosthelper.rainbow>`.
+
+### Jungle Helper
+* `<junglehelper.rainbow>`. It makes the decals rainbow.
+
+### Sorbet Helper
+* `<sorbetHelper_lightCover>`. It is explained on the [Gamebanana page](https://gamebanana.com/mods/344736).
