@@ -256,7 +256,8 @@ public static void ScaleRectangle(this Decal self, ref int x, ref int y, ref int
 ```
 
 ## Helper Properties
-These are the currently available helpers that add extra properties:
+These are the currently available helpers that add extra properties.
+Warning: This is one of the few rare cases where Lönn won't automatically detect the dependencies for you. You will have to add the helpers you use manually to your everest.yaml. Otherwise, the mod will still be playable, but the attributes will not take effect.
 
 ### Brokemia Helper
 * `<BrokemiaHelper_cassetteAnimated>`.
