@@ -11,6 +11,7 @@ Celeste mods are typically published on GameBanana, a mod hosting site. You must
 
 To comply with the Celeste category's rules, please ensure you have:
 - A properly structured mod zip file. See [the Mod Structure article](../Mod-Structure) if your mod doesn't meet this requirement.
+- - To verify that your mod is structured properly ahead of time without uploading, visit [maddie480's Mod Structure Verifier](https://maddie480.ovh/celeste/mod-structure-verifier). Upload your zip and press "Verify" to diagnose it for issues.
 - One cover/promotional image for the mod and *at least two* in-game screenshots, for a total of three images. All images should be representative of the mod's content.
 
 Check the version field in your mod's `everest.yaml`. Most of the time it should be `1.0.0` when making the initial release.
