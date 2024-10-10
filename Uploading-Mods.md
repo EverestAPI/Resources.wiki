@@ -10,7 +10,7 @@
 Celeste mods are typically published on GameBanana, a mod hosting site. You must register an account in order to upload mods - [click here to be taken to the signup page.](https://gamebanana.com/members/account/register)
 
 To comply with the Celeste category's rules, please ensure you have:
-- A properly structured mod zip file. See [the Mod Structure article](../Mod-Structure) if your mod doesn't meet this requirement.
+- A properly structured mod zip file. See [the Mod Structure article](Mod-Structure) if your mod doesn't meet this requirement.
 - - To verify that your mod is structured properly ahead of time without uploading, visit [maddie480's Mod Structure Verifier](https://maddie480.ovh/celeste/mod-structure-verifier). Upload your zip and press "Verify" to diagnose it for issues.
 - One cover/promotional image for the mod and *at least two* in-game screenshots, for a total of three images. All images should be representative of the mod's content.
 
