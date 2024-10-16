@@ -238,7 +238,7 @@ Pressing back moves you back to the original menu.
 > 
 >     public void CreateSettingEntry(TextMenuExt.SubMenu subMenu, bool inGame)
 >     {
->         menu.Add(new TextMenu.OnOff("Toggle Setting", Setting)
+>         subMenu.Add(new TextMenu.OnOff("Toggle Setting", Setting)
 >             .Change(enabled => Setting = enabled));
 >     }
 > }
