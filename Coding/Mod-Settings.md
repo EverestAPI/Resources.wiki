@@ -228,6 +228,22 @@ This will create a submenu with an arrow next to it.
 Once pressed, the options "pop out", and moving up/down now moves inside the submenu, looping back up once you reach the last submenu item.  
 Pressing back moves you back to the original menu.
 
+> [!IMPORTANT]
+> If defining a `Create...Entry` method inside a submenu, the first parameter changes from `TextMenu` to `TextMenuExt.SubMenu`!
+> ```cs
+> [SettingSubMenu]
+> public class SubMenu
+> {
+>     public bool Setting { get; set; } = true;
+> 
+>     public void CreateSettingEntry(TextMenuExt.SubMenu subMenu, bool inGame)
+>     {
+>         menu.Add(new TextMenu.OnOff("Toggle Setting", Setting)
+>             .Change(enabled => Setting = enabled));
+>     }
+> }
+> ```
+
 ## Dynamic settings (settings created at runtime)
 
 You can use a custom creator method to create dynamic settings.  
