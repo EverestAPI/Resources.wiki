@@ -36,7 +36,8 @@ It **locks the camera in a node** with more or less intensity (with a value of 1
 ## Flag Camera Triggers
 Flag versions of most triggers also exist in **Maddie's Helping Hand**, useful for **backtrack or complex**/non-linear **routings**. There is also a Multiflag camera target trigger in **Viv Helper** for even more complex things.
 ## Zoom
-You can also **zoom in** the camera easily with **Extended Variants** or **Frost Helper** (Eased Camera Zoom Trigger). Note that it is not currently possible to zoom out the camera more than the default zoom.
+You can also **zoom in** the camera easily with **Extended Variants**, **Frost Helper** (Eased Camera Zoom Trigger) or **Extended Camera Dynamics**.
+You can zoom out with **Extended Camera Dynamics** (there is a [guide](https://gamebanana.com/mods/548940) that explains the recommended resolutions and how to make zoom out work).
 
 ## Other triggers
 
