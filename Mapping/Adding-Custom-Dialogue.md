@@ -15,6 +15,7 @@ Thanks to iSkLz on the Celeste Discord server for creating and publishing this f
 *    [Creating Dialogue Strings and Ids](#creating-dialogue-strings-and-ids)
 *    [Using Generated IDs](#using-generated-ids)
 *    [Displaying Custom Dialogue In-Game](#displaying-custom-dialogue-in-game)
+*    [Fancy Text](#fancy-text)
 *    [Custom Emotes](#custom-emotes)
 *    [Custom Font Loading](#custom-font-loading)
 
@@ -101,6 +102,27 @@ Here you will likely see `Dialog ID` or something of similar nature. Copy your I
 
 Code Mods can also setup Custom Objects that allow for Custom Dialogue IDs to be used.
 If you want to use Custom Dialog in your own Code Mods, check [this page](Character-Dialogues).
+
+## Fancy Text
+
+The texts in your dialog file can have special properties. Here are some examples:
+- Colored text: `{#F94A4A}Red Text{#}`. The hex code is indicated in the first `{#}`.
+- Wavy text: `{~}Wavy text{/~}`.
+- Shaky text: `{*}Shaky text{/*}`.
+- Drunk text: `{%}Drunk text{/%}`.
+- Impact text: `{!}Impact text{/!}`.
+- Bigger text: `{big}Big text{/big}`.
+- Speedy text: `{>> 0.5}Speed text{>>}`. This text will play at half speed.
+
+- Replaced text: `{+DIALOG_ID}`. The text with the dialog id "DIALOG_ID" will appear (it can contain other properties, so it is useful if you frequently use a short string with a specific color, etc. `{+MADELINE}` will use the name chosen for the Save File.
+- Moving the textbox: `{anchor top}`, `{anchor middle}` and `{anchor bottom}` allows the texbox to appear in different vertical positions. Keep in mind that if this is used in the middle of a line, this will close the textbox and reopen it.
+
+- New line: `New{n}line`. It creates a new line in the same textbox without progressing to a new one (page break).
+- Pauses: `Pause{0.5} between {0.5} words`. This sentence will stop for 0.5 seconds between each word.
+
+If you have Bits And Bolts Helper, you can also use:
+- Text with different size: `{^ 1.5}` sets the text size to 150% of normal size. `{/^}` resets the text size to normal (1.0)
+
 
 ## Custom Emotes
 
