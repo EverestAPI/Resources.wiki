@@ -133,6 +133,8 @@ You may list several id's as follows: `ignores="a,b,c"`
 
 If you want to ignore every possible tile you can add: `ignores="*"`
 
+If you want to exclude certain id's from being ignored you can add: `ignoreExceptions="a"` at the end
+
 ## Giving your tileset a display name
 
 Put the `displayName="tileset_name"` tag in your tileset for it to get a custom name in lönn
