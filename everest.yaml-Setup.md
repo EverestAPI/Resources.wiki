@@ -12,7 +12,7 @@ The version number of your mod - this should usually start out at 1.0.0 and be i
 
 ## DLL
 
-If your mod contains custom code, this field tells Everest where your DLL file is located within your mod structure - it should look like the path from the `Code` folder all the way up to `YourCode.dll`. If you don't have a DLL, omit this field.
+If your mod contains custom code, this field tells Everest where your DLL file is located within your mod structure - it should look like the path from the `Code` folder all the way up to `YourCode.dll`. If you don't have a DLL, omit this field; if you have multiple, you have to set up a multi-yaml. Declare each as its own mod, and make your main mod depend on each. An example of this is provided at the end of this wiki page. **Having multiple DLLs is the only reason you would ever have multiple Name fields in one everest.yaml.**
 
 ## Dependencies
 
@@ -31,9 +31,18 @@ These dependencies get loaded before your mod only if the user already has them 
   Dependencies:
     - Name: Everest
       Version: 1.0.0
+    - Name: FakeModForSecondDLL
+      Version: 1.0.0
     - Name: SomeHelper
       Version: 1.0.0
   OptionalDependencies:
     - Name: Randomizer
+      Version: 1.0.0
+
+- Name: FakeModForSecondDLL
+  Version: 1.0.0
+  DLL: Code/YourCode2.dll
+  Dependencies:
+    - Name: Everest
       Version: 1.0.0
 ```
