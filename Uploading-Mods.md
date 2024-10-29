@@ -102,6 +102,6 @@ This is by no means a complete description of the channels - please make sure yo
 You can also `Publish` the message to get even more exposure in servers that are following the Celeste Discord, if you want.
 
 ## Addendum
-Are you making a map and you feel like you need peer review? Check the pins in the `$modding_general` channel to find the link to the *Community Playtesting Server*. There you'll find resources for getting a second (maybe several more) pair of eyes on your map to iron out bugs and quality issues prior to release.
+Are you making a map and you feel like you need peer review? Check the pins in the `#modding_general` channel to find the link to the *Community Playtesting Server*. There you'll find resources for getting a second (maybe several more) pair of eyes on your map to iron out bugs and quality issues prior to release.
 
 After uploading your mod, you might get some pings in the `#modding_feedback` channel. This channel is dedicated to sharing constructive feedback on community-made mods - make sure to be patient and listen to what the community has to say.
