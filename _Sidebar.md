@@ -11,7 +11,7 @@
 [**Mod Setup**](Mod-Setup)  
 [**Custom Maps**](Custom-Maps)  
 [**Texture Packs**](Texture-Packs)  
-[**Publishing Mods**](Uploading-Mods)  
+[**Uploading Mods**](Uploading-Mods)  
 <!--[**Cutscenes**]()  
 [**Code Mods**]()  
 
