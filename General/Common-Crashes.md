@@ -1,15 +1,17 @@
 # What should I do when Celeste crashes?
 **_DON'T PANIC_**
 
-Read the first line of the error (after the timestamp). It should contain one of two things:
+Your first questions should be "Is my Everest version up to date?" and "Are my mods up to date?", as sometimes neglecting updates will cause compatibility issues to arise. If updating both Everest and your mods does not fix the issue (or they're already up to date), continue onwards.
 
-### `Yo, I heard you like Everest so I put Everest in your Everest{...}`:
-As the rest of the error says, Everest has encountered an issue that couldn't be handled by normal means. Follow the instructions [below](#reporting-issues) to report this issue and get help.
+---
+
+Read the first line of the error (after the timestamp). It should contain the following:
 
 ### `System.{ERRORNAME}Exception: {Description of the error}`:
-Something has gone wrong, but Everest at least knows what it is. 
 As a user, first read through the following list of common errors for something matching or similar to the `{ERRORNAME}` or description of the error displayed in the log, and follow the instructions provided.  
 If the particular error is not in the list, no fix is provided, or the fix does not work, then proceed to the instructions [below](#reporting-issues) to report the issue.
+
+If you get a different error message, skip to the [reporting instructions.](#reporting-issues)
 
 ---
 <br/>
