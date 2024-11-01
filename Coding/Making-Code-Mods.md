@@ -1,6 +1,6 @@
 **Before you can add features to your code mod, make sure to follow the [Code Mod Setup Guide](Code-Mod-Setup).**
 
-# Table Of Contents
+# Table of Contents
 
 * [Reading the game's code](#reading-the-games-code)
 * [Executing code when specific events occur](#executing-code-when-specific-events-occur)
@@ -11,25 +11,40 @@
 * [Accessing private fields/properties/methods](#accessing-private-fieldspropertiesmethods)
 
 # Reading the game's code
-Reading the code for the vanilla game is made possible through the use of [Decompilers :link:](https://en.wikipedia.org/wiki/Decompiler).
-There are a number of decompilers and ways to decompile available, with different benefits for each.
+Reading the code of compiled programs is made possible through the use of [decompilers :link:](https://en.wikipedia.org/wiki/Decompiler).
 
-### dnSpy (Windows)
-https://github.com/dnSpyEx/dnSpy
-- An unofficial continuation of the discontinued dnSpy project
-- Allows for directly modifying the assembly (not recommended for Celeste modding except for testing)
-- Includes a debugger that can be attached to the Celeste process
-- Uses the ILSpy decompilation engine, but will not always be fully up to date.
+Celeste has been written in C#, and is therefore a .NET assembly. This means that you'll need a .NET decompiler to be able to read the code for Celeste.
 
-### ILSpy (Cross-Platform)
-https://github.com/icsharpcode/ILSpy (Windows only)  
-https://github.com/icsharpcode/AvaloniaILSpy (cross-platform)
-- Decompilation engine used by Visual Studio and [Visual Studio Code C# :link:](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
-- Includes a commandline tool for decompiling assemblies: [ILSpyCMD :link:](https://github.com/icsharpcode/ILSpy/tree/master/ICSharpCode.ILSpyCmd)
+Below is a set of commonly used .NET decompilers.  
+*All of the listed programs are able to export the decompiled source for the game, which can then be opened and browsed with any editor.*
 
-All of the above programs (dnSpy, ILSpy, ILSpyCMD) can be used to export the decompiled source for the game, which can then be opened and browsed with any editor. This code is unlikely to compile without modifications, as the decompilation process is not perfect and some compiler-generated types are included directly.
+- [**ILSpy** :link:](https://github.com/icsharpcode/ILSpy) *(Windows only)* & [**AvaloniaILSpy** :link:](https://github.com/icsharpcode/AvaloniaILSpy) *(cross-platform)*
+  - Has an addon available to modify the decompilation engine used by Visual Studio to use ILSpy's instead
 
-### :warning: DO NOT UPLOAD THE DECOMPILED SOURCE CODE ANYWHERE :warning:
+- [**dnSpy** :link:](https://github.com/dnSpyEx/dnSpy) *(Windows only)*
+  - An unofficial continuation of the discontinued dnSpy project
+  - Uses the ILSpy decompilation engine, but will not always be fully up to date
+
+- [**ILSpyCMD** :link:](https://github.com/icsharpcode/ILSpy/tree/master/ICSharpCode.ILSpyCmd) *(cross-platform)*
+  - A command-line tool for decompiling assemblies
+
+> [!NOTE]
+> Compilation and decompilation are lossy processes.  
+> The code from a decompiler will almost always be different from the original source code, even if they perform the same operations.
+>
+> Some of the most notable differences include:
+> - complete lack of comments *(except for xmldocs)*
+> - compiler generated types and code
+> - generic local variable names
+> - slightly different code layout
+>
+> Because of the compiler generated types, often times the decompiled code is not able to be compiled back into an assembly without modifications.
+
+The Celeste code is located in the `Celeste.dll` assembly inside the game files. If you need to look at vanilla, it can be found in `orig/Celeste.exe`.  
+Code mods are also .NET assemblies written in C#. You can decompile those in the same manner as you would Celeste.
+
+> [!CAUTION]
+> **Uploading or redistributing the decompiled Celeste code anywhere is thoroughly illegal.**
 
 # Executing code when specific events occur
 
