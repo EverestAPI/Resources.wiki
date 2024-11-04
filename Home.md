@@ -1,4 +1,4 @@
-# Welcome to the [Everest :link:](https://everestapi.github.io) Wiki!
+# Welcome to the [Everest :link:](https://everestapi.github.io) 维基!
 
 Come say hi on the [Celeste Discord :link:](https://discord.gg/6qjaePQ), and tell us what you're working on!
 
