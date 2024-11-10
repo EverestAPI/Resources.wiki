@@ -61,6 +61,7 @@
 [**Advanced Custom Audio**](Advanced-Custom-Audio)  
 
 ## Code Mods
+[**Getting started in code modding from 0**](%5BGuide%5D-Getting-started-in-code-modding-from-0)
 [**Code Mod Setup**](Code-Mod-Setup)  
 [**Making Code Mods**](Making-Code-Mods)  
 [**Mod Settings**](Mod-Settings)  
@@ -72,7 +73,6 @@
 [**Core Migration Guide**](Code-Mod-Core-Migration-Guide)
 
 ## Code Additions
-[**Getting started in code modding from 0**](%5BGuide%5D-Getting-started-in-code-modding-from-0)
 [**Custom Entities**](Custom-Entities-and-Triggers)  
 <!-- [**Ahorn Integration**](Adding-Custom-Objects-to-Ahorn)   -->
 [**Lönn Integration**:link:](https://github.com/CelestialCartographers/Loenn/wiki)  
