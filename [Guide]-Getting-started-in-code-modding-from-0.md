@@ -47,7 +47,7 @@ Now navigate to the entities folder, and double click on SampleEntity.cs to open
 <img width="983" alt="Screenshot 2023-09-19 011359" src="https://github.com/EverestAPI/Resources/assets/6924513/ecddd5c5-0f12-4bf4-82fb-583054b5d9df">
 
 These are stating that you are using these libraries in your file, you shouldn't worry about these unless you have an error when you try to use a function
-like this, you should hover over the code giving the error, click show potential fixes, and it will give you options like add `Using System` in this example, or change cos to Cos
+like this, you should hover over the code giving the error, click show potential fixes, and it will give you options like add `using System` in this example, or change cos to Cos
 
 <img width="322" alt="Screenshot 2023-09-19 011543" src="https://github.com/EverestAPI/Resources/assets/6924513/09ff41ff-e543-4cb0-aead-b5ac52f12b97">
 <img width="479" alt="Screenshot 2023-09-19 012020" src="https://github.com/EverestAPI/Resources/assets/6924513/cc581258-4067-44b4-b73f-c986b0de0b24">
