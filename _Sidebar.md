@@ -62,6 +62,7 @@
 
 ## Code Mods
 [**Getting started in code modding from 0**](%5BGuide%5D-Getting-started-in-code-modding-from-0)  
+[**Code Mod Setup**](Code-Mod-Setup)  
 [**Making Code Mods**](Making-Code-Mods)  
 [**Mod Settings**](Mod-Settings)  
 [**Everest Events**](Everest-Events)  
