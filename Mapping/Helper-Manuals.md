@@ -39,8 +39,8 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## DzhakeHelper
 - [Wiki :link:](https://github.com/Dzhake/DzhakeHelper/wiki)
 
-## Extended Camera Dynamics
-- [Wiki :link:](https://github.com/Ikersfletch/ExCameraDynamics)
+## ExtendedCameraDynamics
+- [Documentation :link:](https://github.com/Ikersfletch/ExCameraDynamics/blob/main/README.md)
 
 ## FactoryHelper
 - [Documentation :link:](https://github.com/acsBenceTamas/Kayden-Fox-Celeste-Mods/blob/master/FactoryHelper/Readme.md)
