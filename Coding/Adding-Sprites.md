@@ -88,7 +88,7 @@ Your sprite can then be retrieved from the SpriteBank with code similar to the f
 ```cs
 Sprite mySprite = GFX.SpriteBank.Create("spriteName");
 Add(mySprite); // Add the sprite Component to your entity
-mySprite.Play("animID") // Play an animation
+mySprite.Play("animID"); // Play an animation
 ```
 
 > [!NOTE]
