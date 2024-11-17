@@ -1,3 +1,8 @@
+### This page has been moved to the [Settings, SaveData and Session](Settings,-SaveData-and-Session) page.
+
+###### If the old content is necessary, please check this page's source.
+
+<!--
 To save settings associated with your mod, you can make use of the `EverestModuleSettings` class, which will automatically generate options that can be found in the ModOptions menu.
 
 First create a class that extends `EverestModuleSettings` and add the following to your **`EverestModule`** class.
@@ -337,3 +342,4 @@ public override void CreateModMenuSection(TextMenu menu, bool inGame, EventInsta
 ```
 
 ⚠️ _Since, by doing that, you are handling menu creation by yourself, all `Setting*` attributes will stop working._
+-->
