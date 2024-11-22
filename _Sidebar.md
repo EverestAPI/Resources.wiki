@@ -61,7 +61,7 @@
 [**Advanced Custom Audio**](Advanced-Custom-Audio)  
 
 ## Code Mods
-[**Getting started in code modding from 0**](%5BGuide%5D-Getting-started-in-code-modding-from-0)  
+<!-- [**Getting started in code modding from 0**](%5BGuide%5D-Getting-started-in-code-modding-from-0)  -->
 [**Code Mod Setup**](Code-Mod-Setup)  
 [**Making Code Mods**](Making-Code-Mods)  
 [**Settings, SaveData and Session**](Settings,-SaveData-and-Session)  
