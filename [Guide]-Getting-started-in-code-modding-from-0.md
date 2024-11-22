@@ -1,3 +1,9 @@
+> [!caution]
+> This guide is **WIP** and **not finished**!
+> 
+> Additionally, it is **outdated** in some aspects.  
+> This means that if you decide to still use this guide, expect things **to be different** today, than mentioned here.
+
 This tutorial is designed to help people who are interested in making code mods, but either don't know C#, or want some examples of how to make a basic mod. It will often link outside sources for more detailed explanations, and will show you what resources you have available to figure out problems for yourself rather than just show you exactly how to do something.
 # Section 1 What is an IDE
 
