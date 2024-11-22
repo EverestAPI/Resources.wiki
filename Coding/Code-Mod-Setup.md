@@ -21,11 +21,11 @@
 
 - [Everest :link:](https://everestapi.github.io/)
 - An IDE with C# language support, such as:
-  - [Visual Studio :link:](https://visualstudio.microsoft.com/)
   - [JetBrains Rider :link:](https://www.jetbrains.com/rider/) *(free for non-commercial use as of [October 24th, 2024](https://blog.jetbrains.com/blog/2024/10/24/webstorm-and-rider-are-now-free-for-non-commercial-use/))*
+  - [Visual Studio :link:](https://visualstudio.microsoft.com/)
   - [Visual Studio Code :link:](https://code.visualstudio.com) with the [C# Dev Kit :link:](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension
   - or other
-- [.NET 7.0 SDK :link:](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+- [.NET 7.0 SDK or higher :link:](https://dotnet.microsoft.com/en-us/download/dotnet/latest)
 
 Celeste is written in C# and runs on .NET Framework 4.5.2. Modern Everest versions convert Celeste to run on .NET 7.0, the modern successor to .NET Framework. This means every Everest code mod starts out as a C# class library targeting .NET 7.0 (Core mods) or .NET Framework 4.5.2 (Legacy mods). Core mods provide access to all modern C# features as well as a lot of other advantages, but are only supported by .NET Core Everest builds - **this means that such mods are incompatible with Everest versions below 4465.**
 
