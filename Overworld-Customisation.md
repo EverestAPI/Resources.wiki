@@ -8,6 +8,7 @@ This page details how to customise the overworld for your map. Note that you wil
 * [Custom Textures](#custom-textures)
 * [Mountain/Moon Models](#mountainmoon-models)
 * [Background Music and Ambience](#background-music-and-ambience)
+* [Marker Icon](#marker-icon)
 
 </div>
 
