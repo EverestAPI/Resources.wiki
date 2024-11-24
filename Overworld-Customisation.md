@@ -185,7 +185,7 @@ Mountain:
 
 ```yaml
 Mountain:
-    MarkerTexture: marker/fall
+    MarkerTexture: marker/Fall
 ```
 
 :arrow_up: this meta.yaml setting changes the marker/pin visible on the overworld map. Vanilla ships with those 3:
