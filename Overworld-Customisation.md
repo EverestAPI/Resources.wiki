@@ -29,7 +29,6 @@ Mountain:
     State: 2
     ShowCore: false
     Rotate: true
-    MarkerTexture: marker/fall
 ```
 You can get the coordinates by enabling debug mode (in Mod Options), restarting the game, and pressing Space on the mountain screen.
 Look around with the mouse, move around with WASD and move the camera up/down with Q and Z.
@@ -43,12 +42,6 @@ To place this, move the camera to where you want the cursor to be, then copy the
 *   `State` defines the lighting of the mountain: 0 is night, 1 is dawn, 2 is day, 3 is moon.
 *   `ShowCore` decides whether the Core Heart should be shown on the Mountain.
 *   `Rotate` decides whether the camera should rotate around the Mountain.
-*   `MarkerTexture` (**:warning: only available on Everest dev branch**) changes the marker/pin visible on the overworld map. If you want to use a custom animation, put all of its frames in `Graphics/Atlases/Mountain/marker/yournickname/campaignname/pinname00.png`, `pinname01.png`... and put `marker/yournickname/campaignname/pinname` here. Vanilla ships with those 3:
-
-| `marker/Fall`                                                                                          | `marker/runBackpack`                                                                                           | `marker/runNoBackpack`                                                                                          |
-|--------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| ![](https://maddie480.ovh/celeste/graphics-dump-browser/Graphics/Atlases/Mountain/marker/Fall0000.png) | ![](https://maddie480.ovh/celeste/graphics-dump-browser/Graphics/Atlases/Mountain/marker/runBackpack00000.png) | ![](https://maddie480.ovh/celeste/graphics-dump-browser/Graphics/Atlases/Mountain/marker/runNoBackpack0000.png) |
-
 
 **If you just want to copy the coordinates of a vanilla chapter, have a look at the [Vanilla Metadata Reference](Vanilla-Metadata).**
 
@@ -184,3 +177,20 @@ Mountain:
     BackgroundMusicParams:
         moon: 1
 ```
+
+## Marker Icon
+
+:warning: **Only available on the Everest `dev` branch**
+
+```yaml
+Mountain:
+    MarkerTexture: marker/fall
+```
+
+:arrow_up: this meta.yaml setting changes the marker/pin visible on the overworld map. Vanilla ships with those 3:
+
+| `marker/Fall`                                                                                          | `marker/runBackpack`                                                                                           | `marker/runNoBackpack`                                                                                          |
+|--------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| ![](https://maddie480.ovh/celeste/graphics-dump-browser/Graphics/Atlases/Mountain/marker/Fall0000.png) | ![](https://maddie480.ovh/celeste/graphics-dump-browser/Graphics/Atlases/Mountain/marker/runBackpack00000.png) | ![](https://maddie480.ovh/celeste/graphics-dump-browser/Graphics/Atlases/Mountain/marker/runNoBackpack0000.png) |
+
+If you want to use a **custom animation**, put all of its frames in `Graphics/Atlases/Mountain/marker/yournickname/campaignname/pinname00.png`, `pinname01.png`... and put `marker/yournickname/campaignname/pinname` here.
