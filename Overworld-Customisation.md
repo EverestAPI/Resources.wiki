@@ -129,7 +129,7 @@ You can customize the mountain 3D models that are displayed when your map is sel
 
 8. **Export/Copy** the texture file you’re using to `Mods/YourMod/Graphics/Atlases/Mountain/yourname/campaignname/mountain_0.png`
 
-    8.5 Replace the `0` in `mountain_0.png with `1` or `2` if you want your mountain to have a different texture depending on the **State** of the mountain.  Any extra models would be buildings_0.png or extra0_0.png, extra10.png, etc.
+    8.5 Replace the `0` in `mountain_0.png` with `1` or `2` if you want your mountain to have a different texture depending on the **State** of the mountain.  Any extra models would be buildings_0.png or extra0_0.png, extra10.png, etc.
 
 
 9. (optional) If you want a **custom skybox**, the original is located in `Graphics/Atlases/Mountain/skybox.png` if you need a reference. When you've made one, place it in `Mods/YourMod/Graphics/Atlases/Mountain/yourname/campaignname/skybox_0.png`.
