@@ -101,7 +101,7 @@ public class TestEvent : CutsceneEntity
         yield return 1f;
         player.Facing = Facings.Right;
         yield return 0.5f;
-        EndCutscene(Level);
+        EndCutscene(Level); //Tells the level the cutscene has been completed and calls "OnEnd".
     }
     public override void OnEnd(Level level)
     {
