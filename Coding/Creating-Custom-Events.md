@@ -79,6 +79,43 @@ This can be done using either of the methods described above.
 
 `EndCutscene(Level level, bool removeSelf)` should be called at the end of the *coroutine*, to let the level know it has completed.
 
+Example Cutscene:
+```cs
+[CustomEvent("MyModName/MyCustomEvent")] //"MyModName" should be replaced by the name of your mod. This is to prevent duplicate events from existing.
+public class TestEvent : CutsceneEntity
+{
+    private Player player;
+    public TestEvent(EventTrigger trigger, Player player, string eventID) : base()
+    {
+        this.player = player;
+    }
+    public override void OnBegin(Level level)
+    {
+        Add(new Coroutine(cutscene()));
+    }
+    private IEnumerator cutscene()
+    {
+        //simple cutscene that turns the player to the left, waits one second, turns the player to the right, waits 0.5 seconds, then ends.
+        player.StateMachine.State = Player.StDummy;
+        player.Facing = Facings.Left;
+        yield return 1f;
+        player.Facing = Facings.Right;
+        yield return 0.5f;
+        EndCutscene(Level);
+    }
+    public override void OnEnd(Level level)
+    {
+        if (WasSkipped)
+        {
+            //make sure the player is facing right, as they would have been facing right at the end had the cutscene not been skipped.
+            player.Facing = Facings.Right;
+        }
+        //set the player's state back to normal
+        player.StateMachine.State = Player.StNormal;
+    }
+}
+```
+
 
 ### `CutsceneNode`
 Cutscene nodes are named points that can be placed in a level, and are used for reference from within a cutscene.  
