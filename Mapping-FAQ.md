@@ -29,7 +29,7 @@ You'll need to collect each heart in every A and B side _in the levelset_ and co
 See the Stylegrounds tutorial [here](Adding-Stylegrounds).
 
 ### How do I add my own decals in Lönn?
-Lönn will find it if you place it in `Celeste/Mods/YourMod/Graphics/Atlases/Gameplay/decals/author/decal.png`  
+Lönn will find it if you place it in `Celeste/Mods/YourMod/Graphics/Atlases/Gameplay/decals/YourName/YourMod/decal.png`  
 Filenames ending with numbers will be used as animation frames by Celeste; Lönn hides all of these frames besides the first frame (00) so the decal list is not cluttered.  
 If it doesn't show up in your decals list, even after refreshing it, try to restart Lönn.
 
