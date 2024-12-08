@@ -149,18 +149,21 @@ The B side and C side tape icons can be changed the same way by replacing `play`
 
 ## Checkpoint Images
 
-First you need to mask your checkpoint images to look like vanilla ones: [follow the instructions to do that here](Mapping-FAQ#how-do-i-add-a-checkpoint-mask-onto-my-custom-checkpoints).
-
-Then, if your map is in Mods/yourmodname/Maps/**yournickname/campaignname/mapname**.bin, you should drop your checkpoint images to this location for them to work:
+If your map is in Mods/yourmodname/Maps/**yournickname/campaignname/mapname**.bin, you should drop your checkpoint images to this location for them to work:
 
 Mods/yourmodname/Graphics/Atlases/Checkpoints/**yournickname/campaignname/mapname**/side/roomname.png
 
 Replace `side` with A, B or C, and `roomname` with the name of the room the checkpoint is in, or `start` for the starting checkpoint.
 
-To add the mask over the checkpoint images, visit [Postcard :link:](http://postcard.leo60228.space/mask). Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available below.
+If you want to make the checkpoint images look like vanilla ones, you can add the mask to the image with [Postcard :link:](http://postcard.leo60228.space/mask). Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available below.
+
+<details>
+<summary>Manual instructions (click to view)</summary>
 
 For starters, download this mask. (using other masks from a graphics dump of Celeste is fine also)
 ![](https://github.com/EverestAPI/Resources/assets/52103563/67df1050-b012-465c-a594-1866019dc7f3)
+
+(These instructions assume you're using [GIMP](https://www.gimp.org/).)
 
 Right click your original image in the layers tab and click Add Layer Mask.
 
@@ -171,6 +174,8 @@ In the layer tab be sure that the black part of the original image is selected (
 Use a tool like the Rectangle Select tool to get rid of the _floating selection layer_ by clicking anywhere in the editor - you should now see your image with the checkpoint mask on it.
 
 ![](https://github.com/EverestAPI/Resources/assets/52103563/f42b660d-e7e4-4188-ac62-58f2304af0bc)
+
+</details>
 
 ## Interlude Chapters
 
