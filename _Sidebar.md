@@ -23,6 +23,7 @@
 [**Generated Dialog Keys**](Generated-Dialog-Keys)  
 [**Reference Code Mod**:link:](https://github.com/EverestAPI/ExampleMod)  
 [**Vanilla Audio IDs**](Audio-ID-Dump)  
+[**Vanilla Decal Registry Reference**](Vanilla-Decal-Registry-Reference)  
 [**Character Portraits**](Character-Dialogues)  
 
 ## General
