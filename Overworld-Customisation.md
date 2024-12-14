@@ -181,8 +181,6 @@ Mountain:
 
 ## Marker Icon
 
-:warning: **Only available on the Everest `dev` branch**
-
 ```yaml
 Mountain:
     MarkerTexture: marker/Fall
