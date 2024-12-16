@@ -1,0 +1,96 @@
+# Debug Map
+
+The *Debug Map* is a vanilla leftover from the game's development, which gives you an overview of an entire map file from inside Celeste,
+among other goodies like teleporting to any room or location.
+
+## Setup
+
+The *Debug Map* is accessible by enabling *Debug Mode*.
+
+In vanilla, *Debug Mode* was only accessible by editing the `settings.celeste` file.  
+However, Everest lets you change when *Debug Mode* is enabled from its Mod Options section:
+
+- **OFF**: disables *Debug Mode* entirely
+- **EVEREST**: enables *Debug Mode* only in Everest
+- **ALWAYS**: enables *Debug Mode* in Everest and vanilla Celeste
+
+After enabling *Debug Mode*, a restart may be necessary.
+
+![Debug Mode in Everest Mod Options, which is set to Everest](https://github.com/user-attachments/assets/0f5ee43e-2241-4a83-913e-e6d970bced2b)
+
+Then, to open the *Debug Map*, press your *Debug Map* keybinding (<kbd>F6</kbd> by default).
+
+## Basics
+
+After opening the *Debug Map*, you will see an overview of the room. Pictured here is *Forsaken City A-Side*.
+
+![Forsaken City in Debug Map](https://github.com/user-attachments/assets/88feb698-10bb-4114-8429-066b9f3bddc3)
+
+In this mode, you can use your mouse cursor. To change the zoom, use the scroll wheel.  
+To pan the camera around, you can:
+- Use your movement keys.
+- Hold <kbd>Space</kbd>, then left click and drag your mouse around.
+- Click the middle mouse button, and drag your mouse around.
+
+On controller, you can also zoom in/out using the right thumbstick.
+
+Several keybindings are explained in the bottom right corner.  
+Additionally, you can press <kbd>Ctrl</kbd>+<kbd>Space</kbd> to center the camera around `(0, 0)` *(the origin)* and reset the zoom to `6x`.
+
+Each rectangle is a singular room. You can select rooms by left clicking them.  
+If a room has an inner cyan border, that indicates that means the starting room is located at `(0, 0)`,
+which is the map's origin *(the point at which the dark blue lines cross)*.  
+Vanilla maps use that information to determine whether that room is the starting room.
+
+They can be one of several colors:
+
+1. `#FFFFFF` - White
+1. `#F6735E` - Red
+1. `#85F65E` - Green
+1. `#37D7E3` - Cyan
+1. `#376BE3` - Blue
+1. `#C337E3` - Purple
+1. `#E33773` - Magenta
+
+Gray rooms are filler rooms. Filler rooms do not have a spawn point, and cannot be entered.  
+Filler rooms are commonly used near transitions to fill in the otherwise empty space, as seen in the screenshot below.  
+Here, the debug map has been overlaid on top of the actual gameplay.
+
+![Transition between room 1 and 2 with Debug Map overlaid on it](https://github.com/user-attachments/assets/d7cf8429-dacb-4a2d-8e47-50c67e4d99df)
+
+Pink circles show the location of red strawberries. Holding <kbd>Q</kbd> shows their ID.  
+The first number is the checkpoint number. The second number shows the strawberry order.  
+Together, they determine which strawberry is which when looking at the Pause menu.
+
+Gold circles show keys. Green circles show checkpoint entities.
+
+## Extras
+
+The heading on the top shows the current map name in the top left corner, and the current mode in the top right corner.  
+Modes can be `Normal`, `BSide` or `CSide`.
+
+If you have a room selected, then instead of the above, the amount of selected rooms can be seen in the top left corner.
+
+If you are hovering over a room, then its name will be shown in the top left corner.  
+Additionally its dimensions, position and position &times; 8 will be shown in the top right corner.
+
+If more than one room is being hovered, the text in the top left corner will show how many rooms are hovered.
+
+---
+
+The *Debug Map* also comes with functionality to edit rooms.  
+However, **changes will not be saved**, as the contents of the `Save` and `SaveAndReload` methods has been removed.
+
+You can move rooms by clicking and dragging them around. Hold <kbd>Ctrl</kbd> while clicking to select multiple rooms.  
+The room you're moving will snap to nearby rooms, *unless* <kbd>Left Alt</kbd> is held.  
+If two rooms are overlapping, they will blink red.
+
+You can also make a selection by clicking the cursor on empty space and dragging around.
+Holding <kbd>Ctrl</kbd> while doing so toggles whether the room is selected or not.
+
+Filler rooms can be resized by clicking and dragging the orange rectangle.
+
+You can recolor rooms by selecting them and pressing the numbers on the number row *(not number pad)*.  
+See the list above for a list of colors.
+
+Pressing <kbd>F1</kbd> or <kbd>Ctrl</kbd>+<kbd>S</kbd> *would've* saved the changes to disk, but doesn't, for reasons mentioned earlier.
