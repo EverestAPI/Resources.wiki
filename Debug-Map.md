@@ -18,7 +18,8 @@ After enabling *Debug Mode*, a restart may be necessary.
 
 ![Debug Mode in Everest Mod Options, which is set to Everest](https://github.com/user-attachments/assets/0f5ee43e-2241-4a83-913e-e6d970bced2b)
 
-Then, to open the *Debug Map*, press your *Debug Map* keybinding (<kbd>F6</kbd> by default).
+Then, to open the *Debug Map*, press your *Debug Map* keybinding. In vanilla, this would've been hardcoded to <kbd>Tab</kbd>.  
+However, Everest removes this limitation and allows you to rebind the key to anything you want. It is <kbd>F6</kbd> by default.
 
 ## Basics
 
@@ -34,11 +35,11 @@ To pan the camera around, you can:
 
 On controller, you can also zoom in/out using the right thumbstick.
 
-Several keybindings are explained in the bottom right corner.  
+Everest explains several keybindings in the bottom right corner.  
 Additionally, you can press <kbd>Ctrl</kbd>+<kbd>Space</kbd> to center the camera around `(0, 0)` *(the origin)* and reset the zoom to `6x`.
 
 Each rectangle is a singular room. You can select rooms by left clicking them.  
-If a room has an inner cyan border, that indicates that means the starting room is located at `(0, 0)`,
+If a room has an inner cyan border, that means that the starting room is located at `(0, 0)`,
 which is the map's origin *(the point at which the dark blue lines cross)*.  
 Vanilla maps use that information to determine whether that room is the starting room.
 
