@@ -36,12 +36,12 @@ To pan the camera around, you can:
 On controller, you can also zoom in/out using the right thumbstick.
 
 Everest explains several keybindings in the bottom right corner.  
-Additionally, you can press <kbd>Ctrl</kbd>+<kbd>Space</kbd> to center the camera around `(0, 0)` *(the origin)* and reset the zoom to `6x`.
+Additionally, you can press <kbd>Ctrl</kbd>+<kbd>Space</kbd> to center the camera around `(0, 0)`. Additionally, that will reset the zoom to `6x`.
 
-Each rectangle is a singular room. You can select rooms by left clicking them.  
-If a room has an inner cyan border, that means that the starting room is located at `(0, 0)`,
-which is the map's origin *(the point at which the dark blue lines cross)*.  
-Vanilla maps use that information to determine whether that room is the starting room.
+> [!NOTE]
+> Position `(0, 0)` is often called the map's ***origin***. It can be found at the point at which the dark blue axes cross.
+
+Each rectangle is a singular room. You can select rooms by left clicking them.
 
 They can be one of several colors:
 
@@ -52,6 +52,9 @@ They can be one of several colors:
 1. `#376BE3` - Blue
 1. `#C337E3` - Purple
 1. `#E33773` - Magenta
+
+If a room has an inner cyan border, that means that it is located at the origin.  
+Vanilla considers those rooms as *starting rooms*. This is where the game will attempt to place you when entering the map *(excluding checkpoints)*.
 
 Gray rooms are filler rooms. Filler rooms do not have a spawn point, and cannot be entered.  
 Filler rooms are commonly used near transitions to fill in the otherwise empty space, as seen in the screenshot below.  
@@ -72,10 +75,11 @@ Modes can be `Normal`, `BSide` or `CSide`.
 
 If you have a room selected, then instead of the above, the amount of selected rooms can be seen in the top left corner.
 
-If you are hovering over a room, then its name will be shown in the top left corner.  
+If you are hovering over a room, its name will be shown in the top left corner.  
 Additionally its dimensions, position and position &times; 8 will be shown in the top right corner.
+Room positions are counted from their top left corner.
 
-If more than one room is being hovered, the text in the top left corner will show how many rooms are hovered.
+If more than one room is being hovered, the text in the top left corner will show how many rooms are being hovered.
 
 ---
 
