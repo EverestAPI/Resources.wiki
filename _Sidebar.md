@@ -29,6 +29,7 @@
 ## General
 [**Mod Structure**](Mod-Structure)  
 [**Debug Mode**](Debug-Mode)  
+[**Debug Map**](Debug-Map)  
 [**Command Line Arguments**](Command-Line-Arguments)  
 [**Environment Variables**](Environment-Variables)  
 [**Install Issues**](Everest-Install-Issues)  
