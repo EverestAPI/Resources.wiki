@@ -18,7 +18,7 @@ After enabling *Debug Mode*, a restart may be necessary.
 
 ![Debug Mode in Everest Mod Options, which is set to Everest](https://github.com/user-attachments/assets/0f5ee43e-2241-4a83-913e-e6d970bced2b)
 
-Then, to open the *Debug Map*, press your *Debug Map* keybinding. In vanilla, this would've been hardcoded to <kbd>Tab</kbd>.  
+Then, to open the *Debug Map*, press your *Debug Map* keybinding while inside a map. In vanilla, this would've been hardcoded to <kbd>Tab</kbd>.  
 However, Everest removes this limitation and allows you to rebind the key to anything you want. It is <kbd>F6</kbd> by default.
 
 ## Basics
