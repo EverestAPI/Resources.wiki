@@ -267,16 +267,18 @@ It is recommended to read the [official documentation](https://github.com/Everes
 
 ### Adam's Addons
 This helper adds multiple properties, including:
-* `<adamsaddons.rotate>`.
-* `<adamsaddons.oscillate>`.
-* `<adamsaddons.aim>`.
-* `<adamsaddons.pendulum>`.
-* `<adamsaddons.shake>`.
-* `<adamsaddons.move>`.
-* `<adamsaddons.randomize>`.
-* `<adamsaddons.fade>`.
-* `<adamsaddons.wobble>`.
-* `<adamsaddons.depthChange>`.
+* `<adamsaddons.rotate>`. Rotates in a constant speed.
+* `<adamsaddons.oscillate>`. "Rotates" around the Y axis.
+* `<adamsaddons.aim>`. Aims towards the Player/Theo.
+* `<adamsaddons.pendulum>`. Swings like a pendulum.
+* `<adamsaddons.shake>`. Shakes constantly.
+* `<adamsaddons.move>`. Converts rotation into motion.
+* `<adamsaddons.randomize>`. Chooses a texture at random (this texture will be the same even if you restart chapter).
+* `<adamsaddons.fade>`. Fades in/out.
+* `<adamsaddons.wobble>`. Shrinks and grows.
+* `<adamsaddons.depthChange>`. Changes the depth.
+* `<adamsaddons.playerAttach>`. Attaches the decal to the player.
+* `<adamsaddons.cameraAttach>`. Attaches the decal to the center of the camera (like stylegrounds).
 
 It is recommended to read the [official documentation](https://gist.github.com/AdamKorinek/7e27d288701db5a0df095f756f0f8e9a) for more exhaustive explanations and examples.
 
