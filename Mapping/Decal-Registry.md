@@ -289,8 +289,10 @@ It is recommended to read the [official documentation](https://gist.github.com/A
 * `<jungleHelper_rainbow>`. It makes the decals rainbow.
 
 ### Sorbet Helper
-* `<sorbetHelper_lightCover>`. It is explained on the [Gamebanana page](https://gamebanana.com/mods/344736).
+* `<sorbetHelper_lightCover>`. Covers up any light touching the decal.
+* `<sorbetHelper_styleground>`. Allows the decal to be drawn as part of a styleground layer.
 
+It is recommended to read the [official documentation](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry) for more exhaustive explanations and examples.
 
 ### Xaphan Helper
 * `<XaphanHelper_flagsHide>`. Shows/Hides a decal based on one or more flags.
