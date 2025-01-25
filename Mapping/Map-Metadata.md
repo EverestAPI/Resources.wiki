@@ -163,7 +163,7 @@ If you want to make the checkpoint images look like vanilla ones, you can add th
 For starters, download this mask. (using other masks from a graphics dump of Celeste is fine also)
 ![](https://github.com/EverestAPI/Resources/assets/52103563/67df1050-b012-465c-a594-1866019dc7f3)
 
-(These instructions assume you're using [GIMP](https://www.gimp.org/).)
+(These instructions assume you're using [GIMP :link:](https://www.gimp.org/).)
 
 Right click your original image in the layers tab and click Add Layer Mask.
 
