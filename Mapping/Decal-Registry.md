@@ -263,7 +263,7 @@ Warning: This is one of the few rare cases where Lönn won't automatically detec
 * `<BrokemiaHelper_cassetteAnimated>`.
 * `<BrokemiaHelper_playerMotion>`.
 
-It is recommended to read the [official documentation](https://github.com/EverestAPI/ModResources/wiki/Brokemia-Helper-Extra-Features) for more exhaustive explanations and examples.
+It is recommended to read the [official documentation :link:](https://github.com/EverestAPI/ModResources/wiki/Brokemia-Helper-Extra-Features) for more exhaustive explanations and examples.
 
 ### Adam's Addons
 This helper adds multiple properties, including:
@@ -280,7 +280,7 @@ This helper adds multiple properties, including:
 * `<adamsaddons.playerAttach>`. Attaches the decal to the player.
 * `<adamsaddons.cameraAttach>`. Attaches the decal to the center of the camera (like stylegrounds).
 
-It is recommended to read the [official documentation](https://gist.github.com/AdamKorinek/7e27d288701db5a0df095f756f0f8e9a) for more exhaustive explanations and examples.
+It is recommended to read the [official documentation :link:](https://gist.github.com/AdamKorinek/7e27d288701db5a0df095f756f0f8e9a) for more exhaustive explanations and examples.
 
 ### Frost Helper
 * `<frosthelper.rainbow>`.
@@ -292,7 +292,7 @@ It is recommended to read the [official documentation](https://gist.github.com/A
 * `<sorbetHelper_lightCover>`. Covers up any light touching the decal.
 * `<sorbetHelper_styleground>`. Allows the decal to be drawn as part of a styleground layer.
 
-It is recommended to read the [official documentation](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry) for more exhaustive explanations and examples.
+It is recommended to read the [official documentation :link:](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry) for more exhaustive explanations and examples.
 
 ### Xaphan Helper
 * `<XaphanHelper_flagsHide>`. Shows/Hides a decal based on one or more flags.
