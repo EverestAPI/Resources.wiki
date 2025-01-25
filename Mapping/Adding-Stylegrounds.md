@@ -91,7 +91,7 @@ In this parameter, you pick the actual image file that the parallax will use. Ty
 
 Lönn does not at the time of this writing contain a dropdown for Parallax texture selection. Instead, the entire file path (starting at `bgs/...` ) must be typed in manually. 
 
-In the meantime, however, you can copy and paste vanilla styleground paths from the reference [found here.](https://styleground-picker.modded-celeste.com/)
+In the meantime, however, you can copy and paste vanilla styleground paths from the reference [found here :link:](https://styleground-picker.modded-celeste.com/).
 
 > [!NOTE]
 > Because the styleground path is rooted to the `Graphics/Atlases/Gameplay` folder, it is technically possible to set this parameter to textures outside the `bgs/` folder, including decals, player sprites or frames from entities. However, in most cases this is not particularly useful.
