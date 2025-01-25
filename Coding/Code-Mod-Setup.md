@@ -21,7 +21,7 @@
 
 - [Everest :link:](https://everestapi.github.io/)
 - An IDE with C# language support, such as:
-  - [JetBrains Rider :link:](https://www.jetbrains.com/rider/) *(free for non-commercial use as of [October 24th, 2024](https://blog.jetbrains.com/blog/2024/10/24/webstorm-and-rider-are-now-free-for-non-commercial-use-2/))*
+  - [JetBrains Rider :link:](https://www.jetbrains.com/rider/) *(free for non-commercial use as of [October 24th, 2024 :link:](https://blog.jetbrains.com/blog/2024/10/24/webstorm-and-rider-are-now-free-for-non-commercial-use-2/))*
   - [Visual Studio :link:](https://visualstudio.microsoft.com/)
   - [Visual Studio Code :link:](https://code.visualstudio.com) with the [C# Dev Kit :link:](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension
   - or other
