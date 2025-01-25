@@ -7,18 +7,18 @@
 
 # Prerequisites
 
-Celeste mods are typically published on GameBanana, a mod hosting site. You must register an account in order to upload mods - [click here to be taken to the signup page.](https://gamebanana.com/members/account/register)
+Celeste mods are typically published on GameBanana, a mod hosting site. You must register an account in order to upload mods - [click here to be taken to the signup page :link:](https://gamebanana.com/members/account/register).
 
 To comply with the Celeste category's rules, please ensure you have:
 - A properly structured mod zip file. See [the Mod Structure article](Mod-Structure) if your mod doesn't meet this requirement.
-  - To verify that your mod is structured properly ahead of time without uploading, visit [maddie480's Mod Structure Verifier](https://maddie480.ovh/celeste/mod-structure-verifier). Upload your zip and press "Verify" to diagnose it for issues.
+  - To verify that your mod is structured properly ahead of time without uploading, visit [maddie480's Mod Structure Verifier :link:](https://maddie480.ovh/celeste/mod-structure-verifier). Upload your zip and press "Verify" to diagnose it for issues.
 - One cover/promotional image for the mod and *at least two* in-game screenshots, for a total of three images. All images should be representative of the mod's content.
 
 Check the version field in your mod's `everest.yaml`. Most of the time it should be `1.0.0` when making the initial release.
 
 ## Uploading your mod
 
-1. Go to [the Celeste category.](https://gamebanana.com/games/6460)
+1. Go to [the Celeste category :link:](https://gamebanana.com/games/6460).
 2. Press the Add button in the navigation bar as shown below.
 
 ![Image of the GameBanana website on the Celeste category, with the "Add" button circled.](https://github.com/EverestAPI/Resources/assets/173492925/5d979e22-5d9c-44c3-b177-c20481d73245)
@@ -31,8 +31,8 @@ Check the version field in your mod's `everest.yaml`. Most of the time it should
       You should try to provide some context on what your mod contains and who might want it.
   - **Ownership** lets you credit your contributors.
     - A few author groups are provided by default. You can press the bin icon to remove ones that don't apply to your mod.
-    - If you know your contributors' GameBanana usernames (you can ask them!), type them in the Username field and click the result that appears in the dropdown. This will link the entry to their GameBanana account, listing your mod as a contribution on their profiles. [For example, here's the mods where I'm credited.](https://gamebanana.com/members/submissions/contributions/2979687)
-    - When publishing on GameBanana, your mod is published under a [CC BY-NC-ND 4.0 license](https://creativecommons.org/licenses/by-nc-nd/4.0/) by default. This license allows sharing of your mod, as long as credit is provided. It also forbids commercial use and derivatives of your mod. This license should be fine for most people, but stop by the `License` field if you'd like to provide your own.
+    - If you know your contributors' GameBanana usernames (you can ask them!), type them in the Username field and click the result that appears in the dropdown. This will link the entry to their GameBanana account, listing your mod as a contribution on their profiles. [For example, here's the mods where I'm credited :link:](https://gamebanana.com/members/submissions/contributions/2979687).
+    - When publishing on GameBanana, your mod is published under a [CC BY-NC-ND 4.0 license :link:](https://creativecommons.org/licenses/by-nc-nd/4.0/) by default. This license allows sharing of your mod, as long as credit is provided. It also forbids commercial use and derivatives of your mod. This license should be fine for most people, but stop by the `License` field if you'd like to provide your own.
   - **Media** lets you upload the files of your mod.
     - In `Screenshots`, upload the images of your mod that were mentioned at the beginning. Click and drag the "arrows" icon on the left to reorder images - **The first image in the list will be what people see when scrolling the mod list on GameBanana or Olympus, so make sure to order them properly!**
     - If the name of the mod zip that you're uploading already exists somewhere on GameBanana's servers, a string of letters will be added to the end. This is just a quirk of how the site works and is nothing to worry about.
@@ -54,7 +54,7 @@ These instructions are for if you've updated your mod's *contents*. If you just 
 1. *Increase* the version in your `everest.yaml` file. This tells the update checker that your new version is in fact a newer version of the mod than the previous.
   - If increasing the minor version (second number), reset the patch version (third number) to zero.
   - Increasing the major version (first number) is advised against, as it indicates a "breaking change" and may have bad effects on updating if your mod is currently depended upon by other mods.
-  - These guidelines are derived from the [semantic versioning](https://semver.org/) system. If you want to read a technical paper about it, click the link. It's not required knowledge for this article.
+  - These guidelines are derived from the [semantic versioning :link:](https://semver.org/) system. If you want to read a technical paper about it, click the link. It's not required knowledge for this article.
 2. Make a new zip file of your mod. Make sure that the zip file directly contains your mod's contents, without a folder between; you can do this by selecting everything at the `everest.yaml` level.
 3. On GameBanana, navigate to your mod's page. Press the `Edit` button as shown below.
 
@@ -83,7 +83,7 @@ After uploading/updating a mod, give around 5-10 minutes for the update checker 
 
 **If the button does not appear within that time, something went wrong with your mod upload, or (more rarely) the update checker is down at the moment.** The Celeste Discord server has a channel that notifies when an invalid mod is picked up.
 1. Join the server if you haven't already. (<https://discord.gg/celeste>)
-2. Navigate to the `banana-watch` thread in `#modding_dev`. [Here's a direct link.](https://discord.com/channels/403698615446536203/1145455251495845949)
+2. Navigate to the `banana-watch` thread in `#modding_dev`. [Here's a direct link :link:](https://discord.com/channels/403698615446536203/1145455251495845949).
 3. You should see a message from the "Banana Watch" bot with a link to your mod and a short message describing the issues it found. This message will help you diagnose and fix issues with your mod's files.
   - Don't be afraid to ask for help in the modding category if you're having trouble! The community is friendly and will be glad to help.
 4. Follow the steps in `Updating your mod` to reupload the fixed zip file.
@@ -92,7 +92,7 @@ After uploading/updating a mod, give around 5-10 minutes for the update checker 
 
 For beginner modders, it can be difficult to get eyes on your mod. This section describes just one of the several ways to promote your mod (but by far the easiest).
 
-[The Celeste Discord server](https://discord.gg/celeste) is a major avenue for self-promoting your work. This encompasses a few channels:
+[The Celeste Discord server :link:](https://discord.gg/celeste) is a major avenue for self-promoting your work. This encompasses a few channels:
 - `#modding_showcase` is for uploading *initial releases* of *finished mods*. Before posting there, make sure you've followed all the steps in Uploading and Verifying correctly. Write a short message outlining what your mod is and why it might be interesting to some, and attach a link to the GameBanana page.
 - `#modding_updates` is where you can post your *patch notes for recently updated mods*.
 - `#modding_wip` is not for finished mods - rather it can be used for things like project announcements and teasers for upcoming mods. If you intend to build hype before releasing, this is the place to go. Keep in mind there is **a limit** of *2 posts per month per project*.
