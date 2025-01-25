@@ -17,7 +17,7 @@ This tutorial explains the _entire_ Stylegrounds menu in Lönn and how you are a
     *   [Colour](#colour)
     *   [Alpha](#alpha)
     *   [Fade In Checkbox](#fade-in-checkbox)
-    *   [Foreground Checkbox](#foreground-checkbox)
+    *   [Move to Back/Foreground](#move-to-backforeground)
     *   [Instant In and Out Checkboxes](#instant-in-and-out-checkboxes)
     *   [X & Y](#x--y)
         *   [Scroll X & Y](#scroll-x--y)
