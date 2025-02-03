@@ -31,7 +31,7 @@ Mountain:
     ShowCore: false
     Rotate: true
 ```
-You can get the coordinates by enabling debug mode (in Mod Options), restarting the game, and pressing Space on the mountain screen.
+You can get the coordinates by enabling debug mode (in Mod Options) and pressing Space on the mountain screen.
 Look around with the mouse, move around with WASD and move the camera up/down with Q and Z.
 The coordinates will be displayed on the top left.
 
