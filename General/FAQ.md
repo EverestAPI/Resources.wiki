@@ -52,8 +52,10 @@ For more information see [this post :link:](https://discord.com/channels/4036986
 Note that on Windows there are actually two versions of the game available, XNA and FNA, with slightly different behaviour; on Steam you can opt in to the FNA version by selecting the "opengl" beta.
 
 ## How can I backup my savedata?
-Make a copy of the `Saves` folder.  
-For the platform-specific location of this folder, look [here :link:](https://www.pcgamingwiki.com/wiki/Celeste#Save_game_data_location).
+Make a copy of the `Saves` folder. Its location is:
+- on Windows: `[game_location]\Saves`
+- on macOS: `$HOME/Library/Application Support/Celeste/Saves`, by default `/Users/[username]/Library/Application Support/Celeste/Saves`
+- on Linux: `$XDG_DATA_HOME/Celeste/Saves`, by default `/home/[username]/.local/share/Celeste/Saves`
 
 ## What's .NET Core Everest?
 As some readers might already know, Celeste is written in C#, which is one language in the .NET ecosystem.
