@@ -12,7 +12,9 @@ After installing Everest, open the folder on your computer where Celeste is inst
 Then click browse on a particular celeste install. 
 ![open celeste folder step 2](https://github.com/EverestAPI/Resources/assets/71840364/9281f31e-0432-4002-97b4-e6d5c4de88f0)
 
-You can also find the install location by following this guide: <https://www.pcgamingwiki.com/wiki/Glossary:Game_data#Installation_folder>
+If you are using Steam, you can also find the installation folder by right-clicking the game in the Steam client, and selecting "Manage > Browse local files"
+
+![right click menu on Steam](https://github.com/user-attachments/assets/d647d085-9635-4c53-8d37-de132b255ecd)
 
 
 
