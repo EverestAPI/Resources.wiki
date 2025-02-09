@@ -16,7 +16,7 @@
 
 Some decals in the game have hardcoded properties which cannot be replicated normally with custom decals. This is where the **Decal Registry** is useful.
 
-To start using it, first create a `DecalRegistry.xml` file in your Mod's root (next to the everest.yaml). The file must be part of the same mods that provides the assets. An example file:
+To start using it, first create a `DecalRegistry.xml` file in your Mod's root (next to the everest.yaml). The file must be part of the same mods that provides the assets. It can't use assets from another mod. An example file:
 ```xml
 <decals>
   <decal path="frosttemple/icegrass/grass_a">
