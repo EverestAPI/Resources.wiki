@@ -39,6 +39,9 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## DzhakeHelper
 - [Wiki :link:](https://github.com/Dzhake/DzhakeHelper/wiki)
 
+## Errand of Wednesday
+- [Readme :link:](https://github.com/wlaub/eow/blob/main/README.md)
+
 ## ExtendedCameraDynamics
 - [Documentation :link:](https://github.com/Ikersfletch/ExCameraDynamics/blob/main/README.md)
 
