@@ -168,7 +168,7 @@ You'll find most of those references as dlls in your Celeste installation direct
 > - `System.Xml.Linq`
 > 
 > This means: `Microsoft.CSharp`, `System.Windows.[anything]`, `System.IO.Compression` and other libraries must be removed from your references.  
-> For an up-to-date list, check the [list of precompiled MonoKickstart libraries :link:](https://github.com/flibitijibibo/MonoKickstart/tree/master/precompiled), as Celeste uses them for Linux / macOS.
+> For an up-to-date list, check the [list of precompiled MonoKickstart libraries :link:](https://github.com/flibitijibibo/MonoKickstart/tree/02b1b80e61c1be2341133cb7e17806728dc55ddd/precompiled), as Celeste uses them for Linux / macOS.
 
 </p>
 </div>
