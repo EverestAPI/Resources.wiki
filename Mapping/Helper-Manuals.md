@@ -77,7 +77,7 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Documentation :link:](https://github.com/bigkahuna443/SkinModHelper/blob/dev/README.md)
 
 ## SkinModHelperPlus
-- [Documentation :link:](https://github.com/AAA1459/SkinModHelper/blob/dev/docs/guide/README.md)
+- [Documentation :link:](https://github.com/AAA1459/SkinModHelper/blob/release/docs/guide/README.md)
 
 ## SorbetHelper
 - [Wiki :link:](https://github.com/earthwise01/SorbetHelper/wiki)
