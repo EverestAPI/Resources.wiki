@@ -235,15 +235,34 @@ Note also that if two (or more) paths ending with `*` match the same decal, the 
 If any issue is encountered, or if you have feedback about this, feel free to mention @catapillie on the [Celeste Discord :link:](https://discord.com/invite/6qjaePQ).
 
 ## Adding Custom Properties
-If you want to create a custom property, you need to create a [**Code Mod**](Code-Mod-Setup) and call the `AddPropertyHandler` method of the Decal Registry in your module's `Load` method. This will allow anyone to use the property as long as they have your mod installed. Note that property IDs need to be unique across all mods to avoid conflicts — it is recommended that you prepend your mod name to the property, e.g. `YourMod_propertyname`.
+If you want to create a custom property, you need to create a [**Code Mod**](Code-Mod-Setup) and call the `AddPropertyHandler<T>` method of the Decal Registry in your module's `Load` method. This will allow anyone to use the property as long as they have your mod installed. Note that property IDs need to be unique across all mods to avoid conflicts — it is recommended that you prepend your mod name to the property, e.g. `YourMod_propertyname`.
 
 Here is an example using the `depth` attribute implemented by Everest:
 ```cs
-DecalRegistry.AddPropertyHandler("depth", delegate(Decal decal, XmlAttributeCollection attrs) 
-{
-    if (attrs["value"] != null)
-        decal.Depth = int.Parse(attrs["value"].Value);
-});
+using Celeste.Mod.Registry;
+
+internal sealed class DepthDecalRegistryHandler : DecalRegistryHandler {
+    private int? _depth;
+    
+    // Name used in the xml file to refer to this handler. Should be unique across mods
+    public override string Name => "YourMod_propertyName";
+    
+
+    public override void Parse(XmlAttributeCollection xml) {
+        // Get and cache attributes from the xml here. Called ONCE on Decal Registry load/reload,
+        // use helper methods on DecalRegistryHandler to make this easier.
+        _depth = GetNullable<int>(xml, "value");
+    }
+
+    public override void ApplyTo(Decal decal) {
+        // Apply changes to the given decal here, called once when loading a decal.
+        if (_depth is { } depth)
+            decal.Depth = depth;
+    }
+}
+
+// In your EverestModule's Load method:
+Celeste.Mod.DecalRegistry.AddPropertyHandler<DepthDecalRegistryHandler>();
 ```
 
 Make sure to factor in the decal scale for any custom properties. For example, the `solid` attribute has to adjust the width, height, and origin to make sure the hitbox is placed appropriately. The following extension methods can be used to make this easier.
