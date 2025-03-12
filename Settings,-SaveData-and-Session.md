@@ -264,8 +264,7 @@ You must give it the `[SettingNumberInput]` attribute to define the max amount o
 By default, negatives are allowed, and the setting can have max `6` digits.
 
 > [!IMPORTANT]
-> When using `[SettingNumberInput]`, you **must** also add [`[SettingInGame(false)]`](#settingingame).  
-> This is because opening the number input menu in-game will crash Celeste.
+> Settings using `[SettingNumberInput]` will be disabled in-game, as attempting to open the number input menu in-game crashes Celeste.
 
 ```cs
 // Allow the user to type an up to 6 digits long number
@@ -291,8 +290,7 @@ You can control the string length range by using `[SettingMinLength]` and `[Sett
 By default, the string can be between `1` and `12` characters.
 
 > [!IMPORTANT]
-> The setting will not be shown in-game.  
-> This is because opening the text input menu in-game will crash Celeste.
+> String settings will be disabled in-game, as attempting to open the text input menu in-game crashes Celeste.
 
 ```cs
 // Allow the user to type a string between 1 and 12 characters
