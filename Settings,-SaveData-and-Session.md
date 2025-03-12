@@ -340,7 +340,7 @@ public ButtonBinding MyCustomBinding { get; set; }
 
 To create a submenu, create a class with a `[SettingSubMenu]` attribute.
 
-Then, make a property with typed after the class you just defined.
+Then, make a property typed after the class you just defined.
 
 > [!NOTE]
 > All the restrictions which apply to the setting class also apply to the submenu classes.
