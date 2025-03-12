@@ -195,8 +195,7 @@ To make the property a slider, you must give it the `[SettingNumberInput]` attri
 By default, negatives are allowed, and the setting can have max `6` digits.
 
 > [!IMPORTANT]
-> When using `[SettingNumberInput]`, you **must** also add [`[SettingInGame(false)]`](#settingingame).  
-> This is because opening the number input menu in-game crashes Celeste.
+> Settings using `[SettingNumberInput]` will be disabled in-game, as attempting to open the number input menu in-game crashes Celeste.
 
 ```cs
 // Set the range of MySlider to [-10, 10]
@@ -209,15 +208,13 @@ public int MySlider { get; set; }
 public int MyLargeSlider { get; set; }
 
 // Allow the user to type an up to 6 digits long number
-// Also hide the setting in-game to not crash
+// Note: The setting will be disabled in-game
 [SettingNumberInput]
-[SettingInGame(false)]
 public int MyNumberInput { get; set; }
 
 // Allow the user to type an up to 5 digits long number, without allowing negatives
-// Also hide the setting in-game to not crash
+// Note: The setting will be disabled in-game
 [SettingNumberInput(allowNegatives: false, maxLength: 5)]
-[SettingInGame(false)]
 public int MyOtherNumberInput { get; set; }
 ```
 
@@ -268,15 +265,11 @@ By default, negatives are allowed, and the setting can have max `6` digits.
 
 ```cs
 // Allow the user to type an up to 6 digits long number
-// Also hide the setting in-game to not crash
 [SettingNumberInput]
-[SettingInGame(false)]
 public int MyNumberInput { get; set; }
 
 // Allow the user to type an up to 5 digits long number, without allowing negatives
-// Also hide the setting in-game to not crash
 [SettingNumberInput(allowNegatives: false, maxLength: 5)]
-[SettingInGame(false)]
 public float MyOtherNumberInput { get; set; }
 ```
 
