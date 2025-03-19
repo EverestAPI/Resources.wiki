@@ -80,8 +80,8 @@ public void Unload() {
     On.Celeste.Player.WallJumpCheck -= modPlayerWallJumpCheck;
 }
 
-private bool modPlayerWallJumpCheck(On.Celeste.Player.orig_WallJumpCheck orig, Player self, int dir) {
-    if(Settings.DisableWallJumping) {
+private static bool modPlayerWallJumpCheck(On.Celeste.Player.orig_WallJumpCheck orig, Player self, int dir) {
+    if (Settings.DisableWallJumping) {
         // instead of running the vanilla method, return false all the time.
         return false;
     }
@@ -92,6 +92,10 @@ private bool modPlayerWallJumpCheck(On.Celeste.Player.orig_WallJumpCheck orig, P
 ```
 
 When `Settings.DisableWallJumping` is true, the vanilla code for `Player.WallJumpCheck()` won't run, and the method will instead always return `false`. Otherwise, the method will behave like vanilla.
+
+### Static-ness of hooks
+It is commonly agreed in the Celeste modding community that On hooks should be declared as static, even if [MonoMod :link:](https://github.com/MonoMod/MonoMod) supports declaring as instance methods. This is because hooks are thought as some "global" modification to a method, regardless of how many or which instances exist of the class that contains the method, consequently, from a code design point of view, static makes the most sense.
+There's also a tiny speed improvement with this since the object that hooks a method does not need to be stored and then retrieved on each call of the hooked method.
 
 ## `IL.Celeste` hooks
 
