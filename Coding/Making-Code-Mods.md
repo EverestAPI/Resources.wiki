@@ -192,6 +192,7 @@ Coroutines are methods returning `IEnumerator` and containing `yield return xxx`
 
 - When `yield return [number]` is called, the coroutine pauses for this amount of time (in seconds).
 - When `yield return null` is called, the coroutine pauses for one frame.
+- When `yield return [IEnumerable instance]` is called, the coroutine will start to execute the passed `IEnumerable` until it finishes, then resume after this statement.
 
 Hooking them behaves particularly:
 
@@ -207,13 +208,15 @@ private static IEnumerator onFileSelectLeave(On.Celeste.OuiFileSelect.orig_Leave
 }
 ```
 This is due to the one frame delay that is present when switching between IEnumerators in a Coroutine.  
-:information_source: _To be able to use `yield return new SwapImmediately(orig(self))` without issues, you need to depend on Everest 2781 or later in your everest.yaml._
+> [!IMPORTANT]
+> To be able to use `yield return new SwapImmediately(orig(self))` without issues, you need to depend on Everest 2781 or later in your everest.yaml.
 
-:warning: This one-line method might not work in all cases, especially if the vanilla routine is a "state machine" routine that changes the state (`StateMachine.State = xx`). In this case, any code you insert **after** the coroutine ends isn't run. To fix that, you can use this instead:
-```cs
-IEnumerator origEnum = orig(self);
-while (origEnum.MoveNext()) yield return origEnum.Current;
-```
+> [!WARNING]
+> This one-line method might not work in all cases, especially if the vanilla routine is a "state machine" routine that changes the state (`StateMachine.State = xx`). In this case, any code you insert **after** the coroutine ends isn't run. To fix that, you can use this instead:
+> ```cs
+> IEnumerator origEnum = orig(self);
+> while (origEnum.MoveNext()) yield return origEnum.Current;
+> ```
 
 ### IL.* hooks
 
