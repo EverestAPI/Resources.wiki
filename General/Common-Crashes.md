@@ -154,7 +154,7 @@ This only applies if it specifically mentions `mm-exhelper`, update Everest to t
 
 
 ## `System.ArgumentException: Destination is too short. (Parameter 'destination')`
-Update Everest to the latest version of you desired branch, this is a bug in an old MonoMod version.
+Update Everest to the latest version of your desired branch, this is a bug in an old MonoMod version.
 
 
 ## Yo, I heard you like Everest so I put Everest in your Everest so you can Ever Rest while you Ever Rest.
