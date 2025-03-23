@@ -18,7 +18,7 @@ If the particular error is not in the list, no fix is provided, or the fix does 
 You've got too many mods (including maps) installed, and your poor PC can't handle them all at once. Try blacklisting or uninstalling some of them.  
 * To disable a mod while Celeste is running, open the `Mod Options` menu from the main menu and select the option to `Enable or Disable Mods`.
 * If you are unable to start Celeste, you can still do so through Olympus in the "Manage Installed Mods" menu.
-* If you don't/can't use Olympus then, go to the Mods folder next to Celeste.exe, and add the name of the zip/folder in the `blacklist.txt` file. For example, if you want Everest to skip over `CrystalValley.zip` and `Dadbod.zip`, just put those in `blacklist.txt`:
+* If you don't want to/can't use Olympus, go to the Mods folder next to Celeste.exe, and add the name of the zip/folder in the `blacklist.txt` file. For example, if you want Everest to skip over `CrystalValley.zip` and `Dadbod.zip`, just put those in `blacklist.txt`:
 ```
 CrystalValley.zip
 Dadbod.zip
@@ -77,13 +77,16 @@ Something went wrong while downloading a mod.
 Somehow one of your mod zips got corrupted, and will need to be reinstalled.  
 If you have an idea of which one it may be (if you downloaded one recently, or if you can check your `log.txt` for the last loaded mod), then delete it from your Mods folder and re-download it.
 
+
 ## `System.Exception: FMOD Failed: ERR_NOTREADY (Operation could not be performed because specified sound/DSP connection is not ready.)`
 This is usually caused after an Everest update with FMODLiveUpdate enabled, be sure to disable it if you don't use it actively. This can be disabled manually by editing the same files as in [here](https://https://github.com/EverestAPI/Resources/wiki/Common-Crashes#mentioning-at-microsoftxnaframeworkgraphicsspritebatchdraw) but editing the parameters that mention `FMODLiveUpdate` instead (should be right next to those).
+
 
 ## `System.Exception: FMOD Failed: ERR_EVENT_ALREADY_LOADED`
 Two FMOD banks define the same event.  
 If you aren't actively using FMOD, this error is usually caused by having more than one copy of the same mod (and therefore the same audio bank) loaded at the same time.  
 Check your Mods folder carefully for duplicate mods and remove them.
+
 
 ## `System.Exception: FMOD Failed: ERR_OUTPUT_INIT`
 Something went wrong with the sound engine used by Celeste.  
