@@ -17,12 +17,13 @@ If the particular error is not in the list, no fix is provided, or the fix does 
 ## `System.OutOfMemoryException`
 You've got too many mods (including maps) installed, and your poor PC can't handle them all at once. Try blacklisting or uninstalling some of them.  
 * To disable a mod while Celeste is running, open the `Mod Options` menu from the main menu and select the option to `Enable or Disable Mods`.
-* If you are unable to start Celeste, go to the Mods folder next to Celeste.exe, and add the name of the zip/folder in the `blacklist.txt` file. For example, if you want Everest to skip over `CrystalValley.zip` and `Dadbod.zip`, just put those in `blacklist.txt`:
+* If you are unable to start Celeste, you can still do so through Olympus in the "Manage Installed Mods" menu.
+* If you don't/can't use Olympus then, go to the Mods folder next to Celeste.exe, and add the name of the zip/folder in the `blacklist.txt` file. For example, if you want Everest to skip over `CrystalValley.zip` and `Dadbod.zip`, just put those in `blacklist.txt`:
 ```
 CrystalValley.zip
 Dadbod.zip
 ```
-* To uninstall a mod, just go to the Mods folder next to Celeste.exe, and delete the mod's zip/folder.
+* To uninstall a mod, just go to the Mods folder next to Celeste.exe, and delete the mod's zip/folder. This also can be achieved through Olympus.
 
 > [!TIP]
 > The mod you are trying to blacklist may already be in `blacklist.txt` with a `#` before it. Simply removing the `#` will cause the mod to be blacklisted.
@@ -34,11 +35,12 @@ If you are out of luck or don't have much RAM, you can make Everest only load te
 
 This error means that something wasn't initialised properly, and has a variety of causes.
 
+<!-- We believe this is no longer an existing crash, but if you know for sure, please uncomment/delete this
 ### When loading a save
 
 Currently, Viv's Helper causes Celeste to crash when you try to load into a save that tries to enter a map that isn't loaded (a state produced by using the Save and Quit from a map, then later disabling it).
 Either disable Viv's Helper and load the save, or reenable the mod the map is from.
-
+-->
 ### When alt-tabbing to/from Celeste
 
 It seems that Celeste sometimes crashes when its resolution changes while fullscreen, which happens when switching focus.
@@ -52,25 +54,38 @@ This is because a styleground texture is missing; make sure all required mods ar
 
 There is a vanilla crash when leaving a Theo room in directions other than rightwards; using an Extended Variants crystal instead avoids the crash.
 
+### Mentioning `at Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw`
 
-## `IOException: Too Many Open Files`
+This is a known race condition when debug mode is enabled, you might be able to open Everest normally if you just try again, afterwards be sure to disable Debug Mode to prevent this, alternatively if its crashing consistently: go to your `Saves` folder, open `settings.celeste`, scroll down until the `LaunchInDebugMode` tag and set that to `false`, then open `modsettings-Everest.celeste` in that same folder, and set `DebugModeInEverest: false` as well.
+
+### Mentioning `at Monocle.BitTag.op_Implicit(BitTag tag)`
+This is not the main crash, this is a common "side-error" from an actual critical error, please seek in your log the actual first *critical* error in it.
+
+
+## `System.IO.IOException: The process cannot access the file '$any file$' because it is being used by another process.`
+Something is using a file that Everest wants to remove/modify, this can usually be fixed by restarting your computer or looking and terminating whatever process may have that file open.
+
+
+## `System.IO.IOException: Too Many Open Files`
 Celeste has too many files open.  
-When installing mods, it is not necessary to extract them, as Everest will read the .zip files automatically. This is actually preferrable, because it means that your operating system will only see each mod as one file, rather than potentially hundreds.  
+When installing mods, it is not necessary to extract them, as Everest will read the .zip files automatically. This is actually preferable, because it means that your operating system will only see each mod as one file, rather than potentially hundreds.  
 Make sure downloaded mods are in .zip files, especially as some systems/browsers will automatically try to unzip them.
 
 
 ## `Ionic.Zip.BadCrcException`
 Something went wrong while downloading a mod.  
 Somehow one of your mod zips got corrupted, and will need to be reinstalled.  
-If you have an idea of which one it may be (if you downloaded one recently, or if you can check your `log.txt` for the last loaded mod), then delete it from your Mods folder and redownload it.
+If you have an idea of which one it may be (if you downloaded one recently, or if you can check your `log.txt` for the last loaded mod), then delete it from your Mods folder and re-download it.
 
+## `System.Exception: FMOD Failed: ERR_NOTREADY (Operation could not be performed because specified sound/DSP connection is not ready.)`
+This is usually caused after an Everest update with FMODLiveUpdate enabled, be sure to disable it if you don't use it actively. This can be disabled manually by editing the same files as in [here](https://https://github.com/EverestAPI/Resources/wiki/Common-Crashes#mentioning-at-microsoftxnaframeworkgraphicsspritebatchdraw) but editing the parameters that mention `FMODLiveUpdate` instead (should be right next to those).
 
-## `Exception: FMOD Failed: ERR_EVENT_ALREADY_LOADED`
+## `System.Exception: FMOD Failed: ERR_EVENT_ALREADY_LOADED`
 Two FMOD banks define the same event.  
 If you aren't actively using FMOD, this error is usually caused by having more than one copy of the same mod (and therefore the same audio bank) loaded at the same time.  
 Check your Mods folder carefully for duplicate mods and remove them.
 
-## `Exception: FMOD Failed: ERR_OUTPUT_INIT`
+## `System.Exception: FMOD Failed: ERR_OUTPUT_INIT`
 Something went wrong with the sound engine used by Celeste.  
 Possible fixes are:
 - Unplug/replug your speakers/headphones
@@ -87,6 +102,7 @@ Ensure that Steam is running, restart it if necessary.
 Can be caused by an outdated Everest version.  
 Update Everest to the latest version through Olympus.
 
+
 ## `System.ComponentModel.Win32Exception: SELinux execheap probe failed! Please ensure Everest has this permission, then try again`
 This occurs due to a permission error on Linux systems running [SELinux :link:](https://en.wikipedia.org/wiki/Security-Enhanced_Linux), such as Fedora. To resolve this, use the following steps to allow Celeste to have the permissions it needs:
 1. Open a terminal window on the computer the crash happened on and run `sudo cat /var/log/audit/audit.log | grep -a execheap | grep -a Celeste`
@@ -98,6 +114,56 @@ This occurs due to a permission error on Linux systems running [SELinux :link:](
 4. Run `sudo semodule -i everest_core_fix.pp`
 	- This enables the rule that was created in the previous step, allowing Celeste to have the `execheap` permission. 
 After following these steps, try launching Celeste again. If the issue is not resolved, please [report](#reporting-issues) this on Discord. 
+
+
+## `System.DllNotFoundException: Unable to load DLL 'CSteamworks': The specified module could not be found. (Exception from HRESULT: 0x8007007E)`
+Not necessarily `CSteamworks` but if you encounter this its generally recommended to verify game files ([Steam](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) / [Epic Games](https://www.epicgames.com/help/en-US/technical-support-c5719357686683/general-support-c5719341627163/how-do-i-verify-game-files-in-the-epic-games-launcher-a5720337301659) or reinstall the game manually if that's not an option. Finally install Everest again if you desire.
+Note: this is not a guaranteed fix, but it has been useful for many users.
+
+
+## `System.InvalidOperationException: Texture2D creation failed! Error Code: The GPU will not respond to more commands...`
+This is mostly caused by a lack of system resources or a graphics driver issue, so make sure you have enough RAM and VRAM available for the game, disabling mods you don't use massively helps with this. Otherwise if you think this is your graphics drivers' fault, be sure to update those to the latest version.
+
+
+## `System.ArgumentNullException: Value cannot be null. (Parameter 'method')`
+This is caused by an old version of [Strawberry Jam](https://gamebanana.com/mods/424541) combined with a newer version of [Factory Helper](https://gamebanana.com/mods/53670), just update [Starwberry Jam](https://gamebanana.com/mods/424541) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
+
+
+## `System.TypeLoadException: Derived method 'OnSquish' in type 'Celeste.Mod.MaxHelpingHand.Entities.RespawningBounceJellyfish'...`
+This is caused by an old version of [Maddie's Helping Hand](https://gamebanana.com/mods/53687) combined with a newer version of [Bounce Helper](https://gamebanana.com/mods/53761), just update [Maddie's Helping Hand](https://gamebanana.com/mods/53687) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
+
+
+## `System.ArgumentException: Source method is generic, generic hooks are not supported`
+An old version of [Isa's Grab Bag](https://gamebanana.com/mods/53645) is the only mod known to cause this when combined with a newer Everest version, just update [Isa's Grab Bag](https://gamebanana.com/mods/53645) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
+
+
+## `System.Net.Sockets.SocketException: *any message*` or `System.Net.Http.HttpRequestException: *any message*`
+This is mostly due to issues in your network connection, make sure it is stable enough and that you can reach most web pages. Also make sure that there aren't firewalls that may be blocking certain sites that the game accesses (such as GameBanana).
+
+
+## `System.UnauthorizedAccessException: *anything*`
+There was some permission issue in your game files and the process cannot continue:
+* If you encounter this while installing Everest, verify game files and reinstall Everest. It may also be useful to completely wipe the game from your disk (be sure to back up your `Saves` though!) to reset all files to their default permissions.
+
+
+## `System.DllNotFoundException: Unable to load shared library '/tmp/mm-exhelper.so.xxxxxx' or one of its dependencies`
+This only applies if it specifically mentions `mm-exhelper`, update Everest to the latest version, alternatively enable executable stack of the `Celeste` binary (through the `execstack` AUR package on Arch based distributions, and `prelink` package on Debian based distributions, and running `execstack -s /path/to/the/game/directory/Celeste`).
+
+
+## `System.ArgumentException: Destination is too short. (Parameter 'destination')`
+Update Everest to the latest version of you desired branch, this is a bug in an old MonoMod version.
+
+
+## Yo, I heard you like Everest so I put Everest in your Everest so you can Ever Rest while you Ever Rest.
+This message is only present on really old versions of Everest, please update it, then come back here if the issue persists.
+
+
+## `System.TypeInitializationException: The type initializer for 'System.Net.ServicePointManager' threw an exception...`
+This is not actually a Celeste crash but rather an Olympus issue, update it since this error only exists on old versions of it.
+
+
+## `System.InvalidOperationException: An unexpected error has occurred.` with `at Microsoft.Xna.Framework.Graphics.GraphicsDevice.DrawUserPrimitives`
+This should only occur in vanilla versions of the game that are running with XNA, FNA is known to be more stable nowadays so switch to the "opengl" branch if on steam or use the "opengl" build if on itch.
 
 <br/>
 
