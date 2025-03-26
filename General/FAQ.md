@@ -1,24 +1,27 @@
-# Table of Contents:
+# Table of Contents
+- [**Table of Contents**](#table-of-contents)
 - [**Playing Mods**](#playing-mods)
-  - [**Where do I start?**](#where-do-i-start)
+  - [**Where do I Start?**](#where-do-i-start)
   - [**Where do I get mods?**](#where-do-i-get-mods)
   - [**Can I mod a Nintendo Switch?**](#can-i-mod-a-nintendo-switch)
   - [**Can I mod a Steam Deck?**](#can-i-mod-a-steam-deck)
   - [**Which PC versions can be modded?**](#which-pc-versions-can-be-modded)
-  - [**How can I backup my save data?**](#how-can-i-backup-my-savedata)
+  - [**How can I backup my savedata?**](#how-can-i-backup-my-savedata)
   - [**What's .NET Core Everest?**](#whats-net-core-everest)
-
 - [**Making Maps**](#making-maps)
-  - [**What do I need to start making maps?**](#what-do-you-use-to-make-maps)
-  - [**How do I play my map?**](#how-do-i-play-my-custom-map)
+  - [**What do you use to make maps?**](#what-do-you-use-to-make-maps)
+  - [**How do I play my custom map?**](#how-do-i-play-my-custom-map)
   - [**How do I see file extensions?**](#how-do-i-see-file-extensions)
-  - [**Why do I have to include my nickname in my folders?**](#why-do-i-have-to-include-my-nickname-and-modname-in-my-folders)
+  - [**Why do I have to include my nickname and modname in my folders?**](#why-do-i-have-to-include-my-nickname-and-modname-in-my-folders)
+  - [**How do I change/add/configure \[...\] for my map?**](#how-do-i-changeaddconfigure--for-my-map)
+  - [**What is \[...\] called in Lönn?**](#what-is--called-in-lönn)
+  - [**How do I add a background to my map?**](#how-do-i-add-a-background-to-my-map)
+  - [**How do I add custom \[...\] to my map?**](#how-do-i-add-custom--to-my-map)
   - [**What are "Flags"?**](#what-are-flags)
-
 - [**Making Code Mods**](#making-code-mods)
-  - [**How do I look at Celeste's code?**](#what-are-you-using-to-look-at-celestes-code)
-  - [**How do I modify Celeste's code?**](#what-are-you-using-to-modify-celestes-code)
-  - [**How do I create a code mod?**](#how-do-i-start-making-code-mods)
+  - [**What are you using to look at Celeste's code?**](#what-are-you-using-to-look-at-celestes-code)
+  - [**What are you using to modify Celeste's code?**](#what-are-you-using-to-modify-celestes-code)
+  - [**How do I start making code mods?**](#how-do-i-start-making-code-mods)
   - [**Why can't I build my code mod after an update to Core?**](#why-cant-i-build-my-code-mod-after-an-update-to-core)
 
 
@@ -97,16 +100,21 @@ While Celeste loads, Everest merges all custom assets with the ones from the bas
 This means that if two mods have a file in the same location *relative to the mod folder*, one will overwrite the other. This also applies to vanilla assets, and it is heavily discouraged to overwrite vanilla assets (textures, maps, dialog, etc) because it can be difficult to pin down which mod is overwriting them.  
 :information_source: Some files are handled specially by Everest, and conflicting ones will be merged together rather than overwritten. This includes dialog files and top-level spritebanks.
 
-## How do I change/add/configure ______ for my map?
+## How can I hide modded entities/triggers/decals?
+Lönn has a *Dependency Only* setting under the *View* tab, which allows you to hide all entities, triggers and decals from mods you don't depend on.
+
+Vanilla and Everest entities and triggers will always be visible.
+
+## How do I change/add/configure \[...\] for my map?
 Check the [Mod Structure](Mod-Structure) and [Map Metadata](Map-Metadata) pages, your question will likely be answered there. 
 
-## What is ______ called in Lönn?
+## What is \[...\] called in Lönn?
 See the list of [base-game Entities](Entity-and-Trigger-Documentation) for the commonly used names (The Celeste Fandom wiki is unreliable).
 
 ## How do I add a background to my map?
 Read the [Stylegrounds](Adding-Stylegrounds) guide.
 
-## How do I add custom _____ to my map?
+## How do I add custom \[...\] to my map?
 1. Check for a wiki page that covers it (check the sidebar too!):  
    [Dialog](Adding-Custom-Dialogue), [Tilesets](Custom-Tilesets), [Portraits](Custom-Portraits), [Music/Audio](Adding-Custom-Audio)
 2. Make sure to check the [Mod Structure](Mod-Structure) and [Map Metadata](Map-Metadata) pages too
