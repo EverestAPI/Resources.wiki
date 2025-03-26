@@ -13,6 +13,7 @@
   - [**How do I play my custom map?**](#how-do-i-play-my-custom-map)
   - [**How do I see file extensions?**](#how-do-i-see-file-extensions)
   - [**Why do I have to include my nickname and modname in my folders?**](#why-do-i-have-to-include-my-nickname-and-modname-in-my-folders)
+  - [**How can I hide modded entities/triggers/decals?**](#how-can-i-hide-modded-entitiestriggersdecals)
   - [**How do I change/add/configure \[...\] for my map?**](#how-do-i-changeaddconfigure--for-my-map)
   - [**What is \[...\] called in Lönn?**](#what-is--called-in-lönn)
   - [**How do I add a background to my map?**](#how-do-i-add-a-background-to-my-map)
