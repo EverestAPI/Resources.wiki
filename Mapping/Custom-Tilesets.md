@@ -101,7 +101,7 @@ Then, save and close the file.
 _Thanks Xaphan and Coffe for the tutorial!_
 
 > [!WARNING]
-> When entering file paths in Ahorn be sure to use forward slash (`/`) and not back slash (`\`)
+> When entering file paths in Lönn be sure to use forward slash (`/`) and not back slash (`\`)
 
 
 ## Adding custom debris
@@ -144,8 +144,8 @@ Put the `displayName="tileset_name"` tag in your tileset for it to get a custom 
 
 ## FAQ and common errors
 
-#### My tileset won't appear in Ahorn!
-Double check the ForegroundTiles.xml path you put in Ahorn is correct. 
+#### My tileset won't appear in Lönn!
+Double check the ForegroundTiles.xml path you put in Lönn is correct. 
 
 #### My tileset appears, but it's just a pink texture!
 Your XML has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the XML. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
@@ -159,7 +159,7 @@ Replace `Rain` with your nickname, `Monochrome` with your campaign name and `Whi
 
 
 
-#### When I enter the xml path into Ahorn, it comes up with an error!
+#### When I enter the xml path into Lönn, it comes up with an error!
 Most likely you accidentally messed up the formatting of the XML. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
 
 #### How do I add Background Tiles? 
