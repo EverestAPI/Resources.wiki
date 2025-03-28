@@ -215,6 +215,8 @@ yournickname_campaignname_mapname_postcard= YourTextHere
 ```
 What the example text corresponds to and what to replace it with is documented above.
 
+Note: the postcard only appears when you haven't completed the chapter or select the chapter in debug mode.
+
 ## Loading Vignette
 
 A loading vignette is displayed when a level is selected, similarly to the Intro, Summit, and Core chapters.
