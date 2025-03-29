@@ -79,7 +79,7 @@ If you have an idea of which one it may be (if you downloaded one recently, or i
 
 
 ## `System.Exception: FMOD Failed: ERR_NOTREADY (Operation could not be performed because specified sound/DSP connection is not ready.)`
-This is usually caused after an Everest update with FMODLiveUpdate enabled, be sure to disable it if you don't use it actively. This can be disabled manually by editing the same files as in [here](https://https://github.com/EverestAPI/Resources/wiki/Common-Crashes#mentioning-at-microsoftxnaframeworkgraphicsspritebatchdraw) but editing the parameters that mention `FMODLiveUpdate` instead (should be right next to those).
+This is usually caused after an Everest update with FMODLiveUpdate enabled, be sure to disable it if you don't use it actively. This can be disabled manually by editing the same files as in [here](#mentioning-at-microsoftxnaframeworkgraphicsspritebatchdraw) but editing the parameters that mention `FMODLiveUpdate` instead (should be right next to those).
 
 
 ## `System.Exception: FMOD Failed: ERR_EVENT_ALREADY_LOADED`
@@ -120,7 +120,7 @@ After following these steps, try launching Celeste again. If the issue is not re
 
 
 ## `System.DllNotFoundException: Unable to load DLL 'CSteamworks': The specified module could not be found. (Exception from HRESULT: 0x8007007E)`
-Not necessarily `CSteamworks` but if you encounter this its generally recommended to verify game files ([Steam](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) / [Epic Games](https://www.epicgames.com/help/en-US/technical-support-c5719357686683/general-support-c5719341627163/how-do-i-verify-game-files-in-the-epic-games-launcher-a5720337301659) or reinstall the game manually if that's not an option. Finally install Everest again if you desire.
+Not necessarily `CSteamworks` but if you encounter this its generally recommended to verify game files ([Steam :link:](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) / [Epic Games :link:](https://www.epicgames.com/help/en-US/technical-support-c5719357686683/general-support-c5719341627163/how-do-i-verify-game-files-in-the-epic-games-launcher-a5720337301659) or reinstall the game manually if that's not an option. Finally install Everest again if you desire.
 Note: this is not a guaranteed fix, but it has been useful for many users.
 
 
@@ -129,15 +129,15 @@ This is mostly caused by a lack of system resources or a graphics driver issue, 
 
 
 ## `System.ArgumentNullException: Value cannot be null. (Parameter 'method')`
-This is caused by an old version of [Strawberry Jam](https://gamebanana.com/mods/424541) combined with a newer version of [Factory Helper](https://gamebanana.com/mods/53670), just update [Starwberry Jam](https://gamebanana.com/mods/424541) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
+This is caused by an old version of [Strawberry Jam :link:](https://gamebanana.com/mods/424541) combined with a newer version of [Factory Helper :link:](https://gamebanana.com/mods/53670), just update [Strawberry Jam :link:](https://gamebanana.com/mods/424541) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
 
 
 ## `System.TypeLoadException: Derived method 'OnSquish' in type 'Celeste.Mod.MaxHelpingHand.Entities.RespawningBounceJellyfish'...`
-This is caused by an old version of [Maddie's Helping Hand](https://gamebanana.com/mods/53687) combined with a newer version of [Bounce Helper](https://gamebanana.com/mods/53761), just update [Maddie's Helping Hand](https://gamebanana.com/mods/53687) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
+This is caused by an old version of [Maddie's Helping Hand :link:](https://gamebanana.com/mods/53687) combined with a newer version of [Bounce Helper :link:](https://gamebanana.com/mods/53761), just update [Maddie's Helping Hand :link:](https://gamebanana.com/mods/53687) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
 
 
 ## `System.ArgumentException: Source method is generic, generic hooks are not supported`
-An old version of [Isa's Grab Bag](https://gamebanana.com/mods/53645) is the only mod known to cause this when combined with a newer Everest version, just update [Isa's Grab Bag](https://gamebanana.com/mods/53645) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
+An old version of [Isa's Grab Bag :link:](https://gamebanana.com/mods/53645) is the only mod known to cause this when combined with a newer Everest version, just update [Isa's Grab Bag :link:](https://gamebanana.com/mods/53645) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
 
 
 ## `System.Net.Sockets.SocketException: *any message*` or `System.Net.Http.HttpRequestException: *any message*`
