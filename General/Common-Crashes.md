@@ -124,8 +124,12 @@ Not necessarily `CSteamworks` but if you encounter this its generally recommende
 Note: this is not a guaranteed fix, but it has been useful for many users.
 
 
-## `System.InvalidOperationException: Texture2D creation failed! Error Code: The GPU will not respond to more commands...`
-This is mostly caused by a lack of system resources or a graphics driver issue, so make sure you have enough RAM and VRAM available for the game, disabling mods you don't use massively helps with this. Otherwise if you think this is your graphics drivers' fault, be sure to update those to the latest version.
+## `System.InvalidOperationException`
+Something entered an invalid state. This can have different causes:
+
+### Mentioning `Error Code: An internal issue prevented the driver from...`
+### Mentioning `Error Code: The GPU will not respond to more commands...`
+This is mostly caused by a lack of system resources or a graphics driver issue. Make sure you have enough RAM and VRAM available for the game - try disabling mods you don't use, or closing programs you don't need. Otherwise, if you think this is your graphics drivers' fault, be sure to update those to the latest version.
 
 
 ## `System.ArgumentNullException: Value cannot be null. (Parameter 'method')`
