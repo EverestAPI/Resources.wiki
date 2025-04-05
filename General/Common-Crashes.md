@@ -72,7 +72,7 @@ When installing mods, it is not necessary to extract them, as Everest will read 
 Make sure downloaded mods are in .zip files, especially as some systems/browsers will automatically try to unzip them.
 
 
-## `Ionic.Zip.BadCrcException`
+## `Ionic.Zip.BadCrcException` or `System.IO.InvalidDataException: End of Central Directory record could not be found.`
 Something went wrong while downloading a mod.  
 Somehow one of your mod zips got corrupted, and will need to be reinstalled.  
 If you have an idea of which one it may be (if you downloaded one recently, or if you can check your `log.txt` for the last loaded mod), then delete it from your Mods folder and re-download it.
