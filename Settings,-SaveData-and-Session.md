@@ -373,23 +373,23 @@ These attributes include:
 
 Allows you to define a custom dialog ID for your setting.
 
-If unspecified, the setting dialog ID will be `$"modsettings_{typeName}_{propertyName}`, where `typeName` is the settings type name *(stripping the ending `Settings` part, if any)*, and `propertyName` is the name of your property.
+If unspecified, the setting dialog ID will be `$"modoptions_{typeName}_{propertyName}`, where `typeName` is the settings type name *(stripping the ending `Settings` part, if any)*, and `propertyName` is the name of your property.
 
 If the dialog ID is not defined, the setting name will be displayed in spaced pascal case.
 
 > [!TIP]
 > Dialog IDs are case-insensitive.  
-> This means that `"MODSETTINGS_EXAMPLEMOD_ABC"` is the same as `"modsettings_examplemod_abc"`.
+> This means that `"MODOPTIONS_EXAMPLEMOD_ABC"` is the same as `"modoptions_examplemod_abc"`.
 
 ```cs
 namespace Celeste.Mod.ExampleMod;
 
-// The default dialog keys will begin with "modsettings_ExampleMod_",
+// The default dialog keys will begin with "modoptions_ExampleMod_",
 // because the "Settings" part is stripped
 public class ExampleModSettings : EverestModuleSettings
 {
     // Use the default dialog key for this setting,
-    // which is "modsettings_ExampleMod_UnnamedSetting"
+    // which is "modoptions_ExampleMod_UnnamedSetting"
     // If there is such a dialog ID defined, use its translation,
     // else default to spaced pascal case, which is "Unnamed Setting"
     public bool UnnamedSetting { get; set; }
@@ -404,7 +404,7 @@ public class ExampleModSettings : EverestModuleSettings
 
 This attribute can also be applied to the settings type to define the dialog ID used for the settings title header.
 
-If unspecified, the title dialog ID will be `$"modsettings_{typeName}_title"`, where `typeName` is the settings type name *(stripping the ending `Settings` part, if any)*.
+If unspecified, the title dialog ID will be `$"modoptions_{typeName}_title"`, where `typeName` is the settings type name *(stripping the ending `Settings` part, if any)*.
 
 If the dialog ID is not defined, the title header will be displayed in spaced pascal case.
 
@@ -436,7 +436,7 @@ Everest tries to interpret the attribute contents as a Dialog ID, and if it can'
 // Add a description with the given dialog ID
 // If there is such a dialog ID defined, use its translation,
 // else display it unchanged
-[SettingSubText("MODSETTINGS_EXAMPLEMOD_EXAMPLE_HINT")]
+[SettingSubText("MODOPTIONS_EXAMPLEMOD_EXAMPLE_HINT")]
 public bool ToggleWithDescription { get; set; }
 ```
 
@@ -455,7 +455,7 @@ Everest tries to interpret the attribute contents as a Dialog ID, and if it can'
 // Add a subheader before the setting with the given dialog ID
 // If there is such a dialog ID defined, use its translation,
 // else display it unchanged
-[SettingSubHeader("MODSETTINGS_EXAMPLEMOD_SUBHEADER")]
+[SettingSubHeader("MODOPTIONS_EXAMPLEMOD_SUBHEADER")]
 public bool ToggleWithSubHeader { get; set; }
 ```
 
@@ -532,7 +532,7 @@ Everest converts the following property types into the following menu items:
 
 Here's an example of making an `int` property which:
 - switches between `40` and `50`
-- whose name is sourced from the `MODSETTINGS_EXAMPLEMOD_INTEGERTOGGLE` dialog ID
+- whose name is sourced from the `MODOPTIONS_EXAMPLEMOD_INTEGERTOGGLE` dialog ID
 - is only enabled in-game
 
 ```cs
@@ -546,10 +546,10 @@ private TextMenu.OnOff IntegerToggleEntry;
 public void CreateIntegerToggleEntry(TextMenu menu, bool inGame)
 {
     // Create a new TextMenu.OnOff item
-    // with the MODSETTINGS_EXAMPLEMOD_INTEGERTOGGLE dialog ID
+    // with the MODOPTIONS_EXAMPLEMOD_INTEGERTOGGLE dialog ID
     // and make it on if IntegerToggle is 50
     menu.Add(IntegerToggleEntry = new TextMenu.OnOff(
-        label: Dialog.Clean("MODSETTINGS_EXAMPLEMOD_INTEGERTOGGLE"),
+        label: Dialog.Clean("MODOPTIONS_EXAMPLEMOD_INTEGERTOGGLE"),
         on: IntegerToggle == 50
     ));
 
@@ -578,7 +578,7 @@ public void CreateIntegerToggleEntry(TextMenu menu, bool inGame)
 >     public void CreateIntegerToggleEntry(TextMenuExt.SubMenu subMenu, bool inGame)
 >     {
 >         subMenu.Add(IntegerToggleEntry = new TextMenu.OnOff(
->             label: Dialog.Clean("MODSETTINGS_EXAMPLEMOD_EXAMPLEMENU_INTEGERTOGGLE"),
+>             label: Dialog.Clean("MODOPTIONS_EXAMPLEMOD_EXAMPLEMENU_INTEGERTOGGLE"),
 >             on: IntegerToggle == 50
 >         ));
 > 
