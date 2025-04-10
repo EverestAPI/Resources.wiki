@@ -77,7 +77,7 @@ This entity can have any number of nodes. It will move the camera in the specifi
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/5a106442-3cff-455b-9b39-5c162d93cf9f" width="500" />  
 
 ### Smoothie Camera Target Trigger
-TODO - Found in **Sardine7**.
+Target Trigger but 2-dimensional. Malfunctions on spawn or after room transition. Found in **Sardine7**.
 
 ### Camera Entity Target Controller
 This camera will follow any entities instead of Madeline. For example, in the image below it will track TheoCrystal after the flag theoFlag is activated, so it will look like you're playing as him. The Lerp just determines the strength. Found in **Game Helper**.
