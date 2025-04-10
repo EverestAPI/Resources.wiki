@@ -23,14 +23,14 @@ _These settings will move the camera 6 tiles right (so the player will be more n
 # Common camera triggers
 
 ## Camera Offset Triggers
-It **pans the camera** vertically and horizontally. It will override both values.
+It **pans the camera** vertically and horizontally. It will override both values. If you only want to override one of the values, you can use instead a Smooth Camera Offset Trigger with the Position Mode set as `NoEffect`.
 
 ## Smooth Camera Offset Triggers
 **Progressively pans the camera** in a direction (from old to new offset) so it doesn't have a cut when you enter the trigger.
 ## Camera Catchup Speed Triggers
 It is useful for **areas with a lot of speed** (like double block boosts or chained ultras). It is in **Maddie's Helping Hand**.
 ## Camera Offset Border Triggers
-Prevents a certain area to be seen (in one or both axis). Make sure that they're not in a transition.
+Prevents a certain area to be seen (from a certain direction(s)). Make sure that they're not in a transition. They also have the option to not have an effect while the player is inside.
 ## Camera (Advanced) Target Triggers
 It **locks the camera in a node** with more or less intensity (with a value of 1 it will be static, with <1 it will  follow the player, with >1 it will quickly become static), **useful for** (semi)**enclosed spaces** where you're always inside the trigger.
 ## Flag Camera Triggers
@@ -42,7 +42,7 @@ You can zoom out with **Extended Camera Dynamics** (the helper has a [guide :lin
 ## Other triggers
 
 ### Change/Fade Camera Angle Trigger
-TODO - Found in **AvBday Helper**.
+Allows to change the angle of the camera. It is recommended to use only low values, since high values can cause a black space around the screen and tilesets to not render properly, because it rotates around the top left corner instead of the center of the screen. Found in **AvBday Helper**. 
 
 ### Momentum Camera Offset Trigger
 TODO - Found in **Furry Helper**.
@@ -64,22 +64,22 @@ This entity can have any number of nodes. It will move the camera in the specifi
 ### Smoothie Camera Target Trigger
 TODO - Found in **Sardine7**.
 
-### Camera Entity Target
-This camera will follow any entities instead of Madeline. For example, in the image below it will track TheoCrystal after the flag theoFlag is activated, so it will look like you're playing as him. The Lerp just determines the strength. Note that it has a hardcoded offset of 1.5, -2 px so that Theo is exactly centered. Found in **Random Stuff Helper**.
+### Camera Entity Target Controller
+This camera will follow any entities instead of Madeline. For example, in the image below it will track TheoCrystal after the flag theoFlag is activated, so it will look like you're playing as him. The Lerp just determines the strength. Found in **Game Helper**.
 
-<img src="https://github.com/EverestAPI/Resources/assets/109972200/b85c773a-35e5-4162-a56a-d8fe76a8ea79" width="400" />
+<img src="https://github.com/user-attachments/assets/a9a73f61-a839-46f6-bb1f-5526e1e625a1" width="400" />
 
 
 # Camera Interactions
 
 The presence of some entities can lock the camera under certain conditions, so if you're having issues check if you placed any of those.
-* Badeline Bosses lock the camera horizontally, and don't allow you to see to the right of them. So if you enter a room with a Badeline Boss from the right, the camera will be locked to the left. There is a specific Badeline Boss version in DJ Map Helper that doesn't lock the camera.
+* Badeline Bosses lock the camera horizontally, and don't allow you to see to the right of them. So if you enter a room with a Badeline Boss from the right, the camera will be locked to the left. There is a specific Badeline Boss version in DJ Map Helper that doesn't lock the camera. They also lock the camera vertically, but this is customizable in vanilla.
 * Badeline Boosts have a Camera Lock option that makes the camera unable to pan away from the entity.
 * Dream Boosters with path from Communal Helper also lock the camera in the entity.
-* Killboxes lock the camera vertically, so they look like the bottom of the screen. If you have a spawn point near a killbox, you can adjust the Y offset.
+* Killboxes lock the camera vertically, so they look like the bottom of the screen. If you have a spawn point near a killbox, you should adjust the Y offset of the starting camera, otherwise the killbox won't take effect until the camera "fits" above it (e.g. until you jump).
 
 
-There's a few rare cases where the camera can make certain specific mechanics to behave different. For example, the hitbox of the spinners unload when they are not visible. A popular example is the final room of Ultra Difficult (from Spring Collab):  
+There's a few rare cases where the camera can make certain specific mechanics to behave differently, or entities to not render until they are considered "inside". For example, the hitbox of the spinners unload when they are not visible. A popular example is the final room of Ultra Difficult (from Spring Collab):  
 
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/01657052-c6e4-4b85-a588-c4ee98ee8d06" width="400" />  
 
