@@ -9,6 +9,7 @@
   * [Adam's Addons](#adams-addons)
   * [Frost Helper](#frost-helper)
   * [Jungle Helper](#jungle-helper)
+  * [Sardine7](#sardine7)
   * [Sorbet Helper](#sorbet-helper)
   * [Xaphan Helper](#xaphan-helper)
 
@@ -306,6 +307,10 @@ It is recommended to read the [official documentation :link:](https://gist.githu
 
 ### Jungle Helper
 * `<jungleHelper_rainbow>`. It makes the decals rainbow.
+
+### Sardine7
+* `<Sardine7_pollution>`. Same as the `smoke` property, but recolored to be greyish.
+* `<makeSolids>`. Make multiple solids, unlike the `makeSolid` property that only makes one.
 
 ### Sorbet Helper
 * `<sorbetHelper_lightCover>`. Covers up any light touching the decal.
