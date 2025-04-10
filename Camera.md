@@ -48,10 +48,10 @@ Allows to change the angle of the camera. It is recommended to use only low valu
 TODO - Found in **Furry Helper**.
 
 ### Camera Target Corner Trigger
-TODO - Found in **Honly Helper**.
+It's a normal camera target trigger, except for the fact that it has corner position modes! This lets you fade out from a camera target trigger in multiple directions, by using this to cover the corner between, for example, LeftToRight and BottomToTop target triggers. This would require a BottomLeft corner target trigger. Found in **Honly Helper**.
 
 ### Camera Target Crossfade Trigger
-TODO - Found in **Honly Helper**.
+A camera target trigger that can be used to crossfade between 2 targets. Useful for going from one target trigger to the next, or creating special cinematic shots by chaining multiple together. Found in **Honly Helper**.
 
 ### Camera Correction Controller
 This controller can "fix" cameras making them to always round to the same number, in the rare situations where e.g. a Camera Target can point towards a certain pixel, or one pixel on the left/right depending on how the trigger was entered. Found in **Adam's Add-ons**.
