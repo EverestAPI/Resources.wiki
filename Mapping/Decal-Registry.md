@@ -299,6 +299,7 @@ This helper adds multiple properties, including:
 * `<adamsaddons.depthChange>`. Changes the depth.
 * `<adamsaddons.playerAttach>`. Attaches the decal to the player.
 * `<adamsaddons.cameraAttach>`. Attaches the decal to the center of the camera (like stylegrounds).
+* `<adamsaddons.debris>`. If used with the `staticMover` attribute, the decal will turn into debris once the block it attaches to breaks.
 
 It is recommended to read the [official documentation :link:](https://gist.github.com/AdamKorinek/7e27d288701db5a0df095f756f0f8e9a) for more exhaustive explanations and examples.
 
