@@ -53,6 +53,21 @@ TODO - Found in **Honly Helper**.
 ### Camera Target Crossfade Trigger
 TODO - Found in **Honly Helper**.
 
+### Camera Correction Controller
+This controller can "fix" cameras making them to always round to the same number, in the rare situations where e.g. a Camera Target can point towards a certain pixel, or one pixel on the left/right depending on how the trigger was entered. Found in **Adam's Add-ons**.
+
+### World Camera
+A virtual camera that renders the noded area in the bounds of this entity. Looping stylegrounds will be seamlessly fit. Can be flag toggled. There are several rendering bugs with some entities (spinners, seeker barriers, water, lightning), and some styleground effects. Found in **bits & bolts**.
+
+### Speed Adaptive Camera
+TODO - Found in **Chronia Helper**.
+
+### Camera Constraint Trigger
+Sets a strict boundary on how far the camera can move ahead of or behind the player. Useful in high speed situations where the player may otherwise end up offscreen. Found in **Prog Helper**.
+
+### Camera Hard Border
+Similar to MaddieHelpingHand's Camera Offset Border, but constrains the position of the camera itself, instead of the camera target. Useful in high speed situations where a normal Camera Offset Border may cause the camera to move too slowly as it approaches its target. Found in **Prog Helper**.
+
 ### One Way Camera Trigger
 These triggers have several options. They can optionally **prevent** the player **from going off-camera** (with invisible barriers and killboxes), and can **block the camera** from going in certain direction(s) while you are inside. It also **accepts flags** to start having effect. Found in **Maddie's Helping Hand**.
 
