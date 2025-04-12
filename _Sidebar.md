@@ -75,7 +75,7 @@
 [**Core Migration Guide**](Code-Mod-Core-Migration-Guide)
 
 ## Code Additions
-[**Custom Entities**](Custom-Entities-and-Triggers)  
+[**Custom Entities, Triggers and Stylegrounds**](Custom-Entities,-Triggers-and-Stylegrounds)  
 <!-- [**Ahorn Integration**](Adding-Custom-Objects-to-Ahorn)   -->
 [**Lönn Integration**:link:](https://github.com/CelestialCartographers/Loenn/wiki)  
 [**Custom Events**](Creating-Custom-Events)  
