@@ -19,8 +19,6 @@
   - [`[RegisterStrawberry]`](#registerstrawberry)
 - [Custom Stylegrounds](#custom-stylegrounds)
 
-
-
 # Custom Entities
 To create a custom entity *(an object which you can place in a map)*, create a class that extends `Monocle.Entity` and add `using Celeste.Mod.Entities;` to the top of the file.  
 Then, add the `[CustomEntity]` attribute, so that Everest can detect it when loading `.bin` map data.
@@ -386,16 +384,31 @@ firstEntity = Scene.Entities.FindFirst<ExampleEntity>();
 // Requires the [Tracked] attribute on ExampleEntity
 firstEntity = Scene.Tracker.GetEntity<ExampleEntity>();
 ```
+
 ```cs
-List<Entity> allEntities;
+// Slow:
+// - iterates through *every* entity in the scene
+// - creates a new list every time, using up memory
+foreach (ExampleEntity entity in Scene.Entities.FindAll<ExampleEntity>())
+{
+    // ...
+}
 
-// Slow - iterates through *every* entity in the scene
-allEntities = Scene.Entities.FindAll<ExampleEntity>();
-
-// Fast - the tracker keeps track of every entity type in a list
+// Fast:
+// - the tracker keeps track of every entity type in a list
+// - returns the same list every time
 // Requires the [Tracked] attribute on ExampleEntity
-allEntities = Scene.Tracker.GetEntitiesCopy<ExampleEntity>();
+foreach (ExampleEntity entity in Scene.Tracker.GetEntities<ExampleEntity>())
+{
+    // ...
+}
 ```
+
+> [!IMPORTANT]
+> `GetEntities<T>()` returns *a reference* to the list used internally by the tracker, **not a copy**.  
+> 
+> As long as you use it in a read-only fashion *(like iterating through it)*, everything is alright.  
+> However, **do not modify it**. If you need a copy of the list of entities, use `GetEntitiesCopy<T>()` instead.
 
 It also allows you to use `CollideCheck<T>()` *(and overloads)*, where `T` is an `Entity`.  
 `CollideCheck` expects that `T` is marked with `[Tracked]`, and will *~~violently explo-~~ erm*, crash if it isn't.
