@@ -520,15 +520,37 @@ Everest converts the following property types into the following menu items:
 - `Enum`
   - `TextMenu.Slider`
 - `Single` (`float`)
-  - `TextMenu.Button`, which goes to `OuiNumberInput`
+  - `TextMenu.Button`, which when pressed, goes to `OuiNumberInput`
 - `String`
-  - `TextMenu.Button`, which goes to `OuiModOptionString`
+  - `TextMenu.Button`, which when pressed, goes to `OuiModOptionString`
 - `ButtonBinding`
   - `TextMenu.Button` which on press will...
     - For controller, add a new `ModuleSettingsButtonConfigUI` entity to the scene
     - For keyboard, add a new `ModuleSettingsKeyboardConfigUI` entity to the scene
 - Submenus
   - `TextMenuExt.SubMenu`
+
+> [!TIP]
+> If you want to see exactly how Everest constructs your settings based on the structure of your code, check out this *behemoth of a method* over at [`EverestModule.CreateModMenuSection` :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L639).  
+> 
+> Everest heavily utilizes reflection to construct mod settings for you.
+> The code may be hard to read if you're not very comfortable with C#.
+> 
+> Here are relevant code snippets for the given property types:
+> - `Boolean`
+>   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L701-L706)
+> - `Integer` with `[SettingRange]`
+>   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L707-L719)
+> - `Integer` or `Single` (`float`) with `[SettingNumberInput]`
+>   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L720-L748)
+> - `Enum`
+>   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L749-L763)
+> - `String`
+>   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L764-L781)
+> - `ButtonBinding`
+>   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L531-L532)
+> - Submenus
+>   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L813-L847)
 
 Here's an example of making an `int` property which:
 - switches between `40` and `50`
