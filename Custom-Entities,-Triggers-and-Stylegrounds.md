@@ -124,7 +124,7 @@ There are also some lifecycle methods:
 - `Awake` - Called once when *all* entities are added to the level on this frame
 - `Removed` - Called once when the entity is being removed from the level *(like after a transition, or when respawning)*
 
-The entity can define a custom collider, via the `Collider` field. For a rectangular hitbox, you can use assign a `Hitbox` to `Collider`:
+The entity can define a custom collider, via the `Collider` field. For a rectangular hitbox, you can assign a `Hitbox` to `Collider`:
 
 ```cs
 // ExampleEntity.cs
