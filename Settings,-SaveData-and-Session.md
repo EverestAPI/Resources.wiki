@@ -533,7 +533,7 @@ Everest converts the following property types into the following menu items:
 > [!TIP]
 > If you want to see exactly how Everest constructs your settings based on the structure of your code, check out this *behemoth of a method* over at [`EverestModule.CreateModMenuSection` :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L639).  
 > 
-> Everest heavily utilizes reflection to construct mod settings for you.
+> Everest heavily utilizes [reflection :link:](https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/) to construct mod settings for you.
 > The code may be hard to read if you're not very comfortable with C#.
 > 
 > Here are relevant code snippets for the given property types:
