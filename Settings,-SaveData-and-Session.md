@@ -12,7 +12,7 @@
 - [Custom Settings](#custom-settings)
   - [Beginner Settings](#beginner-settings)
     - [`Boolean`](#boolean)
-    - [`Integer`](#integer)
+    - [`Int32` (`int`)](#int32-int)
     - [`Enum`](#enum)
     - [`Single` (`float`)](#single-float)
     - [`String`](#string)
@@ -163,7 +163,7 @@ You may also [add attributes](#generic-attributes) to your properties to tell Ev
 
 Supported property types include:
 - [`Boolean`](#boolean)
-- [`Integer`](#integer)
+- [`Int32` (`int`)](#int32-int)
 - [`Enum`](#enum)
 - [`Single` (`float`)](#single-float)
 - [`String`](#string)
@@ -184,7 +184,7 @@ public bool MyToggle { get; set; }
 
 ---
 
-### `Integer`
+### `Int32` (`int`)
 
 An `int` property can either be a slider, or a button which takes the user to a number input menu.
 
@@ -513,7 +513,7 @@ Everest converts the following property types into the following menu items:
 
 - `Boolean`
   - `TextMenu.OnOff`
-- `Integer`
+- `Int32` (`int`)
   - `[SettingRange(largeRange: false)]`: `TextMenu.Slider`
   - `[SettingRange(largeRange: true)]`: `TextMenuExt.IntSlider`
   - `[SettingNumberInput]`: `TextMenu.Button`, which goes to `OuiNumberInput`
@@ -539,9 +539,9 @@ Everest converts the following property types into the following menu items:
 > Here are relevant code snippets for the given property types:
 > - `Boolean`
 >   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L701-L706)
-> - `Integer` with `[SettingRange]`
+> - `Int32` (`int`) with `[SettingRange]`
 >   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L707-L719)
-> - `Integer` or `Single` (`float`) with `[SettingNumberInput]`
+> - `Int32` (`int`) or `Single` (`float`) with `[SettingNumberInput]`
 >   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L720-L748)
 > - `Enum`
 >   - [link :link:](https://github.com/EverestAPI/Everest/blob/a178cc3b863807a72aed1a40706dc1db3b2d3df5/Celeste.Mod.mm/Mod/Module/EverestModule.cs#L749-L763)
