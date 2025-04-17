@@ -171,6 +171,9 @@ This is not actually a Celeste crash but rather an Olympus issue, update it sinc
 ## `System.InvalidOperationException: An unexpected error has occurred.` with `at Microsoft.Xna.Framework.Graphics.GraphicsDevice.DrawUserPrimitives`
 This should only occur in vanilla versions of the game that are running with XNA, FNA is known to be more stable nowadays so switch to the "opengl" branch if on steam or use the "opengl" build if on itch.
 
+## `System.InvalidOperationException: PE image does not have metadata.`
+Your vanilla Celeste install in `orig/Celeste.exe` got corrupted. Verify game files ([Steam :link:](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) / [Epic Games :link:](https://www.epicgames.com/help/en-US/technical-support-c5719357686683/general-support-c5719341627163/how-do-i-verify-game-files-in-the-epic-games-launcher-a5720337301659) or reinstall the game manually if that's not an option. Reinstall Everest afterwards.
+
 <br/>
 
 # Reporting Issues
