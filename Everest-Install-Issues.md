@@ -33,7 +33,9 @@ Something went wrong while downloading a mod, and one of your mod zips got corru
 If you have an idea of which one it may be (if you downloaded one recently, or if you can check your `log.txt` for the last loaded mod), then delete it from your Mods folder and redownload it.
 
 ## System.UnauthorizedAccessException: Access to the path '...' is denied.
-Everest needs permission to make changes to your Celeste install, and that means *you* need permission to make changes. Please see this third-party article for help: https://www.thewindowsclub.com/change-files-and-folders-permissions-in-windows-10
+A file is likely in use. Try restarting your PC to see if it fixes it.
+
+If it doesn't, Everest needs permission to make changes to your Celeste install, and that means *you* need permission to make changes. Please see this third-party article for help: https://www.thewindowsclub.com/change-files-and-folders-permissions-in-windows-10
 
 ## Unexpected version of MonoMod patcher
 Update Olympus. There should be a red :exclamation: on the Options and Updates panel when there’s an update, which you can then open and press `Install`.
