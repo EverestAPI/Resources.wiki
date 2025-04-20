@@ -70,6 +70,9 @@ cd MyCelesteMod
 dotnet new celestemod
 ```
 
+> [!TIP]
+> You can add parameters to the `dotnet new celestemod` command to adjust the template. They are documented in the [template repository :link:](https://github.com/EverestAPI/CelesteModTemplate).
+
 You should get an output similar to this:
 
 ![Command output](https://github.com/EverestAPI/Resources/assets/49392266/9c5d57a4-7dd5-481c-8cd9-897e04a71553)
