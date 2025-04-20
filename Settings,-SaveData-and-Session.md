@@ -630,7 +630,7 @@ public Dictionary<string, bool> DynamicSettings { get; set; } = new();
 public DynamicSettingsMenu SettingsMenu { get; set; } = new();
 
 // Create the actual submenu class
-[SettingsSubMenu]
+[SettingSubMenu]
 public class DynamicSettingsMenu
 {
     // Create a dummy property so that we can make use of the CreateDummyEntry method
