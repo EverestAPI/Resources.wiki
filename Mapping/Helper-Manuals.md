@@ -19,28 +19,44 @@ This is a community-maintained list of links to Manuals and README pages created
 
 If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update the link yourself, or ask on the [Celeste Discord :link:](https://discord.gg/6qjaePQ) for someone to do it for you.
 
+## AdamsAddons
+- [Decal Registry Attributes :link:](https://gist.github.com/AdamKorinek/7e27d288701db5a0df095f756f0f8e9a)
+
 ## AdventureHelper
 - [Documentation :link:](https://github.com/acsBenceTamas/Kayden-Fox-Celeste-Mods/blob/master/AdventureHelper/Readme.md)
 
 ## AltSidesHelper
 - [Documentation :link:](https://github.com/l-Luna/AltSidesHelper/blob/master/DOCUMENTATION.md)
+- [Wiki :link:](https://github.com/l-Luna/AltSidesHelper/wiki)
+
+## Aqua
+- [Wiki :link:](https://github.com/wanmaple/Celeste-Aqua/wiki/)
 
 ## bitsbolts
 - [Documentation :link:](https://codeberg.org/micycle/libbitsbolts/src/branch/main/Docs/index.md)
 
+## BossesHelper
+- [Documentation :link:](https://github.com/TheDavSmasher/BossesHelper/blob/master/README.md)
+
 ## CollabUtils2
 - [Documentation :link:](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/DOCUMENTATION.md)
+
+## CommunalHelper
+- [Documentation :link:](https://github.com/CommunalHelper/CommunalHelper/wiki)
 
 ## ContortHelper
 - [Home :link:](https://github.com/EverestAPI/ModResources/wiki/Contort-Home)
 - [Entities :link:](https://github.com/EverestAPI/ModResources/wiki/Contort-Entities)
 - [Triggers :link:](https://github.com/EverestAPI/ModResources/wiki/Contort-Triggers)
 
+## CoopHelper
+- [Wiki :link:](https://github.com/corkr900/CoopHelper/wiki)
+
 ## DzhakeHelper
 - [Wiki :link:](https://github.com/Dzhake/DzhakeHelper/wiki)
 
 ## Errand of Wednesday
-- [Readme :link:](https://github.com/wlaub/eow/blob/main/README.md)
+- [Documentation :link:](https://github.com/wlaub/eow/blob/main/README.md)
 
 ## ExtendedCameraDynamics
 - [Documentation :link:](https://github.com/Ikersfletch/ExCameraDynamics/blob/main/README.md)
@@ -52,11 +68,23 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Feature list :link:](https://github.com/JaThePlayer/FrostHelper/blob/master/README.md)
 - [Wiki :link:](https://github.com/JaThePlayer/FrostHelper/wiki)
 
+## GravityHelper
+- [Documentation :link:](https://github.com/swoolcock/GravityHelper/blob/develop/README.md)
+
 ## Hyperline
 - [Hair Trigger documentation :link:](https://github.com/lordseanington/Hyperline/wiki/Modding-Support#hair-trigger)
 
 ## JackalHelper
 - [Documentation :link:](https://github.com/EverestAPI/ModResources/wiki/Jackal)
+
+## JungleHelper
+- [Documentation :link:](https://github.com/maddie480/JungleHelper/blob/master/README.md)
+
+## Kelper
+- [Wiki :link:](https://github.com/kuksattu/Kelper/wiki)
+
+## KoseiHelper
+- [Wiki :link:](https://github.com/koseidiamond/KoseiHelper/wiki)
 
 ## LuaCutscenes
 - [Mod Documentation :link:](https://maddie480.ovh/lua-cutscenes-documentation/index.html)
@@ -73,6 +101,15 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## PrismaticHelper
 - [Documentation :link:](https://github.com/l-Luna/PrismaticHelper/blob/master/DOCUMENTATION.md)
 
+## Procedurline
+- [Wiki :link:](https://github.com/Popax21/Procedurline/wiki)
+
+## ProgHelper
+- [Documentation :link:](https://github.com/DominicAglialoro/ProgHelper/blob/main/README.md)
+
+## SaladimHelper
+- [Documentation :link:](https://github.com/Saplonily/SaladimHelper/blob/main/Documentation.md#english)
+
 ## SkinModHelper
 - [Documentation :link:](https://github.com/bigkahuna443/SkinModHelper/blob/dev/README.md)
 
@@ -84,3 +121,4 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 
 ## VivHelper
 - [Documentation :link:](https://docs.google.com/document/d/1g1w0HChLaEH7S1rh-eDftlIvzgCJTZxWj9Vzzq5Rmr0)
+- [More Documentation :link:](https://github.com/vivianlonging/VivHelper/blob/master/DOCUMENTATION.txt)
