@@ -142,7 +142,7 @@ While dnSpy lets you modify Celeste's code directly, it's not really a feasible 
 Everest uses [MonoMod :link:](https://github.com/MonoMod/MonoMod), which allows methods to be "hooked", or detoured, at runtime. If you do find something that _must_ be patched by Everest, ask for help in the `#modding_help` channel on the Discord server.
 
 ## How do I start making code mods?
-[Set up your code mod](Code-Mod-Setup), then try [modifying vanilla code](Making-Code-Mods), making [custom entities](Custom-Entities-and-Triggers), or [writing your own cutscenes](Creating-Custom-Events). This wiki assumes an existing knowledge of the C# programming language. 
+[Set up your code mod](Code-Mod-Setup), then try [modifying vanilla code](Making-Code-Mods), making [custom entities](Custom-Entities,-Triggers-and-Stylegrounds), or [writing your own cutscenes](Creating-Custom-Events). This wiki assumes an existing knowledge of the C# programming language. 
 
 ## Why can't I build my code mod after an update to Core?
 Older Code mods need to be migrated to properly work on .NET Core versions of Everest - see [the migration guide](Code-Mod-Core-Migration-Guide) for details on how to do this.
