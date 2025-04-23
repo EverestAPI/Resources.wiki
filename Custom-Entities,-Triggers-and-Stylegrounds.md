@@ -42,7 +42,7 @@ public class ExampleEntity : Entity
 ```
 
 > [!IMPORTANT]
-> To be able to place your entity in Lönn, you will also have to create a [**Lönn plugin**](https://github.com/CelestialCartographers/Loenn/wiki/Plugin-Structure) for it.
+> To be able to place your entity in Lönn, you will also have to create a [**Lönn plugin :link:**](https://github.com/CelestialCartographers/Loenn/wiki/Plugin-Structure) for it.
 
 <!--
 There are numerous examples of those on the [Spring Collab 2020 repo :link:](https://github.com/EverestAPI/SpringCollab2020/tree/master/Ahorn). The `entities` and `triggers` folders contain the entity/trigger plugins, and the `lang` folder contains the tooltips for the different options. To make the link between the Ahorn plugin and your entity in code, the parts in bold have to match:
