@@ -26,7 +26,7 @@ check_external_links() {
 	local external_links
 	mapfile -t external_links < <(echo "${LINKS[@]}" | \
 		grep --invert-match --extended-regexp '^https://stackoverflow.com/.+' | \
-		grep --invert-match --extended-regexp '^https://epicgames.com/.+' | \
+		grep --invert-match --extended-regexp '^https://www.epicgames.com/.+' | \
 		grep --line-number --extended-regexp '^https?://.+' )
 	
 	if [[ -v external_links[@] ]]; then
