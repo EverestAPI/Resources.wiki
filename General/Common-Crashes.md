@@ -152,9 +152,26 @@ There was some permission issue in your game files and the process cannot contin
 * If you encounter this while installing Everest, verify game files and reinstall Everest. It may also be useful to completely wipe the game from your disk (be sure to back up your `Saves` though!) to reset all files to their default permissions.
 
 
-## `System.DllNotFoundException: Unable to load shared library '/tmp/mm-exhelper.so.xxxxxx' or one of its dependencies`
-This only applies if it specifically mentions `mm-exhelper`, update Everest to the latest version, alternatively enable executable stack of the `Celeste` binary (through the `execstack` AUR package on Arch based distributions, and `prelink` package on Debian based distributions, and running `execstack -s /path/to/the/game/directory/Celeste`).
+## `System.DllNotFoundException: Unable to load shared library '...' or one of its dependencies`
+A library required Everest or some mod could not be loaded. The exact solution depends on the library mentioned in between the single quotes. Look through the options below and see which one matches your case.
 
+### Mentioning `/tmp/mm-exhelper.so.xxxxxx`
+Update Everest to the latest version of your desired branch. Alternatively, enable the executable stack in the `Celeste` binary. You can do this by installing the `execstack` AUR package on Arch based distributions, or `prelink` package on Debian based distributions, and running `execstack -s /path/to/the/game/directory/Celeste`. (the **file** called `Celeste`, **not the folder**)
+
+This is caused by `glibc` 2.41, where the stack is no longer executable if a shared library requires it.
+
+### Mentioning `fmodstudio`
+
+Verify game files ([Steam :link:](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) / [Epic Games :link:](https://www.epicgames.com/help/en-US/technical-support-c5719357686683/general-support-c5719341627163/how-do-i-verify-game-files-in-the-epic-games-launcher-a5720337301659)) or reinstall the game manually if that's not an option.  
+Then, **make sure that the `orig` folder is deleted**, backing up your save files if necessary. Reinstall Everest afterwards.
+
+This is caused by `glibc` 2.41, where the stack is no longer executable if a shared library requires it.
+
+## `System.DllNotFoundException: libfmodstudio.so.10`
+This crash happens in vanilla only. It is fixed by a Celeste update (which was pushed on February 7th, 2025).  
+Update Celeste. Alternatively, verify game files ([Steam :link:](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) / [Epic Games :link:](https://www.epicgames.com/help/en-US/technical-support-c5719357686683/general-support-c5719341627163/how-do-i-verify-game-files-in-the-epic-games-launcher-a5720337301659)) or reinstall the game manually if that's not an option.  
+
+This is caused by `glibc` 2.41, where the stack is no longer executable if a shared library requires it.
 
 ## `System.ArgumentException: Destination is too short. (Parameter 'destination')`
 Update Everest to the latest version of your desired branch, this is a bug in an old MonoMod version.
@@ -172,7 +189,7 @@ This is not actually a Celeste crash but rather an Olympus issue, update it sinc
 This should only occur in vanilla versions of the game that are running with XNA, FNA is known to be more stable nowadays so switch to the "opengl" branch if on steam or use the "opengl" build if on itch.
 
 ## `System.InvalidOperationException: PE image does not have metadata.`
-Your vanilla Celeste install in `orig/Celeste.exe` got corrupted. Verify game files ([Steam :link:](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) / [Epic Games :link:](https://www.epicgames.com/help/en-US/technical-support-c5719357686683/general-support-c5719341627163/how-do-i-verify-game-files-in-the-epic-games-launcher-a5720337301659) or reinstall the game manually if that's not an option. Reinstall Everest afterwards.
+Your vanilla Celeste install in `orig/Celeste.exe` got corrupted. Verify game files ([Steam :link:](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) / [Epic Games :link:](https://www.epicgames.com/help/en-US/technical-support-c5719357686683/general-support-c5719341627163/how-do-i-verify-game-files-in-the-epic-games-launcher-a5720337301659)) or reinstall the game manually if that's not an option. Reinstall Everest afterwards.
 
 <br/>
 
