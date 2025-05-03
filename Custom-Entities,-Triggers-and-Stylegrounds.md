@@ -312,7 +312,7 @@ public class ExampleEntity : Entity
 
 Custom triggers are done almost identically to [Custom Entities](#custom-entities).  
 The only difference is that they extend from `Celeste.Trigger`, and not `Monocle.Entity`.  
-The base constructor also two parameters instead of one: `EntityData` and `Vector2`.
+The base constructor also has two parameters instead of one: `EntityData` and `Vector2`.
 
 Then, you can override one *(or more)* of these methods:
 - `OnEnter` - Called once when the player enters the trigger
