@@ -336,7 +336,7 @@ Then, when interacting with the binding, you use `ButtonBinding`'s various membe
 - `MyCustomBinding.Repeating` - whether the binding is being held long enough to repeat
 - `MyCustomBinding.Released` - whether the binding has just been released
 - `MyCustomBinding.ConsumeBuffer()` - consumes the buffer, making the binding not report a press from the next frame onwards
-- `MyCustomBinding.ConsumePress()` - consumes the press (and buffer), making the binding no longer report a press from the rest of the current frame onwards
+- `MyCustomBinding.ConsumePress()` - consumes the press (and buffer), making the binding no longer report a press for the rest of the current frame and onwards
 
 > [!NOTE]
 > By default, `ButtonBinding`s have `0.08` seconds *(`5` frames)* of buffer time.
