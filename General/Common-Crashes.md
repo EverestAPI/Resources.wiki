@@ -11,6 +11,9 @@ Read the first line of the error (after the timestamp). It should contain the fo
 As a user, first read through the following list of common errors for something matching or similar to the `{ERRORNAME}` or description of the error displayed in the log, and follow the instructions provided.  
 If the particular error is not in the list, no fix is provided, or the fix does not work, then proceed to the instructions [below](#reporting-issues) to report the issue.
 
+> [!TIP]
+> You can use <kbd>Ctrl</kbd>+<kbd>F</kbd> to search for the error name or related keywords to make finding the error you're getting easier.
+
 ---
 <br/>
 
