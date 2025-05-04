@@ -155,7 +155,7 @@ The above example uses the default values, which are the same music events used 
  
 If you want your endscreen to use the same music as the 7A endscreen, use `event:/music/menu/complete_summit`. 
 
-If you want a custom event to play, [import your music in FMOD](Adding-Custom-Audio).  The music will start playing as soon as the "snow falling" animation starts. When the chapter complete screen appears, the `end` audio param will be set to 1. You can use this to make your music synchronize with the endscreen.
+If you want a custom event to play, [import your music in FMOD](Adding-Custom-Audio).  The music will start playing as soon as the "snow falling" animation starts. When the chapter complete screen appears, the `end` audio param will be set to 1. You can use this to make your music synchronize with the endscreen. Using the same event that was playing when the map ended will cause the music to continue uninterrupted into the chapter complete screen.
 
 ## Using Vanilla Endscreens
 
