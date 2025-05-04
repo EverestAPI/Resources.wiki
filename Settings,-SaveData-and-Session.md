@@ -95,7 +95,7 @@ public class ExampleModModule : EverestModule
 }
 ```
 
-`EverestModule` exposes your save data in the instance `_SaveData` property. For convenience, modders also create a static `SaveData` property, which casts the instance property into the `SaveData` type.
+`EverestModule` exposes your save data in the instance `_SaveData` property. It is recommended to also create a static `SaveData` property, which casts the instance property into the `SaveData` type.
 
 ```cs
 // ExampleModModule.cs
@@ -125,6 +125,8 @@ Storing data is simple - just define a **public instance [property :link:](https
 > If you want to omit a property from serialization, give it the `[YamlIgnore]` attribute.  
 > This requires adding the `YamlDotNet` NuGet package.
 
+Let's define some custom save data properties:
+
 ```cs
 // ExampleModSaveData.cs
 
@@ -143,6 +145,9 @@ public class ExampleModSaveData : EverestModuleSaveData
     public float MyFloat { get; set; }
 }
 ```
+
+Then, to access the property value, reference the `Session`, `SaveData` or `Settings` properties from your module class and access what you need.  
+In this example, `ExampleModModule.SaveData.MyNumber` accesses the `MyNumber` property from our custom save data.
 
 # Custom Settings
 
@@ -303,7 +308,7 @@ A `ButtonBinding` property allows mods to define custom button bindings, separat
 They can be rebound in the mod's Mod Options section.
 
 You can specify the default binding by adding the `[DefaultButtonBinding]` attribute.  
-The `Buttons` enum is using the Xbox layout. This means that the A button on Xbox is the B button on switch, and the X button on PlayStation, to name a few examples.
+The `Buttons` enum is using the Xbox layout. This means that the A button on Xbox is the B button on Switch, and the X button on PlayStation, to name a few examples.
 
 ```cs
 // Define a custom button binding
@@ -311,7 +316,7 @@ The `Buttons` enum is using the Xbox layout. This means that the A button on Xbo
 [DefaultButtonBinding(button: Buttons.A, key: Keys.C)]
 public ButtonBinding MyCustomBinding { get; set; }
 
-// Define a custom button binding
+// Define another custom button binding
 // Defaults to the A, B, X and Y buttons on controller,
 // and the Z, X and C keys on keyboard
 [DefaultButtonBinding(
@@ -322,8 +327,35 @@ public ButtonBinding MyCustomBinding { get; set; }
         Keys.Z, Keys.X, Keys.C
     }
 )]
-public ButtonBinding MyCustomBinding { get; set; }
+public ButtonBinding MyOtherCustomBinding { get; set; }
 ```
+
+Then, when interacting with the binding, you use `ButtonBinding`'s various members:
+- `MyCustomBinding.Pressed` - whether the binding has just been pressed or is being buffered
+- `MyCustomBinding.Check` - whether the binding is currently being held
+- `MyCustomBinding.Repeating` - whether the binding is being held long enough to repeat
+- `MyCustomBinding.Released` - whether the binding has just been released
+- `MyCustomBinding.ConsumeBuffer()` - consumes the buffer, making the binding not report a press from the next frame onwards
+- `MyCustomBinding.ConsumePress()` - consumes the press (and buffer), making the binding no longer report a press from the rest of the current frame onwards
+
+> [!NOTE]
+> By default, `ButtonBinding`s have `0.08` seconds *(`5` frames)* of buffer time.
+> 
+> If you'd like to change that *(as well as other properties of the binding)*, override `OnInputInitialize` in your module class and modify the binding's properties there.
+> ```cs
+> // ExampleModModule.cs
+> 
+> // Called by Everest in Input.Initialize()
+> public override void OnInputInitialize()
+> {
+>     // Remember to call base.OnInputInitialize(),
+>     // so that Everest creates your bindings properly
+>     base.OnInputInitialize();
+> 
+>     // Set BufferTime to 0 seconds
+>     Settings.MyCustomBinding.BufferTime = 0;
+> }
+> ```
 
 ---
 
