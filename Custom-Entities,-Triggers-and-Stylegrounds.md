@@ -159,7 +159,7 @@ public ExampleEntity(EntityData data, Vector2 offset)
 }
 ```
 
-Entities can have `Components`, which are reusable bits of code that can be attached to multiple entities independently.  
+Entities can have `Component`s, which are reusable bits of code that can be attached to multiple entities independently.  
 This helps prevent code duplication and simplifies logic.
 
 > [!TIP]
@@ -169,7 +169,7 @@ This helps prevent code duplication and simplifies logic.
 > - `PlayerCollider` - Runs code when Madeline collides with the entity *(can accept non-default colliders)*
 > - `DashListener` - Runs code when Madeline dashes anywhere in the level
 > - `Holdable` - Allows Madeline to pick up the entity just like Theo or a Jelly
-> - `SoundSource` - Adds a localized source of sound*(wow!)*
+> - `SoundSource` - Adds a localized source of sound *(wow!)*
 > - `WindMover` - Runs code when your entity is being pushed by wind
 > - `Coroutine` - Run a method which can be paused
 
