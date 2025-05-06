@@ -108,10 +108,10 @@ You can customize the mountain 3D models that are displayed when your map is sel
 2. Make a new file in Blender and import the default mountain model, you can do this by going to `File > Import > OBJ` and opening it (it’s located in `Content/Overworld` relative to Celeste.exe)
 
 
-3. Delete the camera, light and default cube, then select all the imported models and press M to move them to a new collection, then press the `white_check_mark` button by the newly created collection to hide the default mountain.
+3. Delete the camera, light and default cube, then select all the imported models and press M to move them to a new collection, then unselect the checkbox next to the newly created collection to hide the default mountain.
 
 
-4. **Model** your mountain, you can toggle the normal mountain on and off for size reference using the white_check_mark next to the normal mountain’s collection.
+4. **Model** your mountain, you can toggle the normal mountain on and off for size reference using the checkbox next to the normal mountain’s collection.
 
 
 5. **Texturing**. Here are a few things to keep in mind: you can only use **one texture file** (there is an exception to this rule that will be seen later), **any light and shadow has to be baked into the texture file** (hopefully there should be some tutorials for this out there), as Celeste doesn’t render it. It's not sure if you need to have the image be squared. You can also use the same method used in the video if you don’t really care about light and shadow on your mountain.
@@ -137,10 +137,11 @@ You can customize the mountain 3D models that are displayed when your map is sel
     9.5 Replace the `0` in `skybox_0.png` with `1` or `2` if you want your skybox to have a different texture depending on the State of the mountain.
 
 
-10. Define a custom model directory in your map meta.yaml:
+10. Define your custom model and texture directories in your map meta.yaml:
 ```yaml
 Mountain:
     MountainModelDirectory: Mountain/yourname/campaignname
+    MountainTextureDirectory: yourname/campaignname
 ```
 
 11. Drop your custom objects in `Mods/yourmod/Mountain/yourname/campaignname`.
