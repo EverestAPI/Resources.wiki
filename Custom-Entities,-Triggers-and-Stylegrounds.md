@@ -57,7 +57,7 @@ Code:
 <br></br>
 -->
 
-When spawning your entity from map data, Everest looks for a special constructor and invokes it, if it finds one.  
+When spawning your entity from map data, Everest looks for a special constructor and invokes it if it finds one.  
 It checks for, in this exact order:
 
 1. `public ExampleEntity(EntityData data, Vector2 offset, EntityID id)`  
