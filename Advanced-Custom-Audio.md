@@ -400,6 +400,7 @@ In order to do this, you can create automation for your Master audio in your eve
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/4efac4ac-153b-4e69-a12e-196de06285b2" width="35%">
 
 And then you can adjust the values in the bottom part. In this example, giving it a bit of Attack and some more Release will allow the song to fade out smoothly and fading in quickly but not instantly. It's also common to see AHDSR being used in instruments on multi-layered events.
+
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/2c415538-1123-47bc-a23f-ec6a14d53133" width="40%">
 
 
@@ -419,13 +420,21 @@ It is important that you create your audio events inside that folder because in 
 
 <img src="https://github.com/EverestAPI/Resources/assets/109972200/12ddfb3a-8166-48c1-8b1f-e57eca45550f" width="50%">
 
-4. Make sure that your event is routed correctly (it should if you copied a vanilla event). You can check it in the Mixer. It should be in ``gameplay_sfx>char>dialogue>speech>char/dialogue/mycharacters/mycoolcharacter``.
+4. Now, if your audios have a different size than vanilla's, you will need to readjust the Transitions (green markers/lines) and Destination Markers (white markers/lines). The black area is actually a scroll bar, so make sure you can see them so you can drag the markers and adjust as needed.
+<img src="https://github.com/user-attachments/assets/6e1cbfb4-2e16-4cc1-92b0-580ee65420e8" width="50%">
 
-5. Save, Build, Export GUIDs, and copy your .bank and your .guids as usual, in your Audio folder (Make sure your bank has a unique name).
 
-6. Open your Portraits.xml and in the definition of your custom portrait, add the attribute ``sfx=mycharacters/mycoolcharacter`` (because the path is relative to ``event:/char/dialogue/`` as mentioned in Step 1). Then, add the lines
+5. Make sure that your event is routed correctly (it should if you copied a vanilla event). You can check it in the Mixer. It should be in ``gameplay_sfx>char>dialogue>speech>char/dialogue/mycharacters/mycoolcharacter``.
+
+6. Save, Build, Export GUIDs, and copy your .bank and your .guids as usual, in your Audio folder (Make sure your bank has a unique name).
+
+7. Open your Portraits.xml and in the definition of your custom portrait, add the attribute ``sfx=mycharacters/mycoolcharacter`` (because the path is relative to ``event:/char/dialogue/`` as mentioned in Step 1). Then, add the lines
 `<sfxs>`
     `<normal index="1"/>`
 `</sfxs>`
 if you copied the ``ex`` event.
 For more complex characters, each group of animations (or expression) needs an assigned ``index`` in the ``sfxs`` element, which is used as the ``dialogue_portrait`` audio parameter. The ``dialogue_end`` audio param will be set to 1 if the audio is ending.
+
+ _Additional notes:_
+- The loop (blue bar) at the very start of the bar controls whether the sounds should play on sucessive textboxes, or only the first one.
+- If some of your sounds are playing more than others, make sure to readjust the Probability. Click on a Transition (after the start, but before the actual sounds are placed) and a box called "Conditions" will appear on the bottom of the screen.
