@@ -3,26 +3,35 @@
 <details>
 <summary>Click to expand Table of Contents</summary>
 
-* [Game Mechanics](#game-mechanics)
+* [Entities](#entities)
   * [Badeline Block](#moving-block--badeline-block)
   * [Badeline Boost](#badeline-boost)
   * [Badeline Boss](#badeline-boss)
   * [Badeline Chaser](#badeline-chaser)
+  * Big Waterfall (Foreground / Background)
+  * Binoculars
+  * Bird NPC
   * [Bonfire](#bonfire--campfire)
   * [Booster (Green / Red)](#booster-green--red)
   * [Bounce Block](#bounce-block--core-block)
   * [Bird Path](#bird-path)
+  * Bridge
+  * Bridge (Fixed)
   * [Bubble (Green / Red)](#booster-green--red)
   * [Bumper](#bumper)
   * [Cassette](#cassette)
   * [Cassette Block](#cassette-block)
   * [Campfire](#bonfire--campfire)
   * [Chaser Barrier](#chaser-barrier)
+  * Cliffside big flag
+  * Cliffside flagline
+  * Clothesline
   * [Cloud](#cloud-and-fragile-cloud)
   * [Clutter Block](#clutter-block-cabinet-door-and-switch)
   * [Clutter Cabinet](#clutter-block-cabinet-door-and-switch)
   * [Clutter Door](#clutter-block-cabinet-door-and-switch)
   * [Clutter Switch](#clutter-block-cabinet-door-and-switch)
+  * Cobweb
   * [Condition Block](#condition-block)
   * [Core Block](#bounce-block--core-block)
   * [Core Mode Toggle](#core-mode-toggle)
@@ -31,10 +40,15 @@
   * [Crumble Wall On Rumble](#crumble-wall-on-rumble)
   * [Crush Block](#kevin--crush-block)
   * [Crystal Heart](#crystal-heart)
+  * Crystal Heart (Dream)
+  * Crystal Heart (Fake)
   * [Crystal Spinner](#crystal-spinner--dust-bunny)
+  * Cutscene Node
   * [Dash Block](#dash-block)
   * [Dash Switch](#dash-switch)
+  * Door
   * [Dream Block](#dream-block--space-jam)
+  * Dream Mirror
   * [Dust Bunny](#crystal-spinner--dust-bunny)
   * [Exit Block](#exit-block)
   * [Fake Block](#fake-block)
@@ -43,46 +57,75 @@
   * [Feather](#feather)
   * [Fire Barrier](#fire-barrier--ice-block)
   * [Fireball](#fireball--ice-ball)
+  * Floating Debris
   * [Floaty Space Block](#floaty-space-block)
+  * Flutterbird
+  * Foreground Debris
+  * Forsaken City Satellite
+  * Ghost Player Playback
   * [Glass Block](#glass-block)
   * [Golden Block](#golden-block)
   * [Golden Strawberry](#golden-strawberry)
+  * Gondola
+  * Hahaha
   * [Hanging Lamp](#hanging-lamp)
   * [Heart Door](#heart-door)
   * [Ice Ball](#fireball--ice-ball)
   * [Ice Block](#fire-barrier--ice-block)
   * [Ice Wall](#wall-booster--ice-wall)
+  * Internet Cafe
   * [Intro Car](#intro-car)
   * [Intro Crusher](#intro-crusher)
   * [Invisible Barrier](#invisible-barrier)
   * [Jellyfish](#jellyfish)
   * [Jump Through](#jump-through)
   * [Kevin](#kevin--crush-block)
+  * Kevin's PC
   * [Key](#key)
+  * Killbox
+  * Lamp
+  * Lightbeam
   * [Lightning](#lightning)
   * [Lightning Breaker Box](#lightning-breaker-box)
   * [Lock Block](#lock-block)
+  * Moon Creature
   * [Move Block](#move-block)
   * [Moving Block](#moving-block--badeline-block)
   * [Moving or Spinning Blade](#moving-or-spinning-blade-dust-bunny-and-star)
   * [Moving or Spinning Dust Bunny](#moving-or-spinning-blade-dust-bunny-and-star)
   * [Moving or Spinning Star](#moving-or-spinning-blade-dust-bunny-and-star)
   * [Moving Platform](#moving-platform)
+  * Nega Block
   * [Oshiro Boss](#oshiro-boss)
+  * Oshiro Door
+  * Payphone
+  * Pico Console
+  * Playback Billboard
+  * Plateau
+  * Player Seeker
   * [Player (Spawn Point)](#player-spawn-point)
+  * Power Source Number
   * [Pufferfish](#pufferfish)
   * [Refill](#refill)
+  * Reflection Heart Statue
+  * Resort Lantern
+  * Resort Mirror
+  * Resort Roof Ending
+  * Ridge Gate
   * [Rising Ice](#rising-lava--ice)
   * [Rising Lava](#rising-lava--ice)
   * [Sandwich Ice](#sandwich-lava--ice)
   * [Sandwich Lava](#sandwich-lava--ice)
   * [Seeker](#seeker)
   * [Seeker Barrier](#seeker-barrier)
+  * Slider
+  * Sound Source
   * [Sinking Platform](#sinking-platform)
   * [Snowball](#snowball)
   * [Space Jam](#dream-block--space-jam)
   * [Spikes](#spikes)
   * [Spring](#spring)
+  * Star Climb Controller
   * [Starjump Block](#starjump-block)
   * [Strawberry](#strawberry)
   * [Strawberry Blockfield](#strawberry-blockfield)
@@ -90,16 +133,27 @@
   * [Summit Checkpoint](#summit-checkpoint)
   * [Swap Block](#swap-block)
   * [Switch Gate](#switch-gate)
+  * Temple Big Eyeball
   * [Temple Cracked Block](#temple-cracked-block)
+  * Temple Eye
   * [Temple Gate](#temple-gate)
+  * Temple Mirror
+  * Temple Mirror Portal
+  * Tentacles
   * [Theo Crystal](#theo-crystal)
+  * Theo Crystal Pedestal
   * [Touch Switch](#touch-switch)
   * [Traffic Block](#zip-mover--traffic-block)
+  * Trapdoor
   * [Trigger Dust](#trigger-spikes--dust)
   * [Trigger Spikes](#trigger-spikes--dust)
   * [Wall Booster](#wall-booster--ice-wall)
   * [Water](#water)
+  * Waterfall
+  * Watchtower
+  * White Block
   * [Wind](#wind)
+  * Wire
   * [Zip Mover](#zip-mover--traffic-block)
 * [Triggers](#triggers)
   * [Bloom Fade](#bloom-fade)
@@ -125,10 +179,189 @@
   * [Other Triggers:](#other-triggers)
 
 </details>
+<details>
+
+<summary>Click to see objects (entities only) listed by chapter</summary>
+
+* Generic
+    * Bird NPC
+    * [Bonfire / Campfire](#bonfire--campfire)
+    * [Cassette](#cassette)
+    * [Cassette Block](#cassette-block)
+    * [Cover-Up Wall](#cover-up-wall)
+    * [Crumble Block](#crumble-block)
+    * [Crystal Heart](#crystal-heart)
+    * [Crystal Spinner](#crystal-spinner--dust-bunny)
+    * [Golden Strawberry](#golden-strawberry)
+    * [Invisible Barrier](#invisible-barrier)
+    * [Jump Through](#jump-through)
+    * [Key](#key)
+    * Killbox
+    * [Player (Spawn Point)](#player-spawn-point)
+    * [Refill](#refill)
+    * [Spikes](#spikes)
+    * [Spring](#spring)
+    * [Strawberry](#strawberry)
+    * [Strawberry Blockfield](#strawberry-blockfield)
+    * [Switch Gate](#switch-gate)
+    * [Touch Switch](#touch-switch)
+    * [Water](#water)
+    * Watchtower / Binoculars
+  * Decorative & Cutscenes
+    * Cutscene Node
+    * Flutterbird
+    * Lightbeam
+    * Tentacles
+    * Sound Source
+    * Waterfall
+    * Wire
+  * Tile Entities
+    * [Condition Block](#condition-block)
+    * [Dash Block](#dash-block)
+    * [Exit Block](#exit-block)
+    * [Fake Block](#fake-block)
+    * [Fake Wall](#fake-wall)
+    * [Falling Block](#falling-block)
+  * Unused
+    * Crystal Heart (Dream)
+    * Crystal Heart (Fake)
+    * [Glass Block](#glass-block)
+    * [Golden Block](#golden-block)
+    * Nega Block
+    * Slider
+* Prologue
+  * Bridge
+  * [Intro Crusher](#intro-crusher)
+  * Decorative & Cutscenes
+    * Hahaha
+    * [Intro Car](#intro-car)
+    * Lamp
+* Forsaken City
+  * [Zip Mover / Traffic Block](#zip-mover--traffic-block)
+  * Decorative & Cutscenes
+    * Forsaken City Satellite
+* Old Site
+  * [Badeline Chaser](#badeline-chaser)
+  * [Chaser Barrier](#chaser-barrier)
+  * [Dream Block / Space Jam](#dream-block--space-jam)
+  * [Switch Gate](#switch-gate)
+  * [Touch Switch](#touch-switch)
+  * Decorative & Cutscenes
+    * Dream Mirror
+    * Floating Debris
+    * Foreground Debris
+    * [Hanging Lamp](#hanging-lamp)
+    * Payphone
+* Celestial Resort
+  * [Clutter Block](#clutter-block-cabinet-door-and-switch)
+  * [Clutter Cabinet](#clutter-block-cabinet-door-and-switch)
+  * [Clutter Door](#clutter-block-cabinet-door-and-switch)
+  * [Clutter Switch](#clutter-block-cabinet-door-and-switch)
+  * [Dust Bunny](#crystal-spinner--dust-bunny)
+  * [Key](#key)
+  * [Moving or Spinning Dust Bunny](#moving-or-spinning-blade-dust-bunny-and-star)
+  * [Moving Platform](#moving-platform)
+  * [Oshiro Boss](#oshiro-boss)
+  * [Sinking Platform](#sinking-platform)
+  * [Trigger Dust](#trigger-spikes--dust)
+  * [Trigger Spikes](#trigger-spikes--dust)
+  * [Lock Block](#lock-block)
+  * Decorative & Cutscenes
+    * Door / Trapdoor
+    * Clothesline
+    * Cobweb
+    * Pico Console
+    * Resort Lantern
+    * Resort Mirror
+    * Resort Roof Ending
+* Golden Ridge
+  * [Bubble (Green / Red)](#booster-green--red)
+  * [Cloud](#cloud-and-fragile-cloud)
+  * [Move Block](#move-block)
+  * Ridge Gate
+  * [Snowball](#snowball)
+  * White Block
+  * [Wind](#wind)
+  * Decorative & Cutscenes
+    * Cliffside big flag
+    * Cliffside flagline
+    * Gondola
+* Mirror Temple
+  * [Dash Switch](#dash-switch)
+  * [Key](#key)
+  * [Moving or Spinning Blade](#moving-or-spinning-blade-dust-bunny-and-star)
+  * [Seeker](#seeker)
+  * [Seeker Barrier](#seeker-barrier)
+  * [Swap Block](#swap-block)
+  * [Temple Cracked Block](#temple-cracked-block)
+  * [Temple Gate](#temple-gate)
+  * [Theo Crystal](#theo-crystal)
+  * [Lock Block](#lock-block)
+  * Decorative & Cutscenes
+    * Player Seeker
+    * Temple Big Eyeball
+    * Temple Eye
+    * Temple Mirror
+    * Temple Mirror Portal
+    * Theo Crystal Pedestal
+* Reflection
+  * [Badeline Block](#moving-block--badeline-block)
+  * [Badeline Boss](#badeline-boss)
+  * [Bumper](#bumper)
+  * [Feather](#feather)
+  * [Kevin / Crush Block](#kevin--crush-block)
+  * [Moving Block](#moving-block--badeline-block)
+  * [Starjump Block](#starjump-block)
+  * [Water](#water)
+  * Decorative & Cutscenes
+    * Big Waterfall (Foreground / Background)
+    * Plateau
+    * Reflection Heart Statue
+    * Star Climb Controller
+* Summit
+  * [Badeline Boost](#badeline-boost)
+  * [Summit Background Manager](#summit-background-manager)
+  * [Summit Checkpoint](#summit-checkpoint)
+  * Summit Gem
+* Epilogue
+  * Bridge (Fixed)
+* Core
+  * [Bounce Block](#bounce-block--core-block)
+  * [Core Block](#bounce-block--core-block)
+  * [Core Mode Toggle](#core-mode-toggle)
+  * [Fire Barrier](#fire-barrier--ice-block)
+  * [Fireball](#fireball--ice-ball)
+  * [Heart Door](#heart-door)
+  * [Ice Ball](#fireball--ice-ball)
+  * [Ice Block](#fire-barrier--ice-block)
+  * [Ice Wall](#wall-booster--ice-wall)
+  * [Rising Ice / Lava](#rising-lava--ice)
+  * [Sandwich Ice / Lava](#sandwich-lava--ice)
+  * [Wall Booster](#wall-booster--ice-wall)
+* Farewell
+  * [Moving or Spinning Star](#moving-or-spinning-blade-dust-bunny-and-star)
+  * [Bird Path](#bird-path)
+  * [Crumble Wall On Rumble](#crumble-wall-on-rumble)
+  * [Floaty Space Block](#floaty-space-block)
+  * [Jellyfish](#jellyfish)
+  * [Lightning](#lightning)
+  * [Lightning Breaker Box](#lightning-breaker-box)
+  * Power Source Number
+  * [Pufferfish](#pufferfish)
+  * Decorative & Cutscenes
+    * Ghost Player Playback
+    * Internet Cafe
+    * Kevin's PC
+    * Moon Creature
+    * Playback Billboard
+
+</details>
+
+
 
 </div>
 
-# Game Mechanics
+# Entities
 
 ### Badeline Boost
 
