@@ -439,54 +439,74 @@ When the player enters the room, the blue bird flies along the path specified by
 
 ### Bonfire / Campfire
 
-Bonfires, such as the one Madeline lights up during the ending cutscene of Forsaken City. They can be set to Unlit, Lit, or Smoking. The flames will be green if the player is dreaming.
+Bonfires, such as the one Madeline lights up during the ending cutscene of Forsaken City. These have no gameplay purpose, but can be used as a decorative element.
+These entities have one parameter, used to set whether the campfire is visually Lit, Smoking or Unlit (completely still). If the bonfire is set to Lit, and the map's metadata has the "dreaming" parameter enabled, the fire's flames will be green like in the beginning of Old Site.
 
 ![campfire](https://github.com/EverestAPI/Resources/assets/49392266/facaabcd-8ca1-43b7-b331-b936a1c65f7d)
 
 ### Booster (Green / Red)
 
-Often called bubbles because of their appearance. Once the player enters one, after a delay of 15 frames or pressing dash, the player will boost forwards in whichever direction they were holding, around the distance of a regular dash (6 tiles), at a speed of 240 pps. During this state, the player can either jump off if directly touching the ground, wallbounce if touching a wall, break [Dash Blocks](#dash-block), or (impossible in vanilla, but possible with custom maps) activate Kevins or go through Dream Blocks.
+Often called bubbles because of their appearance. Once the player enters one, after a delay of 15 frames or pressing dash, the player will boost forwards in whichever direction they were holding, around the distance of a regular dash (6 tiles), at a speed of 240 pps. During this state, the player can either jump off if directly touching the ground, wallbounce if touching a wall, break [Dash Blocks](#dash-block), or (not seen in vanilla, but possible with custom maps) activate Kevins or go through Dream Blocks.
 
-If set to Red, the bubble will keep going indefinitely instead of breaking after 6 tiles, and can even transition through screens, unless the player dies, interacts with another object or solid, or dashes out. Wind affects the trajectory of these boosters.
+Red boosters will keep going indefinitely instead of breaking after 6 tiles, and can even transition through screens. They'll still break if the player dies, interacts with another object or solid, or dashes out. Wind affects the trajectory of these boosters.
+
 
 ![green-booster](https://github.com/EverestAPI/Resources/assets/49392266/ac5e7c0b-7917-4181-b0bd-2f8b2dcc9a37)
 ![red-booster](https://github.com/EverestAPI/Resources/assets/49392266/59b72843-89b5-45fc-84d6-977a17a6e814)
 
+Boosters contain a parameter "Ch.9 Hub Booster". The parameter is used in one vanilla booster (the red one in the Power Source hub in farewell), and handles some mostly-visual behavior relating to the transition to the Remembered checkpoint. If the player uses the booster to go upwards, and the room has no existing or locked [Lock Blocks](#lock-block), the player will not be allowed to dash out of the booster before the end of its path, and a timeline for the music sequence used during the Remembered transition will start. These boosters will also modify the opacity of stylegrounds with the Tag "bright" and affect the level's bloom under some circumstances.
+
+> [!CAUTION]
+> The Ch.9 Hub Booster functionality is being documented here for completeness, but I'd advise never using it in custom levels outside of perhaps recreating the exact subarea transition used in Farewell. These boosters' effects are very specific, confusing, and can almost all be accomplished with other methods if desired.
+
 ### Bounce Block / Core Block
 
-If the Core mode is None or Hot, when the player grabs on or lands on top, it will retract a bit, and "bounce" towards where the player is in relation to its center, marked by the diamond center, giving a boost to the player only if they jump when it's "bouncing", and it will break after this. It reforms after 96 frames (1.6 seconds) unless the player is inside, delaying its reappearance until the player exits, and then it reforms immediately.
+If the Core mode is None or Hot, when the player grabs on or lands on top, it will retract a bit, and "bounce" towards where the player is in relation to its center, marked by the diamond center, giving a boost to the player only if they jump when it's "bouncing", and it will break after this. 
 
-If the core mode is Cold, it will instead start sinking very slowly for about 1.25 seconds before collapsing, and it reforms after 96 frames (1.6 seconds).
+If the core mode is Cold, it will instead start sinking very slowly for about 1.25 seconds before collapsing.
+
+Regardless of the core mode when the block broke, it reforms after 96 frames (1.6 seconds). If a player, pufferfish, holdable, seeker or solid object is inside the block's position while it tries to reform, the core block will delay its reappearance until the obstruction is gone, before reforming immediately.
+
+Core blocks have one parameter: Not Core Mode, which makes the block *always* behave like the core mode is Cold.
 
 ![core-block](https://github.com/EverestAPI/Resources/assets/49392266/66e11951-928c-4b55-9ad4-f8c296773d29)
 
 ### Bumper
 
-The player can interact with them, which "bumps" the player in the opposite direction they hit it from. They move slightly left and right when idle. If a node is added, it'll move to and from its node periodically. If hit from the sides and one holds the direction they will be boosted into on the frame they interact, they will be boosted further. If the Core mode is none or Cold, it will act as default; if it's Hot, it will change its appearance and kill the player on contact.
+The player can interact with them, which "bumps" the player in the opposite direction they hit it from. They "wobble" slightly, horizontally and vertically, when idle, which does affect their hitbox. If the player hits a bumper from one of its sides, and holds the direction they will be boosted into during the freezeframes (or on the frame they interact), they will be boosted further. 
+
+Bumpers have no parameters, however they can have up to 1 node. Noded bumpers will move back and forth between their position and their node.
+Additionally, bumpers react to the level's Core mode. If the Core mode is None or Cold, bumpers will act as above; if it's Hot, Bumpers will appear red and kill the player on contact.
 
 ![bumper](https://github.com/EverestAPI/Resources/assets/49392266/40010496-4321-43f7-8bac-815a867257ca)
 
 ### Cassette
 
-These entities are used to gate a B-side of a level. Upon collection, the game will stop, play a cutscene, and then move the player through the nodes until it reaches the last one, where the bubble pops and the player is free to move. Collecting it will disable all cassette blocks from alternating.
+These entities are used to gate a B-side of a level. Upon collection, the game will stop, play a cutscene, and then move the player through the nodes until it reaches the last one, where the bubble pops and the player is free to move. Collecting it will disable all cassette blocks in the entire level, forcing them off and stopping their alternating.
+
+> [!NOTE]  
+> If the cassette is collected at just the right time, one color of cassette blocks may be stuck in the On position until the room is reloaded. Keep this in mind if you design rooms where cassette blocks could be relevant after the player collects the cassette.
 
 ![cassette](https://github.com/EverestAPI/Resources/assets/49392266/7d888c51-b2fa-458c-b3e4-2afbf51dccfd)
 
 ### Cassette Block
 
-These blocks pop in and out of the background into solid blocks to the tempo of the music. Any entity attached to it will appear and disappear with the block. There are 4 colors available. The order of appearance is Pink, Blue, Bright Sun, and Malachite. Any [spikes](#spikes) attached to them will become the color of the block they are attached to. If two blocks of the same color are next to each other, they will become visually connected. If the player jumps off a Cassette Block as it pops in, they will jump higher than normal.
+These blocks pop in and out of the background into solid blocks to the tempo of the music. There are 4 colors available, though only 2 colors are used outside Farewell. Cassette blocks always cycle in the order Blue, Pink, Bright Sun (yellow), and Malachite (green). When the room is loaded, cassette blocks try to be timed such that the Blue blocks are on first. Any entity attached to cassette blocks will appear and disappear with the block, and attached [spikes](#spikes) and [springs](#spring) will match the color of their block. If two blocks of the same color are next to each other, they will become visually connected. If the player jumps off a Cassette Block as it pops in, they will jump higher than normal.
 
 ![cassette-block](https://github.com/EverestAPI/Resources/assets/49392266/e3bc7a44-5df9-4e06-9620-d57c23d3d563)
 
 ### Chaser Barrier
 
-These rectangles make it so once a chaser enters through it, it will stop on its tracks, do a "laughing" animation, and disappear after a bit.
+These invisible rectangular zones make it so once a chaser enters through it, it will stop on its tracks, do a "laughing" animation, and disappear after a bit. Used at the end of the badeline chase in Old Site.
 
 ![chaser-barrier](https://github.com/EverestAPI/Resources/assets/49392266/f9e540b7-9698-4344-b985-4b466d9da452)
 
 ### Cloud and Fragile Cloud
 
-The player can jump on these clouds, and if they press jump, they will get boosted even more. If they are fragile, they are pink, and a single bounce or jumping off will break them, giving a dash back in both cases. Fragile Clouds reappear after 2.5 seconds. Regular clouds have a hitbox that is 32 pixels wide; small ones have a hitbox of 26 pixels.
+Clouds act as bouncy platforms which can boost madeline if she jumps at the peak of the bounce. The "Fragile" option makes clouds pink, causing a single bounce or jumping off will break them (though they'll still refill dashes). Fragile Clouds reappear after 2.5 seconds. Regular clouds have a hitbox that is 32 pixels wide; small ones have a hitbox of 26 pixels. Since clouds are technically semisolid platforms, spikes can be attached to them.
+
+> [!TIP]
+> If your level is working from a copy of a vanilla .bin file, note that clouds in vanilla levels are hardcoded to only, and always, be Small in B-sides. If the .bin file is edited directly, all clouds will not be Small, which will need to be changed like the spinner colors in other vanilla bins.
 
 ![cloud](https://github.com/EverestAPI/Resources/assets/49392266/bc3f03a7-cb86-483d-bb81-de7f69b30246)
 ![fragile-cloud](https://github.com/EverestAPI/Resources/assets/49392266/524b3788-4935-4b05-86cc-77e801e52d71)
@@ -495,11 +515,16 @@ The player can jump on these clouds, and if they press jump, they will get boost
 
 There are 3 types of clutter blocks, each one with its Clutter Switch. Clutter Blocks on their own serve to block off paths or form platforms.
 
-Once a Clutter Switch is activated, all the clutter blocks tied to it will collect, clearing anything it was blocking. Clutter Switch presses remain until the chapter ends or is reset. If there isn't a Clutter Cabinet in the room, activating a Clutter Switch will cause the game to crash.
+Once a Clutter Switch is activated, all the clutter blocks tied to it will collect, clearing anything they were blocking. Clutter Switch presses remain until the chapter ends or is reset.
+
+There exists a fourth Clutter Switch type, unused in vanilla, which has a lightning symbol on it and clears [Lightning](#lightning) like a [Breaker Box](#lightning-breaker-box) (one with its Flag attribute set).
+
+> [!WARNING]
+> Attempting to use a clutter switch in a room with no Clutter Cabinet will crash the game. "Lighting" switches are exempt from this.
 
 Clutter Cabinets are where all clutter blocks get sucked into once a Clutter Switch is activated.
 
-Clutter Doors block the player off a path once a specific Clutter Switch has been activated. In vanilla, Oshiro opens these up, but only the ones you haven't done yet.
+Clutter Doors block the player off a path once a specific Clutter Switch has been activated. In vanilla, Oshiro opens these up, but only the ones you haven't done yet. There exists a "Lightning" variant of this as well.
 
 ![clutter-blocks](https://github.com/EverestAPI/Resources/assets/49392266/4623ff3f-8de8-4f4b-ae2e-20afd4978c4c)
 ![clutter-cabinet](https://github.com/EverestAPI/Resources/assets/49392266/b9a5b1d5-d4d8-4710-afb0-1faf3ee98d02)
@@ -508,11 +533,14 @@ Clutter Doors block the player off a path once a specific Clutter Switch has bee
 
 ### Condition Block
 
-These work similarly to [Exit Blocks](#exit-block) but only become solid once their condition is met. These conditions can be linked to keys, strawberries, or buttons. The way the condition is set up is `room name:entity id`, and once the game recognizes the specific type of entity with the specified id in the specified room is collected, it becomes solid. To prevent softlocks, it's recommended that the Condition Block extends over the transition, so that it's not already solid when the player transitions but rather is inside it, preventing it from closing until the player exits its hitbox.
+These work similarly to [Exit Blocks](#exit-block) but only become solid once their condition is met. These conditions can be linked to keys, strawberries, or buttons (dash switches). The way the condition is set up is `room name:entity id` (for example, `00-a:413`). If, when the room is loaded, the game recognizes the specific type of entity with the specified id in the specified room is collected, the block will be solid. To prevent softlocks, it's recommended that the Condition Block extends over the transition. This way, it won't already solid when the player transitions, but rather hidden until the player exits its hitbox.
+
+> [!TIP]
+> In the editor Lönn, an entity's id is visible at the top of the popup seen when right-clicking the entity.
 
 ### Core Mode Toggle
 
-These double heart-shaped switches change the Core mode from Hot to Cold and/or vice versa. It can be set to only change to Cold, only change to Hot, or both. If it's set to only change to one, it'll disable if it is on that Core mode, even if set by another Switch. If set to both, it will be able to change between the two core modes back and forth, but it can only be used again after its 1-second cooldown has passed. All change the Core Mode immediately, changing all entities affected by Core mode. If "Persistent" is checked, deaths will not return the Core mode back to what it was originally, but rather stay the same.
+These double heart-shaped switches change the Core mode from Hot to Cold and/or vice versa. They can be set to only change to Cold, only change to Hot, or Both. If a switch is set to only change to one, it won't be usable while that Core mode is active. If set to Both, it will be able to change between the two core modes back and forth, but it can only be used again after its 1-second cooldown has passed. All types change the Core Mode immediately, changing all entities affected by Core mode. If "Persistent" is checked, deaths will not return the Core mode back to what it was before the switch was hit.
 
 ![core-mode-toggle](https://github.com/EverestAPI/Resources/assets/49392266/dd789e0c-8289-45c2-81b0-6f9af91122b0)
 
