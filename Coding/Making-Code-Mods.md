@@ -1,4 +1,5 @@
-**Before you can add features to your code mod, make sure to follow the [Code Mod Setup Guide](Code-Mod-Setup).**
+> [!IMPORTANT]
+> **Before you can add features to your code mod, make sure to follow the [Code Mod Setup Guide](Code-Mod-Setup).**
 
 # Table of Contents
 
