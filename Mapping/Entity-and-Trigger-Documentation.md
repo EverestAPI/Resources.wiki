@@ -465,7 +465,7 @@ If the Core mode is None or Hot, when the player grabs on or lands on top, it wi
 
 If the core mode is Cold, it will instead start sinking very slowly for about 1.25 seconds before collapsing.
 
-Regardless of the core mode when the block broke, it reforms after 96 frames (1.6 seconds). If a player, pufferfish, holdable, seeker or solid object is inside the block's position while it tries to reform, the core block will delay its reappearance until the obstruction is gone, before reforming immediately.
+Regardless of the core mode when the block broke, it reforms after 96 frames (1.6 seconds). If a player, [Pufferfish](#pufferfish), holdable, [Seeker](#seeker) or solid object is inside the block's position while it tries to reform, the core block will delay its reappearance until the obstruction is gone, before reforming immediately.
 
 Core blocks have one parameter: Not Core Mode, which makes the block *always* behave like the core mode is Cold.
 
@@ -546,25 +546,28 @@ These double heart-shaped switches change the Core mode from Hot to Cold and/or 
 
 ### Cover-Up Wall
 
-Exactly the same as [Fake Walls](#fake-wall), except that it will not disappear when the player enters one. Used very scarcely in the vanilla game.
+Exactly the same as [Fake Walls](#fake-wall), except that it will not disappear when the player enters one, and won't play a "secret revealed" sound. Used very scarcely in the vanilla game.
 
 ### Crumble Block
 
-These platforms begin to crumble as soon as you interact with them (whether landing or grabbing). If you land on them, they disappear after 0.6 seconds (36 frames) or immediately after jumping, dashing, or sliding off. If you grab its side, it will always disappear after a timeout of 1 second, during which you can still jump on or off it. They regenerate after 2 seconds.
+These platforms begin to crumble as soon as you interact with them (whether landing or grabbing). If you land on them, they disappear after 0.6 seconds (36 frames) or immediately after jumping, dashing, or sliding off. If you grab their side, they will always disappear after a timeout of 1 second, during which you can still jump on or off them. They regenerate after 2 seconds.
+They have a texture parameter that can be set to the 2 vanilla texture variants, or a [custom texture similarly to Jump Throughs](Reskinning-Entities#jump-throughs).
 
 ![crumble-block](https://github.com/EverestAPI/Resources/assets/49392266/0e8a3538-7d87-4b26-a797-c8cf0ddce596)
 
 ### Crumble Wall On Rumble
 
-These blocks will crumble if a [Rumble](#rumble) trigger is activated that has nodes encompassing the block's horizontal position. The Tiletype parameter determines what tileset the block will appear as, the Blending parameter will cause the block to blend with nearby walls when ticked, and the Persistent parameter will cause the block to stay gone once destroyed, even if the room is reset.
+These blocks will crumble if a [Rumble](#rumble) trigger is activated whose nodes horizontally encompass the block's position. The Tiletype parameter determines what tileset the block will appear as, and the Blending parameter will cause the block to blend with nearby walls when ticked (see [fake walls vs fake blocks](#fake-wall)). The Persistent parameter will cause the block to stay gone once destroyed, even if the room is reset.
 
 ![crumble-wall-on-rumble](https://github.com/EverestAPI/Resources/assets/49392266/619cd582-1ca1-4c14-961f-8878c64f9e83)
 
 ### Crystal Heart
 
-The more serious collectibles. When the player touches it, they will bounce off and restore dashes. Dashing into it or throwing a [Theo Crystal](#theo-crystal) at it will make it shatter, and the player will collect it after a short cutscene, after which the player is frozen in place and the Chapter's Crystal Heart Poem line appears on the screen. The player can still die during this collection cutscene, which will not count as having collected it.
+The more serious collectibles. When the player touches one, they will bounce off and regain dashes. Dashing into it or throwing a [Theo Crystal](#theo-crystal) at it will make it shatter, and the player will collect it after a short cutscene, after which the player is frozen in place and the Chapter's Crystal Heart Poem line appears on the screen. The player can still die during this collection cutscene, which will not count as having collected it. 
 
-In the vanilla A-sides, Crystal Hearts are usually very hidden or hard to reach. In the vanilla B- and C-sides as well as Core, they are used as the chapter's end. The player can only collect one of them per side of a level, regardless of if there are more placed through the map. In the metadata menu, there is an option to make the collection of a Crystal Heart count as the chapter's end, similar to the Core or B/C-sides.
+In the vanilla A-sides, Crystal Hearts are usually very hidden or hard to reach. In the vanilla B- and C-sides as well as Core, they are used as the chapter's end. The player can only collect one of them per side of a level, regardless of if there are more placed through the map. 
+
+In the metadata menu, there is an option to make the collection of a Crystal Heart count as the chapter's end, similar to the Core or B/C-sides. If this option is enabled, shattering the heart will also immediately "collect" every strawberry still following the player, even if the player then dies.
 
 If Fake is ticked, the Crystal Heart will appear gray and will start the associated scene from Chapter 9 when collected. Shortly into the scene, the dialog ID specified by the Fake Heart Dialog parameter will play, and after that finishes, the heart graphic will shatter, and the dialog ID specified by the Keep Going Dialog parameter will play.
 
@@ -572,11 +575,12 @@ If Fake is ticked, the Crystal Heart will appear gray and will start the associa
 
 ### Crystal Spinner / Dust Bunny
 
-These are some of the most common obstacles used, especially from Celestial Resort through Farewell. Their hitboxes look like [this :link:](https://github.com/EverestAPI/Resources/assets/52103563/86ea4472-77f4-4d74-8c40-1a77e72e06c0): they have a main, circular hitbox in the middle that's slightly smaller than the sprite, and a second, rectangular hitbox of 4 pixels of height and 16 of length, across the center.
+These are some of the most common obstacles used, especially from Celestial Resort onward. Their hitboxes look like [this :link:](https://github.com/EverestAPI/Resources/assets/52103563/86ea4472-77f4-4d74-8c40-1a77e72e06c0): they have a main, circular hitbox in the middle that's slightly smaller than the sprite, and a second, rectangular hitbox of 4 pixels of height and 16 of length, across the center. No matter their color, all their hitboxes are the same, including Dust spinners. If 2 Spinners are set close enough, they will connect visually by covering the space between them with special Background sprites which have no hitbox.
+If the "Attach to solid" parameter is marked, spinners will attempt to attach to any moving entities within their hitbox. Spinners with this parameter marked will not visually connect to spinners with this parameter unmarked. If two spinners, both of which are set to attach, attach to different objects, the visual connection will only follow one of the two, which is usually undesirable.
 
-If 2 Spinners are set close enough, they will connect visually by covering the space between them with special Background sprites which have no hitbox. Their colors can vary, but all their hitboxes are the same, including Dust spinners. Optimal spinner placement is using the grid. It is often preferred that spinners never overlap unless necessary.
+It is generally advised to place spinners snapped to the tile grid when possible, as not doing so may result in several types of small visual or gameplay discrepancies (e.g. having a few pixels of room to stand on the edge of a block because the rectangular hitbox ended up underground). It is also best to avoid excessively placing spinners close enough that their primary sprites overlap.
 
-If two spinners are placed one above the other with grid alignment, the space between the two spinners is just enough (4 pixels) for a player to demodash between the two. If "Attach to solid" is marked, it will move with other moving entities, if any. If there is a regular spinner and another next to it with attached marked, they will not connect.
+If two spinners are placed one above the other, two tiles apart, with grid alignment, the space between the two spinners is just enough (4 pixels) for a player to demodash between the two. 
 
 ![dust-bunnies](https://github.com/EverestAPI/Resources/assets/49392266/fe0bbacd-8797-44d9-8631-38650ce11733)
 
@@ -584,23 +588,34 @@ If two spinners are placed one above the other with grid alignment, the space be
 
 Blocks that break with a dash or other special conditions. The entities or conditions that can break one are: a player's dash, moving [Kevin](#kevin--crush-block) blocks, falling [Falling Blocks](#falling-block), or the player while inside of a [Booster](#booster-green--red) of either color.
 
-If "Can Dash" is disabled, the player's dash can't break the block anymore, but everything else can. Marking "Permanent" means that the block will remain broken once destroyed, even after a respawn; having it unmarked will make the block reappear after every respawn. "Blending" means that, if it is in contact with Foreground tiles, it will appear to be part of the wall.
+If "Can Dash" is disabled, the player's dash can't break the block anymore, but everything else can. Marking "Permanent" means that the block will remain broken once destroyed, even after a respawn; having it unmarked will make the block reappear after every respawn. "Blending" means that, if it is in contact with Foreground tiles, it will appear to be part of the wall (see [fake walls vs fake blocks](#fake-wall)).
+
 
 ![dash-block](https://github.com/EverestAPI/Resources/assets/49392266/9a96ebdb-7a04-4251-87c6-1c6c755aa624)
 
+> [!NOTE]
+> The cracked parts of the block seen in the image above are something called "Object Tiles". These are a very unusual thing that is rare in the vanilla game, separate from Entities in Ahorn and not currently available in Lönn. It is recommended to use a custom decal with the `overlay` [Decal Registry](Decal-Registry) attribute to mimic this behavior.
+
 ### Dash Switch
 
-These switches activate once the player dashes into it, or is activated by a [Theo Crystal](#theo-crystal). They open up the nearest closed [Temple Gate](#temple-gate) when activated.
+These switches are buttons which activate once the player dashes into them. They can also be activated by a [Theo Crystal](#theo-crystal), [Seeker](#seeker), or a fast-moving [Jellyfish](#jellyfish). They open up the nearest closed [Temple Gate](#temple-gate) when activated (the gate must be on its "nearest switch" mode).
+If the "Persistent" attribute is enabled, the button will stay depressed, and will be treated as already active, if the player dies or reenters the room.
+If the "All Doors" attribute is enabled, the touch switch will open every temple gate (set to "nearest switch") in the room.
+
+> [!NOTE]  
+> Persistent dash switches, once activated, will cause the nearest door to be open when the room is reloaded. This is NOT necessarily the same door as the one the persistent switch was initially used to open!
 
 ![dash-switch](https://github.com/EverestAPI/Resources/assets/49392266/41bb805a-5d30-471d-a1de-e23c03cdd31c)
 
 ### Dream Block / Space Jam
 
-These are the Blocks that appear all throughout Old Site/Summit 1000M. Although their outlines appear to be moving and flowing, their hitboxes are always the same. They are solid, so the player can climb on and walk on them. When the player dashes into it, they go through in whichever direction they entered until they come out through the other side. The player can go through Foreground tiles in this state, but if they collide with a hitbox that kills, they will still die, and if there are solid tiles where the player comes out, they will be "crushed" and die (unless it's another dream block, in which case they will keep going).
+These are the Blocks that appear all throughout Old Site/Summit 1000M. Although their outlines appear to be moving and flowing, their hitboxes are always the same. They are solid, so the player can climb on and walk on them. When the player dashes into one, they go through in whichever direction they entered until they come out through the other side. The player can go through Foreground tiles in this state, but if they collide with a hitbox that kills, they will still die. In addition, if the player emerges from the dream block into something solid, they will be "crushed" and die (unless it's another dream block, in which case they will keep going).
 
-If the player holds the opposite direction they are moving and hold grab, when they come out of the block, they will hold onto it (if there are no spikes on the other side), unless it is only one tile wide and the player was dashing horizontally, in which case they will not grab. The player can jump out of dream blocks, and they can also hyper out of them, which consumes the player's dash.
+If the player holds the opposite direction they are moving and hold grab, when they come out of the block, they will hold onto it (if there are no spikes on the other side), unless it is only one tile wide and the player was dashing horizontally, in which case they will not grab. The player can jump out of dream blocks, and they can also hyper out of them (which consumes the player's dash).
 
-Dream Blocks can be noded, and, if so, the Dream Block will follow the node and move back and forth slowly. Marking "Fast moving" will make it move faster. Marking "One use" will make the Dream Block disappear after the player comes out of it, but since this disappearing lacks an animation, it is rarely used. Setting the inventory to OldSite will freeze the Dream Blocks when the chapter starts, a state during which they can't be dashed through and don't move. They will unfreeze when the player activates a Dream Mirror or a trigger that changes the player's inventory.
+Dream Blocks can be  given one node. Noded Dream Blocks will move slowly to and from their node. Marking "Fast moving" will make moving these blocks faster. Marking "One use" will make the Dream Block disappear after the player comes out of it, but since this disappearing lacks an animation, it is rarely used. 
+
+Setting the "inventory" in the level's metadata to OldSite will freeze the Dream Blocks when the chapter starts, a state during which they can't be dashed through and don't move. They will unfreeze when the player activates a Dream Mirror, or a trigger that either changes the player's inventory or explicitly activates dream blocks.
 
 ![dream-block](https://github.com/EverestAPI/Resources/assets/49392266/5d69eea6-d904-4a26-aa56-e17ee11db984)
 
