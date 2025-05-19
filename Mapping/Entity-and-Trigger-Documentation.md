@@ -446,7 +446,7 @@ These entities have one parameter, used to set whether the campfire is visually 
 
 ### Booster (Green / Red)
 
-Often called bubbles because of their appearance. Once the player enters one, after a delay of 15 frames or pressing dash, the player will boost forwards in whichever direction they were holding, around the distance of a regular dash (6 tiles), at a speed of 240 pps. During this state, the player can either jump off if directly touching the ground, wallbounce if touching a wall, break [Dash Blocks](#dash-block), or (not seen in vanilla, but possible with custom maps) activate Kevins or go through Dream Blocks.
+Often called bubbles because of their appearance. Once the player enters one, after a delay of 15 frames or pressing dash, the player will boost forwards in whichever direction they were holding, around the distance of a regular dash (6 tiles), at a speed of 240 pixels-per-second. During this state, the player can either jump off if directly touching the ground, wallbounce if touching a wall, break [Dash Blocks](#dash-block), or (not seen in vanilla, but possible with custom maps) activate Kevins or go through Dream Blocks.
 
 Red boosters will keep going indefinitely instead of breaking after 6 tiles, and can even transition through screens. They'll still break if the player dies, interacts with another object or solid, or dashes out. Wind affects the trajectory of these boosters.
 
@@ -557,7 +557,7 @@ They have a texture parameter that can be set to the 2 vanilla texture variants,
 
 ### Crumble Wall On Rumble
 
-These blocks will crumble if a [Rumble](#rumble) trigger is activated whose nodes horizontally encompass the block's position. The Tiletype parameter determines what tileset the block will appear as, and the Blending parameter will cause the block to blend with nearby walls when ticked (see [fake walls vs fake blocks](#fake-wall)). The Persistent parameter will cause the block to stay gone once destroyed, even if the room is reset.
+These blocks will crumble if a [Rumble](#rumble) trigger is activated whose nodes horizontally encompass the block's position. The Tiletype parameter determines what tileset the block will appear as, and the Blending parameter will cause the block to blend with nearby walls when ticked (see [fake walls vs fake blocks](#fake-block)). The Persistent parameter will cause the block to stay gone once destroyed, even if the room is reset.
 
 ![crumble-wall-on-rumble](https://github.com/EverestAPI/Resources/assets/49392266/619cd582-1ca1-4c14-961f-8878c64f9e83)
 
@@ -575,7 +575,9 @@ If Fake is ticked, the Crystal Heart will appear gray and will start the associa
 
 ### Crystal Spinner / Dust Bunny
 
-These are some of the most common obstacles used, especially from Celestial Resort onward. Their hitboxes look like [this :link:](https://github.com/EverestAPI/Resources/assets/52103563/86ea4472-77f4-4d74-8c40-1a77e72e06c0): they have a main, circular hitbox in the middle that's slightly smaller than the sprite, and a second, rectangular hitbox of 4 pixels of height and 16 of length, across the center. No matter their color, all their hitboxes are the same, including Dust spinners. If 2 Spinners are set close enough, they will connect visually by covering the space between them with special Background sprites which have no hitbox.
+These are some of the most common obstacles used, especially from Celestial Resort onward. Their hitboxes look like [this :link:](https://github.com/EverestAPI/Resources/assets/52103563/86ea4472-77f4-4d74-8c40-1a77e72e06c0): they have a main, circular hitbox in the middle that's slightly smaller than the sprite, and a second, rectangular hitbox of 4 pixels of height and 16 of length, across the center. If 2 Spinners are set close enough, they will connect visually by covering the space between them with special Background sprites which have no hitbox.
+The 6 varieties of spinners are Blue/Red/Purple spinners (solid, unchanging colors); Core spinners (which react to the level's current Core Mode); Rainbow (used in farewell, have a green/blue/purple gradient that emanates radially from the level's origin); and dust bunnies used in resort. All 6 types share exactly the same hitboxes.
+
 If the "Attach to solid" parameter is marked, spinners will attempt to attach to any moving entities within their hitbox. Spinners with this parameter marked will not visually connect to spinners with this parameter unmarked. If two spinners, both of which are set to attach, attach to different objects, the visual connection will only follow one of the two, which is usually undesirable.
 
 It is generally advised to place spinners snapped to the tile grid when possible, as not doing so may result in several types of small visual or gameplay discrepancies (e.g. having a few pixels of room to stand on the edge of a block because the rectangular hitbox ended up underground). It is also best to avoid excessively placing spinners close enough that their primary sprites overlap.
@@ -588,7 +590,7 @@ If two spinners are placed one above the other, two tiles apart, with grid align
 
 Blocks that break with a dash or other special conditions. The entities or conditions that can break one are: a player's dash, moving [Kevin](#kevin--crush-block) blocks, falling [Falling Blocks](#falling-block), or the player while inside of a [Booster](#booster-green--red) of either color.
 
-If "Can Dash" is disabled, the player's dash can't break the block anymore, but everything else can. Marking "Permanent" means that the block will remain broken once destroyed, even after a respawn; having it unmarked will make the block reappear after every respawn. "Blending" means that, if it is in contact with Foreground tiles, it will appear to be part of the wall (see [fake walls vs fake blocks](#fake-wall)).
+If "Can Dash" is disabled, the player's dash can't break the block anymore, but everything else can. Marking "Permanent" means that the block will remain broken once destroyed, even after a respawn; having it unmarked will make the block reappear after every respawn. "Blending" means that, if it is in contact with Foreground tiles, it will appear to be part of the wall (see [fake walls vs fake blocks](#fake-block)).
 
 
 ![dash-block](https://github.com/EverestAPI/Resources/assets/49392266/9a96ebdb-7a04-4251-87c6-1c6c755aa624)
@@ -601,6 +603,7 @@ If "Can Dash" is disabled, the player's dash can't break the block anymore, but 
 These switches are buttons which activate once the player dashes into them. They can also be activated by a [Theo Crystal](#theo-crystal), [Seeker](#seeker), or a fast-moving [Jellyfish](#jellyfish). They open up the nearest closed [Temple Gate](#temple-gate) when activated (the gate must be on its "nearest switch" mode).
 If the "Persistent" attribute is enabled, the button will stay depressed, and will be treated as already active, if the player dies or reenters the room.
 If the "All Doors" attribute is enabled, the touch switch will open every temple gate (set to "nearest switch") in the room.
+Dash Switches have a sprite parameter, which is visual-only and can be modified [similarly to Jump Throughs](Reskinning-Entities#jump-throughs).
 
 > [!NOTE]  
 > Persistent dash switches, once activated, will cause the nearest door to be open when the room is reloaded. This is NOT necessarily the same door as the one the persistent switch was initially used to open!
@@ -613,9 +616,9 @@ These are the Blocks that appear all throughout Old Site/Summit 1000M. Although 
 
 If the player holds the opposite direction they are moving and hold grab, when they come out of the block, they will hold onto it (if there are no spikes on the other side), unless it is only one tile wide and the player was dashing horizontally, in which case they will not grab. The player can jump out of dream blocks, and they can also hyper out of them (which consumes the player's dash).
 
-Dream Blocks can be  given one node. Noded Dream Blocks will move slowly to and from their node. Marking "Fast moving" will make moving these blocks faster. Marking "One use" will make the Dream Block disappear after the player comes out of it, but since this disappearing lacks an animation, it is rarely used. 
+Dream Blocks can be  given one node. Noded Dream Blocks will move slowly to and from their node. Marking "Fast moving" will make moving these blocks faster. Marking "One use" will make the Dream Block disappear after the player comes out of it, but since this disappearing lacks an animation, it is rarely used. The "Below" attribute causes the Dream Block to render at a "depth" slightly further away from the foreground, meaning that it won't obscure certain objects like [Refills](#refill) underneath itself.
 
-Setting the "inventory" in the level's metadata to OldSite will freeze the Dream Blocks when the chapter starts, a state during which they can't be dashed through and don't move. They will unfreeze when the player activates a Dream Mirror, or a trigger that either changes the player's inventory or explicitly activates dream blocks.
+Setting the "inventory" in the level's metadata to OldSite will freeze all the Dream Blocks when the chapter starts, a state during which they can't be dashed through and don't move. They will unfreeze when the player activates a Dream Mirror, or a trigger that either changes the player's inventory or explicitly activates dream blocks.
 
 ![dream-block](https://github.com/EverestAPI/Resources/assets/49392266/5d69eea6-d904-4a26-aa56-e17ee11db984)
 
@@ -629,38 +632,45 @@ These entities become solid if the player is not inside of its hitbox. Commonly 
 
 Exactly the same as [Fake Walls](#fake-wall), except that it will not merge when in contact with Foreground tiles. [Fake Walls](#fake-wall) are recommended over Fake Blocks in most instances.
 
+![fake-wall-fake-block](https://github.com/user-attachments/assets/29bd1543-fe5f-4182-865c-ce5dbec24773)
+
 ### Fake Wall
 
-These entities appear to be solid walls from afar but have no solid hitbox. Once the player enters one, it will disappear, revealing everything under it. It's not possible to stack Fake Walls, as the edge of the others will still show. If it is touching Foreground tiles, it will "merge" with the wall.
+These entities appear to be solid walls from afar but have no solid hitbox. If it is touching Foreground tiles, it will "merge" with the wall. Once the player enters one, it will disappear, revealing everything under it.
+It's not possible to stack Fake Walls, as the edge of the others will still show. Fake walls will also appear on top of Foreground Decals, so a Foreground Decal half-covered by a Fake Wall can give away the secret. It's also recommended to size the fake wall to cover two tiles's worth of walls surrounding the secret gap, as parts of celeste's tiling may also give away the secret if not covered.
 
 ![fake-wall](https://github.com/EverestAPI/Resources/assets/49392266/cae25c47-bdf8-4025-92f1-6a642e6b2c73)
 
+
 ### Falling Block
 
-These blocks, as their name implies, fall upon interaction. If you land on top or hold on to its side, it falls after 0.6 seconds (36 frames), and if you let go or fall off, it falls immediately with a speed of 160 pps. They can break [Dash Blocks](#dash-block), and keep falling until offscreen or until they collide with Foreground tiles or other solid entities. If what they landed on moves or falls from under them, they will continue falling. One can also disable "climb fall" so that it can only be activated from the top or other entities such as [Kevins](#kevin--crush-block). It can also be used for [Badeline Boss](#badeline-boss), where they fall only after Badeline is hit in a specified node.
+These blocks, as their name implies, fall upon interaction. If you land on top or hold on to one's side, it falls after 0.6 seconds (36 frames), and if you let go or fall off, it falls immediately. These blocks fall with a speed of 160 pixels-per-second, can break [Dash Blocks](#dash-block), and will keep falling until offscreen or until they collide with Foreground tiles or other solid entities. If what they landed on moves or falls from under them, they will continue falling. One can also disable "climb fall" so that it can only be activated from the top or other entities such as [Kevins](#kevin--crush-block). The "Behind" attribute controls the visual depth of the block, meaning that some other entities will render over it instead of being hidden behind it.
+Falling blocks will also activate when a [Badeline Boss](#badeline-boss) flies past their horizontal position.
 
 ![falling-block](https://github.com/EverestAPI/Resources/assets/49392266/1b9ff6d6-792f-4b97-8445-ed28fcc546a6)
 
 ### Feather
 
-Once the player touches it, they will enter a state where the player will stay in continuous movement until it times out after 2 seconds or the player lands, grabs a wall, dashes out, or dies; touching another one resets the timer. After being collected, it reappears after 3 seconds. Feathers are considered one of the hardest mechanics to control consistently (at least for players without much experience) because they take analog inputs for movement. Their movement is influenced by wind.
+Once the player touches a feather, they will enter a state where they'll stay in continuous movement until the powerup times out after 2 seconds or the player lands, grabs a wall, dashes out, or dies. Touching another feather during the flight resets the timer. After being collected, feathers reappear after 3 seconds. Feathers are considered one of the hardest mechanics to control consistently (at least for players without much experience) because they take analog inputs for movement. Their movement is influenced by wind.
 
-If shielded, they become enclosed in a bubble, which the player can bounce on and refill the dash, or can dash against to break the shield and grab the feather. If "One Use" is marked, it will not reappear once used.
+If shielded, feathers become enclosed in a bubble, which the player can bounce on for a dash refill, or can dash into to break the shield and grab the feather. If "One Use" is marked, the feather will not reappear once used.
 
 ![feather](https://github.com/EverestAPI/Resources/assets/49392266/93c33286-34b7-4c6e-b48d-e673e392a93c)
 
 ### Fire Barrier / Ice Block
 
-These entities become active depending on the Core mode. Fire Barriers appear if the Core mode is set to Hot, while Ice Blocks appear if it's set to Cold. They kill the player on all sides, but they have a solid hitbox inside of their killbox, meaning the player can perform wall jumps or even wallbounces off of it (as long as they are around 1-3 pixels away from the block).
+These entities become active depending on the Core mode. Fire Barriers appear if the Core mode is set to Hot, while Ice Blocks appear if it's set to Cold. Neither type will appear in "none" core mode. They kill the player on all sides, but they have a solid hitbox inside of their killbox, meaning the player can perform wall jumps or even wallbounces off of it (as long as they are around 1-3 pixels away from the block).
 
 ![fire-barrier](https://github.com/EverestAPI/Resources/assets/49392266/264069d6-f563-4a60-b125-d7133468eed3)
 ![ice-block](https://github.com/EverestAPI/Resources/assets/49392266/a0c3a99b-f161-4109-935d-13dfc3793cb1)
 
 ### Fireball / Ice Ball
 
-If the Core mode is Hot or None, they are fireballs that kill the player on contact. If placed normally, it will remain immobile. If noded, it will follow all nodes at a regular speed, and it can cross Foreground tiles. They have a regular circular hitbox that's slightly smaller than its sprite. Multiple fireballs can be set on the same track.
+If the Core mode is Hot or None, they are fireballs that kill the player on contact. If the Core mode is Cold, or "Not Core Mode" is set, they freeze over, making them slower-moving Ice Balls. Now, the player can jump on top of one, which in turn will make the Ice Ball break, making it disappear (it will stay gone if core mode is changed back to Hot). Apart from the top, every other side still kills the player like normal.
+Both fire- and ice-balls have a regular circular hitbox that's slightly smaller than their sprite; iceballs gain a second horizontal hitbox for the player to bounce from.
 
-If the Core mode is Cold, or "Not Core Mode" is set, they freeze over, making them Ice Balls, which gain a second horizontal hitbox. Now, the player can jump on top of one, which in turn will make the Ice Ball break, making it disappear. Apart from the top, every other side still kills the player like normal.
+If placed without a node, these entities will remain immobile. If noded, they will follow all nodes at a regular speed, and can cross Foreground tiles. Multiple fireballs can be set on the same track using the Amount parameter. The Offset parameter delays the "starting point" of the cycle; an offset of 0 is the same as an offset of 1. Their base speed is set by the Speed parameter.
+
 
 ![fireball](https://github.com/EverestAPI/Resources/assets/49392266/e67b1083-0a23-4fd2-9669-969d3ba1f4bf)
 ![ice-ball](https://github.com/EverestAPI/Resources/assets/49392266/00964c97-e6bb-48bd-a2a2-e035357ee40d)
@@ -669,11 +679,14 @@ If the Core mode is Cold, or "Not Core Mode" is set, they freeze over, making th
 
 These blocks slowly hover up and down with a random offset, will sink slightly if Madeline stands on them, and if dashed into, they will briefly move in the direction of the dash before returning. Adjacent Floaty Space Blocks will automatically combine into a single connected block, and [Jump Through](#jump-through) Platforms will stick to them.
 
+> [!CAUTION]
+> If two connected floaty space blocks are ever "flush" with each other (that is, you could be standing on, or grabbing, both at once) both blocks will impart forces onto any hitboxes influenced by the block. This is most visible if the player were to grab the side of two connected, flush parts of a floaty space block (the player will seem to be pulled up or down as the block floats) but the player's dash into the block can also affect entities, e.g. jellyfish, resting on the block. Surfaces where floaty space blocks overlap exhibit the same behavior.
+
 ![floaty-space-block](https://github.com/EverestAPI/Resources/assets/49392266/5def736e-13e2-4c8f-9a24-1152dca95fbc)
 
 ### Glass Block
 
-Unused in vanilla Celeste, these blocks sport a wobbling starry texture and have the same contact noises as [Starjump Blocks](#starjump-block). By default, adjacent Glass Blocks will merge visually, similarly to [Starjump Blocks](#starjump-block) and [Floaty Space Blocks](#floaty-space-block).
+Unused in vanilla Celeste, these blocks sport a wobbling starry texture and have the same contact noises as [Starjump Blocks](#starjump-block). Adjacent Glass Blocks will merge visually, similarly to [Starjump Blocks](#starjump-block) and [Floaty Space Blocks](#floaty-space-block). Glass blocks have a parameter called "sinks" but it doesn't do anything.
 
 ![glass-block](https://github.com/EverestAPI/Resources/assets/49392266/2c1720a6-9d95-4229-9d8e-8e2ad790c1e2)
 
@@ -693,7 +706,7 @@ If Winged, it will try to fly away when the player dashes, like regular winged s
 
 ### Hanging Lamp
 
-Hanging lamps from Old Site. They sway a bit when dashed through.
+Hanging lamps from Old Site. They sway a bit when dashed or moved through.
 
 ![hanging-lamp](https://github.com/EverestAPI/Resources/assets/49392266/9785f9cc-dd52-4cad-9ccb-9f28cbb16945)
 
@@ -733,7 +746,7 @@ These platforms found throughout the game enable the player to cross through its
 
 ### Kevin / Crush Block
 
-Even though the code calls them Crush Blocks, everyone calls them Kevins in honor of Kevin from PowerupAudio, who provided the sounds used when they activate. Kevins can have one or both of the two axes of movement active. If the player dashes into one of Kevin's active axes, it will start moving in that direction at 240 pps indefinitely, breaking [Dash Blocks](#dash-block) and ignoring [Spinners](#crystal-spinner--dust-bunny) until it collides with something solid. If the Kevin collides with a [Falling Block](#falling-block), it will fall. Once it stops, it will attempt to return to its original position following the same path it took to get there. His movement can be interrupted at any point by hitting another of his not already active "enabled" axes or sides, and it will move in that direction.
+Even though the code calls them Crush Blocks, everyone calls them Kevins in honor of Kevin from PowerupAudio, who provided the sounds used when they activate. Kevins can have one or both of the two axes of movement active. If the player dashes into one of Kevin's active axes, it will start moving in that direction at 240 pixels-per-second indefinitely, breaking [Dash Blocks](#dash-block) and ignoring [Spinners](#crystal-spinner--dust-bunny) until it collides with something solid. If the Kevin collides with a [Falling Block](#falling-block), it will fall. Once it stops, it will attempt to return to its original position following the same path it took to get there. His movement can be interrupted at any point by hitting another of his not already active "enabled" axes or sides, and it will move in that direction.
 
 If "Chillout" is marked, Kevin will start moving upon activation, but once it approaches the nearest solid object, it will start decelerating, stop, and remain there; its movement cannot be interrupted. If a Chillout Kevin is longer than 6 tiles in any direction, the game considers it "giant" and it becomes hardcoded to only move right, regardless of whether both axes are enabled.
 
@@ -765,7 +778,7 @@ These doors can only be opened with a Key and will open once you get close enoug
 
 ### Move Block
 
-These blocks start moving in the direction their middle arrow states with a speed of 60 pps. They move at a constant speed. If "Fast Moving" is true, they will instead move at 75 pps. If set to "Steerable", one or two of its sides (those perpendicular to the arrow) can be grabbed or stood on, allowing the player can somewhat direct the block (the player can move the block sideways while going up or down, or up and down when going sideways) by using the directional inputs.
+These blocks start moving in the direction their middle arrow states with a speed of 60 pixels-per-second. They move at a constant speed. If "Fast Moving" is true, they will instead move at 75 pixels-per-second. If set to "Steerable", one or two of its sides (those perpendicular to the arrow) can be grabbed or stood on, allowing the player can somewhat direct the block (the player can move the block sideways while going up or down, or up and down when going sideways) by using the directional inputs.
 
 If it hits a solid object, the player has 9 frames to steer it away to keep it going; otherwise, it will collapse after 12 frames. After they collapse, they regenerate at their original position after 3 seconds.
 
@@ -909,7 +922,7 @@ In essence, they are glorified mid-screen spawn point markers. Once the player i
 
 ### Swap Block
 
-These blocks move from their original position to their node when the player uses their dash. It moves with a speed of 360 pps. It has a timeout of 0.8 seconds, and once it completes this timeout, it will return to its original position (regardless of whether it reaches its node or not). Dashing again resets this timeout. If the node of a given swap block is too far away, it may time out before it reaches the node, meaning it won't reach it unless the player dashes again, resetting the timeout and giving the block time to reach it.
+These blocks move from their original position to their node when the player uses their dash. It moves with a speed of 360 pixels-per-second. It has a timeout of 0.8 seconds, and once it completes this timeout, it will return to its original position (regardless of whether it reaches its node or not). Dashing again resets this timeout. If the node of a given swap block is too far away, it may time out before it reaches the node, meaning it won't reach it unless the player dashes again, resetting the timeout and giving the block time to reach it.
 
 ![swap-block](https://github.com/EverestAPI/Resources/assets/49392266/a4353c74-f54b-4798-b3d2-898bd0c37c3b)
 
@@ -975,23 +988,23 @@ Though its outline is dynamic, it has an even hitbox. While swimming, the player
 Activated by triggers, it pushes the player in the opposite direction depending on the strength. There are 4 directions: right, left, up, and down.
 
 * **Left:**
-  * Normal: 40 pps
-  * Strong: 80 pps
+  * Normal: 40 pixels-per-second
+  * Strong: 80 pixels-per-second
 * **Right:**
-  * Normal: 40 pps
-  * Strong: 80 pps
-  * Crazy: 120 pps
+  * Normal: 40 pixels-per-second
+  * Strong: 80 pixels-per-second
+  * Crazy: 120 pixels-per-second
 * **Up:**
-  * Normal: 40 pps
-  * Space: 60 pps
+  * Normal: 40 pixels-per-second
+  * Space: 60 pixels-per-second
 * **Down:**
-  * Normal: 30 pps
-* **OnOff:** always uses 80 pps (strong).
+  * Normal: 30 pixels-per-second
+* **OnOff:** always uses 80 pixels-per-second (strong).
   * Normal: switches every 3 seconds.
   * Fast: switches every 2 seconds.
-* **Alternating:** always uses 40 pps (normal).
+* **Alternating:** always uses 40 pixels-per-second (normal).
   * Blow wind for 3 seconds with 2-second pauses, switching between left and right after each pause.
-* **LeftGemsOnly:** blows left at 40 pps (normal) if the player is holding strawberry seeds
+* **LeftGemsOnly:** blows left at 40 pixels-per-second (normal) if the player is holding strawberry seeds
 
 ![wind](https://github.com/EverestAPI/Resources/assets/49392266/2423552a-9a1e-46b4-9e2b-e3292d761b4f)
 
