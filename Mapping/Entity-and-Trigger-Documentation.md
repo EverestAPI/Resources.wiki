@@ -114,6 +114,7 @@
   * Ridge Gate
   * [Rising Ice](#rising-lava--ice)
   * [Rising Lava](#rising-lava--ice)
+  * [Rotating Spinner](#moving-or-spinning-blade-dust-bunny-and-star)
   * [Sandwich Ice](#sandwich-lava--ice)
   * [Sandwich Lava](#sandwich-lava--ice)
   * [Seeker](#seeker)
@@ -143,7 +144,7 @@
   * [Theo Crystal](#theo-crystal)
   * Theo Crystal Pedestal
   * [Touch Switch](#touch-switch)
-  * [Traffic Block](#zip-mover--traffic-block)
+  * [Track Spinner](#moving-or-spinning-blade-dust-bunny-and-star)
   * Trapdoor
   * [Trigger Dust](#trigger-spikes--dust)
   * [Trigger Spikes](#trigger-spikes--dust)
@@ -698,15 +699,26 @@ Unused in vanilla Celeste. Originally designated for the Farewell [Golden Strawb
 
 ### Golden Strawberry
 
-These work almost the same as strawberries in the sense of being useless collectibles. However, these ones are usually located above the player when the chapter starts (given they have previously cleared it at least once before). They can only be collected with a [Golden Strawberry Collection](#golden-berry-collection) trigger, usually found at the end of a level. If the player dies with one, they will be returned to where the strawberry was collected, resetting the level timer if placed in the first room.
+These work almost the same as strawberries in the sense of being useless collectibles. However, these ones are usually located above the player when the chapter starts. They can be collected with a [Golden Strawberry Collection](#golden-berry-collection) trigger, usually found at the end of a level; though will also automatically collect when the level is cleared (e.g. with a Complete Area trigger). If the player dies with one, they will be returned to where the strawberry was collected, resetting the level timer if placed in the first room.
 
-If Winged, it will try to fly away when the player dashes, like regular winged strawberries. If it's Winged No Dash, the golden strawberry will only spawn if the player hasn't dashed at all during the entire level. If used, it's typically found at the end of a level, like in vanilla Forsaken City A-Side.
+Golden Strawberries will only appear in modded levels if: A. it IS the case that every level in the levelset has a B-side, and every B-side in the levelset has been beaten, or B. it ISN'T the case that every level in the levelset has a B-side, and every A-side has been beaten. Regardless, Golden berries won't appear if the level itself hasn't been beaten (relevant in the case of C-sides). 
+
+> [!NOTE]  
+> For the purposes of golden strawberries, the `complete` debug command does not seem to count as beating the level.
+
+If a player does not collect the golden berry, dies in a different room of the level, then returns to the first room, the Golden will have disappeared. 
+
+> [!WARNING] 
+> If the Golden Strawberry is NOT in the very first room the player spawns in when opening the level, it *will not disappear* when the player dies before collecting it. Do not put the golden strawberry in a room that isn't the first, if the player can return to that point after making meaningful progress in the level!
+
+If a "Winged" Golden Strawberry is used, it will cause the level to fail to load. If a Golden Strawberry is of the "No Dash" variety, it will only spawn if the player hasn't dashed at all during the entire level. This variety is typically found at the end of a level, like in vanilla Forsaken City A-Side.
+Golden Strawberries have the "Moon" parameter like the vanilla game; these have no gameplay effect but change the visuals to be identical to vanilla's moonberry (sounds won't be unique and no points will appear, when it's collected). 
 
 ![golden-strawberry](https://github.com/EverestAPI/Resources/assets/49392266/a21b49e9-a188-4cc6-abe3-a640de567397)
 
 ### Hanging Lamp
 
-Hanging lamps from Old Site. They sway a bit when dashed or moved through.
+Hanging lamps from Old Site, which emit light. They sway a bit when dashed or moved through.
 
 ![hanging-lamp](https://github.com/EverestAPI/Resources/assets/49392266/9785f9cc-dd52-4cad-9ccb-9f28cbb16945)
 
@@ -732,55 +744,77 @@ The falling block from the first screen of Prologue. When approached (30 pixels 
 
 Just what they sound like: they block the player, as they are solid, but they are invisible. Often used in vanilla just offscreen to block off backtracking (such as in the Badeline fight). They are also used to prevent unintended routes, such as blocking the player from using a demodash to skip the "Search" checkpoint of Mirror Temple and get to Theo early.
 
+Below, a Lönn preview shows an invisible barrier blocking the player's ability to backtrack in vanilla's Mirror Temple A-Side. Note that the barrier is placed in, and loaded in, the room to the right; however it is placed "out of bounds", inside the space that the left room fills. This way, the player can't collide with it while the left room is loaded, but they don't get stuck inside it when they enter the right room.
+
+![image](https://github.com/user-attachments/assets/7d23b8b1-f9b3-41c7-a445-b5c1540b6bf9)
+
+Because Madeline is unable to grab, climb or jump from Invisible Barriers, they can also be placed inside solid blocks (their hitboxes may be perfectly overlapping, and this effect will still work) to make visible blocks with this property. *However*, it is recommended to instead use the Extended Variants mod for a much more elegant way to accomplish this throughout an entire level; otherwise, care should be taken to ensure an obvious, consistent difference between grabbable and ungrabbable walls.
+
+Similarly to tile entities, a given Invisible Barrier won't load if the player would get stuck inside it when entering the room.
+
 ### Jellyfish
 
-Jellyfish are carryable like [Theo Crystals](#theo-crystal) but are much floatier, allowing Madeline to slowly glide downwards while holding one. The downward speed can be slightly decreased by holding up and increased by holding down. Like Theo Crystals, Jellyfish can activate [Touch Switches](#touch-switch) and [Dash Switches](#dash-switch), and if dashed into, they give a noticeable boost in the dash direction. If upwards wind is present, the jellyfish will float upwards by default, even when Madeline is holding one. If Tutorial is ticked, the jellyfish will display a tutorial box showing how to hold it, and if Bubble is ticked, it will spawn on a fragile lace platform and will not fall down until Madeline grabs it. Finally, if a Jellyfish touches a [Seeker Barrier](#seeker-barrier), it will disintegrate, not respawning until the room is reset.
+Jellyfish are carryable like [Theo Crystals](#theo-crystal) but are much floatier, allowing Madeline to slowly glide downwards while holding one. The downward speed can be slightly decreased by holding up and increased by holding down. Like Theo Crystals, Jellyfish can activate [Touch Switches](#touch-switch) and [Dash Switches](#dash-switch). If dashed into, and grabbed during the dash, they give a noticeable boost in the dash direction. If upwards wind is present, the jellyfish will float upwards by default, even when Madeline is holding one. If Tutorial is ticked, the jellyfish will display a tutorial box showing how to hold it, and if Bubble is ticked, it will spawn on a fragile lace platform and will not fall down until Madeline grabs it. Finally, if a Jellyfish touches a [Seeker Barrier](#seeker-barrier), it will disintegrate, not respawning until the room is reset.
 
 ![jellyfish](https://github.com/EverestAPI/Resources/assets/49392266/35224ad0-0214-4df4-8884-0d343b072f1a)
 
 ### Jump Through
 
-These platforms found throughout the game enable the player to cross through its bottom and land on top safely. Used commonly for upwards screen transitions, aerial spikes, and one-way passages. If the player is crushed against it by a moving solid (like a [Kevin](#kevin--crush-block) or [Falling Block](#falling-block)), the player will fall through instead of dying. You can also clip through them if landing on them with a feather on the same frame you exit the feather state.
+These platforms found throughout the game enable the player to cross through its bottom and land on top safely. Used commonly for upwards screen transitions, aerial spikes, and one-way passages. If the player is crushed against it by a moving solid (like a [Kevin](#kevin--crush-block) or [Falling Block](#falling-block)), the player will fall through instead of dying. You can also clip through them if you exit the feather state while right on top of the platform.
 
 ![jump-thru](https://github.com/EverestAPI/Resources/assets/49392266/b38d52e7-3d58-4470-bb76-19d67e345a4c)
 
 ### Kevin / Crush Block
 
-Even though the code calls them Crush Blocks, everyone calls them Kevins in honor of Kevin from PowerupAudio, who provided the sounds used when they activate. Kevins can have one or both of the two axes of movement active. If the player dashes into one of Kevin's active axes, it will start moving in that direction at 240 pixels-per-second indefinitely, breaking [Dash Blocks](#dash-block) and ignoring [Spinners](#crystal-spinner--dust-bunny) until it collides with something solid. If the Kevin collides with a [Falling Block](#falling-block), it will fall. Once it stops, it will attempt to return to its original position following the same path it took to get there. His movement can be interrupted at any point by hitting another of his not already active "enabled" axes or sides, and it will move in that direction.
+Even though the code calls them Crush Blocks, everyone calls them Kevins in honor of Kevin from PowerupAudio, who provided the sounds used when they activate. Kevins can have one or both of the two axes of movement active. If the player dashes into one of Kevin's active axes, it will start moving in that direction at 240 pixels-per-second indefinitely, breaking [Dash Blocks](#dash-block) and ignoring [Spinners](#crystal-spinner--dust-bunny) until it collides with something solid. Once it hits something, it will attempt to return to its original position following the same path it took to get there. A Kevin's movement can be interrupted at any point by hitting another of his not already active "enabled" axes or sides, and it will move in that direction. If the Kevin collides with a [Falling Block](#falling-block) during its "attack", the falling block will fall. 
 
-If "Chillout" is marked, Kevin will start moving upon activation, but once it approaches the nearest solid object, it will start decelerating, stop, and remain there; its movement cannot be interrupted. If a Chillout Kevin is longer than 6 tiles in any direction, the game considers it "giant" and it becomes hardcoded to only move right, regardless of whether both axes are enabled.
+Kevins treat the top and sides of rooms as barriers, however will still freely exit the bottom of a room (and won't return if this happens).
+While "attacking", a Kevin may be "pushed" if a slow-moving solid moves into it. A Kevin's return path is dictated by the distances between each point where it turned 90 degrees, so pushing a Kevin in this way will offset its resting position. Kevins are able to pass through solid objects during their return path.
+
+If "Chillout" is marked, Kevin cannot be interrupted, and will not attempt a "return" motion. If moving right, Chillout Kevins will slow down as they approach their destination (this behavior appears somewhat inconsistent based on the room layout). If a Chillout Kevin is longer than 6 tiles in both directions, the game considers it "giant" and it becomes hardcoded to only ever successfully move right, regardless of which axes are enabled.
 
 ![kevin](https://github.com/EverestAPI/Resources/assets/49392266/4e518910-e594-488b-91d8-6d9fa6059090)
 
 ### Key
 
-Once you collect one, it will remain with you unless you use it, even if you die. They can only open a [Lock Block](#lock-block).
+Once you collect one, it will remain with you unless you use it, even if you die. You can even pause and retry the moment you get the Key, and you'll still keep it. They can only open a [Lock Block](#lock-block). Key (with return) will, when collected, place Madeline in a bubble to follow the key's nodes until the last is reached, where she will be deposited. 
 
 ![key](https://github.com/EverestAPI/Resources/assets/49392266/7b5b2bb1-f112-4632-8066-a9270cbf9a91)
 
 ### Lightning
 
-Lightning is a hazard with a completely solid hitbox, as opposed to that of [Crystal Spinners / Dust Bunnies](#crystal-spinner--dust-bunny). If noded, it will move back and forth between nodes over a time period defined by the Move Time parameter, in seconds. Like [Floaty Space Blocks](#floaty-space-block), adjacent lightning entities will connect visually, unless they differ in movement distance or time. If the global disabling flag set by [Lightning Breaker Boxes](#lightning-breaker-box) is set, the lightning will not spawn, unless the Per Level box is ticked.
+Lightning is a hazard with a completely solid hitbox, as opposed to that of [Crystal Spinners / Dust Bunnies](#crystal-spinner--dust-bunny). If noded, it will move back and forth between nodes over a time period defined by the Move Time parameter, in seconds. Like [Floaty Space Blocks](#floaty-space-block), adjacent lightning entities will connect visually (even if the two lightning blocks move different distances, ect.). 
+
+The Per Level parameter controls Lightning's response to [Lightning Breaker Boxes](#lightning-breaker-box) (which have their Flag parameter set) being broken. If Per Level is not set, and one such Breaker Box is broken, this lightning will never again spawn (think Power Source's lightning). Otherwise, the lightning will only react to the temporary state of the Breaker Box in the room (think Reconciliation's lightning).
+
+> [!NOTE]
+> If lightning entities are overlapped, their overlap region will be slightly, but visibly, more opaque. Due to this, it's very difficult to make a group of lightning which extends over a room transition look nice. There's no good way to do this without helper mods.
 
 ![lightning](https://github.com/EverestAPI/Resources/assets/49392266/b4d1a1c5-96af-4745-a09b-f43aaba8a172)
 
 ### Lightning Breaker Box
 
-When dashed into twice, these boxes will vanish and kill any [Lightning](#lightning) entities in the room. The first hit will not refresh the player's dash, but the second hit will. The Music and Music Progress parameters are used to modify the music when the breaker box is destroyed. When the Flag box is ticked, the breaker box will activate the lightning disabling flag when destroyed, permanently removing any lightning entities from the map that don't have the Per Level box ticked. Finally, if Flip X is ticked, the sprite of the breaker box will be flipped horizontally.
+When dashed into twice, these boxes will vanish and kill any [Lightning](#lightning) entities in the room. The first hit will not refresh the player's dash, but the second hit will. When the Flag box is ticked, the breaker box will activate the lightning disabling flag when destroyed, permanently removing any lightning entities from the map that don't have the Per Level box ticked. If Flip X is ticked, the sprite of the breaker box will be flipped horizontally.
+
+The Music and Music Progress parameters are used to modify the music when the breaker box is destroyed. In Lönn, the Music parameter uses the same format as, for example, the Music setting in the level metadata. If Music Session is enabled, any changes to the music persist if the player dies.
 
 ![lightning-breaker-box](https://github.com/EverestAPI/Resources/assets/49392266/d2ee008e-340a-4f2e-a918-e19e8600e9ed)
 
 ### Lock Block
 
 These doors can only be opened with a Key and will open once you get close enough. Once it's opened, it will remain that way, even if you die.
+The player needs to be both within about a 32 pixel's circular radius of the door, and also not have any solid objects between the two, for the key to start opening the door. The unlocking action becomes permanent roughly when the key visually enters the lock.
 
 ![lock-block](https://github.com/EverestAPI/Resources/assets/49392266/bfac7f2a-443d-4720-9f24-86cf0301288c)
 
 ### Move Block
 
-These blocks start moving in the direction their middle arrow states with a speed of 60 pixels-per-second. They move at a constant speed. If "Fast Moving" is true, they will instead move at 75 pixels-per-second. If set to "Steerable", one or two of its sides (those perpendicular to the arrow) can be grabbed or stood on, allowing the player can somewhat direct the block (the player can move the block sideways while going up or down, or up and down when going sideways) by using the directional inputs.
+These blocks start moving in the direction their middle arrow states with a speed of 60 pixels-per-second. They move at a constant speed. If "Fast Moving" is true, they will instead move at 75 pixels-per-second. If set to "Steerable", one or two of its sides (those perpendicular to the arrow) can be grabbed or stood on, allowing the player to somewhat direct the block (the player can move the block sideways while going up or down, or up and down when going sideways) by using the directional inputs while riding it.
 
-If it hits a solid object, the player has 9 frames to steer it away to keep it going; otherwise, it will collapse after 12 frames. After they collapse, they regenerate at their original position after 3 seconds.
+If a Move Block hits a solid object, the player has 9 frames to steer it away to keep it going; otherwise, it will collapse after 12 frames. After they collapse, they regenerate at their original position after 3 seconds. Like [Core Blocks](#bounce-block--core-block), Move Blocks won't regenerate if something is blocking them from doing so.
+In rare, random cases, a Move Block's own debris can prevent it from reforming.
+
+Due to Move Blocks' tendency to corner-correct away from solid blocks if they run into the very edge, they can be "pushed" perpendicularly to their motion by slow-moving solid objects.
 
 ![move-block](https://github.com/EverestAPI/Resources/assets/49392266/ec75c747-87ea-4fe7-b938-2e4b989de9b6)
 
@@ -792,14 +826,15 @@ These blocks move from their original position to their node and back upon being
 
 ### Moving or Spinning Blade, Dust Bunny and Star
 
-They follow across a set path, whether it be circular or a straight line back and forth. Their hitbox is the same as that of a spinner, except circular ones lack the second rectangular hitbox. If the center of a circular moving blade is inside a moving entity, the spinning blade will move with it. Setting to "Dust" or "Star" will only change its appearance.
+They follow across a set path, whether it be circular or a straight line back and forth. Their hitbox is the same as that of a spinner, except circular ones lack the second rectangular hitbox. If the center of a circular moving blade is inside a moving entity, the spinning blade will move with it. Setting to "Dust" or "Star" will only change its appearance/sounds.
+Moving blades have a "speed" parameter, though the speeds are slightly unintuitive: Slow blades move for 0.9 seconds and pause for 0.3 seconds; Normal blades move for 0.4 seconds and pause for 0.2 seconds, and Fast blades move for 0.3 seconds but pause for 0.6 seconds (way longer!). A rotating blades' full rotation always takes 1.8 seconds, so its speed depends on its radius.
 
 ![moving-dust-bunny](https://github.com/EverestAPI/Resources/assets/49392266/cd14fc4a-8659-41d6-9579-732ca6354955)
 ![rotating-dust-bunny](https://github.com/EverestAPI/Resources/assets/49392266/5faff606-e9cf-4f5c-b87a-447af988d4dc)
 
 ### Moving Platform
 
-These platforms move back and forth between its original position and its node, at regular intervals. Standing on it will not change its speed, but it will make it sink around 2 pixels.
+These platforms move back and forth between its original position and its node, at regular intervals. Standing on one will not change its speed, but it will make it sink downwards around 2 pixels.
 
 ![moving-platform](https://github.com/EverestAPI/Resources/assets/49392266/4662d43a-6c71-488a-bd7d-840fa19f1950)
 
