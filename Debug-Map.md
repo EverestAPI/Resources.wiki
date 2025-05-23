@@ -24,8 +24,10 @@ However, Everest lets you change when *Debug Mode* is enabled from its Mod Optio
 > ![A section of settings.celeste, demonstrating the LaunchInDebugMode and LaunchWithFMODLiveUpdate hidden settings. An XML comment is present below, describing the settings.](https://github.com/user-attachments/assets/58ec0c93-4d0c-42dd-af70-2f25f9a354f4)
 > 
 > *While there is a statement that "Debug Mode can destroy save files," there are no known cases of that actually happening.*  
-> *This is likely a just-in-case measure by ExOK, as Debug Mode wasn't intended to be used by regular users.*
-> *Regardless, it is still a good idea to back up your save files.*
+> *The only exception is the debug savefile, which can be easily deleted with the `wipedebug` debug command.*
+> 
+> *The comment is likely a just-in-case measure by ExOK, as Debug Mode wasn't intended to be used by regular users.*
+> *Regardless, it is never a bad idea to back up your save files.*
 
 After enabling *Debug Mode*, a restart may be necessary.
 
