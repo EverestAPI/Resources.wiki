@@ -59,7 +59,7 @@ There is a vanilla crash when leaving a Theo room in directions other than right
 
 ### Mentioning `at Microsoft.Xna.Framework.Graphics.SpriteBatch.Draw`
 
-This is a known race condition when debug mode is enabled, you might be able to open Everest normally if you just try again, afterwards be sure to disable Debug Mode to prevent this, alternatively if its crashing consistently: go to your `Saves` folder, open `settings.celeste`, scroll down until the `LaunchInDebugMode` tag and set that to `false`, then open `modsettings-Everest.celeste` in that same folder, and set `DebugModeInEverest: false` as well.
+This is a known rare race condition. You might be able to open Everest normally if you just try again, although a known workaround is to enable Debug Mode. You should be able to do so in Mod Options, or, alternatively, if its crashing consistently: go to your `Saves` folder, open `modsettings-Everest.celeste`, and set `DebugModeInEverest: true`, this will enable Debug Mode for Everest only.
 
 ### Mentioning `at Monocle.BitTag.op_Implicit(BitTag tag)`
 This is not the main crash, this is a common "side-error" from an actual critical error, please seek in your log the actual first *critical* error in it.
