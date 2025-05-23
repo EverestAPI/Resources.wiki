@@ -711,7 +711,7 @@ If a player does not collect the golden berry, dies in a different room of the l
 > [!WARNING] 
 > If the Golden Strawberry is NOT in the very first room the player spawns in when opening the level, it *will not disappear* when the player dies before collecting it. Do not put the golden strawberry in a room that isn't the first, if the player can return to that point after making meaningful progress in the level!
 
-If a "Winged" Golden Strawberry is used, it will cause the level to fail to load. If a Golden Strawberry is of the "No Dash" variety, it will only spawn if the player hasn't dashed at all during the entire level. This variety is typically found at the end of a level, like in vanilla Forsaken City A-Side.
+If a "Winged" Golden Strawberry is used, it will fly away like a normal winged berry (it will not have any other effects or spawn criteria). If a Golden Strawberry is of the "No Dash" variety, it will only spawn if the player hasn't dashed at all during the entire level. This variety is typically found at the end of a level, like in vanilla Forsaken City A-Side.
 Golden Strawberries have the "Moon" parameter like the vanilla game; these have no gameplay effect but change the visuals to be identical to vanilla's moonberry (sounds won't be unique and no points will appear, when it's collected). 
 
 ![golden-strawberry](https://github.com/EverestAPI/Resources/assets/49392266/a21b49e9-a188-4cc6-abe3-a640de567397)
