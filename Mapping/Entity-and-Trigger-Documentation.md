@@ -82,7 +82,7 @@
   * [Kevin](#kevin--crush-block)
   * Kevin's PC
   * [Key](#key)
-  * Killbox
+  * [Killbox](#Killbox)
   * Lamp
   * Lightbeam
   * [Lightning](#lightning)
@@ -197,7 +197,7 @@
     * [Invisible Barrier](#invisible-barrier)
     * [Jump Through](#jump-through)
     * [Key](#key)
-    * Killbox
+    * [Killbox](#Killbox)
     * [Player (Spawn Point)](#player-spawn-point)
     * [Refill](#refill)
     * [Spikes](#spikes)
@@ -648,6 +648,9 @@ It's not possible to stack Fake Walls, as the edge of the others will still show
 These blocks, as their name implies, fall upon interaction. If you land on top or hold on to one's side, it falls after 0.6 seconds (36 frames), and if you let go or fall off, it falls immediately. These blocks fall with a speed of 160 pixels-per-second, can break [Dash Blocks](#dash-block), and will keep falling until offscreen or until they collide with Foreground tiles or other solid entities. If what they landed on moves or falls from under them, they will continue falling. One can also disable "climb fall" so that it can only be activated from the top or other entities such as [Kevins](#kevin--crush-block). The "Behind" attribute controls the visual depth of the block, meaning that some other entities will render over it instead of being hidden behind it.
 Falling blocks will also activate when a [Badeline Boss](#badeline-boss) flies past their horizontal position.
 
+> [!NOTE]
+> While the majority of entities are not loaded unless the player is in the room with them, Foreground Tiles will not; therefore, mappers should take care to ensure very tall falling blocks won't land on top of other sections of the map. Replacing the problematic tiles with tile entities of some sort, or obscuring holes in walls with lots of hazards, are good workarounds.
+
 ![falling-block](https://github.com/EverestAPI/Resources/assets/49392266/1b9ff6d6-792f-4b97-8445-ed28fcc546a6)
 
 ### Feather
@@ -780,6 +783,16 @@ If "Chillout" is marked, Kevin cannot be interrupted, and will not attempt a "re
 Once you collect one, it will remain with you unless you use it, even if you die. You can even pause and retry the moment you get the Key, and you'll still keep it. They can only open a [Lock Block](#lock-block). Key (with return) will, when collected, place Madeline in a bubble to follow the key's nodes until the last is reached, where she will be deposited. 
 
 ![key](https://github.com/EverestAPI/Resources/assets/49392266/7b5b2bb1-f112-4632-8066-a9270cbf9a91)
+
+### Killbox
+
+The name "Killbox" is a misnomer. Killboxes are not, as they might appear, rectangles of death that kill any player that enters them. Instead, they act as semi-dynamic deathplanes. If a player not directly above the Killbox's horizontal span, it won't do anything at all. If the player is above this region, it will assume the role of the death plane of the level, locking the camera and killing players that get too low just like the bottom of the room. 
+
+There are a few differences between a Killbox's death barrier and the one found at the bottom of rooms. Killboxes only affect the player; certain entities that normally can't go below a room (like [Kevins](#kevin--crush-block) or [Seekers](#seeker)) ignore the effects of the barrier. Additionally, Madeline can go well beneath the bottom of a room before dying, but can't even step a pixel below a Killbox barrier.
+
+Below, a killbox is seen in the level editor Lönn, blocking the player from falling a long distance to a lower section of the level were they to fail.
+![image](https://github.com/user-attachments/assets/f3d8317d-330c-44da-8337-5573f469c33b)
+
 
 ### Lightning
 
