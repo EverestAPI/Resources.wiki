@@ -107,6 +107,9 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## ProgHelper
 - [Documentation :link:](https://github.com/DominicAglialoro/ProgHelper/blob/main/README.md)
 
+## ReallyBigHelper
+- [Wiki :link:](https://github.com/kyfex-uwu/ReallyBigHelper/wiki/Using-ReallyBigHelper)
+
 ## SaladimHelper
 - [Documentation :link:](https://github.com/Saplonily/SaladimHelper/blob/main/Documentation.md#english)
 
