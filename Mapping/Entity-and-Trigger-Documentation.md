@@ -8,14 +8,14 @@
   * [Badeline Boost](#badeline-boost)
   * [Badeline Boss](#badeline-boss)
   * [Badeline Chaser](#badeline-chaser)
-  * Big Waterfall (Foreground / Background)
+  * [Big Waterfall (Foreground / Background)](#Big-Waterfall)
   * Binoculars
   * Bird NPC
   * [Bonfire](#bonfire--campfire)
   * [Booster (Green / Red)](#booster-green--red)
   * [Bounce Block](#bounce-block--core-block)
   * [Bird Path](#bird-path)
-  * Bridge
+  * [Bridge](Bridge)
   * Bridge (Fixed)
   * [Bubble (Green / Red)](#booster-green--red)
   * [Bumper](#bumper)
@@ -231,7 +231,7 @@
     * Nega Block
     * Slider
 * Prologue
-  * Bridge
+  * [Bridge](Bridge)
   * [Intro Crusher](#intro-crusher)
   * Decorative & Cutscenes
     * Hahaha
@@ -315,7 +315,7 @@
   * [Starjump Block](#starjump-block)
   * [Water](#water)
   * Decorative & Cutscenes
-    * Big Waterfall (Foreground / Background)
+    * [Big Waterfall (Foreground / Background)](#Big-Waterfall)
     * Plateau
     * Reflection Heart Statue
     * Star Climb Controller
@@ -366,14 +366,25 @@
 
 ### Badeline Boost
 
-This is how Badeline can help out Madeline by literally giving her a boost. If placed individually, it will activate the "final boost" used to transition into the next checkpoint in the Summit vanilla chapters. If it's noded, it will move to the next node once the player activates the one previous to it. These boosts have a set distance but can be interrupted with a dash. Final Boosts boost Madeline upwards indefinitely until they either go through a screen transition or hit a [Stop Boost](#stop-boost) trigger or [Summit Background Manager](#summit-background-manager). "Lock Camera" makes it so the game will always keep it on the screen once it is in it.
+This is how Badeline can help out Madeline by literally giving her a boost. If placed individually, it will activate the "final boost" used to transition into the next checkpoint in the Summit vanilla chapters. Final Boosts boost Madeline upwards indefinitely until she either goes through a screen transition or hits a [Stop Boost](#stop-boost) trigger (or [Summit Background Manager](#summit-background-manager)). 
+If the badeline boost is noded, it will launch Madeline a shorter distance (can be interrupted with a dash), then move to its next node. 
+If "can skip" is enabled, the Badelne Boost ball will move to its next node whenever the player goes 100 pixels to the right of a given node (used in Reconciliation checkpoint, for speedruns)
+
+Badeline Boosters have 3 options relating to "Final Ch.9" things; all 3 enable behavior hardcoded to the end of Farewell's final room (or golden room, in the case of Final Ch.9 Golden Boost); Final Ch.9 Boost will transfer madeline to the room "end-granny" or "end-golden", and will crash the game unless a Blackhole styleground exists in the background of the level (or the specified room isn't in the map); Final Ch.9 Dialog will make badeline say "Say goodbye to her for me" and Final Ch.9 Golden Boost modifies Final Ch.9 Boost to never send Madeline to the golden room.
+
+"Lock Camera" makes the camera never pan too far above the badeline boost's current position.
 
 ![badeline-boost](https://github.com/EverestAPI/Resources/assets/49392266/cc68e447-4cca-498c-a0c7-ac9ce1bf1b77)
 
 ### Badeline Boss
 
-It places a Badeline Boss entity wherever the initial mode is set, and it will move to its nodes once the player hits her. It has a big hitbox, and will try to move slightly away from the player once they get close, though that movement is purely visual. While it moves from node to node, it can break [Dash Blocks](#dash-block) and can activate [Falling Blocks](#falling-block) set to Final Boss or [Moving Blocks](#moving-block--badeline-block). Each node can have a different attack pattern.
+The Badeline Boss entity begins wherever the initial mode is set, and she will traverse her nodes in order as the player hits her. Badeline has a big hitbox, and will try to move slightly away from the player once they get close, though that movement is purely visual. While she moves from node to node, she can break [Dash Blocks](#dash-block) in her path, and will activate all the Badeline Boss Falling Blocks or [Badeline Boss Moving Blocks](#moving-block--badeline-block) which she passes underneath. After a hit, Madeline will be thrown either left or right--whichever direction takes her further from Badeline's next node.
 
+Normally, the camera will follow the player a certain distance below Badeline, but no lower. The Camera Past Y parameter controls this distance (it's the distance in pixels from Badeline to the top of the screen when the screen is as low as Badeline will let it get). Disabling Camera Lock Y will disable this behavior altogether.
+
+The "Can Change Music" parameter controls whether the music should change to Confronting Myself. The "Start Hit" option makes Badeline immediately move to her second node, as if the player hit her the moment the room loaded.
+
+Attack patterns are set for each individual boss entity.
 <details>
 
 <summary>Click to view Badeline Boss attack patterns</summary>
@@ -428,13 +439,19 @@ It places a Badeline Boss entity wherever the initial mode is set, and it will m
 
 ### Badeline Chaser
 
-Their hitbox is smaller than the player's and follow the player's movement 1.55 seconds behind. If there are more than one, the others follow behind 0.4 seconds before the one in front of it. They ignore otherwise solid entities if they ever cross their paths. Where they are placed only determines where they appear at first; they always move towards where the player started moving.
+Badeline Chasers follow Madeline's movements precisely, with a delay of 1.55 seconds. If there are more than one, the others follow behind 0.4 seconds before the one in front of it. Their hitbox is much smaller than the player's. They ignore otherwise solid entities if they ever cross their paths. Where they are placed only determines where they appear at first; they always move towards where the player started moving.
 
 ![badeline-chasers](https://github.com/EverestAPI/Resources/assets/49392266/0d2a4b54-d3a8-4cd9-8643-71ee714926a9)
 
+### Big Waterfall
+
+These are big decoration elements, that unlike their smaller variants can be scaled horizontally. Also unlike normal waterfalls, these entities are not on the gameplay plane, appearing in either the far background (random parallax -0.7 to -0.9) or foreground (random parallax 0.1 to 0.3). 
+
+![image](https://github.com/user-attachments/assets/293ae2a5-aafc-4060-b68a-a950993c9378)
+
 ### Bird Path
 
-When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an even number of nodes (not counting the entity itself), or the game will crash.
+When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an even number of nodes (not counting the entity itself), or the game will crash. The birds' speed can be adjusted, and it can be made to only activate if the player enters the room to the left of the entity.
 
 ![bird-path](https://github.com/EverestAPI/Resources/assets/49392266/6d75052c-e380-432d-820a-342a76255aed)
 
@@ -459,6 +476,18 @@ Boosters contain a parameter "Ch.9 Hub Booster". The parameter is used in one va
 
 > [!CAUTION]
 > The Ch.9 Hub Booster functionality is being documented here for completeness, but I'd advise never using it in custom levels outside of perhaps recreating the exact subarea transition used in Farewell. These boosters' effects are very specific, confusing, and can almost all be accomplished with other methods if desired.
+
+### Bridge
+
+This is the prologue bridge. Its length can be set, and it comes with two red "markers" that are used to mark the location of one pre-existing hole in the bridge. Other behavior (e.g. where the player should be relative to its leftmost point such that it starts crumbling, and the section at the end that falls away early) is hardcoded. The speed the bridge crumbles at is relative to the player's own speed.
+
+![image](https://github.com/user-attachments/assets/40044ce8-c902-4b11-8b99-6e02c3ebc535)
+
+### Bridge (Fixed)
+
+A decorative, patched-up version of the prologue bridge that does not crumble. Its sprite is drawn in sections, but the hitbox only extends as far as the length of the entity (so double check that they match up!)
+
+![image](https://github.com/user-attachments/assets/35fa9c50-8b6e-4f74-910a-e49e27288bbf)
 
 ### Bounce Block / Core Block
 
