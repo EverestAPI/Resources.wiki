@@ -15,7 +15,7 @@
   * [Booster (Green / Red)](#booster-green--red)
   * [Bounce Block](#bounce-block--core-block)
   * [Bird Path](#bird-path)
-  * [Bridge](#Bridge)
+  * [Bridge](#bridge)
   * Bridge (Fixed)
   * [Bubble (Green / Red)](#booster-green--red)
   * [Bumper](#bumper)
