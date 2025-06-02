@@ -15,7 +15,7 @@
   * [Booster (Green / Red)](#booster-green--red)
   * [Bounce Block](#bounce-block--core-block)
   * [Bird Path](#bird-path)
-  * [Bridge](Bridge)
+  * [Bridge](#Bridge)
   * Bridge (Fixed)
   * [Bubble (Green / Red)](#booster-green--red)
   * [Bumper](#bumper)
@@ -24,8 +24,8 @@
   * [Campfire](#bonfire--campfire)
   * [Chaser Barrier](#chaser-barrier)
   * Cliffside big flag
-  * Cliffside flagline
-  * Clothesline
+  * [Cliffside flagline](#clothesline-and-cliffside-flags)
+  * [Clothesline](#clothesline-and-cliffside-flags)
   * [Cloud](#cloud-and-fragile-cloud)
   * [Clutter Block](#clutter-block-cabinet-door-and-switch)
   * [Clutter Cabinet](#clutter-block-cabinet-door-and-switch)
@@ -530,6 +530,10 @@ These blocks pop in and out of the background into solid blocks to the tempo of 
 These invisible rectangular zones make it so once a chaser enters through it, it will stop on its tracks, do a "laughing" animation, and disappear after a bit. Used at the end of the badeline chase in Old Site.
 
 ![chaser-barrier](https://github.com/EverestAPI/Resources/assets/49392266/f9e540b7-9698-4344-b985-4b466d9da452)
+
+### Clothesline and Cliffside Flags
+
+These are decorative wire-like entities that include several rectangular cloths attached to the wire. The two are nearly identical besides the color of the cloths, and Clotheslines have generally larger cloths.
 
 ### Cloud and Fragile Cloud
 
