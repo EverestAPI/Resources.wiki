@@ -231,7 +231,7 @@
     * Nega Block
     * Slider
 * Prologue
-  * [Bridge](Bridge)
+  * [Bridge](#bridge)
   * [Intro Crusher](#intro-crusher)
   * Decorative & Cutscenes
     * Hahaha
