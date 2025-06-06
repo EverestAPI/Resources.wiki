@@ -171,7 +171,7 @@
   * [Music Fade](#music-fade)
   * [Oshiro (Spawn / Leave)](#oshiro-spawn--leave)
   * [Respawn Target](#respawn-target)
-  * [Refill (Disabled / Enabled)](#refill-disabled--enabled)
+  * [Refills (Disabled / Enabled)](#refills-disabled--enabled)
   * [Rumble](#rumble)
   * [Snowballs](#snowballs--wind-attack)
   * [Stop Boost](#stop-boost)
@@ -1119,6 +1119,14 @@ These move from their original position to wherever their node is set, marked vi
 
 # Triggers
 
+### Bird Path
+
+If this trigger is present in a room with a Bird Path entity, that entity won't begin its effect until the player hits this trigger. This only applies to the Bird Path with the lowest entity ID - all others behave as normal. If multiple Bird Path triggers are in the same room, only the first one Madeline touches will have any effects.
+
+### Black Hole Strength
+
+This trigger is responsible for the change in backdrop over the course of the Reconciliation checkpoint in Farewell. Touching this trigger will alter the intensity of all "Blackhole" styleground effects, from Mild (the default) to Wild. Wild blackholes are a vivid pink (as opposed to the normal purple), move more intensely, and gain extra, swirling particles. Changes to the black hole strength from this trigger take effect slowly, but will become instantaneous if the player dies.
+
 ### Bloom Fade
 
 Works the same as [Light Fades](#light-fade), but they affect the Bloom instead of the Light.
@@ -1127,9 +1135,16 @@ Works the same as [Light Fades](#light-fade), but they affect the Bloom instead 
 
 This trigger forces the camera to move a certain amount of space specified, moving it away from the player being in the center. Camera X moves the camera in the X axis and Camera Y in the Y axis. The values can be any number, including decimals or negatives. The ratio of camera movement per value is 1 tile offset per 0.25 value, meaning a value of 1 will move the camera 4 tiles. The camera won't move past a screen's edges. This offset will remain after you exit the trigger until the player dies or transitions.
 
+### Camera Advance Target
+
+These work exactly the same as a Camera Target, but Lerp Strength and Position Mode can be set for the X- and Y- directions individually.
+
 ### Camera Target
 
-This trigger will move the camera towards the top left corner of the node. Lerp strength determines how much the camera will move towards the node, so if it's set to 0, it won't move. It depends on the position mode to work as well. Marking only X or Y will make the camera move only in the axes marked. The camera offset resets upon leaving the trigger.
+This trigger will move the camera towards the trigger's node. Lerp Strength determines how much the camera will move towards the node: at 1, the camera will be locked in place at the node, and at 0, the camera won't change at all.
+The Position Mode parameter makes the lerp strength depend on the player's position in the trigger. If the position mode is None, then the trigger will always use the value of Lerp Strength, no matter where the player is inside the trigger. However, if set to Left-To-Right, then the lerp will be 0 if the player is at the left edge of the trigger, and equivalent to the Lerp Strength parameter's setting at the right side. The Horizontal- and Vertical- Center options make the lerp at its strongest in the center of the relevant axes.
+
+Marking only-X or only-Y will make the camera move only in the axes marked. The camera offset resets upon leaving the trigger.
 
 ### Change Respawn
 
@@ -1165,11 +1180,13 @@ Causes a small text box with the specified dialog ID to appear at the top of the
 
 ### Music
 
-Used to change the music of a screen. If a screen already has music to it (set from the room configuration window), it will change while you're inside it,
+Used to change the music of a screen. If a screen already has music to it (set from the room configuration window), it will change while you're inside it, then revert to what it was, unless "Reset On Leave" is disabled.
 
 ### Music Fade
 
-Works the same as a [Light Fade](#light-fade), except they affect the music volume instead. Resets if the player dies.
+Works the same as a [Light Fade](#light-fade), except they allow dynamic music control instead. Resets if the player dies.
+
+By default, these control the volume of the music. However, if the "Parameter" option isn't left blank, other behavior is possible too. This option corresponds with the name of a Parameter in FMOD ([explained here](Advanced-Custom-Audio#understanding-parameters), e.g. "progress" or "layer1") that the trigger will change to/from your specified input values.
 
 ### Oshiro (Spawn / Leave)
 
@@ -1177,9 +1194,9 @@ If "State" is set to true, causes an [Oshiro Boss](#oshiro-boss) to spawn. Other
 
 ### Respawn Target
 
-Acts like a [Change Respawn](#change-respawn) with a node, but only when the player is transitioning.
+Acts like a [Change Respawn](#change-respawn) with a node, but only activates if the player touches it while a room transition into the room it's in is occurring. To explain why this is useful, here's a piece of unfortunate behavior with normal Respawn Triggers: if the player hits pause and retry on the first frame after entering a room, any normal Respawn Triggers won't have time to "apply", so players can effectively ignore their effects and respawn in locations that could potentially cause problems for the intended flow of the level. This behavior does not happen with Respawn Target triggers, so place them over room transitions where the intended spawn position isn't the nearest one to where the player enters.
 
-### Refill (Disabled / Enabled)
+### Refills (Disabled / Enabled)
 
 If "State" is set to true, touching it will disable the player from regaining their dash upon touching the ground. Otherwise, it disables this effect.
 
@@ -1189,7 +1206,7 @@ Entering this trigger will cause all [Crumble Wall on Rumble](#crumble-wall-on-r
 
 ### Snowballs / Wind Attack
 
-Entering it will either make [Snowballs](#snowball) start appearing at regular intervals.
+Entering it will make [Snowballs](#snowball) start appearing at regular intervals.
 
 ### Stop Boost
 
@@ -1201,7 +1218,6 @@ These triggers activate whichever [Wind](#wind) pattern they have set when the p
 
 ## Other Triggers:
 
-* Camera Advance Target
 * Alt Music
 * Ambience Param
 * Checkpoint blocker
