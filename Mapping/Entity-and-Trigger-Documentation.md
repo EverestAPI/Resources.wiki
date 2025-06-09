@@ -1086,31 +1086,6 @@ Though its outline is dynamic, it has an even hitbox. While swimming, the player
 
 ![water](https://github.com/EverestAPI/Resources/assets/49392266/18d347c2-6c3a-4832-b423-89295dffb7ba)
 
-### Wind
-
-Activated by triggers (and honestly not an entity, but presented here for completeness), it pushes the player in the opposite direction depending on the strength. There are 4 directions: right, left, up, and down.
-
-* **Left:**
-  * Normal: 40 pixels-per-second
-  * Strong: 80 pixels-per-second
-* **Right:**
-  * Normal: 40 pixels-per-second
-  * Strong: 80 pixels-per-second
-  * Crazy: 120 pixels-per-second
-* **Up:**
-  * Normal: 40 pixels-per-second
-  * Space: 60 pixels-per-second
-* **Down:**
-  * Normal: 30 pixels-per-second
-* **OnOff:** always uses 80 pixels-per-second (strong).
-  * Normal: switches every 3 seconds.
-  * Fast: switches every 2 seconds.
-* **Alternating:** always uses 40 pixels-per-second (normal).
-  * Blow wind for 3 seconds with 2-second pauses, switching between left and right after each pause.
-* **LeftGemsOnly:** blows left at 40 pixels-per-second (normal) if the player is holding strawberry seeds
-
-![wind](https://github.com/EverestAPI/Resources/assets/49392266/2423552a-9a1e-46b4-9e2b-e3292d761b4f)
-
 ### Zip Mover / Traffic Block
 
 These move from their original position to wherever their node is set, marked visually by the zip line, ignoring everything on their way, even Foreground tiles. When activated (by grabbing or landing on top), they always take the same time to reach their node (0.5 seconds/30 frames), regardless of the distance; the farther the node is, the faster it'll go. After it reaches its node, there are 0.5 seconds/30 frames of cooldown before it returns to its original position (over the course of 2 seconds). It will only move again after it has returned to its original position, and after 0.5 seconds/30 frames of cooldown.
@@ -1119,9 +1094,23 @@ These move from their original position to wherever their node is set, marked vi
 
 # Triggers
 
+### Alt Music
+
+Works like the [Music trigger](#Music) but sets the "Alt Music" instead.
+Alt Music is a song that, if present, plays instead of the normal Music. However, the game won't "forget" about the orignal music, and won't restart the original music from the beginning if the Alt Music is turned off.
+
+### Ambience Param
+
+Sets a parameter for the ambience, for dynamic ambience, very much like the [Music Fade trigger](#Music Fade). Very few ambiences have parameters, though.
+The following ambiences have parameters that can be changed using the ambience param trigger:
+`env_amb_03_interior`: the basement parameter [0-1] adds a watery feel. At ~0.9, it’s also oddly panned to the right.
+`env_amb_04_main`: The `shrine` parameter [0-1] makes the ambience (and wind noise) much calmer.
+`env_amb_06_main`: The `postboss` parameter [0-1] turns the sound very ominous.
+`env_amb_09_main`: The `progress` parameter [0-3] corresponds to areas in the level (from fmod: outside, inside, past heartgate, void room).
+
 ### Bird Path
 
-If this trigger is present in a room with a Bird Path entity, that entity won't begin its effect until the player hits this trigger. This only applies to the Bird Path with the lowest entity ID - all others behave as normal. If multiple Bird Path triggers are in the same room, only the first one Madeline touches will have any effects.
+If this trigger is present in a room with a [Bird Path](#bird-path) entity, that entity won't begin its effect until the player hits this trigger. This only applies to the Bird Path with the lowest entity ID - all others behave as normal. If multiple Bird Path triggers are in the same room, only the first one Madeline touches will have any effects.
 
 ### Black Hole Strength
 
@@ -1131,13 +1120,13 @@ This trigger is responsible for the change in backdrop over the course of the Re
 
 Works the same as [Light Fades](#light-fade), but they affect the Bloom instead of the Light.
 
-### Camera Offset
-
-This trigger forces the camera to move a certain amount of space specified, moving it away from the player being in the center. Camera X moves the camera in the X axis and Camera Y in the Y axis. The values can be any number, including decimals or negatives. The ratio of camera movement per value is 1 tile offset per 0.25 value, meaning a value of 1 will move the camera 4 tiles. The camera won't move past a screen's edges. This offset will remain after you exit the trigger until the player dies or transitions.
-
 ### Camera Advance Target
 
 These work exactly the same as a Camera Target, but Lerp Strength and Position Mode can be set for the X- and Y- directions individually.
+
+### Camera Offset
+
+This trigger forces the camera to move a certain amount of space specified, moving it away from the player being in the center. Camera X moves the camera in the X axis and Camera Y in the Y axis. The values can be any number, including decimals or negatives. The ratio of camera movement per value is 1 tile offset per 0.25 value, meaning a value of 1 will move the camera 4 tiles. The camera won't move past a screen's edges. This offset will remain after you exit the trigger until the player dies or transitions.
 
 ### Camera Target
 
@@ -1150,13 +1139,26 @@ Marking only-X or only-Y will make the camera move only in the axes marked. The 
 
 Sets the player's spawn point to the closest [Player](#player-spawn-point) object to the center of the trigger, or the object closest to the node if there is one.
 
+### Checkpoint Blocker
+
+If a room is set to be a checkpoint, the checkpoint won't activate if the player is in this trigger if they enter or respawn in this trigger. Used in Temple A-side for theo's pedestal room.
+
+### Credits
+
+Used in the vanilla credits sequence, and not useful outside of that cutscene. During that cutscene, it's used to issue certain hardcoded commands to the cutscene (e.g. "Wait").
+
 ### Detach Followers
 
-This trigger will detach any [Strawberries](#strawberry) following the player and move them to its node position. Evidence suggests that carrying a [Jellyfish](#jellyfish) into a detach followers trigger will crash the game.
+This trigger will detach any [Strawberries](#strawberry) following the player and move them to its node position, making a gong sound effect in the process. Keys following the player are unaffected. Strawberries sent to the trigger's node become Global, and will stay in the position even if the player dies or leaves/reenters the room. If the "Global" option is disabled, berries will still persist if the player leaves the room, but not if they die. The original strawberry entity will still show up while this is happening, so strawberries can be "duplicated", but they all still count as the same strawberry when collected so the berry counter won't go any higher than it should.
+If the player brings multiple strawberries into a detach follower trigger, then recollects the berries and enters the trigger again, sometimes the berries can wind up in the wrong spot.
 
 ### Event
 
-Used for certain vanilla cutscenes.
+Used to trigger certain vanilla cutscenes. These cutscenes are all hardcoded and cannot be altered, so it's generally inadvisable to use this. Also, many cutscenes expect certain objects to be in the room (e.g., the end_city cutscene requires a [Bonfire](#bonfire--campfire) entity) and will crash the game if that object isn't present.
+
+One event accessible through this entity that is worth mentioning is `ch9_ding_ding_ding`, which is placed at the end of the golden room in vanilla. It simply plays a sound effect and creates confetti out of the first `10-farewell/finalflag00` decal in the room.
+
+Events `ch9_goto_the_future` and `ch9_goto_the_past` can be used as teleport triggers (but require rooms with the very particular names `intro-00-past` or `intro-00-future` in order to function) but modded alternatives should be used for teleportation instead.
 
 ### Golden Berry Collection
 
@@ -1168,7 +1170,7 @@ These triggers do exactly what their name implies: make the light fade. When set
 
 ### Lookout Blockers
 
-Prevents Watchtowers from scrolling past it.
+Prevents Watchtowers from scrolling past it. If the player enters a watchtower while a Lookout Blocker is over the camera, the watchtower will be entirely immobile. If the player approaches the watchtower quickly enough, the camera's catch-up motion may cause this to happen inadvertently.
 
 ### Mini Textbox
 
@@ -1177,6 +1179,10 @@ Causes a small text box with the specified dialog ID to appear at the top of the
 "Mode" will determine the conditions for showing the text box: OnPlayerEnter will trigger if the player touches it, OnLevelStart will trigger immediately upon entering the room, and OnTheoEnter will trigger if a [Theo Crystal](#theo-crystal) touches it. "Only Once" will make the text box only display once per level; otherwise, it can trigger every time the player dies or the room is entered.
 
 ![mini-textbox](https://github.com/EverestAPI/Resources/assets/49392266/18afbcb9-36d2-4f5d-8907-49fd344b437c)
+
+### Moon Glitch Background
+
+Causes all stylegrounds with their Tag set to "moon" to be enabled for a short period of time. If "Glitch" is enabled, this will be accompanied by a visual and audio effect. The particular length of time is determined by the Duration parameters. The Stay parameter causes the relevant stylegrounds to stick around once the effect is over.
 
 ### Music
 
@@ -1206,7 +1212,11 @@ Entering this trigger will cause all [Crumble Wall on Rumble](#crumble-wall-on-r
 
 ### Snowballs / Wind Attack
 
-Entering it will make [Snowballs](#snowball) start appearing at regular intervals.
+Entering this will make [Snowballs](#snowball) start appearing at regular intervals.
+
+### Spawn Facing
+
+Normally, when Madeline respawns, she will always be facing towards the center of the room. When this is undesired, the Spawn Facing trigger can be placed over the Spawn Point in order to override this.
 
 ### Stop Boost
 
@@ -1216,10 +1226,45 @@ These triggers will stop the player from moving upwards after using a final node
 
 These triggers activate whichever [Wind](#wind) pattern they have set when the player enters it.
 
-## Other Triggers:
+### Wind
 
-* Alt Music
-* Ambience Param
-* Checkpoint blocker
-* Complete area
-* Credits
+Activated by triggers (and honestly not an entity, but presented here for completeness), it pushes the player in the opposite direction depending on the strength. There are 4 directions: right, left, up, and down. Horizontal wind is stored separately from vertical wind, so both axes' worth of wind can be active at once (e.g. Strong Left, Up). However, neither Styleground Effect designed to telegraph wind is able to show the effects of diagonal wind.
+
+* **Left:**
+  * Normal: 40 pixels-per-second
+  * Strong: 80 pixels-per-second
+* **Right:**
+  * Normal: 40 pixels-per-second
+  * Strong: 80 pixels-per-second
+  * Crazy: 120 pixels-per-second
+* **Up:**
+  * Normal: 40 pixels-per-second
+  * Space: 60 pixels-per-second
+* **Down:**
+  * Normal: 30 pixels-per-second
+* **OnOff:** always uses 80 pixels-per-second (strong).
+  * Normal: switches every 3 seconds.
+  * Fast: switches every 2 seconds.
+* **Alternating:** always uses 40 pixels-per-second (normal).
+  * Blow wind for 3 seconds with 2-second pauses, switching between left and right after each pause.
+* **LeftGemsOnly:** blows left at 40 pixels-per-second (normal) if the player is holding strawberry seeds
+
+![wind](https://github.com/EverestAPI/Resources/assets/49392266/2423552a-9a1e-46b4-9e2b-e3292d761b4f)
+
+## Everest Triggers
+These triggers are built into Celeste's mod loader - they don't require any "helper mods" to work, but aren't technically vanilla.
+
+* Activate Dream Blocks - allows activation of Dream Blocks without the Dream Mirror entity
+* Ambience Volume - changes the ambience volume
+* Ambience - changes the ambience
+* Change Inventory - changes the Inventory metadata option
+* Complete area - automatically clears the level
+* Core Mode - change core mode without a switch
+* Crystal Shatter - break all spinners in the room
+* Custom Bird Tutorial - use with the Custom Bird Tutorial entity
+* Custom Height Display - shows the "x meters" textbox from summit, with custom text
+* Dialog Cutscene - plays a dialog-only cutscene using a dialog key of your choice
+* Flag - sets a Flag
+* Lava Blocker - prevents Rising Lava or Sandwich Lava from moving
+* Music Layer - sets a music layer on or off
+* Smooth Camera Offset - a version of the camera offset with a different smoothing curve
