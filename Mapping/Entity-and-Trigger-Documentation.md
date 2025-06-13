@@ -46,7 +46,7 @@
   * Cutscene Node
   * [Dash Block](#dash-block)
   * [Dash Switch](#dash-switch)
-  * Door
+  * [Door & Trapdoor](#door--trapdoor)
   * [Dream Block](#dream-block--space-jam)
   * Dream Mirror
   * [Dust Bunny](#crystal-spinner--dust-bunny)
@@ -83,7 +83,7 @@
   * Kevin's PC
   * [Key](#key)
   * [Killbox](#Killbox)
-  * Lamp
+  * [Lamp](#lamp)
   * Lightbeam
   * [Lightning](#lightning)
   * [Lightning Breaker Box](#lightning-breaker-box)
@@ -95,7 +95,7 @@
   * [Moving or Spinning Dust Bunny](#moving-or-spinning-blade-dust-bunny-and-star)
   * [Moving or Spinning Star](#moving-or-spinning-blade-dust-bunny-and-star)
   * [Moving Platform](#moving-platform)
-  * Nega Block
+  * [Nega Block](#nega-block)
   * [Oshiro Boss](#oshiro-boss)
   * Oshiro Door
   * Payphone
@@ -107,8 +107,8 @@
   * Power Source Number
   * [Pufferfish](#pufferfish)
   * [Refill](#refill)
-  * Reflection Heart Statue
-  * Resort Lantern
+  * [Reflection Heart Statue](#reflection-heart-statue)
+  * [Resort Lantern](#resort-lantern)
   * Resort Mirror
   * Resort Roof Ending
   * Ridge Gate
@@ -119,7 +119,7 @@
   * [Sandwich Lava](#sandwich-lava--ice)
   * [Seeker](#seeker)
   * [Seeker Barrier](#seeker-barrier)
-  * Slider
+  * [Slider](#slider)
   * Sound Source
   * [Sinking Platform](#sinking-platform)
   * [Snowball](#snowball)
@@ -145,7 +145,6 @@
   * Theo Crystal Pedestal
   * [Touch Switch](#touch-switch)
   * [Track Spinner](#moving-or-spinning-blade-dust-bunny-and-star)
-  * Trapdoor
   * [Trigger Dust](#trigger-spikes--dust)
   * [Trigger Spikes](#trigger-spikes--dust)
   * [Wall Booster](#wall-booster--ice-wall)
@@ -177,7 +176,6 @@
   * [Stop Boost](#stop-boost)
   * [Wind Attack](#snowballs--wind-attack)
   * [Wind Pattern](#wind-pattern)
-  * [Other Triggers:](#other-triggers)
 
 </details>
 <details>
@@ -228,15 +226,15 @@
     * Crystal Heart (Fake)
     * [Glass Block](#glass-block)
     * [Golden Block](#golden-block)
-    * Nega Block
-    * Slider
+    * [Nega Block](#nega-block)
+    * [Slider](#slider)
 * Prologue
   * [Bridge](#bridge)
   * [Intro Crusher](#intro-crusher)
   * Decorative & Cutscenes
     * Hahaha
     * [Intro Car](#intro-car)
-    * Lamp
+    * [Lamp](#lamp)
 * Forsaken City
   * [Zip Mover / Traffic Block](#zip-mover--traffic-block)
   * Decorative & Cutscenes
@@ -268,11 +266,11 @@
   * [Trigger Spikes](#trigger-spikes--dust)
   * [Lock Block](#lock-block)
   * Decorative & Cutscenes
-    * Door / Trapdoor
+    * [Door & Trapdoor](#door--trapdoor)
     * Clothesline
     * Cobweb
     * Pico Console
-    * Resort Lantern
+    * [Resort Lantern](#resort-lantern)
     * Resort Mirror
     * Resort Roof Ending
 * Golden Ridge
@@ -317,7 +315,7 @@
   * Decorative & Cutscenes
     * [Big Waterfall (Foreground / Background)](#Big-Waterfall)
     * Plateau
-    * Reflection Heart Statue
+    * [Reflection Heart Statue](#reflection-heart-statue)
     * Star Climb Controller
 * Summit
   * [Badeline Boost](#badeline-boost)
@@ -447,7 +445,7 @@ Badeline Chasers follow Madeline's movements precisely, with a delay of 1.55 sec
 
 These are big decoration elements, that unlike their smaller variants can be scaled horizontally. Also unlike normal waterfalls, these entities are not on the gameplay plane, appearing in either the far background (random parallax -0.7 to -0.9) or foreground (random parallax 0.1 to 0.3). 
 
-![image](https://github.com/user-attachments/assets/293ae2a5-aafc-4060-b68a-a950993c9378)
+![Big Waterfall](https://github.com/user-attachments/assets/293ae2a5-aafc-4060-b68a-a950993c9378)
 
 ### Bird Path
 
@@ -481,13 +479,13 @@ Boosters contain a parameter "Ch.9 Hub Booster". The parameter is used in one va
 
 This is the prologue bridge. Its length can be set, and it comes with two red "markers" that are used to mark the location of one pre-existing hole in the bridge. Other behavior (e.g. where the player should be relative to its leftmost point such that it starts crumbling, and the section at the end that falls away early) is hardcoded. The speed the bridge crumbles at is relative to the player's own speed.
 
-![image](https://github.com/user-attachments/assets/40044ce8-c902-4b11-8b99-6e02c3ebc535)
+![Bridge](https://github.com/user-attachments/assets/40044ce8-c902-4b11-8b99-6e02c3ebc535)
 
 ### Bridge (Fixed)
 
 A decorative, patched-up version of the prologue bridge that does not crumble. Its sprite is drawn in sections, but the hitbox only extends as far as the length of the entity (so double check that they match up!)
 
-![image](https://github.com/user-attachments/assets/35fa9c50-8b6e-4f74-910a-e49e27288bbf)
+![Fixed Bridge](https://github.com/user-attachments/assets/35fa9c50-8b6e-4f74-910a-e49e27288bbf)
 
 ### Bounce Block / Core Block
 
@@ -644,6 +642,16 @@ Dash Switches have a sprite parameter, which is visual-only and can be modified 
 
 ![dash-switch](https://github.com/EverestAPI/Resources/assets/49392266/41bb805a-5d30-471d-a1de-e23c03cdd31c)
 
+### Door & Trapdoor
+
+Doors are a decorative entity that opens when Madeline comes near, and closes as she leaves. Doors can be blocked from opening by placing a solid object in their path, and will be pushed by moving objects (enabling them to be attached to [Floaty Space Blocks](#floaty-space-block)). There are two varieties, Wood and Metal.
+
+Trapdoors are a variation of doors that are rotated 90 degrees, and flap downwards as Madeline passes through. Trapdoors do not get pushed, and do not have a Metal version.
+
+![Door](https://github.com/user-attachments/assets/73c884de-7edc-4bb4-96b4-71760c46c404)
+![Trapdoor](https://github.com/user-attachments/assets/397f3749-ffa3-4035-9647-431818f82d20)
+
+
 ### Dream Block / Space Jam
 
 These are the Blocks that appear all throughout Old Site/Summit 1000M. Although their outlines appear to be moving and flowing, their hitboxes are always the same. They are solid, so the player can climb on and walk on them. When the player dashes into one, they go through in whichever direction they entered until they come out through the other side. The player can go through Foreground tiles in this state, but if they collide with a hitbox that kills, they will still die. In addition, if the player emerges from the dream block into something solid, they will be "crushed" and die (unless it's another dream block, in which case they will keep going).
@@ -782,7 +790,9 @@ Just what they sound like: they block the player, as they are solid, but they ar
 
 Below, a Lönn preview shows an invisible barrier blocking the player's ability to backtrack in vanilla's Mirror Temple A-Side. Note that the barrier is placed in, and loaded in, the room to the right; however it is placed "out of bounds", inside the space that the left room fills. This way, the player can't collide with it while the left room is loaded, but they don't get stuck inside it when they enter the right room.
 
-![image](https://github.com/user-attachments/assets/7d23b8b1-f9b3-41c7-a445-b5c1540b6bf9)
+For some reason, if an invisible barrier is placed so that a player can stand on it, it uses the deadgrass tileset footstep sounds.
+
+![Invisible Barrier, seen in Lönn ](https://github.com/user-attachments/assets/7d23b8b1-f9b3-41c7-a445-b5c1540b6bf9)
 
 Because Madeline is unable to grab, climb or jump from Invisible Barriers, they can also be placed inside solid blocks (their hitboxes may be perfectly overlapping, and this effect will still work) to make visible blocks with this property. *However*, it is recommended to instead use the Extended Variants mod for a much more elegant way to accomplish this throughout an entire level; otherwise, care should be taken to ensure an obvious, consistent difference between grabbable and ungrabbable walls.
 
@@ -824,8 +834,13 @@ The name "Killbox" is a misnomer. Killboxes are not, as they might appear, recta
 There are a few differences between a Killbox's death barrier and the one found at the bottom of rooms. Killboxes only affect the player; certain entities that normally can't go below a room (like [Kevins](#kevin--crush-block) or [Seekers](#seeker)) ignore the effects of the barrier. Additionally, Madeline can go well beneath the bottom of a room before dying, but can't even step a pixel below a Killbox barrier.
 
 Below, a killbox is seen in the level editor Lönn, blocking the player from falling a long distance to a lower section of the level were they to fail.
-![image](https://github.com/user-attachments/assets/f3d8317d-330c-44da-8337-5573f469c33b)
+![Killbox, seen in Lönn](https://github.com/user-attachments/assets/f3d8317d-330c-44da-8337-5573f469c33b)
 
+### Lamp
+
+Lamps are decorative lampposts. If a Lamp's Broken parameter is set, it'll appear overgrown and won't emit light; otherwise, it'll appear clean and will emit light.
+
+![Lamp](https://github.com/user-attachments/assets/a40c175f-7093-4da7-9d3d-837b10a8c0a5)
 
 ### Lightning
 
@@ -884,6 +899,12 @@ These platforms move back and forth between its original position and its node, 
 
 ![moving-platform](https://github.com/EverestAPI/Resources/assets/49392266/4662d43a-6c71-488a-bd7d-840fa19f1950)
 
+### Nega Block
+
+Nega Blocks are an unused solid entity. They have no appearance beyond a simple red rectangle. Madeline cannot replenish her dashes if standing on a Nega Block, much like in Core. Madeline is still able to regain her dash through other methods (even other solid objects, if they happen to overlap) though.
+
+![Nega Block](https://github.com/user-attachments/assets/e81e2392-d264-4563-ba2e-f78293d92dac)
+
 ### Oshiro Boss
 
 Oshiro spawns on the left side of the screen and follows the player across the vertical axis. After a set period of time, he will lock and charge forwards. During this time, he has a lethal hitbox, but the player can jump on his head, which will immediately neutralize him, and will give a dash back. After he goes offscreen, either after a charge or a jump on top, he will reappear. He can be activated with this entity or the relevant trigger.
@@ -917,6 +938,18 @@ These crystals refill the player's dash and stamina. If you run out of stamina w
 
 ![refill](https://github.com/EverestAPI/Resources/assets/49392266/98261548-90e6-4989-9006-986281adb085)
 ![double-refill](https://github.com/EverestAPI/Resources/assets/49392266/9a050339-c8ac-4b54-b933-e60938a53b44)
+
+### Reflection Heart Statue
+
+This entity is responsible for the entire Reflection Heart puzzle. Its torches, statue, and row of gems can be moved around, but the codes cannot be changed from their defaults (the dash direction sequence U, L, DR, UR, L, UL, and its 3 mirror images). Each correct code lights a torch, and when all are lit the heart will spawn just above the statue.
+
+![Reflection Heart Statue](https://github.com/user-attachments/assets/849e2b42-cdbd-4d90-8df5-01bd36be270f)
+
+### Resort Lantern
+
+A decorative lighting entity. Each resort lantern will attempt to connect its pole to a tile to its right, otherwise the pole will always be to the left. The light from these entities subtly pulses in intensity over time.
+
+![Resort Lantern](https://github.com/user-attachments/assets/b1d32014-a3d4-46ad-9817-6690d9fedcd1)
 
 ### Rising Lava / Ice
 
@@ -953,6 +986,19 @@ These translucent barriers have a fluid outline, but their hitboxes are even. If
 > Even though it doesn't look it, Seeker Barriers count as a solid object that things like Spikes or Springs can attach to, which can create some very confusing behavior. If a spike is ever errantly attached to a seeker barrier, fix this by selecting, cutting and pasting the seeker barrier into the same spot (this makes the seeker barrier a lower "priority" for being attached to).
 
 ![seeker-barrier](https://github.com/EverestAPI/Resources/assets/49392266/f436145e-d9f6-479d-91f7-6bdf0fdc0b5e)
+
+### Slider
+
+Sliders, an unused hazard type, are easily the most volatile vanilla entity; they will almost certainly trigger Everest's crash handler (if not outright hardlocking the game) if their behavior is not understood.
+
+Sliders take the shape of a large red circle, with a hazardous hitbox only slightly smaller. They stick to the edges of solid objects, attempting to trace a path around their outside perimeter (sticking to floors, walls, and ceilings as needed). Jump Throughs and related semisolid objects are not considered to be solid for Sliders' purposes. If a slider's path takes it off the edge of the screen, it won't deload and will instead continue on its path around as much of the level's Foreground Tiles (which are globally loaded) as it needs to get back to its starting position. Sliders still deload when Madeline exits the room, like normal, though. The hitbox of a slider is large enough that if it's sticking to a block one tile wide or tall, it's able to kill you if you're standing or grabbing the opposite side. 
+
+Sliders come with two parameters. "Clockwise" controls the movement direction of the slider. The more important parameter is the Face parameter, which determines which surface the slider should attach to when the room loads. 
+
+In a few specific scenarios, sliders will try to move downward (relatively, in a direction based on which side of a block they're currently sticking to) until they reach a viable surface. In each of these cases, if no such surface is found, the game will crash. The first of these scenarios is as soon as the room is loaded. The second is when whatever block the Slider is attached to is no longer solid (e.g., a [Cassette Block](#cassette-block) swapping or a [Crumble Block](#crumble-block) breaking). Since sliders do not properly attach to moving blocks, this also happens if any moving object is moving too fast for the slider to catch up.
+The best way to avoid these scenarios is to place any Sliders on solid ground that does not move or change, and make sure to double check the Face parameter before loading the level in Celeste. If any moving objects have a chance to interact with Sliders, the entire system can be made crash-proof by encasing it in Foreground Tiles such that there's no way for a slider to ever "fall" without anywhere to "land". In this case, though, the "falling" effects mean that Sliders will still appear to teleport in some cases.
+
+![3 Sliders](https://github.com/user-attachments/assets/a5f7bbd9-5e3a-4437-ac2e-91afd48967e2)
 
 ### Sinking Platform
 
