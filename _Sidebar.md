@@ -72,7 +72,7 @@
 [**Logging**](Logging)  
 [**Cross-Mod Functionality**](Cross-Mod-Functionality)  
 [**Recommended Practices**](Recommended-Practices-and-Pitfalls)  
-[**Core Migration Guide**](Code-Mod-Core-Migration-Guide)
+[**Mod Updating Guide**](Mod-Updating-Guide)
 
 ## Code Additions
 [**Custom Entities, Triggers and Stylegrounds**](Custom-Entities,-Triggers-and-Stylegrounds)  
