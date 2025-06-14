@@ -30,6 +30,9 @@ Go to the [Code Mod Core Migration Guide](./Code-Mod-Core-Migration-Guide) for a
 Core Mods are mods which target some Core Everest version. However, this may still not be enough to build with the latest .NET Core Everest versions. A version mismatch is signified by a build error similar to the following: `Error CS1705 : Assembly 'Celeste' with identity 'Celeste, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' uses 'System.Runtime, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' which has a higher version than referenced assembly 'System.Runtime' with identity 'System.Runtime, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'`
 
 ## Upgrading a Core Mod
+> [!WARNING]
+> Changing the target framework version without adjusting the Everest dependency in the everest.yaml will cause crashes on older Everest versions.
+
 1. Make sure you have the current stable version of Everest installed. Using a newer .NET version will make your mod incompatible with Everest versions using an older .NET version, so if you accidentally build against a development version that uses a newer .NET version, your mod will not work on stable Everest.
 2. Change the Everest dependency in your everest.yaml file to the current stable version. Otherwise, your mod will crash older Everest versions instead of telling players to update.
 3. Change the `TargetFramework` value in the .csproj file to the one currently used by Everest. The latest Everest version uses .NET 8, which corresponds to `net8.0`. Using any other version will fail to build the mod.
