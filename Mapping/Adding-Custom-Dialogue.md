@@ -204,9 +204,9 @@ You can achieve this with the "Custom Font" option.
 1. Go to [the Font Generator page :link:](https://maddie480.ovh/celeste/font-generator) and fill it out with:
   - **Font:** Custom Font
   - **Font name:** `renogare64`
-  - **Font file:** Noto Sans Medium (todo add link) (this is the font used by vanilla for Russian, Chinese, etc.)
+  - **Font file:** [Noto Sans Medium :link:](http://maddie480.ovh/fonts/NotoSans-Medium.ttf) (this is the font used by vanilla for Russian, Chinese, etc.)
   - **Dialog file:** Provide a `.txt` file containing all the characters you want to add (and only those)
 2. Download the resulting zip and extract it to your mod's folder, in `Dialog/Fonts`
 3. Open `renogare64.fnt` in a text editor, and replace `Noto Sans Medium` with `Renogare`:
 
-    ![Capture d’écran du 2025-06-15 12-03-12](https://github.com/user-attachments/assets/0ebd0042-0a46-442a-9249-4324f0cfbf0c)
+    ![Text to replace highlighted in screenshot](https://github.com/user-attachments/assets/0ebd0042-0a46-442a-9249-4324f0cfbf0c)
