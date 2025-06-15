@@ -194,3 +194,18 @@ When the game starts up, you should see something similar to this in the console
 ```
 
 For a working language mod with a custom font, check [this example mod :link:](https://maddie480.ovh/celeste/dl?id=CelesteInComicSans&mirror=1). It gives you Celeste in Comic Sans. Yeah, I know.
+
+# Adding characters to the English font with the Font Generator website
+
+Adding characters to the English font is possible with [the Font Generator :link:](https://maddie480.ovh/celeste/font-generator), but it takes a few tricks, because the vanilla English font (Renogare) doesn't have many characters that aren't in the vanilla font already... so the website will often tell you "All characters are missing from the font".
+
+You can achieve this with the "Custom Font" option. 
+1. Go to [the Font Generator page :link:](https://maddie480.ovh/celeste/font-generator) and fill it out with:
+  - **Font:** Custom Font
+  - **Font name:** `renogare64`
+  - **Font file:** Noto Sans Medium (todo add link)
+  - **Dialog file:** Provide a `.txt` file containing all the characters you want to add (and only those)
+2. Download the resulting zip and extract it to your mod's folder, in `Dialog/Fonts`
+3. Open `renogare64.fnt` in a text editor, and replace `Noto Sans Medium` with `Renogare`:
+
+    ![Capture d’écran du 2025-06-15 12-03-12](https://github.com/user-attachments/assets/0ebd0042-0a46-442a-9249-4324f0cfbf0c)
