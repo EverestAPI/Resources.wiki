@@ -1,10 +1,13 @@
 To add custom lines of Dialogue, it is important to follow the correct [Mod Structure](Mod-Structure#mod-structure).
 It is also important to restart your game whenever you add or move your dialogue file (though editing its contents should apply immediately).
 
-**Note:**  
-If you're using Notepad++, you can import a custom user defined language for Celeste Dialog .txt files.  
-Thanks to iSkLz on the Celeste Discord server for creating and publishing this file!  
+> [!Note]
+>
+> If you're using Notepad++, you can [import a custom user defined language :link:](https://npp-user-manual.org/docs/user-defined-language-system/#import-a-udl) for Celeste Dialog .txt files.  
+> Thanks to iSkLz on the Celeste Discord server for creating and publishing this file!  
 [Celeste_Dialogs.xml :link:](https://maddie480.ovh/resources/celeste_dialogs.xml)
+>
+> If you're using Visual Studio Code, you can install [Celeste Dialog Highlighter :link:](https://marketplace.visualstudio.com/items?itemName=catapillie.celeste-dialog-highlighter) extension to enable syntax highlighting for Celeste Dialog .txt files.
 
 # Table of Contents
 
