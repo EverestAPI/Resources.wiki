@@ -18,6 +18,7 @@ Thanks to iSkLz on the Celeste Discord server for creating and publishing this f
 *    [Fancy Text](#fancy-text)
 *    [Custom Emotes](#custom-emotes)
 *    [Custom Font Loading](#custom-font-loading)
+*    [Adding characters to the English font with the Font Generator website](#adding-characters-to-the-english-font-with-the-font-generator-website)
 
 
 </details>
