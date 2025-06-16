@@ -23,7 +23,7 @@ You can determine whether a mod is Legacy or Core by opening it's `.csproj` file
 Legacy Mods (also known as "non-Core Mods") are mods that do *not* target a Core Everest version, consequently those use .NET Framework with Legacy Everest versions. Legacy Everest was discontinued and the last stable version was [Everest 4449 :link:](https://github.com/EverestAPI/Everest/releases/tag/stable-1.4449.0).
 
 ## Upgrading a Legacy Mod
-Go to the [Code Mod Core Migration Guide](./Code-Mod-Core-Migration-Guide) for a guide on how to upgrade.
+Go to the [Code Mod Core Migration Guide](Code-Mod-Core-Migration-Guide) for a guide on how to upgrade.
 
 
 # Core Mods
