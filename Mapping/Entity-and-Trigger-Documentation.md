@@ -9,7 +9,7 @@
   * [Badeline Boss](#badeline-boss)
   * [Badeline Chaser](#badeline-chaser)
   * [Big Waterfall (Foreground / Background)](#Big-Waterfall)
-  * Binoculars
+  * [Binoculars](#watchtower--binoculars)
   * Bird NPC
   * [Bonfire](#bonfire--campfire)
   * [Booster (Green / Red)](#booster-green--red)
@@ -150,8 +150,8 @@
   * [Wall Booster](#wall-booster--ice-wall)
   * [Water](#water)
   * Waterfall
-  * Watchtower
-  * White Block
+  * [Watchtower](#watchtower--binoculars)
+  * [White Block](#white-block)
   * [Wind](#wind)
   * Wire
   * [Zip Mover](#zip-mover--traffic-block)
@@ -205,7 +205,7 @@
     * [Switch Gate](#switch-gate)
     * [Touch Switch](#touch-switch)
     * [Water](#water)
-    * Watchtower / Binoculars
+    * [Watchtower / Binoculars](#watchtower--binoculars)
   * Decorative & Cutscenes
     * Cutscene Node
     * Flutterbird
@@ -279,7 +279,7 @@
   * [Move Block](#move-block)
   * Ridge Gate
   * [Snowball](#snowball)
-  * White Block
+  * [White Block](#white-block)
   * [Wind](#wind)
   * Decorative & Cutscenes
     * Cliffside big flag
@@ -1125,6 +1125,18 @@ When the Core mode is set to Cold, or the entity has "Not Core Mode" set, it wil
 
 ![wall-booster](https://github.com/EverestAPI/Resources/assets/49392266/c08cc76b-1b28-4810-b28b-a5623001b5d0)
 ![ice-wall](https://github.com/EverestAPI/Resources/assets/49392266/f1fec4b2-3e95-40dc-a3ef-1c0a5509bb07)
+
+### Watchtower / Binoculars
+
+A grey pair of binoculars that madeline can interact with to remotely view the entirety of the room by controlling the camera's position. Normally, the player can move the camera in any direction, only stopped by the boundary of the room (and [Lookout Blockers](#lookout-blocker)). If the Watchtower's "only Y" parameter is enabled, the camera cannot pan horizontally, no matter the room's shape. If a Watchtower is given nodes, then the camera will be controlled in an entirely different way: the camera is locked to a path determined by the nodes of the camera, visiting each in turn. If the Summit parameter is enabled, then a noded Watchtower will zoom into its last node once reached, as seen in the final Watchtower for the last 5 flags of Summit A-Side. If the Summit parameter is enabled for a non-noded Watchtower, the game will crash once the player leaves the Watchtower.
+
+The player can be forced out of the watchtower interaction early if they fall, or are pushed off; If the player then contacts something that grants them movement (ie a [Srping](#spring)), this can result in a glitchy player state. Watchtowers' use to control the camera can also be used to temporarily unload [Spinners](#crystal-spinner--dust-bunny) or related hazards. Noded watchtowers are not subject to respect the room boundary, and can show outside the room if a node is placed too close to the edge.
+
+![Watchtower](https://github.com/user-attachments/assets/0842f0fa-69c7-4894-8311-8a62214b0c59)
+
+### White Block
+
+The core component of Golden Ridge A-side's crystal heart puzzle. If madeline is crouching on this platform for 3 continuous seconds, she will fall through it. As this happens, all the Background Tiles in the current room will become solid, with the condition that they will stop being solid once the room is reloaded, or there are no more [Crystal Heart](#crystal-heart) entities in the room. if there were no crystal hearts to start with, the BGtiles will be solid for just one frame
 
 ### Water
 
