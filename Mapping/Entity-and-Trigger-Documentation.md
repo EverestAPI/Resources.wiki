@@ -31,7 +31,7 @@
   * [Clutter Cabinet](#clutter-block-cabinet-door-and-switch)
   * [Clutter Door](#clutter-block-cabinet-door-and-switch)
   * [Clutter Switch](#clutter-block-cabinet-door-and-switch)
-  * Cobweb
+  * [Cobweb](#cobweb)
   * [Condition Block](#condition-block)
   * [Core Block](#bounce-block--core-block)
   * [Core Mode Toggle](#core-mode-toggle)
@@ -40,8 +40,8 @@
   * [Crumble Wall On Rumble](#crumble-wall-on-rumble)
   * [Crush Block](#kevin--crush-block)
   * [Crystal Heart](#crystal-heart)
-  * Crystal Heart (Dream)
-  * Crystal Heart (Fake)
+  * [Crystal Heart (Dream)](#crystal-heart-dream)
+  * [Crystal Heart (Fake)](#crystal-heart-fake)
   * [Crystal Spinner](#crystal-spinner--dust-bunny)
   * Cutscene Node
   * [Dash Block](#dash-block)
@@ -149,11 +149,11 @@
   * [Trigger Spikes](#trigger-spikes--dust)
   * [Wall Booster](#wall-booster--ice-wall)
   * [Water](#water)
-  * Waterfall
+  * [Waterfall](#waterfall)
   * [Watchtower](#watchtower--binoculars)
   * [White Block](#white-block)
   * [Wind](#wind)
-  * Wire
+  * [Wire](#wire)
   * [Zip Mover](#zip-mover--traffic-block)
 * [Triggers](#triggers)
   * [Bloom Fade](#bloom-fade)
@@ -212,8 +212,8 @@
     * Lightbeam
     * Tentacles
     * Sound Source
-    * Waterfall
-    * Wire
+    * [Waterfall](#waterfall)
+    * [Wire](#wire)
   * Tile Entities
     * [Condition Block](#condition-block)
     * [Dash Block](#dash-block)
@@ -222,8 +222,8 @@
     * [Fake Wall](#fake-wall)
     * [Falling Block](#falling-block)
   * Unused
-    * Crystal Heart (Dream)
-    * Crystal Heart (Fake)
+    * [Crystal Heart (Dream)](#crystal-heart-dream)
+    * [Crystal Heart (Fake)](#crystal-heart-fake)
     * [Glass Block](#glass-block)
     * [Golden Block](#golden-block)
     * [Nega Block](#nega-block)
@@ -268,7 +268,7 @@
   * Decorative & Cutscenes
     * [Door & Trapdoor](#door--trapdoor)
     * Clothesline
-    * Cobweb
+    * [Cobweb](#cobweb)
     * Pico Console
     * [Resort Lantern](#resort-lantern)
     * Resort Mirror
@@ -317,6 +317,7 @@
     * Plateau
     * [Reflection Heart Statue](#reflection-heart-statue)
     * Star Climb Controller
+    * Tentacles
 * Summit
   * [Badeline Boost](#badeline-boost)
   * [Summit Background Manager](#summit-background-manager)
@@ -531,7 +532,10 @@ These invisible rectangular zones make it so once a chaser enters through it, it
 
 ### Clothesline and Cliffside Flags
 
-These are decorative wire-like entities that include several rectangular cloths attached to the wire. The two are nearly identical besides the color of the cloths, and Clotheslines have generally larger cloths.
+These are decorative [Wire](#wire)-like entities that include several rectangular cloths attached to the wire. The two are nearly identical besides the color of the cloths, and Clotheslines have generally larger cloths. Unlike wires, neither of these entities are affected by [Wind](#wind).
+
+![clothesline](https://github.com/user-attachments/assets/517e8919-2110-40f5-b9ef-addd6760f36a)
+![cliffside-flags](https://github.com/user-attachments/assets/084b3d10-612b-4cc5-9221-0c63410b1d47)
 
 ### Cloud and Fragile Cloud
 
@@ -562,6 +566,12 @@ Clutter Doors block the player off a path once a specific Clutter Switch has bee
 ![clutter-cabinet](https://github.com/EverestAPI/Resources/assets/49392266/b9a5b1d5-d4d8-4710-afb0-1faf3ee98d02)
 ![clutter-door](https://github.com/EverestAPI/Resources/assets/49392266/913c7b8b-f488-4866-bf91-ec6087a41548)
 ![clutter-switch](https://github.com/EverestAPI/Resources/assets/49392266/8a0ae79f-7dcc-4d3a-917a-13ce1abf0905)
+
+### Cobweb
+
+Cobwebs are a variation of [Wires](#wire) which may have arbitrarily many nodes. Two ends of the cobweb entity act as the "main" strand, which appears like a normal Wire. All the other nodes correspond to extra strands, attached to the main strand at various points, stretching towards the node. Like Wires, Cobwebs may be recolored, though the side strands will always be slightly darker than the main one. If any node of a Cobweb is not touching a solid object when its room is loaded, its entire side strand will not appear at all; if the node corresponds to the main strand, the entire entity will not appear. This is used in the vanilla game to create the effect of a space becoming more clean as [Clutter](#clutter-block-cabinet-door-and-switch) is removed. Unlike Wires, no part of a Cobweb is affected by [Wind](#wind). 
+
+![cobweb](https://github.com/user-attachments/assets/0ca7d9c6-21d9-4254-8840-e0e8bfa2ca3d)
 
 ### Condition Block
 
@@ -604,6 +614,16 @@ In the metadata menu, there is an option to make the collection of a Crystal Hea
 If Fake is ticked, the Crystal Heart will appear gray and will start the associated scene from Chapter 9 when collected. Shortly into the scene, the dialog ID specified by the Fake Heart Dialog parameter will play, and after that finishes, the heart graphic will shatter, and the dialog ID specified by the Keep Going Dialog parameter will play.
 
 ![crystal-heart](https://github.com/EverestAPI/Resources/assets/49392266/d8336ed1-677b-47cb-97b2-7fd0c17e4f24)
+
+### Crystal Heart (Dream)
+
+A decorative entity which takes the form of an incorporeal, ghostly (as if underwater) crystal heart. The heart will always be blue, and cannot be interacted with in any way.
+
+![dream-crystal-heart](https://github.com/user-attachments/assets/1887a332-55db-4395-81d5-eda9b41ad19d)
+
+### Crystal Heart (Fake)
+
+Not to be confused with the fake [Crystal Heart](#crystal-heart) seen in Farewell, this is an entity that looks, and behaves, identical to an average Crystal Heart. The only difference is when the player "collects" this Heart. Instead of playing a cutscene or awarding a collectible, the Heart will simply disappear, refilling the player's dash. It will then reappear after 3 seconds. Fake Hearts have an option for whether to copy the appearance of the A-, B-, or C-side Crystal Hearts, or a random one of the three per-Heart; the Fake Heart will take on this chosen color regardless of if the player has collected the level's real Heart.
 
 ### Crystal Spinner / Dust Bunny
 
@@ -1128,7 +1148,7 @@ When the Core mode is set to Cold, or the entity has "Not Core Mode" set, it wil
 
 ### Watchtower / Binoculars
 
-A grey pair of binoculars that madeline can interact with to remotely view the entirety of the room by controlling the camera's position. Normally, the player can move the camera in any direction, only stopped by the boundary of the room (and [Lookout Blockers](#lookout-blocker)). If the Watchtower's "only Y" parameter is enabled, the camera cannot pan horizontally, no matter the room's shape. If a Watchtower is given nodes, then the camera will be controlled in an entirely different way: the camera is locked to a path determined by the nodes of the camera, visiting each in turn. If the Summit parameter is enabled, then a noded Watchtower will zoom into its last node once reached, as seen in the final Watchtower for the last 5 flags of Summit A-Side. If the Summit parameter is enabled for a non-noded Watchtower, the game will crash once the player leaves the Watchtower.
+A grey pair of binoculars that madeline can interact with to remotely view the entirety of the room by controlling the camera's position. Normally, the player can move the camera in any direction, only stopped by the boundary of the room (and [Lookout Blockers](#lookout-blockers)). If the Watchtower's "only Y" parameter is enabled, the camera cannot pan horizontally, no matter the room's shape. If a Watchtower is given nodes, then the camera will be controlled in an entirely different way: the camera is locked to a path determined by the nodes of the camera, visiting each in turn. If the Summit parameter is enabled, then a noded Watchtower will zoom into its last node once reached, as seen in the final Watchtower for the last 5 flags of Summit A-Side. If the Summit parameter is enabled for a non-noded Watchtower, the game will crash once the player leaves the Watchtower.
 
 The player can be forced out of the watchtower interaction early if they fall, or are pushed off; If the player then contacts something that grants them movement (ie a [Srping](#spring)), this can result in a glitchy player state. Watchtowers' use to control the camera can also be used to temporarily unload [Spinners](#crystal-spinner--dust-bunny) or related hazards. Noded watchtowers are not subject to respect the room boundary, and can show outside the room if a node is placed too close to the edge.
 
@@ -1143,6 +1163,21 @@ The core component of Golden Ridge A-side's crystal heart puzzle. If madeline is
 Though its outline is dynamic, it has an even hitbox. While swimming, the player will ignore all gravity and any other kind of acceleration, with all directional inputs having the same speed. If you dash while swimming, you'll immediately refill, even if you dash and exit the water, unless the water is one tile deep. There is no air gauge, so you can stay underwater indefinitely. It ignores gravity, so any water placed in the air will stay there. They can have a bottom surface with the "Has Bottom" option, but not sides.
 
 ![water](https://github.com/EverestAPI/Resources/assets/49392266/18d347c2-6c3a-4832-b423-89295dffb7ba)
+
+### Waterfall
+
+These decorative, thin waterfalls will extend from the Y-position where they were placed, downwards, until hitting a solid object or [Water](#water). This effect is determined when the room loads, and won't change, even if a solid block moves out from underneath the Waterfall's bottom. Waterfalls may be placed up to 1 tile inside a ceiling without triggering this collision check.
+
+> [!NOTE]
+> If the "Heatwave" stylegorund effect is present in the current level, regardless of Core Mode, waterfalls will appear to move upwards, in a different shape. In practice, this is an incredibly subtle change, but may be confusing if one isn't aware of the cause.
+
+![waterfall](https://github.com/user-attachments/assets/ded2d3b1-e0e0-4e6c-99d4-21dedf53d915)
+
+### Wire
+
+Wires are decorative entities, thin arced lines that connect two points and which naturally sway around a little bit. They can be recolored. Wires theoretically react to [Wind](#wind) when it is present, swaying more intensely -- however, due to an oversight, the swaying is increased to unreasonably high levels, so vanilla Wire entities should be avoided in places where Wind could be present.
+
+![wire](https://github.com/user-attachments/assets/2c5860ce-10bf-4821-87a7-4f61941bf2a5)
 
 ### Zip Mover / Traffic Block
 
@@ -1286,7 +1321,11 @@ These triggers activate whichever [Wind](#wind) pattern they have set when the p
 
 ### Wind
 
-Activated by triggers (and honestly not an entity, but presented here for completeness), it pushes the player in the opposite direction depending on the strength. There are 4 directions: right, left, up, and down. Horizontal wind is stored separately from vertical wind, so both axes' worth of wind can be active at once (e.g. Strong Left, Up). However, neither Styleground Effect designed to telegraph wind is able to show the effects of diagonal wind.
+Activated by triggers (and honestly not an entity, but presented here for completeness), it pushes the player in the opposite direction depending on the strength. There are 4 directions: right, left, up, and down. Horizontal wind is stored separately from vertical wind, so both axes' worth of wind can be active at once (e.g. Strong Left, Up). However, neither the "Windsnow" nor "Stardust" Styleground Effects are able to show the effects of diagonal wind.
+
+> [!NOTE]
+> Wind has no visual, or auditory, effect on its own. A "Windsnow" or "Stardust" Styleground Effect is heavily recommended to telegraph the presence of Wind to the player. In addition, the level's Ambience should be set to "env_04_main" or "env_10_voidspiral" otherwise the wind will not make noise.
+> The "Blackhole" Styleground Effect is also effected by wind, but generally should not be the only styleground effect used to telegraph wind.
 
 * **Left:**
   * Normal: 40 pixels-per-second
