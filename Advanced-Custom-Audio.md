@@ -21,7 +21,7 @@ Planned/WIP:
 * Effects - Reverb, Distortion, etc (`@caeyo.`)
 * Snapshots (`@caeyo.`)
 * Ensuring priority of Music Events - _under [Ensuring priority of Music Events](#ensuring-priority-of-music-events), mostly done._ (`@catapillie`)
-* WIP: Detailed Cassette Music Explainer and Tutorial ('@verticalzone')
+* WIP: Detailed Cassette Music Explainer and Tutorial (`@verticalzone`)
 
 Feel free to contribute your own!
 
