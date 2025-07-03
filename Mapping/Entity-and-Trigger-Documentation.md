@@ -556,7 +556,7 @@ Once a Clutter Switch is activated, all the clutter blocks tied to it will colle
 There exists a fourth Clutter Switch type, unused in vanilla, which has a lightning symbol on it and clears [Lightning](#lightning) like a [Breaker Box](#lightning-breaker-box) (one with its Flag attribute set).
 
 > [!WARNING]
-> Attempting to use a clutter switch in a room with no Clutter Cabinet will crash the game. "Lighting" switches are exempt from this.
+> Attempting to use a clutter switch in a room with no Clutter Cabinet will crash the game. "Lightning" switches are exempt from this.
 
 Clutter Cabinets are where all clutter blocks get sucked into once a Clutter Switch is activated.
 
