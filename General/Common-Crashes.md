@@ -141,6 +141,9 @@ This is caused by an old version of [Strawberry Jam :link:](https://gamebanana.c
 ## `System.TypeLoadException: Derived method 'OnSquish' in type 'Celeste.Mod.MaxHelpingHand.Entities.RespawningBounceJellyfish'...`
 This is caused by an old version of [Maddie's Helping Hand :link:](https://gamebanana.com/mods/53687) combined with a newer version of [Bounce Helper :link:](https://gamebanana.com/mods/53761), just update [Maddie's Helping Hand :link:](https://gamebanana.com/mods/53687) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
 
+## `System.TypeLoadException: Could not load type 'System.Runtime.CompilerServices.NullableAttribute'...`
+A mod built on Everest version 5577+ did not update the required dependency version. The mod that caused this can usually be found in the stacktrace below the error message (usually right above the `Celeste.Mod.Everest.Register` line).
+To fix this, update your mods and Everest. Please report this issue to the mod author if your mods are already up to date.
 
 ## `System.ArgumentException: Source method is generic, generic hooks are not supported`
 An old version of [Isa's Grab Bag :link:](https://gamebanana.com/mods/53645) is the only mod known to cause this when combined with a newer Everest version, just update [Isa's Grab Bag :link:](https://gamebanana.com/mods/53645) to fix this. You can update mods through Olympus in the "Manage Installed Mods" menu in the "Update All" green button.
