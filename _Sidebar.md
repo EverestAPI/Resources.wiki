@@ -60,7 +60,8 @@
 
 ## Audio
 [**Adding Custom Audio**](Adding-Custom-Audio)  
-[**Advanced Custom Audio**](Advanced-Custom-Audio)  
+[**Advanced Custom Audio**](Advanced-Custom-Audio)
+[**Cassette Music**](Cassette-Music)
 
 ## Code Mods
 <!-- [**Getting started in code modding from 0**](%5BGuide%5D-Getting-started-in-code-modding-from-0)  -->
