@@ -89,7 +89,7 @@ Below is an image of what they look like, followed by explanations of each of th
 
 Here you enter the path to the image that the parallax should use, relative to the `Graphics/Atlases/Gameplay` atlas.
 Typically, you should only use background textures from the vanilla game (like `bgs/10/granny/bg`) or ones you've inserted into your own mod. Avoid reusing backgrounds from existing mods, as that will create unnecessary dependencies.
-There also four other backgrounds that you can freely use which are not in the `bgs/` folder at all: `purplesunset`, `darkswamp`, `mist` and `northernlights`.
+There are also four other backgrounds that you can freely use which are not in the `bgs/` folder at all: `purplesunset`, `darkswamp`, `mist` and `northernlights`.
 
 Lönn does not at the time of this writing contain a dropdown for Parallax texture selection. Instead, the entire file path (starting at `bgs/...`) must be typed in manually.  
 In the meantime, however, you can copy and paste vanilla styleground paths from the reference [found here :link:](https://styleground-picker.modded-celeste.com/).
