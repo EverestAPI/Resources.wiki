@@ -35,7 +35,7 @@ If you have an idea of which one it may be (if you downloaded one recently, or i
 ## System.UnauthorizedAccessException: Access to the path '...' is denied.
 A file is likely in use. Try restarting your PC to see if it fixes it.
 
-If it doesn't, Everest needs permission to make changes to your Celeste install, and that means *you* need permission to make changes. Please see [this third-party article for help :link:](https://maddie480.ovh/static/mirror/file_permissions.html).
+If it doesn't, Everest needs permission to make changes to your Celeste install, and that means *you* need permission to make changes. Please see [this third-party article for help :link:](https://maddie480.ovh/cool-cloudflare-club?https://www.thewindowsclub.com/change-files-and-folders-permissions-in-windows-10).
 
 ## Unexpected version of MonoMod patcher
 Update Olympus. There should be a red :exclamation: on the Options and Updates panel when there’s an update, which you can then open and press `Install`.
