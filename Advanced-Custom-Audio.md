@@ -388,7 +388,7 @@ For example, while the player is inside this little cave, there will be a bit of
    Note: This is a WIP section.
 
 AHDSR stands for Attack, Hold, Decay, Sustain and Release. This is called an envelope and it describes how much the volume of a sound changes over time:
-- Attack is the time needed to initially start rising/lowering the level of the sound (to the peak value), in other words, how quickly the peack is reached.
+- Attack is the time needed to initially start rising/lowering the level of the sound (to the peak value), in other words, how quickly the peak is reached.
 - Hold makes the volume to remain at the value set in the peak value.
 - Decay interpolates from the peak value to the sustain value.
 - Sustain is the level maintained.
