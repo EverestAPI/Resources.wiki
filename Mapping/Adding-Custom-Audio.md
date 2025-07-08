@@ -6,6 +6,8 @@
 *   [Custom Sounds](#custom-sounds)
 *   [Overwriting Vanilla Events](#overwriting-vanilla-events)
 
+Note: if a musician or someone else handed you usable FMOD files to use in your map, skip to step 11 in the "Creating banks" section. The first 10 steps explain how to take the audio files and make them into those.
+
 ## Setting Yourself Up
 
 You'll need:
@@ -47,7 +49,8 @@ Choose "2D Event", hit Create, then close the Audio Bin window.
 
 5. Assign your song/sound to your bank:
 
-![image](https://github.com/EverestAPI/Resources/assets/52103563/1b856afc-c41d-4787-9d7c-124c59d072e9)
+![assign to bank](https://github.com/user-attachments/assets/6d2e93ef-2ebc-4f7d-bdc7-e6655c5f8e15)
+
 
 6. Re-route your new event to the right bus:
 
@@ -91,19 +94,30 @@ Choose "2D Event", hit Create, then close the Audio Bin window.
 
 ![](https://github.com/EverestAPI/Resources/assets/52103563/03780838-c3b7-4bc8-b62d-f6766ccd44e7)
 
+
+
 Once generated, you'll find it in `fmodstudio20000celeste-project/FMOD Studio Celeste Project/Build/GUIDs.txt`. Copy it to your mod's folder, in `Mods/yourmod/Audio` and rename it to `yourbankname.guids.txt`:
 
-![](https://github.com/EverestAPI/Resources/assets/52103563/cdcf28da-3054-4be2-8189-b6f027f5b32b)
+![bank in folder example](https://github.com/user-attachments/assets/853e763f-6e7b-4e38-8aa8-5baf63334fd3)
 
-11. In Lönn, you can use your music by typing its event name manually. For example, if you have this in the Events tab:
 
-![](https://github.com/EverestAPI/Resources/assets/52103563/2ae35ed4-3cc1-4f0d-8cc3-512297763f9a)
+11. **Once you have your files in the mod's Audio folder, it's time to implement them inside the map.**
+
+In Lönn, you can use your music by typing its event name manually. For example, if you have this in the Events tab:
+
+![event field example in fmod](https://github.com/user-attachments/assets/eb18748e-7e0b-490f-a5d0-40baf972fff9)
+
 
 You can use this in Lönn:
 
-![](https://github.com/EverestAPI/Resources/assets/52103563/271d17e9-f4f8-4e67-a1c9-204bfc2b7b3a)
+![event field example](https://github.com/user-attachments/assets/97c7f017-44d7-4c75-b240-aa1ebe0709cf)
 
-Type the path manually, it does not appear in the dropdown. That's normal!
+Note: If you have a premade bank file from someone else, the event path should also come with it in some form.
+
+Once you have the event path, type the path manually.
+
+It does not appear in the dropdown. That's normal!
+
 
 ## Custom Sounds
 
