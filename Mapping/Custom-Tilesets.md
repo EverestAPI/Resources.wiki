@@ -43,9 +43,11 @@ Celeste stores information about each tileset in an xml file, which can be opene
 
 ### Step 1 - Making your own xml
 * [Download the vanilla ForegroundTiles.xml :link:](https://maddie480.ovh/resources/foregroundtiles.xml) (alternatively find it in your Celeste folder -> Content -> Graphics) 
-* Go to `YourModFolder/Graphics`
+* Go to `YourModFolder`, and create a folder called `Graphics`
 * Create new folders there (for example yournickname -> campaignname) to avoid naming conflicts
 * Paste the `ForegroundTiles.xml` file into the new folder
+
+After this, your XML should be at `YourModFolder/Graphics/YourNickname/CampaignName/ForegroundTiles.xml` (replacing the `YourModFolder`, `YourNickname`, and `CampaignName` with your own values).
 
 > [!NOTE]
 > Note when adding custom files, it is usually recommended to place them in 2 subfolders with your nickname _and_ your map / campaign name.  
