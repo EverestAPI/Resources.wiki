@@ -357,7 +357,7 @@ public class ExampleTrigger : Trigger
 
     // Log how long Madeline was inside when she exits the trigger
     // Round the time to 2 decimal places
-    public override void OnEnter(Player player)
+    public override void OnLeave(Player player)
     {
         Logger.Info("ExampleMod/ExampleTrigger",
             $"The trigger has been exited. Time: {Timer:F2} sec.");
@@ -432,7 +432,7 @@ public class DerivedEntity : ExampleEntity
 }
 ```
 
-...then `Scene.Tracker.GetEntities<MyEntity>()` will return:
+...then `Scene.Tracker.GetEntities<ExampleEntity>()` will return:
 - all `ExampleEntity` objects in the scene if `ExampleEntity` is annotated with `[Tracked]`
 - all `ExampleEntity` **and `DerivedEntity`** objects if `ExampleEntity` is annotated with `[Tracked(true)]`  
 
