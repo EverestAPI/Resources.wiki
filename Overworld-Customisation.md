@@ -102,56 +102,46 @@ If you added extra models, you should add their textures in this directory: for 
 You can customize the mountain 3D models that are displayed when your map is selected.
 *   You can find the vanilla mountain models in the `Content/Overworld` folder. If you need to add more models than there are in vanilla in the overworld, you can add them in the same folder, naming them `extra0.obj`, `extra1.obj`, etc.
 
-1. Learn low poly modelling in **Blender**, [this tutorial :link:](https://www.youtube.com/watch?v=1jHUY3qoBu8) might be helpful.
+This guide assumes you already know how to use **Blender**, and if you want to achieve a similar style to the vanilla mountain specifically know **low poly modelling**. [This tutorial :link:](https://www.youtube.com/watch?v=1jHUY3qoBu8) might be helpful for that.
 
+1. Make a new file in Blender, and delete the camera, light, and default cube.
 
-2. Make a new file in Blender and import the default mountain model, you can do this by going to `File > Import > OBJ` and opening it (it’s located in `Content/Overworld` relative to Celeste.exe)
+2. It can be useful to import the vanilla mountain model(s) to have them as a reference. This can be done by going to `File > Import > Wavefront (.obj)` and opening them (they're located in `Content/Overworld/` relative to `Celeste.dll`). Then, select the newly imported models and press `M` to move them to a new collection.
 
+3. **Model** your mountain. You can toggle the vanilla mountain model(s) on and off for reference using the checkbox next to the collection you created in the previous step.
 
-3. Delete the camera, light and default cube, then select all the imported models and press M to move them to a new collection, then unselect the checkbox next to the newly created collection to hide the default mountain.
+4. **Texture** your mountain. Some things to keep in mind:
+    - Each mountain model can only use **one texture file**, though note that if you do need to use more textures, you can split up your mountain into multiple models each with its own texture (like vanilla does with its separate buildings model).
+    - **Any light and shadow has to be baked into the texture**, since Celeste's 3D rendering engine does not support rendering it in real time. There should be tutorials online on how to do this.
 
+5. Once you feel done with modelling your mountain, save your `.blend` file, and **select the model you want to export**. Go to `File > Export > Wavefront (.obj)` and make sure that on the right side of the export window:
+    - The `General > Include Selection Only` checkbox is **enabled**. (this makes sure that you are only exporting the model you have selected)
+    - The `Geometry > Triangulated Mesh` checkbox is **enabled**. (this triangulates the mesh before exporting, which prevents some display issues ingame)
+    - The `Materials` checkbox is **disabled**. (this prevents Blender from generating a useless `.mtl` file)
 
-4. **Model** your mountain, you can toggle the normal mountain on and off for size reference using the checkbox next to the normal mountain’s collection.
+    then export your model to `YourMod/Mountain/yourname/campaignname/mountain.obj`.
+    - If you have multiple models, repeat this step for as many models as you have, while only selecting the model you want to export, and replace `mountain.obj` in the export path with `buildings.obj`, `extra0.obj`, `extra1.obj`, etc.
+    - Note that the above export settings will reset to their defaults every time you try to export a model, but if you want you can create an "Operator Preset" by clicking on the plus icon near the top right corner to be able to quickly enable them each time.
 
+6. Copy or export the texture file(s) you’re using to `YourMod/Graphics/Atlases/Mountain/yourname/campaignname/mountain_0.png`
+    - Replace the `0` in `mountain_0.png` with `1` or `2` if you want your mountain to have a different texture depending on the mountain **State** (see [Map Position On The Mountain](#map-position-on-the-mountain)).
+    - Any textures for additional models would be named `buildings_0.png` or `extra0_0.png`, `extra1_0.png`, etc.
+    - See the [Custom Textures](#custom-textures) section as well for more info.
 
-5. **Texturing**. Here are a few things to keep in mind: you can only use **one texture file** (there is an exception to this rule that will be seen later), **any light and shadow has to be baked into the texture file** (hopefully there should be some tutorials for this out there), as Celeste doesn’t render it. It's not sure if you need to have the image be squared. You can also use the same method used in the video if you don’t really care about light and shadow on your mountain.
-
-    5.5. If you can't fit all your models onto one texture, you can **split** your model into multiple .obj files, each with it's own texture.
-
-
-6.  Once you feel done with modelling and such, Select your model(s), go into edit mode and select everything with A, then press Control + T to **triangulate** your model.
-
-
-7. Once you are done with all the previous steps, **save** your blend file, then delete everything you don’t want to import into Celeste. Go to `File > Export > OBJ` and export your file to `Mods/YourMod/Mountain/yourname/campaignname/mountain.obj`
-
-    7.5. Any extra models would be `buildings.obj` or `extra0.obj`, `extra1.obj`, etc.
-
-
-8. **Export/Copy** the texture file you’re using to `Mods/YourMod/Graphics/Atlases/Mountain/yourname/campaignname/mountain_0.png`
-
-    8.5 Replace the `0` in `mountain_0.png` with `1` or `2` if you want your mountain to have a different texture depending on the **State** of the mountain.  Any extra models would be buildings_0.png or extra0_0.png, extra10.png, etc.
-
-
-9. (optional) If you want a **custom skybox**, the original is located in `Graphics/Atlases/Mountain/skybox.png` if you need a reference. When you've made one, place it in `Mods/YourMod/Graphics/Atlases/Mountain/yourname/campaignname/skybox_0.png`.
-
-    9.5 Replace the `0` in `skybox_0.png` with `1` or `2` if you want your skybox to have a different texture depending on the State of the mountain.
-
-
-10. Define your custom model and texture directories in your map meta.yaml:
+7. **Define the custom model and texture directories** in your map's meta.yaml file:
 ```yaml
 Mountain:
     MountainModelDirectory: Mountain/yourname/campaignname
     MountainTextureDirectory: yourname/campaignname
 ```
 
-11. Drop your custom objects in `Mods/yourmod/Mountain/yourname/campaignname`.
+8. If you want to prevent any vanilla models you aren't already replacing from showing up (such as the buildings or core wall), copy [this .obj file :link:](https://maddie480.ovh/resources/nothing.obj) to `YourMod/Mountain/yourname/campaignname/[unusedvanillamodelname].obj`, where `[unusedvanillamodelname]` is the name of the vanilla model you want to prevent from showing up (you can find this by looking in `Content/Overworld/` relative to `Celeste.dll`).
 
+> [!NOTE]
+> Be sure to use models using triangles for their faces; some display issues might occur otherwise.
 
-Once you are done with all previous steps, copy [this .obj file :link:](https://maddie480.ovh/resources/nothing.obj) to `Mods/YourMod/Mountain/yourname/campaignname/whateverobjfilesyourenotusing` (*you can check by going to `Content/Overworld` and using whatever .obj files you don't already have in your mod.).
-
-ℹ️ Be sure to use models using triangles for their faces; some display issues might occur otherwise.
-
-ℹ️ For best results, create your models using Blender. Models created with other 3D modeling software might not work properly unless resaved in Blender.
+> [!NOTE] 
+> For best results, create your models using Blender. Models created with other 3D modeling software might not work properly unless resaved in Blender.
 
 ## Background Music and Ambience
 
