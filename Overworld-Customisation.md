@@ -109,14 +109,15 @@ This guide assumes you already know how to use **Blender**, and if you want to a
 2. It can be useful to import the vanilla mountain model(s) to have them as a reference. This can be done by going to `File > Import > Wavefront (.obj)` and opening them (they're located in `Content/Overworld/` relative to `Celeste.dll`). Then, select the newly imported models and press `M` to move them to a new collection.
 
 3. **Model** your mountain. You can toggle the vanilla mountain model(s) on and off for reference using the checkbox next to the collection you created in the previous step.
+    - To prevent display issues in game, the mesh needs to be triangulated at some point before exporting it. This could be done after you finish modelling by selecting everything with `A` and pressing `Ctrl + T`, or left until later if you prefer.
 
 4. **Texture** your mountain. Some things to keep in mind:
-    - Each mountain model can only use **one texture file**, though note that if you do need to use more textures, you can split up your mountain into multiple models each with its own texture (like vanilla does with its separate buildings model).
+    - Each mountain model can only use **one texture file**, though note that if you do need to use more textures, you can split up your mountain into multiple models each with their own texture (like vanilla does with its separate buildings model).
     - **Any light and shadow has to be baked into the texture**, since Celeste's 3D rendering engine does not support rendering it in real time. There should be tutorials online on how to do this.
 
 5. Once you feel done with modelling your mountain, save your `.blend` file, and **select the model you want to export**. Go to `File > Export > Wavefront (.obj)` and make sure that on the right side of the export window:
     - The `General > Include Selection Only` checkbox is **enabled**. (this makes sure that you are only exporting the model you have selected)
-    - The `Geometry > Triangulated Mesh` checkbox is **enabled**. (this triangulates the mesh before exporting, which prevents some display issues ingame)
+    - The `Geometry > Triangulated Mesh` checkbox is **enabled**. (this makes sure the mesh is triangulated before exporting, which prevents some display issues ingame)
     - The `Materials` checkbox is **disabled**. (this prevents Blender from generating a useless `.mtl` file)
 
     then export your model to `YourMod/Mountain/yourname/campaignname/mountain.obj`.
