@@ -25,9 +25,12 @@
   - [Visual Studio :link:](https://visualstudio.microsoft.com/)
   - [Visual Studio Code :link:](https://code.visualstudio.com) with the [C# Dev Kit :link:](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension
   - or other
-- [.NET 7.0 SDK or higher :link:](https://dotnet.microsoft.com/en-us/download/dotnet/latest)
+- [.NET 8.0 SDK or higher :link:](https://dotnet.microsoft.com/en-us/download/dotnet/latest)
 
-Celeste is written in C# and runs on .NET Framework 4.5.2. Modern Everest versions convert Celeste to run on .NET 7.0, the modern successor to .NET Framework. This means every Everest code mod starts out as a C# class library targeting .NET 7.0 (Core mods) or .NET Framework 4.5.2 (Legacy mods). Core mods provide access to all modern C# features as well as a lot of other advantages, but are only supported by .NET Core Everest builds - **this means that such mods are incompatible with Everest versions below 4465.**
+Celeste is written in C# and runs on .NET Framework 4.5.2. Modern Everest versions convert Celeste to run on .NET 8.0, the modern successor to .NET Framework. Therefore, all new code mods start out as a C# class library targeting .NET 8.0.
+
+Some old code mods don't target .NET Core 8.0. Mods made before Everest 5577 target .NET Core 7.0, and mods made before Everest 4465 target .NET Framework 4.5.2.   
+Mods targeting .NET Framework are called *legacy mods*, while those targeting .NET Core are called *core mods*. Core mods provide access to all modern C# features as well as a lot of other advantages.
 
 > [!IMPORTANT]
 > Everest uses [semantic versioning :link:](https://semver.org/).  
