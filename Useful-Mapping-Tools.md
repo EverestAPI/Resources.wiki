@@ -21,6 +21,20 @@ While spikes, decals and some other objects have different directions they can p
 
 With some objects like custom spinners/spikes or decals, you might use them quite often in a map with the same properties, even though those properties aren't the default ones. Instead of using the `Placement` tool, it will at times be faster to place a version of each object you are going to use in a spot of your map, and then just copy and paste them to the intended locations, kind of like you would use a palette while painting.
 
+# Using the Debug Console
+
+If you are using Everest in **Debug Mode** (can be found in the **Mod Options**), which is generally useful while mapping, you can often use the **Debug Console** to help with mapping. You can open it using the `.` key, which opens a text prompt and shows several hitboxes on the screen.
+
+## Debug Commands
+
+Debug commands can be typed using your keyboard while the console is open, and will execute when you press `ENTER`.
+
+The base game already adds quite a few basic debug commands, like `give_golden`, `returntomap`, `mainmenu` and `exit` (you can view a full list by using the `help` command). Some maps might also add more commands, most notably the `ah_flag` and `ah_flag_set` commands from [Aurora's Helper](https://gamebanana.com/tools/9805), which let you change flags in-game for testing.
+
+## The Debug Cursor
+
+Another feature that's often overlooked, opening the debug console adds a cursor that can be moved using your mouse. On the top-left you will see several technical details of the spot the cursor is on, which may sometimes be important. Left-clicking on any spot on the screen will show details of the trigger/entity which is at that spot. Clicking multiple times will cycle through the stack of entities/triggers, should there be multiple. This can be used to find the `entity ID` and the `entity class` of any object, which might be required for some advanced modded entities. An important note is that `entity class` and `Lönn Entity Type` are **NOT** the same thing!
+
 # [Lönn Scripts](https://gamebanana.com/tools/8050)
 
 **Lönn Scripts** is a strong Lönn plugin that adds a new section to the Lönn toolbar: **Scripts**!
