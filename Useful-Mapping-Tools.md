@@ -99,7 +99,7 @@ A simple yet effective trigger, this trigger will pick all other triggers within
 
 You can also (as long as this mod is enabled) add a room with the prefix `_bb_global_`, to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
 
-# Celeste TAS
+# [Celeste TAS](https://gamebanana.com/tools/6715)
 
 While this mod was specifically developed to assist with TASing levels of the game, it also comes with some handy tools for mapmaking.
 
