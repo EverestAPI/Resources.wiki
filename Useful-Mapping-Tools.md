@@ -17,6 +17,10 @@ A few entities and triggers will automatically place one or two nodes upon place
 
 While spikes, decals and some other objects have different directions they can point in, those are mostly properties you can edit using the property dialog. However, if the mod they come from supports it, you can also use hotkeys to flip them horizontally (`H`) or vertically (`V`), or rotate them by 90° (`R`), before placing them or while having them selected. This can hugely improve the speed at which you are able to place decals and other decorative elements.
 
+## Favorite tools
+
+[to be added]
+
 ## Start using copy/paste
 
 With some objects like custom spinners/spikes or decals, you might use them quite often in a map with the same properties, even though those properties aren't the default ones. Instead of using the `Placement` tool, it will at times be faster to place a version of each object you are going to use in a spot of your map, and then just copy and paste them to the intended locations, kind of like you would use a palette while painting.
