@@ -5,25 +5,41 @@ After installing Lönn and Everest, and creating your first map, you may have st
 
 The answer is: Yes, of course. So here is a non-exhaustive list of several useful more advanced tools for Celeste mapmaking, to save you work where possible.
 
+# Advanced Lönn Tricks
+
+While being a core feature, many Lönn tricks are widely unknown, so this section aims to change that.
+
+## Nodes
+
+A few entities and triggers will automatically place one or two nodes upon placement, but in quite a few cases you can add more nodes using the **N** key to affect how the trigger/entity works. A popular example of this is the usage of **FrostHelper Activators**, which can be used with multiple nodes to trigger multiple triggers at once. This means that you don't need to overlay multiple triggers to chain them, which improves readability.
+
+## Flipping/Rotating entities and decals
+
+While spikes, decals and some other objects have different directions they can point in, those are mostly properties you can edit using the property dialog. However, if the mod they come from supports it, you can also use hotkeys to flip them horizontally (**H**) or vertically (**V**), or rotate them by 90° ("R"), before placing them or while having them selected. This can hugely improve the speed at which you are able to place decals and other decorative elements.
+
+## Start using copy/paste
+
+With some objects like custom spinners/spikes or decals, you might use them quite often in a map with the same properties, even though those properties aren't the default ones. Instead of using the _Placement_ tool, it will at times be faster to place a version of each object you are going to use in a spot of your map, and then just copy and paste them to the intended locations, kind of like you would use a palette while painting.
+
 # [Lönn Scripts](https://gamebanana.com/tools/8050)
 
-Lönn Scripts is a strong Lönn plugin that adds a new section to the Lönn toolbar: Scripts!
+**Lönn Scripts** is a strong Lönn plugin that adds a new section to the Lönn toolbar: **Scripts**!
 These are short bits of code with parameters that can be used to automate editing your map.
 While a few useful scripts are already added by the mod itself, a lot of other mods will add more scripts to expand your toolkit even more!
 It is also possible to write your own Lönn Scripts if you need to, but I won't be going over that in this article.
 
-⚠️ As Lönn Scripts can change anything in your map, you should **ONLY** use scripts by modders you trust, as using a malicious script can destroy your whole map, and scripts will not always supply working undo functions!! If you are unsure about the effects of a script, create a backup copy of your bin first!
+### ⚠️ As Lönn Scripts can change anything in your map, you should **ONLY** use scripts by modders you trust, as using a malicious script can destroy your whole map, and scripts will not always supply working undo functions!! If you are unsure about the effects of a script, create a backup copy of your bin first!
 
-Scripts are run by selecting the script in the right toolbar, and then clicking within a room. You can either make the script affect the selected room only, or all rooms in the map. Most scripts will prompt you with a window asking for more parameters once you clicked, and will only proceed to change your map once you submit that dialog.
+Scripts are run by selecting the script in the _scripts_ section in the right toolbar, and then clicking within a room. You can either make the script affect the **Current Room** only, or _All Rooms_ in the map. Most scripts will prompt you with a window asking for more parameters once you clicked, and will only proceed to change your map once you submit that dialog.
 
 ## Standard scripts
 
 Here's a non-exhaustive list of things you can do with the scripts included in Lönn Scripts:
 
 ### Change properties of multiple of the same entities at once
-Using the "Change Attributes" script, you can select any entity type (using its Lönn name) and replace it with any other type, or just change the entity properties (by selecting the same entity type as target).
+Using the `Change Attributes` script, you can select any entity type (using its Lönn name) and replace it with any other type, or just change the entity properties (by selecting the same entity type as target).
 
-In most cases, you want to only replace some properties, like the spinner type of all spinners in a room, while keeping whether or not they should attach to solids; in this case, you should use the "Allow Preserving" option. This makes it so you can then select which parameters to change and which to leave the same.
+In most cases, you want to only replace some properties, like the spinner type of all spinners in a room, while keeping whether or not they should attach to solids; in this case, you should use the `Allow Preserving` option. This makes it so you can then select which parameters to change and which to leave the same.
 
 ### Replace all tiles of a certain type with other tiles
 Using the "Replace Tiles" script, you can select any tile type (foreground or background) and change it to another tileset.
@@ -67,4 +83,4 @@ A simple yet effective trigger, this trigger will pick all other triggers within
 
 ## Global Room Loading
 
-You can also (as long as this mod is enabled) add a room with the prefix "\_bb_global\_", to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
+You can also (as long as this mod is enabled) add a room with the prefix `\_bb_global\_`, to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
