@@ -11,7 +11,7 @@ While being a core feature, many Lönn tricks are widely unknown, so this sectio
 
 ## Nodes
 
-A few entities and triggers will automatically place one or two nodes upon placement, but in quite a few cases you can add more nodes using the `N` key to affect how the trigger/entity works. A popular example of this is the usage of **FrostHelper Activators**, which can be used with multiple nodes to trigger multiple triggers at once. This means that you don't need to overlay multiple triggers to chain them, which improves readability.
+A few entities and triggers will automatically place one or two nodes upon placement, but in quite a few cases you can add more nodes using the `N` key to affect how the trigger/entity works. For example, the **Strawberry** entity can be turned into a seeded strawberry by adding nodes to it, with each node becoming one seed. Another popular use case of this is the usage of **FrostHelper Activators**, which can be used with multiple nodes to trigger multiple triggers at once. This means that you don't need to overlay multiple triggers to chain them, which improves readability.
 
 ## Flipping/Rotating entities and decals
 
