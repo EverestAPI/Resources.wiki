@@ -35,10 +35,6 @@ Debug commands can be typed using your keyboard while the console is open, and w
 
 The base game already adds quite a few basic debug commands, like `give_golden`, `returntomap`, `mainmenu` and `exit` (you can view a full list by using the `help` command). Some maps might also add more commands, most notably the `ah_flag` and `ah_flag_set` commands from [Aurora's Helper](https://gamebanana.com/tools/9805), which let you change flags in-game for testing.
 
-## The Debug Cursor
-
-Another feature that's often overlooked, opening the debug console adds a cursor that can be moved using your mouse. On the top-left you will see several technical details of the spot the cursor is on, which may sometimes be important. Left-clicking on any spot on the screen will show details of the trigger/entity which is at that spot. Clicking multiple times will cycle through the stack of entities/triggers, should there be multiple. This can be used to find the `entity ID` and the `entity class` of any object, which might be required for some advanced modded entities. An important note is that `entity class` and `Lönn Entity Type` are **NOT** the same thing!
-
 # [Lönn Scripts](https://gamebanana.com/tools/8050)
 
 **Lönn Scripts** is a strong Lönn plugin that adds a new section to the Lönn toolbar: **Scripts**!
@@ -102,3 +98,11 @@ A simple yet effective trigger, this trigger will pick all other triggers within
 ## Global Room Loading
 
 You can also (as long as this mod is enabled) add a room with the prefix `_bb_global_`, to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
+
+# Celeste Tas
+
+[to be added]
+
+## The Debug Cursor
+
+Another feature that's often overlooked, opening the debug console adds a cursor that can be moved using your mouse. On the top-left you will see several technical details of the spot the cursor is on, which may sometimes be important. Left-clicking on any spot on the screen will show details of the trigger/entity which is at that spot. Clicking multiple times will cycle through the stack of entities/triggers, should there be multiple. This can be used to find the `entity ID` and the `entity class` of any object, which might be required for some advanced modded entities. An important note is that `entity class` and `Lönn Entity Type` are **NOT** the same thing!
