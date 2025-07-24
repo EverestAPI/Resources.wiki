@@ -3,9 +3,9 @@
 
 After installing Lönn and Everest, and creating your first map, you may have stumbled along some issues with editing bigger maps, changing properties efficiently, and asked yourself: Is there really no faster ways to solve these issues?
 
-The answer is: Yes, of course. So here is a non-exhaustive list of several useful more advanced tools for Celeste mapmaking, to save you work where possible.
+The answer is: Yes, of course. So here is a non-exhaustive list of several useful but less known tools for Celeste mapmaking, to save you work where possible.
 
-# Advanced Lönn Tricks
+# Basic Lönn Tricks
 
 While being a core feature, many Lönn tricks are widely unknown, so this section aims to change that.
 
