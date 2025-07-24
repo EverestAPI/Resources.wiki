@@ -57,6 +57,8 @@ This option, however, comes at the cost of only being able to edit one property 
 
 # [Bits & Bolts](https://gamebanana.com/mods/457887)
 
+⚠️ Both of the tools supplied by this mod might not work properly with all triggers/controllers, since some of them might not expect being moved/resized/loaded by another mod, so DO NOT blame helper mods for not implementing proper interoperability with the Bits & Bolts mod!
+
 This mod adds, among a lot of other stuff, a few useful tools to make your trigger setup a bit more tidy and readable, which may save you and your collaborators a lot of time in the future.
 
 ## Resize Triggers
@@ -66,5 +68,3 @@ A simple yet effective trigger, this trigger will pick all other triggers within
 ## Global Room Loading
 
 You can also (as long as this mod is enabled) add a room with the prefix "_bb_global_", to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
-
-⚠️ Both of these tools might not work properly with all triggers/controllers, since some of them might not expect being moved/resized/loaded by another mod, so DO NOT blame helper mods for not implementing proper interoperability with the Bits & Bolts mod!
