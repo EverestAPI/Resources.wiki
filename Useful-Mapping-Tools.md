@@ -106,3 +106,9 @@ While this mod was specifically developed to assist with TASing levels of the ga
 ## The Debug Cursor
 
 As one of the mod's features, opening the debug console with it adds a cursor that can be moved using your mouse. On the top-left you will see several technical details of the spot the cursor is on, which may sometimes be important. Left-clicking on any spot on the screen will show details of the trigger/entity which is at that spot. Clicking multiple times will cycle through the stack of entities/triggers, should there be multiple. This can be used to find the `entity ID` and the `entity class` of any object, which might be required for some advanced modded entities. An important note is that `entity class` and `Lönn Entity Type` are **NOT** the same thing!
+
+# [Aurora's Lönn Plugin](https://gamebanana.com/tools/12572)
+
+One of the key features of this mod is adding more information to the map in Lönn while the game is running.
+
+Using `View > Show Player Silhouette` allows you to activate a trail of the player that shows where it moved and resets on death, which can allow you to first play a segment of your map and then place the hazards necessary to enforce it. If the silhouette doesnt show the position specifically enough, you might want to use `View > Show Player Hitbox Silhouette` instead, which shows the trace of the player's hitbox precisely instead.
