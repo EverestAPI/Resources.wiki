@@ -7,7 +7,7 @@ The answer is: Yes, of course. So here is a non-exhaustive list of several usefu
 
 # [Lönn Scripts](https://gamebanana.com/tools/8050)
 
-[Lönn Scripts](https://gamebanana.com/tools/8050) is a strong Lönn plugin that adds a new section to the Lönn toolbar: Scripts!
+Lönn Scripts is a strong Lönn plugin that adds a new section to the Lönn toolbar: Scripts!
 These are short bits of code with parameters that can be used to automate editing your map.
 While a few useful scripts are already added by the mod itself, a lot of other mods will add more scripts to expand your toolkit even more!
 It is also possible to write your own Lönn Scripts if you need to, but I won't be going over that in this article.
@@ -67,4 +67,4 @@ A simple yet effective trigger, this trigger will pick all other triggers within
 
 ## Global Room Loading
 
-You can also (as long as this mod is enabled) add a room with the prefix "_bb_global_", to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
+You can also (as long as this mod is enabled) add a room with the prefix "\_bb_global\_", to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
