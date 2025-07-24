@@ -97,4 +97,4 @@ A simple yet effective trigger, this trigger will pick all other triggers within
 
 ## Global Room Loading
 
-You can also (as long as this mod is enabled) add a room with the prefix `\_bb_global\_`, to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
+You can also (as long as this mod is enabled) add a room with the prefix `_bb_global_`, to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
