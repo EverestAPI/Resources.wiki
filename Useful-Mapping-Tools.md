@@ -46,3 +46,10 @@ This useful helper adds a few scripts for quickly transferring content (like sty
 It adds the script "Copy Whole Map" to copy all rooms from another map, optionally with a prefix for the room names, which can be tremendously useful for merging Heartsides or similar collab projects.
 
 Another useful script is "Copy Stylegrounds From Map" which lets you add all stylegrounds from another bin to the current one, optionally with prefixes to the room and flag filters, custom tags, and lets you offset all positional stylegrounds, or wrap all copied stylegrounds in a new styleground group.
+
+### [Aurora's Lönn Plugin](https://gamebanana.com/tools/12572)
+
+This versatile helper mod adds more scripts which, similarly to the [Change Attributes](https://github.com/EverestAPI/Resources/wiki/Useful-Mapping-Tools#change-properties-of-multiple-of-the-same-entities-at-once) script, edit the properties of objects in the map. However, these scripts will allow a few more detailed options. Instead of just overriding properties of entities, you can specify an original value, and only replace that value with the new one, which means you can, for example, replace all spinners of a certain type with a new type, while leaving other spinner types untouched.
+
+This option, however, comes at the cost of only being able to edit one property at a time.
+
