@@ -1,4 +1,4 @@
-# WIP article
+## This article is currently under construction!
 # Introduction
 
 After installing Lönn and Everest, and creating your first map, you may have stumbled along some issues with editing bigger maps, changing properties efficiently, and asked yourself: Is there really no faster ways to solve these issues?
