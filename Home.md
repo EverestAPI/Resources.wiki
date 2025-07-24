@@ -82,6 +82,7 @@ If you are working on a page, add it to the [In Progress](#in-progress) section 
 - Celeste Reference
 - Monocle Reference
 - Cassette Music
+- Useful Mapping Tools
 
 ## Undocumented Features
 
