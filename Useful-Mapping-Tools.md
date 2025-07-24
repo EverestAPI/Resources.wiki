@@ -19,7 +19,11 @@ While spikes, decals and some other objects have different directions they can p
 
 ## Start using copy/paste
 
-With some objects like custom spinners/spikes or decals, you might use them quite often in a map with the same properties, even though those properties aren't the default ones. Instead of using the `Placement` tool, it will at times be faster to place a version of each object you are going to use in a spot of your map, and then just copy and paste them to the intended locations, kind of like you would use a palette while painting.
+With some objects like custom spinners/spikes or decals, you might use them quite often in a map with the same properties, even though those properties aren't the default ones. Instead of using the `Placement` tool, it will at times be faster to place a version of each object you are going to use in a spot of your map, and then just copy (`Ctrl+C`) and paste (`Ctrl+V`) them to the intended locations, kind of like you would use a palette while painting.
+
+### Use a text file as paste dump
+
+With the way Lönn is coded, whenever you copy an object, it is actually stored as JSON object within your clipboard. This means that you can copy a Lönn object and paste it into a text file. This allows you to store the object outside of Lönn while continuing to work, or even edit the objects properties using a text editor!
 
 ## Favorite tools
 
