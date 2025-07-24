@@ -46,7 +46,7 @@
 [**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
 [**Custom Entity List**:link:](https://maddie480.ovh/celeste/custom-entity-catalog)  
 [**Camera**](Camera)  
-[**Ahorn Scripts**](Ahorn-Scripts)  
+[**Useful Mapping Tools**](Useful-Mapping-Tools)  
 
 ## Graphics
 [**Custom Tilesets**](Custom-Tilesets)  
