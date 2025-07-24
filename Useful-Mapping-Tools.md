@@ -28,7 +28,7 @@ These are short bits of code with parameters that can be used to automate editin
 While a few useful scripts are already added by the mod itself, a lot of other mods will add more scripts to expand your toolkit even more!
 It is also possible to write your own Lönn Scripts if you need to, but I won't be going over that in this article.
 
-### ⚠️ As Lönn Scripts can change anything in your map, you should **ONLY** use scripts by modders you trust, as using a malicious script can destroy your whole map, and scripts will not always supply working undo functions!! If you are unsure about the effects of a script, create a backup copy of your bin first!
+#### ⚠️ As Lönn Scripts can change anything in your map, you should **ONLY** use scripts by modders you trust, as using a malicious script can destroy your whole map, and scripts will not always supply working undo functions!! If you are unsure about the effects of a script, create a backup copy of your bin first!
 
 Scripts are run by selecting the script in the `scripts` section in the right toolbar, and then clicking within a room. You can either make the script affect the `Current Room` only, or `All Rooms` in the map. Most scripts will prompt you with a window asking for more parameters once you clicked, and will only proceed to change your map once you submit that dialog.
 
@@ -53,7 +53,7 @@ Using the `Copy Room From Map` script, you can quickly put a copy of a room from
 
 ## Other useful scripts
 
-⚠️ This section refers to the effects of the scripts at the time of writing. The authors of the mod may change the scripts code at any time, so proceed with caution!
+#### ⚠️ This section refers to the effects of the scripts at the time of writing. The authors of the mod may change the scripts code at any time, so proceed with caution!
 
 ### [Kyfex Helper](https://gamebanana.com/mods/581132)
 
@@ -73,7 +73,7 @@ This option, however, comes at the cost of only being able to edit one property 
 
 # [Bits & Bolts](https://gamebanana.com/mods/457887)
 
-⚠️ Both of the tools supplied by this mod might not work properly with all triggers/controllers, since some of them might not expect being moved/resized/loaded by another mod, so DO NOT blame helper mods for not implementing proper interoperability with the Bits & Bolts mod!
+#### ⚠️ Both of the tools supplied by this mod might not work properly with all triggers/controllers, since some of them might not expect being moved/resized/loaded by another mod, so DO NOT blame helper mods for not implementing proper interoperability with the Bits & Bolts mod!
 
 This mod adds, among a lot of other stuff, a few useful tools to make your trigger setup a bit more tidy and readable, which may save you and your collaborators a lot of time in the future.
 
