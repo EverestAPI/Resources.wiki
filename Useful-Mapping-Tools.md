@@ -20,19 +20,19 @@ Scripts are run by selecting the script in the right toolbar, and then clicking 
 
 Here's a non-exhaustive list of things you can do with the scripts included in Lönn Scripts:
 
-## Change properties of multiple of the same entities at once
+### Change properties of multiple of the same entities at once
 Using the "Change Attributes" script, you can select any entity type (using its Lönn name) and replace it with any other type, or just change the entity properties (by selecting the same entity type as target).
 
 In most cases, you want to only replace some properties, like the spinner type of all spinners in a room, while keeping whether or not they should attach to solids; in this case, you should use the "Allow Preserving" option. This makes it so you can then select which parameters to change and which to leave the same.
 
-## Replace all tiles of a certain type with other tiles
+### Replace all tiles of a certain type with other tiles
 Using the "Replace Tiles" script, you can select any tile type (foreground or background) and change it to another tileset.
 This can be particularly useful if you chose a vanilla tileset (e. g. the Summit tileset), but later decided that the map should not have snow on the tiles and instead should use SummitNoSnow tiles.
 
 The script asks for the tileset ID of the tiles you want to change, as well as the tileset ID to change them to, so you need to find these. 
 That can be done either by looking at the [Tileset XML](https://github.com/EverestAPI/Resources/wiki/Custom-Tilesets#step-1---making-your-own-xml), or by selecting a tile in Lönn, and copypasting it into a text editor.
 
-## Copy a room from another map
+### Copy a room from another map
 Using the "Copy Room From Map" script, you can quickly put a copy of a room from any other bin into the current map, which is useful when working with bigger mapping projects.
 
 ## Other useful scripts
