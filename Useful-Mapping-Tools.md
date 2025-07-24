@@ -5,7 +5,7 @@ After installing Lönn and Everest, and creating your first map, you may have st
 
 The answer is: Yes, of course. So here is a non-exhaustive list of several useful more advanced tools for Celeste mapmaking, to save you work where possible.
 
-# Lönn Scripts
+# [Lönn Scripts](https://gamebanana.com/tools/8050)
 
 [Lönn Scripts](https://gamebanana.com/tools/8050) is a strong Lönn plugin that adds a new section to the Lönn toolbar: Scripts!
 These are short bits of code with parameters that can be used to automate editing your map.
@@ -47,9 +47,24 @@ It adds the script "Copy Whole Map" to copy all rooms from another map, optional
 
 Another useful script is "Copy Stylegrounds From Map" which lets you add all stylegrounds from another bin to the current one, optionally with prefixes to the room and flag filters, custom tags, and lets you offset all positional stylegrounds, or wrap all copied stylegrounds in a new styleground group.
 
+There also is the script "Randomize Decal Colors" for replacing the tint of all decals that match a list, changing them to a randomly selected color from another list. This is particularly useful when going for natural decoration styles and aiming for more versatile decals
+
 ### [Aurora's Lönn Plugin](https://gamebanana.com/tools/12572)
 
 This versatile helper mod adds more scripts which, similarly to the [Change Attributes](https://github.com/EverestAPI/Resources/wiki/Useful-Mapping-Tools#change-properties-of-multiple-of-the-same-entities-at-once) script, edit the properties of objects in the map. However, these scripts will allow a few more detailed options. Instead of just overriding properties of entities, you can specify an original value, and only replace that value with the new one, which means you can, for example, replace all spinners of a certain type with a new type, while leaving other spinner types untouched.
 
 This option, however, comes at the cost of only being able to edit one property at a time.
 
+# [Bits & Bolts](https://gamebanana.com/mods/457887)
+
+This mod adds, among a lot of other stuff, a few useful tools to make your trigger setup a bit more tidy and readable, which may save you and your collaborators a lot of time in the future.
+
+## Resize Triggers
+
+A simple yet effective trigger, this trigger will pick all other triggers within the area it covers, and will resize them, either to cover the room, the map, or just the area of its nodes. By placing one of them in each room, and setting them to cover the room, you can easily control darkness, bloom, colorgrades and music using triggers without blocking all rooms with unnecessary trigger soup.
+
+## Global Room Loading
+
+You can also (as long as this mod is enabled) add a room with the prefix "_bb_global_", to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
+
+⚠️ Both of these tools might not work properly with all triggers/controllers, since some of them might not expect being moved/resized/loaded by another mod, so DO NOT blame helper mods for not implementing proper interoperability with the Bits & Bolts mod!
