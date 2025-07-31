@@ -67,8 +67,9 @@ To rename the `START` checkpoint, use `A_start` (or `B_start` if your map is a B
 
 ### Poem Name
 ```
-poem_MyName_MyExampleMod_MyMap= POEM NAME HERE
+poem_MyName_MyExampleMod_MyMap_MapSide= POEM NAME HERE
 ```
+MapSide is either A, B, or C depending on if your map is an A-side, B-side, or C-side.
 
 ### Intro Postcard
 ```
