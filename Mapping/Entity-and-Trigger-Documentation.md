@@ -57,10 +57,10 @@
   * [Feather](#feather)
   * [Fire Barrier](#fire-barrier--ice-block)
   * [Fireball](#fireball--ice-ball)
-  * Floating Debris
+  * [Floating Debris](#floating-debris)
   * [Floaty Space Block](#floaty-space-block)
-  * Flutterbird
-  * Foreground Debris
+  * [Flutterbird](#flutterbird)
+  * [Foreground Debris](#foreground-debris)
   * Forsaken City Satellite
   * Ghost Player Playback
   * [Glass Block](#glass-block)
@@ -138,7 +138,7 @@
   * [Temple Cracked Block](#temple-cracked-block)
   * Temple Eye
   * [Temple Gate](#temple-gate)
-  * Temple Mirror
+  * [Temple Mirror](#temple-mirror)
   * Temple Mirror Portal
   * Tentacles
   * [Theo Crystal](#theo-crystal)
@@ -208,7 +208,7 @@
     * [Watchtower / Binoculars](#watchtower--binoculars)
   * Decorative & Cutscenes
     * Cutscene Node
-    * Flutterbird
+    * [Flutterbird](#flutterbird)
     * Lightbeam
     * Tentacles
     * Sound Source
@@ -247,8 +247,8 @@
   * [Touch Switch](#touch-switch)
   * Decorative & Cutscenes
     * Dream Mirror
-    * Floating Debris
-    * Foreground Debris
+    * [Floating Debris](#floating-debris)
+    * [Foreground Debris](#foreground-debris)
     * [Hanging Lamp](#hanging-lamp)
     * Payphone
 * Celestial Resort
@@ -300,7 +300,7 @@
     * Player Seeker
     * Temple Big Eyeball
     * Temple Eye
-    * Temple Mirror
+    * [Temple Mirror](#temple-mirror)
     * Temple Mirror Portal
     * Theo Crystal Pedestal
 * Reflection
@@ -740,6 +740,12 @@ If placed without a node, these entities will remain immobile. If noded, they wi
 ![fireball](https://github.com/EverestAPI/Resources/assets/49392266/e67b1083-0a23-4fd2-9669-969d3ba1f4bf)
 ![ice-ball](https://github.com/EverestAPI/Resources/assets/49392266/00964c97-e6bb-48bd-a2a2-e035357ee40d)
 
+### Floating Debris
+
+Each floating debris is a single decorative-only small chunk of rock floating in midair. Floating debris will move a little when Madeline comes close.
+
+<img width="504" height="517" alt="A few chunks of floating debris" src="https://github.com/user-attachments/assets/d75be087-1239-430a-96a6-0d6fdbec1eff" />
+
 ### Floaty Space Block
 
 These blocks slowly hover up and down with a random offset, will sink slightly if Madeline stands on them, and if dashed into, they will briefly move in the direction of the dash before returning. Adjacent Floaty Space Blocks will automatically combine into a single connected block, and [Jump Through](#jump-through) Platforms will stick to them.
@@ -748,6 +754,18 @@ These blocks slowly hover up and down with a random offset, will sink slightly i
 > If two connected floaty space blocks are ever "flush" with each other (that is, you could be standing on, or grabbing, both at once) both blocks will impart forces onto any hitboxes influenced by the block. This is most visible if the player were to grab the side of two connected, flush parts of a floaty space block (the player will seem to be pulled up or down as the block floats) but the player's dash into the block can also affect entities, e.g. jellyfish, resting on the block. Surfaces where floaty space blocks overlap exhibit the same behavior.
 
 ![floaty-space-block](https://github.com/EverestAPI/Resources/assets/49392266/5def736e-13e2-4c8f-9a24-1152dca95fbc)
+
+### Flutterbird
+
+These decorative entities are tiny colored birds that hop about near where they spawn. Flutterbirds will fly away if Madeline is nearby (or if a nearby flutterbird is flying off).
+
+<img width="927" height="912" alt="Flutterbirds on a platform" src="https://github.com/user-attachments/assets/fc5cc6fa-2675-47c3-879c-47a14675db51" />
+
+### Foreground Debris
+
+This is a large decorative stone that floats in place. It has no gameplay purpose, but since it's in the foreground, it should generally be placed such that it doesn't obscure gameplay. It randomly uses one of two textures.
+
+<img width="379" height="357" alt="Foreground Debris" src="https://github.com/user-attachments/assets/8a829b09-789f-4bdd-a265-bca932e8ffbf" />
 
 ### Glass Block
 
@@ -1115,6 +1133,13 @@ These gates have different modes, all of which act slightly differently.
 The top of all Temple Gate is marked by a visual-only black rectangle. Temple Gates have a visual-only Sprite parameter, and their Height can be adjusted. However, because the game isn't really expecting this to ever happen, the gate sprite won't extend past the default height of 48 pixels so any gates taller than that will have an invisible component. This parameter is still occasionally useful for hiding that black rectangle, or making very tiny gates, though.
 
 ![temple-gate](https://github.com/EverestAPI/Resources/assets/49392266/5f86bb34-79ad-48e8-b8c3-7fe1ed378b30)
+
+### Temple Mirror
+
+Temple mirrors are resizable mirrors with no effect on gameplay. Features two parameters, controlling where Madeline's reflection will appear in the mirror relative to her actual position (if these are both left at 0, Madeline's reflection will not be visible)
+Due to depth differences in the mirror's frame and its back, decals placed over the edges of the mirror will be cut off by the frame.
+
+<img width="624" height="427" alt="The Mirror Temple cutscene where Theo is seen inside a Temple Mirror" src="https://github.com/user-attachments/assets/e88f37cc-89b5-429f-8d7a-ee298190b084" />
 
 ### Theo Crystal
 
