@@ -117,3 +117,24 @@ In case you are not using the template (and as such are unable to follow the abo
 - *Optional:* If you are building against a .NET Core install, throw an error if a `legacyRef` folder doesn't exist within the game's files
 - Change the variable you use to keep track of the game's install folder to `<OLD PATH>/legacyRef` (this means that your reference paths must not be hardcoded in the csproj!)
 - If you have XNA/FNA specific handling logic: ensure that it is evaluated using this new game path and not the original Core install path, as Core installs always use FNA.
+
+## Migrating `DetourContext`s to `DetourConfigContext`s
+
+If you were using `DetourContext`s to manage hook application order, you will need to migrate to the new `DetourConfigContext` approach.
+For instance,
+```cs
+using (new DetourContext {
+    Before = { "*" }
+}) {
+    ...
+}
+```
+becomes
+```cs
+using (new DetourConfigContext(
+    new DetourConfig("BeforeAll")
+        .AddBefore("*")
+).Use()) {
+    ...
+}
+```
