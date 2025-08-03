@@ -250,6 +250,25 @@ dashCoroutineHook.Dispose();
 
 Note that building an IL hook manually is also useful to hook orig_* methods and other methods that are not made available through `IL.Celeste.*`.
 
+## Changing hook order
+
+You can change the order hooks are applied in with a `DetourConfigContext`:
+```cs
+using (new DetourConfigContext(
+    new DetourConfig("BeforeAll")
+        .AddBefore("*")).Use()
+) {
+    // This hook is applied before all other hooks (where possible); i.e. it will appear last in the call order, and have the innermost `orig`
+    On.Celeste.Player.WallJumpCheck += modPlayerWallJumpCheck;
+}
+```
+
+See also:
+- [RuntimeDetour usage documentation](https://github.com/MonoMod/MonoMod/blob/reorganize/docs/RuntimeDetour/Usage.md)
+- [`DetourConfig` source](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.RuntimeDetour/DetourConfig.cs)
+- [`DetourConfigContext` source](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.RuntimeDetour/DetourContext.cs)
+- [MonoMod detour order unit tests](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.UnitTest/RuntimeDetour/DetourOrderTest.cs)
+
 # Accessing private fields/properties/methods
 
 In order to access a private field/property/method in a class, you can use the [CelesteMod.Publicizer package :link:](https://nuget.org/packages/CelesteMod.Publicizer). Simply update your reference to the `Celeste.dll` inside your `.csproj` **and rebuild the project**.
