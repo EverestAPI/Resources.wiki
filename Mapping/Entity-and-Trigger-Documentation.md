@@ -94,7 +94,7 @@
   * [Moving or Spinning Blade](#moving-or-spinning-blade-dust-bunny-and-star)
   * [Moving or Spinning Dust Bunny](#moving-or-spinning-blade-dust-bunny-and-star)
   * [Moving or Spinning Star](#moving-or-spinning-blade-dust-bunny-and-star)
-  * [Moving Platform](#moving-platform)
+  * [Moving Platform / Platform (Moving)](#moving-platform)
   * [Nega Block](#nega-block)
   * [Oshiro Boss](#oshiro-boss)
   * Oshiro Door
@@ -121,7 +121,7 @@
   * [Seeker Barrier](#seeker-barrier)
   * [Slider](#slider)
   * Sound Source
-  * [Sinking Platform](#sinking-platform)
+  * [Sinking Platform / Platform (Sinking)](#sinking-platform)
   * [Snowball](#snowball)
   * [Space Jam](#dream-block--space-jam)
   * [Spikes](#spikes)
@@ -259,9 +259,9 @@
   * [Dust Bunny](#crystal-spinner--dust-bunny)
   * [Key](#key)
   * [Moving or Spinning Dust Bunny](#moving-or-spinning-blade-dust-bunny-and-star)
-  * [Moving Platform](#moving-platform)
+  * [Moving Platform / Platform (Moving)](#moving-platform)
   * [Oshiro Boss](#oshiro-boss)
-  * [Sinking Platform](#sinking-platform)
+  * [Sinking Platform / Platform (Sinking)](#sinking-platform)
   * [Trigger Dust](#trigger-spikes--dust)
   * [Trigger Spikes](#trigger-spikes--dust)
   * [Lock Block](#lock-block)
@@ -277,6 +277,7 @@
   * [Bubble (Green / Red)](#booster-green--red)
   * [Cloud](#cloud-and-fragile-cloud)
   * [Move Block](#move-block)
+  * [Moving Platform / Platform (Moving)](#moving-platform)
   * Ridge Gate
   * [Snowball](#snowball)
   * [White Block](#white-block)
