@@ -95,5 +95,27 @@ To add an AnimatedTile to a tileset mask, add the `name` of the AnimatedTile to 
 ```
 Multiple AnimatedTiles can be added to a mask, separated by commas, and will be chosen from randomly.
 
+> [!IMPORTANT]
+> When defining animated sprites for a tileset, your tileset **must NOT** use `copy="..."`
+> 
+> When using `copy="..."`, the masks from the copied tileset *(ID `h` here)* **overwrite** the masks from the copying tileset *(ID `X` here)*.  
+> This means that something like this **will not work**:
+> ```xml
+> <Tileset id="X" copy="h" path="SnipUndercover/ExampleMap/pink_grass" ignores="*" sound="33">
+>   <set mask="x0x-111-x1x" tiles="0,0;1,0;2,0;3,0" sprites="pink_grass_top_a" />
+> </Tileset>
+> ```
+> 
+> You instead need to copy the entire tileset definition instead of using `copy="..."`.
+> ```xml
+> <Tileset id="X" path="SnipUndercover/ExampleMap/pink_grass" ignores="*" sound="33">
+>   <set mask="x0x-111-x1x" tiles="0,0;1,0;2,0;3,0" sprites="grass_top_a"/>
+>   <set mask="x1x-111-x0x" tiles="0,1;1,1;2,1;3,1"/>
+>   <set mask="x1x-011-x1x" tiles="0,2;1,2;2,2;3,2"/>
+>   <set mask="x1x-110-x1x" tiles="0,3;1,3;2,3;3,3"/>
+> 
+>   <!-- the rest of the copied masks... -->
+> </Tileset>
+
 > [!NOTE]
 > AnimatedTiles are only displayed for terrain tiles by default, and will not show up on most tile entities (DashBlock, CoverupWall, etc...) 
