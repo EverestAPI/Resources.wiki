@@ -109,7 +109,7 @@ Multiple AnimatedTiles can be added to a mask, separated by commas, and will be 
 > You instead need to copy the entire tileset definition instead of using `copy="..."`.
 > ```xml
 > <Tileset id="X" path="SnipUndercover/ExampleMap/pink_grass" ignores="*" sound="33">
->   <set mask="x0x-111-x1x" tiles="0,0;1,0;2,0;3,0" sprites="grass_top_a"/>
+>   <set mask="x0x-111-x1x" tiles="0,0;1,0;2,0;3,0" sprites="pink_grass_top_a" />
 >   <set mask="x1x-111-x0x" tiles="0,1;1,1;2,1;3,1"/>
 >   <set mask="x1x-011-x1x" tiles="0,2;1,2;2,2;3,2"/>
 >   <set mask="x1x-110-x1x" tiles="0,3;1,3;2,3;3,3"/>
