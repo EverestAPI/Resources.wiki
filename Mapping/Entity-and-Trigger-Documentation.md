@@ -10,7 +10,7 @@
   * [Badeline Chaser](#badeline-chaser)
   * [Big Waterfall (Foreground / Background)](#Big-Waterfall)
   * [Binoculars](#watchtower--binoculars)
-  * Bird NPC
+  * [Bird NPC](#bird-npc)
   * [Bonfire](#bonfire--campfire)
   * [Booster (Green / Red)](#booster-green--red)
   * [Bounce Block](#bounce-block--core-block)
@@ -183,7 +183,7 @@
 <summary>Click to see objects (entities only) listed by chapter</summary>
 
 * Generic
-    * Bird NPC
+    * [Bird NPC](#bird-npc)
     * [Bonfire / Campfire](#bonfire--campfire)
     * [Cassette](#cassette)
     * [Cassette Block](#cassette-block)
@@ -448,6 +448,24 @@ Badeline Chasers follow Madeline's movements precisely, with a delay of 1.55 sec
 These are big decoration elements, that unlike their smaller variants can be scaled horizontally. Also unlike normal waterfalls, these entities are not on the gameplay plane, appearing in either the far background (random parallax -0.7 to -0.9) or foreground (random parallax 0.1 to 0.3). 
 
 ![Big Waterfall](https://github.com/user-attachments/assets/293ae2a5-aafc-4060-b68a-a950993c9378)
+
+### Bird NPC
+
+Places the tutorial bird in one of several actions, depending on the Mode parameter. 
+
+When set to None, or Sleeping, the bird will sit (or sleep) idle and won't interact with the environment.
+When set to FlyAway, the bird will sit idle but fly off when Madeline comes close.
+When set to MoveToNodes, the bird will behave like FlyAway but will roost on the position of its next node each time Madeline gets near, flying away after the final node.
+When set to ClimbingTutorial, DashingTutorial, DreamJumpTutorial, SuperWalljumpTutorial, or HyperjumpTutorial, the bird will caw and display the corresponding tutorial message as in vanilla Celeste. The Climbing, Dream Jump, and Super Wall Jump (this is the dev's term for wallbouncing) modes also have the bird fly off under certain conditions.
+Finally, if in the WaitForLightning mode, the bird will fly in place, looking distressed, until the room's lightning has been removed; the bird will then fly upwards offscreen. (there's a thing in the game code that controls whether or not the bird moves offscreen vertically or not; however, this value is only ever set via a vanilla cutscene)
+
+If the bird's Fly Away Left checkbox is marked, the bird won't appear if Madeline respawns or enters the room at a position to the right of the bird. If Only Once is set, and the bird's mode is MoveToNodes, the bird won't respawn after flying off from its last node.
+
+In the Super Wall Jump mode only, the bird won't appear if Madeline respawns or enters the room above a point 4 tiles below the bird's position.
+
+Bird NPCs attach to moving objects if placed atop them.
+
+<img width="502" height="458" alt="The bird NPC with the Grab tutorial seen in Prologue" src="https://github.com/user-attachments/assets/688dbc56-03ab-489d-ade5-ae1be7550813" />
 
 ### Bird Path
 
