@@ -33,7 +33,8 @@ Mountain:
 ```
 You can get the coordinates by enabling debug mode (in Mod Options) and pressing Space on the mountain screen.
 Look around with the mouse, move around with WASD and move the camera up/down with Q and Z.
-The coordinates will be displayed on the top left.
+
+The coordinates will be displayed on the top left, and can be printed to log.txt with P for easier copy-pasting into the meta.yaml.
 
 *   `Idle` defines the camera position during level selection.
 *   `Select` defines the camera position when you selected the level and looking at checkpoint selection or side selection.
