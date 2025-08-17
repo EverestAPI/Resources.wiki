@@ -36,7 +36,11 @@ Most people host their mods on [GameBanana :link:](https://gamebanana.com/games/
 
 ## Can I mod a Nintendo Switch?
 <a id="switch"></a>
-No. See [here](Nintendo-Switch-Modding) for more information.
+No. See [EverestAPI/Everest#963](<https://github.com/EverestAPI/Everest/issues/963>) for more information.
+
+<!-- 
+There did exist a toolkit which allowed modders to apply content patches to the Switch verion, however it has not been updated for versions which introduced Chapter 9. If you somehow have a copy before Chapter 9, see older revisions of [this page](Nintendo-Switch-Modding).
+-->
 
 ## Can I mod a Steam Deck?
 Yes, follow the [Linux install instructions :link:](https://everestapi.github.io).
