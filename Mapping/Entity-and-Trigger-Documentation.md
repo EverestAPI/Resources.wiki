@@ -367,18 +367,18 @@
 ### Badeline Boost
 
 This is how Badeline can help out Madeline by literally giving her a boost. If placed individually, it will activate the "final boost" used to transition into the next checkpoint in the Summit vanilla chapters. Final Boosts boost Madeline upwards indefinitely until she either goes through a screen transition or hits a [Stop Boost](#stop-boost) trigger (or [Summit Background Manager](#summit-background-manager)). 
-If the badeline boost is noded, it will launch Madeline a shorter distance (can be interrupted with a dash), then move to its next node. 
+If the Badeline Boost is noded, it will launch Madeline a shorter distance (can be interrupted with a dash), then move to its next node. 
 If "can skip" is enabled, the Badelne Boost ball will move to its next node whenever the player goes 100 pixels to the right of a given node (used in Reconciliation checkpoint, for speedruns)
 
-Badeline Boosters have 3 options relating to "Final Ch.9" things; all 3 enable behavior hardcoded to the end of Farewell's final room (or golden room, in the case of Final Ch.9 Golden Boost); Final Ch.9 Boost will transfer madeline to the room "end-granny" or "end-golden", and will crash the game unless a Blackhole styleground exists in the background of the level (or the specified room isn't in the map); Final Ch.9 Dialog will make badeline say "Say goodbye to her for me" and Final Ch.9 Golden Boost modifies Final Ch.9 Boost to never send Madeline to the golden room.
+Badeline Boosters have 3 options relating to "Final Ch.9" things; all 3 enable behavior hardcoded to the end of Farewell's final room (or golden room, in the case of Final Ch.9 Golden Boost); Final Ch.9 Boost will transfer Madeline to the room "end-granny" or "end-golden", and will crash the game unless a Blackhole styleground exists in the background of the level (or the specified room isn't in the map); Final Ch.9 Dialog will make Badeline say "Say goodbye to her for me" and Final Ch.9 Golden Boost modifies Final Ch.9 Boost to never send Madeline to the golden room.
 
-"Lock Camera" makes the camera never pan too far above the badeline boost's current position.
+"Lock Camera" makes the camera never pan too far above the Badeline Boost's current position.
 
 ![badeline-boost](https://github.com/EverestAPI/Resources/assets/49392266/cc68e447-4cca-498c-a0c7-ac9ce1bf1b77)
 
 ### Badeline Boss
 
-The Badeline Boss entity begins wherever the initial mode is set, and she will traverse her nodes in order as the player hits her. Badeline has a big hitbox, and will try to move slightly away from the player once they get close, though that movement is purely visual. While she moves from node to node, she can break [Dash Blocks](#dash-block) in her path, and will activate all the Badeline Boss Falling Blocks or [Badeline Boss Moving Blocks](#moving-block--badeline-block) which she passes underneath. After a hit, Madeline will be thrown either left or right--whichever direction takes her further from Badeline's next node.
+The Badeline Boss entity begins wherever the initial mode is set, and she will traverse her nodes in order as the player hits her. Badeline has a big hitbox and will try to move slightly away from the player once they get close, though that movement is purely visual. While she moves from node to node, she can break [Dash Blocks](#dash-block) in her path, and will activate all the Badeline Boss Falling Blocks or [Badeline Boss Moving Blocks](#moving-block--badeline-block) which she passes underneath. After a hit, Madeline will be thrown either left or right, whichever direction takes her further from Badeline's next node.
 
 Normally, the camera will follow the player a certain distance below Badeline, but no lower. The Camera Past Y parameter controls this distance (it's the distance in pixels from Badeline to the top of the screen when the screen is as low as Badeline will let it get). Disabling Camera Lock Y will disable this behavior altogether.
 
@@ -445,7 +445,7 @@ Badeline Chasers follow Madeline's movements precisely, with a delay of 1.55 sec
 
 ### Big Waterfall
 
-These are big decoration elements, that unlike their smaller variants can be scaled horizontally. Also unlike normal waterfalls, these entities are not on the gameplay plane, appearing in either the far background (random parallax -0.7 to -0.9) or foreground (random parallax 0.1 to 0.3). 
+These are big decoration elements, that, unlike their smaller variants, can be scaled horizontally. Also, unlike normal waterfalls, these entities are not on the gameplay plane, appearing in either the far background (random parallax -0.7 to -0.9) or foreground (random parallax 0.1 to 0.3). 
 
 ![Big Waterfall](https://github.com/user-attachments/assets/293ae2a5-aafc-4060-b68a-a950993c9378)
 
@@ -457,7 +457,7 @@ When set to None, or Sleeping, the bird will sit (or sleep) idle and won't inter
 When set to FlyAway, the bird will sit idle but fly off when Madeline comes close.
 When set to MoveToNodes, the bird will behave like FlyAway but will roost on the position of its next node each time Madeline gets near, flying away after the final node.
 When set to ClimbingTutorial, DashingTutorial, DreamJumpTutorial, SuperWalljumpTutorial, or HyperjumpTutorial, the bird will caw and display the corresponding tutorial message as in vanilla Celeste. The Climbing, Dream Jump, and Super Wall Jump (this is the dev's term for wallbouncing) modes also have the bird fly off under certain conditions.
-Finally, if in the WaitForLightning mode, the bird will fly in place, looking distressed, until the room's lightning has been removed; the bird will then fly upwards offscreen. (there's a thing in the game code that controls whether or not the bird moves offscreen vertically or not; however, this value is only ever set via a vanilla cutscene)
+Finally, if in the WaitForLightning mode, the bird will fly in place, looking distressed, until the room's lightning has been removed; the bird will then fly upwards offscreen. (there's a thing in the game code that controls whether the bird moves offscreen vertically or not; however, this value is only ever set via a vanilla cutscene)
 
 If the bird's Fly Away Left checkbox is marked, the bird won't appear if Madeline respawns or enters the room at a position to the right of the bird. If Only Once is set, and the bird's mode is MoveToNodes, the bird won't respawn after flying off from its last node.
 
@@ -469,20 +469,20 @@ Bird NPCs attach to moving objects if placed atop them.
 
 ### Bird Path
 
-When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an even number of nodes (not counting the entity itself), or the game will crash. The birds' speed can be adjusted, and it can be made to only activate if the player enters the room to the left of the entity.
+When the player enters the room, the blue bird flies along the path specified by the entity's nodes. Must have an even number of nodes (not counting the entity itself), or the game will crash. The bird's speed can be adjusted, and it can be made to only activate if the player enters the room to the left of the entity.
 
 ![bird-path](https://github.com/EverestAPI/Resources/assets/49392266/6d75052c-e380-432d-820a-342a76255aed)
 
 ### Bonfire / Campfire
 
 Bonfires, such as the one Madeline lights up during the ending cutscene of Forsaken City. These have no gameplay purpose, but can be used as a decorative element.
-These entities have one parameter, used to set whether the campfire is visually Lit, Smoking or Unlit (completely still). If the bonfire is set to Lit, and the map's metadata has the "dreaming" parameter enabled, the fire's flames will be green like in the beginning of Old Site.
+These entities have one parameter, used to set whether the campfire is visually Lit, Smoking or Unlit (completely still). If the bonfire is set to Lit, and the map's metadata has the "dreaming" parameter enabled, the fire's flames will be green like at the beginning of Old Site.
 
 ![campfire](https://github.com/EverestAPI/Resources/assets/49392266/facaabcd-8ca1-43b7-b331-b936a1c65f7d)
 
 ### Booster (Green / Red)
 
-Often called bubbles because of their appearance. Once the player enters one, after a delay of 15 frames or pressing dash, the player will boost forwards in whichever direction they were holding, around the distance of a regular dash (6 tiles), at a speed of 240 pixels-per-second. During this state, the player can either jump off if directly touching the ground, wallbounce if touching a wall, break [Dash Blocks](#dash-block), or (not seen in vanilla, but possible with custom maps) activate Kevins or go through Dream Blocks.
+Often called bubbles because of their appearance. Once the player enters one, after a delay of 15 frames or pressing dash, the player will boost forwards in whichever direction they were holding, around the distance of a regular dash (6 tiles), at a speed of 240 pixels per second. During this state, the player can either jump off if directly touching the ground, wallbounce if touching a wall, break [Dash Blocks](#dash-block), or (not seen in vanilla, but possible with custom maps) activate Kevins or go through Dream Blocks.
 
 Red boosters will keep going indefinitely instead of breaking after 6 tiles, and can even transition through screens. They'll still break if the player dies, interacts with another object or solid, or dashes out. Wind affects the trajectory of these boosters.
 
@@ -490,20 +490,20 @@ Red boosters will keep going indefinitely instead of breaking after 6 tiles, and
 ![green-booster](https://github.com/EverestAPI/Resources/assets/49392266/ac5e7c0b-7917-4181-b0bd-2f8b2dcc9a37)
 ![red-booster](https://github.com/EverestAPI/Resources/assets/49392266/59b72843-89b5-45fc-84d6-977a17a6e814)
 
-Boosters contain a parameter "Ch.9 Hub Booster". The parameter is used in one vanilla booster (the red one in the Power Source hub in farewell), and handles some mostly-visual behavior relating to the transition to the Remembered checkpoint. If the player uses the booster to go upwards, and the room has no existing or locked [Lock Blocks](#lock-block), the player will not be allowed to dash out of the booster before the end of its path, and a timeline for the music sequence used during the Remembered transition will start. These boosters will also modify the opacity of stylegrounds with the Tag "bright" and affect the level's bloom under some circumstances.
+Boosters contain a parameter "Ch.9 Hub Booster". The parameter is used in one vanilla booster (the red one in the Power Source hub in Farewell), and handles some mostly-visual behavior relating to the transition to the Remembered checkpoint. If the player uses the booster to go upwards, and the room has no existing or locked [Lock Blocks](#lock-block), the player will not be allowed to dash out of the booster before the end of its path, and a timeline for the music sequence used during the Remembered transition will start. These boosters will also modify the opacity of stylegrounds with the Tag "bright" and affect the level's bloom under some circumstances.
 
 > [!CAUTION]
-> The Ch.9 Hub Booster functionality is being documented here for completeness, but I'd advise never using it in custom levels outside of perhaps recreating the exact subarea transition used in Farewell. These boosters' effects are very specific, confusing, and can almost all be accomplished with other methods if desired.
+> The Ch.9 Hub Booster functionality is being documented here for completeness, but it is advised to never use it in custom levels outside of perhaps recreating the exact subarea transition used in Farewell. These boosters' effects are very specific and confusing, and almost all can be accomplished with other methods if desired.
 
 ### Bridge
 
-This is the prologue bridge. Its length can be set, and it comes with two red "markers" that are used to mark the location of one pre-existing hole in the bridge. Other behavior (e.g. where the player should be relative to its leftmost point such that it starts crumbling, and the section at the end that falls away early) is hardcoded. The speed the bridge crumbles at is relative to the player's own speed.
+This is the Prologue bridge. Its length can be set, and it comes with two red "markers" that are used to mark the location of one pre-existing hole in the bridge. Other behavior (e.g., where the player should be relative to its leftmost point such that it starts crumbling, and the section at the end that falls away early) is hardcoded. The bridge's crumbling speed is relative to the player's own speed.
 
 ![Bridge](https://github.com/user-attachments/assets/40044ce8-c902-4b11-8b99-6e02c3ebc535)
 
 ### Bridge (Fixed)
 
-A decorative, patched-up version of the prologue bridge that does not crumble. Its sprite is drawn in sections, but the hitbox only extends as far as the length of the entity (so double check that they match up!)
+A decorative, patched-up version of the Prologue bridge that does not crumble. Its sprite is drawn in sections, but the hitbox only extends as far as the length of the entity (so double check that they match up!)
 
 ![Fixed Bridge](https://github.com/user-attachments/assets/35fa9c50-8b6e-4f74-910a-e49e27288bbf)
 
@@ -513,7 +513,7 @@ If the Core mode is None or Hot, when the player grabs on or lands on top, it wi
 
 If the core mode is Cold, it will instead start sinking very slowly for about 1.25 seconds before collapsing.
 
-Regardless of the core mode when the block broke, it reforms after 96 frames (1.6 seconds). If a player, [Pufferfish](#pufferfish), holdable, [Seeker](#seeker) or solid object is inside the block's position while it tries to reform, the core block will delay its reappearance until the obstruction is gone, before reforming immediately.
+Regardless of the core mode, when the block breaks, it reforms after 96 frames (1.6 seconds). If a player, [Pufferfish](#pufferfish), holdable, [Seeker](#seeker) or solid object is inside the block's position while it tries to reform, the core block will delay its reappearance until the obstruction is gone, before reforming immediately.
 
 Core blocks have one parameter: Not Core Mode, which makes the block *always* behave like the core mode is Cold.
 
@@ -521,9 +521,9 @@ Core blocks have one parameter: Not Core Mode, which makes the block *always* be
 
 ### Bumper
 
-The player can interact with them, which "bumps" the player in the opposite direction they hit it from. They "wobble" slightly, horizontally and vertically, when idle, which does affect their hitbox. If the player hits a bumper from one of its sides, and holds the direction they will be boosted into during the freezeframes (or on the frame they interact), they will be boosted further. 
+The player can interact with them, which "bumps" the player in the opposite direction they hit it. They "wobble" slightly (horizontally and vertically) when idle, which does affect their hitbox. If the player hits a bumper from one of its sides and holds the direction they will be boosted into during the freeze frames (or on the frame they interact), they will be boosted further. 
 
-Bumpers have no parameters, however they can have up to 1 node. Noded bumpers will move back and forth between their position and their node.
+Bumpers have no parameters, but they can have up to 1 node. Noded bumpers will move back and forth between their position and their node.
 Additionally, bumpers react to the level's Core mode. If the Core mode is None or Cold, bumpers will act as above; if it's Hot, Bumpers will appear red and kill the player on contact.
 
 ![bumper](https://github.com/EverestAPI/Resources/assets/49392266/40010496-4321-43f7-8bac-815a867257ca)
@@ -545,7 +545,7 @@ These blocks pop in and out of the background into solid blocks to the tempo of 
 
 ### Chaser Barrier
 
-These invisible rectangular zones make it so once a chaser enters through it, it will stop on its tracks, do a "laughing" animation, and disappear after a bit. Used at the end of the badeline chase in Old Site.
+These invisible rectangular zones make it so that once a chaser enters through it, it will stop on its tracks, do a "laughing" animation, and disappear after a bit. Used at the end of the Badeline chase in Old Site.
 
 ![chaser-barrier](https://github.com/EverestAPI/Resources/assets/49392266/f9e540b7-9698-4344-b985-4b466d9da452)
 
@@ -558,7 +558,7 @@ These are decorative [Wire](#wire)-like entities that include several rectangula
 
 ### Cloud and Fragile Cloud
 
-Clouds act as bouncy platforms which can boost madeline if she jumps at the peak of the bounce. The "Fragile" option makes clouds pink, causing a single bounce or jumping off will break them (though they'll still refill dashes). Fragile Clouds reappear after 2.5 seconds. Regular clouds have a hitbox that is 32 pixels wide; small ones have a hitbox of 26 pixels. Since clouds are technically semisolid platforms, spikes can be attached to them.
+Clouds act as bouncy platforms which can boost Madeline if she jumps at the peak of the bounce. The "Fragile" option makes clouds pink, causing a single bounce or jumping off will break them (though they'll still refill dashes). Fragile Clouds reappear after 2.5 seconds. Regular clouds have a hitbox that is 32 pixels wide; small ones have a hitbox of 26 pixels. Since clouds are technically semisolid platforms, spikes can be attached to them.
 
 > [!TIP]
 > If your level is working from a copy of a vanilla .bin file, note that clouds in vanilla levels are hardcoded to only, and always, be Small in B-sides. If the .bin file is edited directly, all clouds will not be Small, which will need to be changed like the spinner colors in other vanilla bins.
@@ -588,13 +588,13 @@ Clutter Doors block the player off a path once a specific Clutter Switch has bee
 
 ### Cobweb
 
-Cobwebs are a variation of [Wires](#wire) which may have arbitrarily many nodes. Two ends of the cobweb entity act as the "main" strand, which appears like a normal Wire. All the other nodes correspond to extra strands, attached to the main strand at various points, stretching towards the node. Like Wires, Cobwebs may be recolored, though the side strands will always be slightly darker than the main one. If any node of a Cobweb is not touching a solid object when its room is loaded, its entire side strand will not appear at all; if the node corresponds to the main strand, the entire entity will not appear. This is used in the vanilla game to create the effect of a space becoming more clean as [Clutter](#clutter-block-cabinet-door-and-switch) is removed. Unlike Wires, no part of a Cobweb is affected by [Wind](#wind). 
+Cobwebs are a variation of [Wires](#wire) which may have arbitrarily many nodes. Two ends of the cobweb entity act as the "main" strand, which appears like a normal Wire. All the other nodes correspond to extra strands, attached to the main strand at various points, stretching towards the node. Like Wires, Cobwebs may be recolored, though the side strands will always be slightly darker than the main one. If any node of a Cobweb is not touching a solid object when its room is loaded, its entire side strand will not appear at all; if the node corresponds to the main strand, the entire entity will not appear. This is used in the vanilla game to create the effect of a space becoming cleaner as [Clutter](#clutter-block-cabinet-door-and-switch) is removed. Unlike Wires, no part of a Cobweb is affected by [Wind](#wind). 
 
 ![cobweb](https://github.com/user-attachments/assets/0ca7d9c6-21d9-4254-8840-e0e8bfa2ca3d)
 
 ### Condition Block
 
-These work similarly to [Exit Blocks](#exit-block) but only become solid once their condition is met. These conditions can be linked to keys, strawberries, or buttons (dash switches). The way the condition is set up is `room name:entity id` (for example, `00-a:413`). If, when the room is loaded, the game recognizes the specific type of entity with the specified id in the specified room is collected, the block will be solid. To prevent softlocks, it's recommended that the Condition Block extends over the transition. This way, it won't already solid when the player transitions, but rather hidden until the player exits its hitbox.
+These work similarly to [Exit Blocks](#exit-block) but only become solid once their condition is met. These conditions can be linked to keys, strawberries, or buttons (dash switches). The condition is set up as `room name:entity id` (for example, `00-a:413`). If, when the room is loaded, the game recognizes that the specific type of entity with the specified id in the specified room is collected, the block will be solid. To prevent softlocks, it's recommended that the Condition Block extends over the transition. This way, it won't already be solid when the player transitions, but rather hidden until the player exits its hitbox.
 
 > [!TIP]
 > In the editor Lönn, an entity's id is visible at the top of the popup seen when right-clicking the entity.
@@ -626,7 +626,7 @@ These blocks will crumble if a [Rumble](#rumble) trigger is activated whose node
 
 The more serious collectibles. When the player touches one, they will bounce off and regain dashes. Dashing into it or throwing a [Theo Crystal](#theo-crystal) at it will make it shatter, and the player will collect it after a short cutscene, after which the player is frozen in place and the Chapter's Crystal Heart Poem line appears on the screen. The player can still die during this collection cutscene, which will not count as having collected it. 
 
-In the vanilla A-sides, Crystal Hearts are usually very hidden or hard to reach. In the vanilla B- and C-sides as well as Core, they are used as the chapter's end. The player can only collect one of them per side of a level, regardless of if there are more placed through the map. 
+In the vanilla A-sides, Crystal Hearts are usually very hidden or hard to reach. In the vanilla B- and C-sides as well as Core, they are used as the chapter's end. The player can only collect one of them per side of a level, even if there are more placed throughout the map. 
 
 In the metadata menu, there is an option to make the collection of a Crystal Heart count as the chapter's end, similar to the Core or B/C-sides. If this option is enabled, shattering the heart will also immediately "collect" every strawberry still following the player, even if the player then dies.
 
@@ -636,13 +636,13 @@ If Fake is ticked, the Crystal Heart will appear gray and will start the associa
 
 ### Crystal Heart (Dream)
 
-A decorative entity which takes the form of an incorporeal, ghostly (as if underwater) crystal heart. The heart will always be blue, and cannot be interacted with in any way.
+A decorative entity which takes the form of an incorporeal, ghostly (as if underwater) crystal heart. The heart will always be blue and cannot be interacted with in any way.
 
 ![dream-crystal-heart](https://github.com/user-attachments/assets/1887a332-55db-4395-81d5-eda9b41ad19d)
 
 ### Crystal Heart (Fake)
 
-Not to be confused with the fake [Crystal Heart](#crystal-heart) seen in Farewell, this is an entity that looks, and behaves, identical to an average Crystal Heart. The only difference is when the player "collects" this Heart. Instead of playing a cutscene or awarding a collectible, the Heart will simply disappear, refilling the player's dash. It will then reappear after 3 seconds. Fake Hearts have an option for whether to copy the appearance of the A-, B-, or C-side Crystal Hearts, or a random one of the three per-Heart; the Fake Heart will take on this chosen color regardless of if the player has collected the level's real Heart.
+Not to be confused with the fake [Crystal Heart](#crystal-heart) seen in Farewell, this is an entity that looks and behaves identically to an average Crystal Heart. The only difference is when the player "collects" this Heart, instead of playing a cutscene or awarding a collectible, the Heart will simply disappear, refilling the player's dash. It will then reappear after 3 seconds. Fake Hearts have an option for whether to copy the appearance of the A-, B-, or C-side Crystal Hearts, or a random one of the three per Heart; the Fake Heart will be of this chosen color regardless of the level's real Heart.
 
 ### Crystal Spinner / Dust Bunny
 
@@ -651,7 +651,7 @@ The 6 varieties of spinners are Blue/Red/Purple spinners (solid, unchanging colo
 
 If the "Attach to solid" parameter is marked, spinners will attempt to attach to any moving entities within their hitbox. Spinners with this parameter marked will not visually connect to spinners with this parameter unmarked. If two spinners, both of which are set to attach, attach to different objects, the visual connection will only follow one of the two, which is usually undesirable.
 
-It is generally advised to place spinners snapped to the tile grid when possible, as not doing so may result in several types of small visual or gameplay discrepancies (e.g. having a few pixels of room to stand on the edge of a block because the rectangular hitbox ended up underground). It is also best to avoid excessively placing spinners close enough that their primary sprites overlap.
+It is generally advised to place spinners snapped to the tile grid when possible, as not doing so may result in several types of small visual or gameplay discrepancies (e.g., having a few pixels of room to stand on the edge of a block because the rectangular hitbox ended up underground). It is also best to avoid excessively placing spinners close enough that their primary sprites overlap.
 
 If two spinners are placed one above the other, two tiles apart, with grid alignment, the space between the two spinners is just enough (4 pixels) for a player to demodash between the two. 
 
@@ -671,9 +671,9 @@ If "Can Dash" is disabled, the player's dash can't break the block anymore, but 
 
 ### Dash Switch
 
-These switches are buttons which activate once the player dashes into them. They can also be activated by a [Theo Crystal](#theo-crystal), [Seeker](#seeker), or a fast-moving [Jellyfish](#jellyfish). They open up the nearest closed [Temple Gate](#temple-gate) when activated (the gate must be on its "nearest switch" mode).
-If the "Persistent" attribute is enabled, the button will stay depressed, and will be treated as already active, if the player dies or reenters the room.
-If the "All Doors" attribute is enabled, the touch switch will open every temple gate (set to "nearest switch") in the room.
+These switches are buttons which activate once the player dashes into them. They can also be activated by a [Theo Crystal](#theo-crystal), [Seeker](#seeker), or a fast-moving [Jellyfish](#jellyfish). They open up the nearest closed [Temple Gate](#temple-gate) when activated (the gate must be in its "nearest switch" mode).
+If the "Persistent" attribute is enabled, the button will stay depressed and will be treated as already active if the player dies or reenters the room.
+If the "All Doors" attribute is enabled, the touch switch will open every temple gate set to "nearest switch" in the room.
 Dash Switches have a sprite parameter, which is visual-only and can be modified [similarly to Jump Throughs](Reskinning-Entities#jump-throughs).
 
 > [!NOTE]  
@@ -683,9 +683,9 @@ Dash Switches have a sprite parameter, which is visual-only and can be modified 
 
 ### Door & Trapdoor
 
-Doors are a decorative entity that opens when Madeline comes near, and closes as she leaves. Doors can be blocked from opening by placing a solid object in their path, and will be pushed by moving objects (enabling them to be attached to [Floaty Space Blocks](#floaty-space-block)). There are two varieties, Wood and Metal.
+Doors are a decorative entity that open when Madeline comes near, and close as she leaves. Doors can be blocked from opening by placing a solid object in their path, and will be pushed by moving objects (enabling them to be attached to [Floaty Space Blocks](#floaty-space-block)). There are two varieties, Wood and Metal.
 
-Trapdoors are a variation of doors that are rotated 90 degrees, and flap downwards as Madeline passes through. Trapdoors do not get pushed, and do not have a Metal version.
+Trapdoors are a variation of doors that are rotated 90 degrees. They flap downwards as Madeline passes through. Trapdoors do not get pushed, and do not have a Metal version.
 
 ![Door](https://github.com/user-attachments/assets/73c884de-7edc-4bb4-96b4-71760c46c404)
 ![Trapdoor](https://github.com/user-attachments/assets/397f3749-ffa3-4035-9647-431818f82d20)
@@ -693,19 +693,19 @@ Trapdoors are a variation of doors that are rotated 90 degrees, and flap downwar
 
 ### Dream Block / Space Jam
 
-These are the Blocks that appear all throughout Old Site/Summit 1000M. Although their outlines appear to be moving and flowing, their hitboxes are always the same. They are solid, so the player can climb on and walk on them. When the player dashes into one, they go through in whichever direction they entered until they come out through the other side. The player can go through Foreground tiles in this state, but if they collide with a hitbox that kills, they will still die. In addition, if the player emerges from the dream block into something solid, they will be "crushed" and die (unless it's another dream block, in which case they will keep going).
+These are the Blocks that appear throughout Old Site and Summit 1000M. Although their outlines appear to be moving and flowing, their hitboxes are always the same. They are solid, so the player can climb on and walk on them. When the player dashes into one, they go through in whichever direction they entered until they come out through the other side. The player can go through Foreground tiles in this state, but if they collide with a hitbox that kills, they will still die. In addition, if the player emerges from the dream block into something solid, they will be "crushed" and die (unless it's another dream block, in which case they will keep going).
 
 If the player holds the opposite direction they are moving and hold grab, when they come out of the block, they will hold onto it (if there are no spikes on the other side), unless it is only one tile wide and the player was dashing horizontally, in which case they will not grab. The player can jump out of dream blocks, and they can also hyper out of them (which consumes the player's dash).
 
-Dream Blocks can be  given one node. Noded Dream Blocks will move slowly to and from their node. Marking "Fast moving" will make moving these blocks faster. Marking "One use" will make the Dream Block disappear after the player comes out of it, but since this disappearing lacks an animation, it is rarely used. The "Below" attribute causes the Dream Block to render at a "depth" slightly further away from the foreground, meaning that it won't obscure certain objects like [Refills](#refill) underneath itself.
+Dream Blocks can be given one node. Noded Dream Blocks will move slowly to and from their node. Marking "Fast moving" will make these blocks move faster. Marking "One use" will make the Dream Block disappear after the player comes out of it, but this disappearance lacks an animation, so it is rarely used. The "Below" attribute causes the Dream Block to render at a "depth" slightly further away from the foreground, meaning that it won't obscure certain objects like [Refills](#refill) underneath itself.
 
-Setting the "inventory" in the level's metadata to OldSite will freeze all the Dream Blocks when the chapter starts, a state during which they can't be dashed through and don't move. They will unfreeze when the player activates a Dream Mirror, or a trigger that either changes the player's inventory or explicitly activates dream blocks.
+Setting the "inventory" in the level's metadata to OldSite will freeze all the Dream Blocks when the chapter starts, a state during which they can't be dashed through and don't move. They will unfreeze when the player activates a Dream Mirror or a trigger that either changes the player's inventory or explicitly activates dream blocks.
 
 ![dream-block](https://github.com/EverestAPI/Resources/assets/49392266/5d69eea6-d904-4a26-aa56-e17ee11db984)
 
 ### Exit Block
 
-These entities become solid if the player is not inside of its hitbox. Commonly used to block off backtracking.
+These entities become solid if the player is not inside their hitbox. Commonly used to block off backtracking.
 
 ![exit-block](https://github.com/EverestAPI/Resources/assets/49392266/bc539153-635a-464f-a079-9fc4f65226d6)
 
@@ -717,15 +717,15 @@ Exactly the same as [Fake Walls](#fake-wall), except that it will not merge when
 
 ### Fake Wall
 
-These entities appear to be solid walls from afar but have no solid hitbox. If it is touching Foreground tiles, it will "merge" with the wall. Once the player enters one, it will disappear, revealing everything under it.
-It's not possible to stack Fake Walls, as the edge of the others will still show. Fake walls will also appear on top of Foreground Decals, so a Foreground Decal half-covered by a Fake Wall can give away the secret. It's also recommended to size the fake wall to cover two tiles's worth of walls surrounding the secret gap, as parts of celeste's tiling may also give away the secret if not covered.
+These entities appear to be solid walls from afar, but have no solid hitbox. If it is touching Foreground tiles, it will "merge" with the wall. Once the player enters one, it will disappear, revealing everything under it.
+It's not possible to stack Fake Walls, as the edge of the others will still show. Fake walls will also appear on top of Foreground Decals, so a Foreground Decal half-covered by a Fake Wall can give away the secret. It's also recommended to size the fake wall to cover two wall tiles surrounding the secret gap, as parts of Celeste's tiling may also give away the secret if not covered.
 
 ![fake-wall](https://github.com/EverestAPI/Resources/assets/49392266/cae25c47-bdf8-4025-92f1-6a642e6b2c73)
 
 
 ### Falling Block
 
-These blocks, as their name implies, fall upon interaction. If you land on top or hold on to one's side, it falls after 0.6 seconds (36 frames), and if you let go or fall off, it falls immediately. These blocks fall with a speed of 160 pixels-per-second, can break [Dash Blocks](#dash-block), and will keep falling until offscreen or until they collide with Foreground tiles or other solid entities. If what they landed on moves or falls from under them, they will continue falling. One can also disable "climb fall" so that it can only be activated from the top or other entities such as [Kevins](#kevin--crush-block). The "Behind" attribute controls the visual depth of the block, meaning that some other entities will render over it instead of being hidden behind it.
+These blocks, as their name implies, fall upon interaction. If you land on top or hold on to one's side, it falls after 0.6 seconds (36 frames), and if you let go or fall off, it falls immediately. These blocks fall with a speed of 160 pixels per second, can break [Dash Blocks](#dash-block), and will keep falling until offscreen or until they collide with Foreground tiles or other solid entities. If what they landed on moves or falls from under them, they will continue falling. One can also disable "climb fall" so that it can only be activated from the top or other entities such as [Kevins](#kevin--crush-block). The "Behind" attribute controls the visual depth of the block, meaning that some other entities will render over it instead of being hidden behind it.
 Falling blocks will also activate when a [Badeline Boss](#badeline-boss) flies past their horizontal position.
 
 > [!NOTE]
@@ -735,7 +735,7 @@ Falling blocks will also activate when a [Badeline Boss](#badeline-boss) flies p
 
 ### Feather
 
-Once the player touches a feather, they will enter a state where they'll stay in continuous movement until the powerup times out after 2 seconds or the player lands, grabs a wall, dashes out, or dies. Touching another feather during the flight resets the timer. After being collected, feathers reappear after 3 seconds. Feathers are considered one of the hardest mechanics to control consistently (at least for players without much experience) because they take analog inputs for movement. Their movement is influenced by wind.
+Once the player touches a feather, they will enter a state where they'll stay in continuous movement until the feather times out after 2 seconds or the player lands, grabs a wall, dashes out, or dies. Touching another feather during the flight resets the timer. After being collected, feathers reappear after 3 seconds. Feathers are considered one of the hardest mechanics to control consistently (at least for players without much experience) because they take analog inputs for movement. Their movement is influenced by wind.
 
 If shielded, feathers become enclosed in a bubble, which the player can bounce on for a dash refill, or can dash into to break the shield and grab the feather. If "One Use" is marked, the feather will not reappear once used.
 
@@ -750,8 +750,8 @@ These entities become active depending on the Core mode. Fire Barriers appear if
 
 ### Fireball / Ice Ball
 
-If the Core mode is Hot or None, they are fireballs that kill the player on contact. If the Core mode is Cold, or "Not Core Mode" is set, they freeze over, making them slower-moving Ice Balls. Now, the player can jump on top of one, which in turn will make the Ice Ball break, making it disappear (it will stay gone if core mode is changed back to Hot). Apart from the top, every other side still kills the player like normal.
-Both fire- and ice-balls have a regular circular hitbox that's slightly smaller than their sprite; iceballs gain a second horizontal hitbox for the player to bounce from.
+If the Core mode is Hot or None, they are fireballs that kill the player on contact. If the Core mode is Cold, or "Not Core Mode" is set, they freeze over, making them slower Ice Balls. In this state, the player can jump on top of one, which will make the Ice Ball break and disappear (it will stay gone if core mode is changed back to Hot). Apart from the top, every other side still kills Madeline like normal.
+Both fireballs and ice balls have a regular circular hitbox that's slightly smaller than their sprite; iceballs gain a second horizontal hitbox for the player to bounce onto.
 
 If placed without a node, these entities will remain immobile. If noded, they will follow all nodes at a regular speed, and can cross Foreground tiles. Multiple fireballs can be set on the same track using the Amount parameter. The Offset parameter delays the "starting point" of the cycle; an offset of 0 is the same as an offset of 1. Their base speed is set by the Speed parameter.
 
@@ -770,13 +770,13 @@ Each floating debris is a single decorative-only small chunk of rock floating in
 These blocks slowly hover up and down with a random offset, will sink slightly if Madeline stands on them, and if dashed into, they will briefly move in the direction of the dash before returning. Adjacent Floaty Space Blocks will automatically combine into a single connected block, and [Jump Through](#jump-through) Platforms will stick to them.
 
 > [!CAUTION]
-> If two connected floaty space blocks are ever "flush" with each other (that is, you could be standing on, or grabbing, both at once) both blocks will impart forces onto any hitboxes influenced by the block. This is most visible if the player were to grab the side of two connected, flush parts of a floaty space block (the player will seem to be pulled up or down as the block floats) but the player's dash into the block can also affect entities, e.g. jellyfish, resting on the block. Surfaces where floaty space blocks overlap exhibit the same behavior.
+> If two connected floaty space blocks are ever "flush" with each other (that is, you could be standing on, or grabbing, both at once), both blocks will impart forces onto any hitboxes influenced by the block. This is most visible if the player were to grab the side of two connected, flush parts of a floaty space block (the player will seem to be pulled up or down as the block floats) but the player's dash into the block can also affect entities, e.g., jellyfish, resting on the block. Surfaces where floaty space blocks overlap exhibit the same behavior.
 
 ![floaty-space-block](https://github.com/EverestAPI/Resources/assets/49392266/5def736e-13e2-4c8f-9a24-1152dca95fbc)
 
 ### Flutterbird
 
-These decorative entities are tiny colored birds that hop about near where they spawn. Flutterbirds will fly away if Madeline is nearby (or if a nearby flutterbird is flying off).
+These decorative entities are tiny colored birds that hop about near where they spawn. Flutterbirds will fly away if Madeline is nearby, or if a nearby flutterbird is flying off.
 
 <img width="927" height="912" alt="Flutterbirds on a platform" src="https://github.com/user-attachments/assets/fc5cc6fa-2675-47c3-879c-47a14675db51" />
 
@@ -800,20 +800,20 @@ Unused in vanilla Celeste. Originally designated for the Farewell [Golden Strawb
 
 ### Golden Strawberry
 
-These work almost the same as strawberries in the sense of being useless collectibles. However, these ones are usually located above the player when the chapter starts. They can be collected with a [Golden Strawberry Collection](#golden-berry-collection) trigger, usually found at the end of a level; though will also automatically collect when the level is cleared (e.g. with a Complete Area trigger). If the player dies with one, they will be returned to where the strawberry was collected, resetting the level timer if placed in the first room.
+These work almost the same as strawberries in the sense of being useless collectibles. However, these ones are usually located above the player when the chapter starts. They can be collected with a [Golden Strawberry Collection](#golden-berry-collection) trigger, usually found at the end of a level; though they will also automatically collect when the level is cleared (e.g., with a Complete Area trigger). If the player dies with one, they will be returned to where the strawberry was collected, resetting the level timer if placed in the first room.
 
-Golden Strawberries will only appear in modded levels if: A. it IS the case that every level in the levelset has a B-side, and every B-side in the levelset has been beaten, or B. it ISN'T the case that every level in the levelset has a B-side, and every A-side has been beaten. Regardless, Golden berries won't appear if the level itself hasn't been beaten (relevant in the case of C-sides). 
+Golden Strawberries will only appear in modded levels if<!-- each B-side has been beaten, or, if not every level has a B-side, each A-side has been beaten-->: A. it IS the case that every level in the levelset has a B-side, and every B-side in the levelset has been beaten, or B. it ISN'T the case that every level in the levelset has a B-side, and every A-side has been beaten. Regardless, they won't appear if the level itself hasn't been beaten (relevant in the case of C-sides). 
 
 > [!NOTE]  
 > For the purposes of golden strawberries, the `complete` debug command does not seem to count as beating the level.
 
-If a player does not collect the golden berry, dies in a different room of the level, then returns to the first room, the Golden will have disappeared. 
+If a player does not collect the golden berry, dies in a different room of the level, and then returns to the first room, the golden berry will have disappeared. 
 
 > [!WARNING] 
 > If the Golden Strawberry is NOT in the very first room the player spawns in when opening the level, it *will not disappear* when the player dies before collecting it. Do not put the golden strawberry in a room that isn't the first, if the player can return to that point after making meaningful progress in the level!
 
 If a "Winged" Golden Strawberry is used, it will fly away like a normal winged berry (it will not have any other effects or spawn criteria). If a Golden Strawberry is of the "No Dash" variety, it will only spawn if the player hasn't dashed at all during the entire level. This variety is typically found at the end of a level, like in vanilla Forsaken City A-Side.
-Golden Strawberries have the "Moon" parameter like the vanilla game; these have no gameplay effect but change the visuals to be identical to vanilla's moonberry (sounds won't be unique and no points will appear, when it's collected). 
+Golden Strawberries have the "Moon" parameter like the vanilla game; these have no gameplay effect but change the visuals to be identical to vanilla's moonberry (sounds won't be unique and no points will appear when it's collected). 
 
 ![golden-strawberry](https://github.com/EverestAPI/Resources/assets/49392266/a21b49e9-a188-4cc6-abe3-a640de567397)
 
@@ -825,7 +825,7 @@ Hanging lamps from Old Site, which emit light. They sway a bit when dashed or mo
 
 ### Heart Door
 
-These are the gates blocking progress into Chapter 8, its B- and C-side, and the latter two-thirds of Chapter 9. The Requires parameter determines the number of [Crystal Hearts](#crystal-heart) the player needs to have collected to open the gate. If Start Hidden is ticked, the gate will be hidden at first, and come crashing down when the player gets within 12 tiles of it horizontally. The falling Heart Door will destroy any [Dash Blocks](#dash-block) in its way, and is the only thing that can kill the player in Assist Mode.
+These are the gates blocking progress into Chapter 8, its B- and C-side, and the latter two-thirds of Chapter 9. The Requires parameter determines the number of [Crystal Hearts](#crystal-heart) the player needs to have collected to open the gate. If Start Hidden is ticked, the gate will be hidden at first, and come crashing down when the player gets within 12 tiles of it horizontally. The falling Heart Door will destroy any [Dash Blocks](#dash-block) in its way, and is the only thing that can kill Madeline in Assist Mode.
 
 ![heart-gate](https://github.com/EverestAPI/Resources/assets/49392266/442f7690-7065-491c-bac2-2cfe7761db13)
 
@@ -845,19 +845,19 @@ The falling block from the first screen of Prologue. When approached (30 pixels 
 
 Just what they sound like: they block the player, as they are solid, but they are invisible. Often used in vanilla just offscreen to block off backtracking (such as in the Badeline fight). They are also used to prevent unintended routes, such as blocking the player from using a demodash to skip the "Search" checkpoint of Mirror Temple and get to Theo early.
 
-Below, a Lönn preview shows an invisible barrier blocking the player's ability to backtrack in vanilla's Mirror Temple A-Side. Note that the barrier is placed in, and loaded in, the room to the right; however it is placed "out of bounds", inside the space that the left room fills. This way, the player can't collide with it while the left room is loaded, but they don't get stuck inside it when they enter the right room.
+Below, a Lönn preview shows an invisible barrier blocking the player's ability to backtrack in vanilla's Mirror Temple A-Side. Note that the barrier is placed and loaded in the room to the right, even though it is placed "out of bounds", inside the space that the left room fills. This way, the player can't collide with it while the left room is loaded, but they don't get stuck inside it when they enter the right room.
 
 For some reason, if an invisible barrier is placed so that a player can stand on it, it uses the deadgrass tileset footstep sounds.
 
-![Invisible Barrier, seen in Lönn ](https://github.com/user-attachments/assets/7d23b8b1-f9b3-41c7-a445-b5c1540b6bf9)
+![Invisible Barrier, seen in Lönn](https://github.com/user-attachments/assets/7d23b8b1-f9b3-41c7-a445-b5c1540b6bf9)
 
-Because Madeline is unable to grab, climb or jump from Invisible Barriers, they can also be placed inside solid blocks (their hitboxes may be perfectly overlapping, and this effect will still work) to make visible blocks with this property. *However*, it is recommended to instead use the Extended Variants mod for a much more elegant way to accomplish this throughout an entire level; otherwise, care should be taken to ensure an obvious, consistent difference between grabbable and ungrabbable walls.
+Because Madeline is unable to grab, climb, or jump from Invisible Barriers, they can also be placed inside solid blocks to make visible blocks with this property (their hitboxes may be perfectly overlapping, and this effect will still work). *However*, it is recommended to instead use the Extended Variants mod for a much more elegant way to accomplish this throughout an entire level; otherwise, care should be taken to ensure an obvious, consistent difference between grabbable and ungrabbable walls.
 
 Similarly to tile entities, a given Invisible Barrier won't load if the player would get stuck inside it when entering the room.
 
 ### Jellyfish
 
-Jellyfish are carryable like [Theo Crystals](#theo-crystal) but are much floatier, allowing Madeline to slowly glide downwards while holding one. The downward speed can be slightly decreased by holding up and increased by holding down. Like Theo Crystals, Jellyfish can activate [Touch Switches](#touch-switch) and [Dash Switches](#dash-switch). If dashed into, and grabbed during the dash, they give a noticeable boost in the dash direction. If upwards wind is present, the jellyfish will float upwards by default, even when Madeline is holding one. If Tutorial is ticked, the jellyfish will display a tutorial box showing how to hold it, and if Bubble is ticked, it will spawn on a fragile lace platform and will not fall down until Madeline grabs it. Finally, if a Jellyfish touches a [Seeker Barrier](#seeker-barrier), it will disintegrate, not respawning until the room is reset.
+Jellyfish are carryable like [Theo Crystals](#theo-crystal) but are much floatier, allowing Madeline to slowly glide downwards while holding one. The downward speed can be slightly decreased by holding up and increased by holding down. Like Theo Crystals, Jellyfish can activate [Touch Switches](#touch-switch) and [Dash Switches](#dash-switch). If dashed into and grabbed during the dash, they give a noticeable boost in the dash direction. If upwards wind is present, the jellyfish will float upwards by default, even when Madeline is holding one. If Tutorial is ticked, the jellyfish will display a tutorial box showing how to hold it, and if Bubble is ticked, it will spawn on a fragile lace platform and will not fall down until Madeline grabs it. Finally, if a Jellyfish touches a [Seeker Barrier](#seeker-barrier), it will disintegrate, not respawning until the room is reset.
 
 ![jellyfish](https://github.com/EverestAPI/Resources/assets/49392266/35224ad0-0214-4df4-8884-0d343b072f1a)
 
@@ -869,12 +869,12 @@ These platforms found throughout the game enable the player to cross through its
 
 ### Kevin / Crush Block
 
-Even though the code calls them Crush Blocks, everyone calls them Kevins in honor of Kevin from PowerupAudio, who provided the sounds used when they activate. Kevins can have one or both of the two axes of movement active. If the player dashes into one of Kevin's active axes, it will start moving in that direction at 240 pixels-per-second indefinitely, breaking [Dash Blocks](#dash-block) and ignoring [Spinners](#crystal-spinner--dust-bunny) until it collides with something solid. Once it hits something, it will attempt to return to its original position following the same path it took to get there. A Kevin's movement can be interrupted at any point by hitting another of his not already active "enabled" axes or sides, and it will move in that direction. If the Kevin collides with a [Falling Block](#falling-block) during its "attack", the falling block will fall. 
+Even though the code calls them Crush Blocks, everyone calls them Kevins in honor of Kevin Regamey from Power Up Audio, who provided the sounds used when they activate. Kevins can have one or both of the two axes of movement active. If the player dashes into one of Kevin's active axes, it will start moving in that direction at 240 pixels per second indefinitely, breaking [Dash Blocks](#dash-block) and ignoring [Spinners](#crystal-spinner--dust-bunny) until it collides with something solid. Once it hits something, it will attempt to return to its original position following the same path it took to get there. A Kevin's movement can be interrupted at any point by hitting another of his not already active "enabled" axes or sides, and it will move in that direction. If the Kevin collides with a [Falling Block](#falling-block) during its "attack", the falling block will fall. 
 
-Kevins treat the top and sides of rooms as barriers, however will still freely exit the bottom of a room (and won't return if this happens).
+Kevins treat the top and sides of rooms as barriers, but they will still freely exit the bottom of a room (and won't return if this happens).
 While "attacking", a Kevin may be "pushed" if a slow-moving solid moves into it. A Kevin's return path is dictated by the distances between each point where it turned 90 degrees, so pushing a Kevin in this way will offset its resting position. Kevins are able to pass through solid objects during their return path.
 
-If "Chillout" is marked, Kevin cannot be interrupted, and will not attempt a "return" motion. If moving right, Chillout Kevins will slow down as they approach their destination (this behavior appears somewhat inconsistent based on the room layout). If a Chillout Kevin is longer than 6 tiles in both directions, the game considers it "giant" and it becomes hardcoded to only ever successfully move right, regardless of which axes are enabled.
+If "Chillout" is marked, Kevin cannot be interrupted and will not attempt a "return" motion. If moving right, Chillout Kevins will slow down as they approach their destination (this behavior appears somewhat inconsistent based on the room layout). If a Chillout Kevin is longer than 6 tiles in both directions, the game considers it "giant" and it becomes hardcoded to only ever successfully move right, regardless of which axes are enabled.
 
 ![kevin](https://github.com/EverestAPI/Resources/assets/49392266/4e518910-e594-488b-91d8-6d9fa6059090)
 
@@ -886,11 +886,11 @@ Once you collect one, it will remain with you unless you use it, even if you die
 
 ### Killbox
 
-The name "Killbox" is a misnomer. Killboxes are not, as they might appear, rectangles of death that kill any player that enters them. Instead, they act as semi-dynamic deathplanes. If a player not directly above the Killbox's horizontal span, it won't do anything at all. If the player is above this region, it will assume the role of the death plane of the level, locking the camera and killing players that get too low just like the bottom of the room. 
+The name "Killbox" is a misnomer. Killboxes are not, as they might appear, rectangles of death that kill the player upon entry. Instead, they act as semi-dynamic deathplanes. If a player is not directly above the Killbox's horizontal span, it won't do anything at all. If the player is above this region, it will assume the role of the death plane of the level, locking the camera and killing players that get too low just like the bottom of the room. 
 
 There are a few differences between a Killbox's death barrier and the one found at the bottom of rooms. Killboxes only affect the player; certain entities that normally can't go below a room (like [Kevins](#kevin--crush-block) or [Seekers](#seeker)) ignore the effects of the barrier. Additionally, Madeline can go well beneath the bottom of a room before dying, but can't even step a pixel below a Killbox barrier.
 
-Below, a killbox is seen in the level editor Lönn, blocking the player from falling a long distance to a lower section of the level were they to fail.
+Below, a killbox is seen in the level editor Lönn, blocking the player from falling a long distance to a lower section of the level were they to fall.
 ![Killbox, seen in Lönn](https://github.com/user-attachments/assets/f3d8317d-330c-44da-8337-5573f469c33b)
 
 ### Lamp
@@ -921,13 +921,13 @@ The Music and Music Progress parameters are used to modify the music when the br
 ### Lock Block
 
 These doors can only be opened with a Key and will open once you get close enough. Once it's opened, it will remain that way, even if you die.
-The player needs to be both within about a 32 pixel's circular radius of the door, and also not have any solid objects between the two, for the key to start opening the door. The unlocking action becomes permanent roughly when the key visually enters the lock.
+For the key to start opening the door, the player needs to be within about a 32 pixel circular radius of the door and not have any solid objects between the two. The unlocking action becomes permanent roughly when the key visually enters the lock.
 
 ![lock-block](https://github.com/EverestAPI/Resources/assets/49392266/bfac7f2a-443d-4720-9f24-86cf0301288c)
 
 ### Move Block
 
-These blocks start moving in the direction their middle arrow states with a speed of 60 pixels-per-second. They move at a constant speed. If "Fast Moving" is true, they will instead move at 75 pixels-per-second. If set to "Steerable", one or two of its sides (those perpendicular to the arrow) can be grabbed or stood on, allowing the player to somewhat direct the block (the player can move the block sideways while going up or down, or up and down when going sideways) by using the directional inputs while riding it.
+These blocks start moving in the direction their middle arrow states with a speed of 60 pixels per second. They move at a constant speed. If "Fast Moving" is true, they will instead move at 75 pixels per second. If set to "Steerable", one or two of its sides (those perpendicular to the arrow) can be grabbed or stood on, allowing the player to somewhat direct the block (the player can move the block sideways while going up or down, or up and down when going sideways) by using the directional inputs while riding it.
 
 If a Move Block hits a solid object, the player has 9 frames to steer it away to keep it going; otherwise, it will collapse after 12 frames. After they collapse, they regenerate at their original position after 3 seconds. Like [Core Blocks](#bounce-block--core-block), Move Blocks won't regenerate if something is blocking them from doing so.
 In rare, random cases, a Move Block's own debris can prevent it from reforming.
@@ -945,26 +945,26 @@ These blocks move from their original position to their node and back upon being
 ### Moving or Spinning Blade, Dust Bunny and Star
 
 They follow across a set path, whether it be circular or a straight line back and forth. Their hitbox is the same as that of a spinner, except circular ones lack the second rectangular hitbox. If the center of a circular moving blade is inside a moving entity, the spinning blade will move with it. Setting to "Dust" or "Star" will only change its appearance/sounds.
-Moving blades have a "speed" parameter, though the speeds are slightly unintuitive: Slow blades move for 0.9 seconds and pause for 0.3 seconds; Normal blades move for 0.4 seconds and pause for 0.2 seconds, and Fast blades move for 0.3 seconds but pause for 0.6 seconds (way longer!). A rotating blades' full rotation always takes 1.8 seconds, so its speed depends on its radius.
+Moving blades have a "speed" parameter, though the speeds are slightly unintuitive: Slow blades move for 0.9 seconds and pause for 0.3 seconds; Normal blades move for 0.4 seconds and pause for 0.2 seconds, and Fast blades move for 0.3 seconds but pause for 0.6 seconds (way longer!). A rotating blade's full rotation always takes 1.8 seconds, so its speed depends on its radius.
 
 ![moving-dust-bunny](https://github.com/EverestAPI/Resources/assets/49392266/cd14fc4a-8659-41d6-9579-732ca6354955)
 ![rotating-dust-bunny](https://github.com/EverestAPI/Resources/assets/49392266/5faff606-e9cf-4f5c-b87a-447af988d4dc)
 
 ### Moving Platform
 
-These platforms move back and forth between its original position and its node, at regular intervals. Standing on one will not change its speed, but it will make it sink downwards around 2 pixels.
+These platforms move back and forth between their original position and their node, at regular intervals. Standing on one will not change its speed, but it will make it sink downwards by around 2 pixels.
 
 ![moving-platform](https://github.com/EverestAPI/Resources/assets/49392266/4662d43a-6c71-488a-bd7d-840fa19f1950)
 
 ### Nega Block
 
-Nega Blocks are an unused solid entity. They have no appearance beyond a simple red rectangle. Madeline cannot replenish her dashes if standing on a Nega Block, much like in Core. Madeline is still able to regain her dash through other methods (even other solid objects, if they happen to overlap) though.
+Nega Blocks are an unused solid entity. They have no appearance beyond a simple red rectangle. Madeline cannot replenish her dashes if standing on a Nega Block, much like in Core. Madeline can still regain her dash through other methods (even other solid objects, if they happen to overlap).
 
 ![Nega Block](https://github.com/user-attachments/assets/e81e2392-d264-4563-ba2e-f78293d92dac)
 
 ### Oshiro Boss
 
-Oshiro spawns on the left side of the screen and follows the player across the vertical axis. After a set period of time, he will lock and charge forwards. During this time, he has a lethal hitbox, but the player can jump on his head, which will immediately neutralize him, and will give a dash back. After he goes offscreen, either after a charge or a jump on top, he will reappear. He can be activated with this entity or the relevant trigger.
+Oshiro spawns on the left side of the screen and follows the player across the vertical axis. After a set period of time, he will lock and charge forward. During this time, he has a lethal hitbox, but the player can jump on his head, which will immediately neutralize him, and will give a dash back. After he goes offscreen, either after a charge or a jump on top, he will reappear. He can be activated with this entity or the relevant trigger.
 
 In A-sides, there is a pattern for how long he takes to lock and charge after respawning: 1 second, 2 seconds, 3 seconds, 2 seconds, 3 seconds. In B-sides and C-sides, it is always 1 second.
 
@@ -998,13 +998,13 @@ These crystals refill the player's dash and stamina. If you run out of stamina w
 
 ### Reflection Heart Statue
 
-This entity is responsible for the entire Reflection Heart puzzle. Its torches, statue, and row of gems can be moved around, but the codes cannot be changed from their defaults (the dash direction sequence U, L, DR, UR, L, UL, and its 3 mirror images). Each correct code lights a torch, and when all are lit the heart will spawn just above the statue.
+This entity is responsible for the entire Reflection Heart puzzle. Its torches, statue, and row of gems can be moved around, but the codes cannot be changed from their defaults (the dash direction sequence ↑  ←  ↘  ↗  ←  ↖ and its 3 mirror images). Each correct code lights a torch, and when all are lit, the heart will spawn just above the statue.
 
 ![Reflection Heart Statue](https://github.com/user-attachments/assets/849e2b42-cdbd-4d90-8df5-01bd36be270f)
 
 ### Resort Lantern
 
-A decorative lighting entity. Each resort lantern will attempt to connect its pole to a tile to its right, otherwise the pole will always be to the left. The light from these entities subtly pulses in intensity over time.
+A decorative lighting entity. Each resort lantern will attempt to connect its pole to a tile to its right; otherwise, the pole will always be to the left. The light from these entities subtly pulses in intensity over time.
 
 ![Resort Lantern](https://github.com/user-attachments/assets/b1d32014-a3d4-46ad-9817-6690d9fedcd1)
 
@@ -1012,7 +1012,7 @@ A decorative lighting entity. Each resort lantern will attempt to connect its po
 
 If put in a screen, if the player is not inside a Lava blocker trigger (Everest inclusion), Lava will start rising from the bottom of the screen at a steady pace, which will kill the player on contact (though its hitbox is slightly lower than the lava appears on screen). If the Core mode is set to Ice, it will become ice instead, but otherwise function identically.
 
-If the camera ever pans upwards, the lava will continue rising offscreen. If the screen pans sideways, the lava will move with the screen, as it's not programmed to scroll sideways. All screens of the Core in the vanilla game that uses this have a screen width of 40 tiles, the default.
+If the camera ever pans upwards, the lava will continue rising offscreen. If the screen pans sideways, the lava will move with the screen, as it's not programmed to scroll sideways. All screens of the Core in the vanilla game that use this have a screen width of 40 tiles, the default.
 
 > [!tip]
 > Rising lava "rubberbands", meaning it moves faster if it's ever offscreen. Be mindful of your level's camera, therefore: if it's offset too far upwards, the lava will nearly always be offscreen, making it much more challenging than you might intend!
@@ -1021,7 +1021,7 @@ If the camera ever pans upwards, the lava will continue rising offscreen. If the
 
 ### Sandwich Lava / Ice
 
-If set to a screen, Lava will appear on the bottom and the top of the screen. The top and the bottom will rise at the same pace as regular rising lava. If the Core mode is set to Cold, the lava will freeze over, and will start descending at a similar pace as rising Ice, but downwards. This forces the player to keep moving forward and activating the different [Core Mode Toggles](#core-mode-toggle) to avoid the lava rising too high or ice sinking too low.
+If set to a screen, Lava will appear at the bottom and the top of the screen. The top and the bottom will rise at the same pace as regular rising lava. If the Core mode is set to Cold, the lava will freeze over, and will start descending at a similar pace as rising Ice, but downwards. This forces the player to keep moving forward and activating the different [Core Mode Toggles](#core-mode-toggle) to avoid the lava rising too high or ice sinking too low.
 
 The camera can pan without a problem, though all screens of the Core in the vanilla game that use this have a screen height of 23 tiles, the default.
 
@@ -1031,16 +1031,16 @@ The camera can pan without a problem, though all screens of the Core in the vani
 
 The monsters from the mirror. Once they spot the player, they will lock in and charge in. It usually charges in a straight line but can curve out if the player moves. If a charging Seeker collides with a [Temple Cracked Block](#temple-cracked-block), the block will break. Seekers can also collect [Touch Switches](#touch-switch). A Seeker will ignore the player if it is inside a [Seeker Barrier](#seeker-barrier), which Seekers can't cross.
 
-The player can jump on top of these Seekers, which makes them fall some distance, change appearance, and become intangible for about 2.65 seconds, after which they return to normal with a short shockwave that can break nearby [Temple Cracked Blocks](#temple-cracked-block), propel [Theo Crystals](#theo-crystal), and give a momentum boost to the player. Seekers can be killed by crushing them (but they'll respawn if the player dies or leaves the screen). If a seeker ever loses sight of the player, it will return to its original position, then start patrolling a path based on its nodes. If a seeker's patrol leads it into a wall, it'll just idle there until next it sees the player.
+The player can jump on top of these Seekers, which makes them fall some distance, change appearance, and become intangible for about 2.65 seconds, after which they return to normal with a short shockwave that can break nearby [Temple Cracked Blocks](#temple-cracked-block), propel [Theo Crystals](#theo-crystal), and give a momentum boost to the player. Seekers can be killed by crushing them (but they'll respawn if the player dies or leaves the screen). If a seeker ever loses sight of the player, it will return to its original position, then start patrolling a path based on its nodes. If a seeker's patrol leads it into a wall, it'll just idle there until it next sees the player.
 
 ![seeker](https://github.com/EverestAPI/Resources/assets/49392266/c982c2d4-a935-43e2-82ab-cbac1b00a387)
 
 ### Seeker Barrier
 
-These translucent barriers have a fluid outline, but their hitboxes are even. If two or more Seeker Barriers are next to each other, they will "merge". As it blocks Seekers from moving through them, it creates safe places for the player. If a Seeker is placed inside a Seeker Barrier, it will be completely immobile, but it can still be jumped on. Seeker Barriers also cause [Jellyfish](#jellyfish) to disintegrate upon touching it.
+These translucent barriers have a fluid outline, but their hitboxes are even. If two or more Seeker Barriers are next to each other, they will "merge". As it blocks Seekers from moving through them, it creates safe places for the player. If a Seeker is placed inside a Seeker Barrier, it will be completely immobile, but it can still be jumped on. Seeker Barriers also cause [Jellyfish](#jellyfish) to disintegrate upon contact with them.
 
 > [!TIP]
-> Even though it doesn't look it, Seeker Barriers count as a solid object that things like Spikes or Springs can attach to, which can create some very confusing behavior. If a spike is ever errantly attached to a seeker barrier, fix this by selecting, cutting and pasting the seeker barrier into the same spot (this makes the seeker barrier a lower "priority" for being attached to).
+> Even though it doesn't look like it, Seeker Barriers count as a solid object that things like Spikes or Springs can attach to, which can create some very confusing behavior. If a spike is ever errantly attached to a seeker barrier, fix this by selecting, cutting and pasting the seeker barrier into the same spot (this makes the seeker barrier a lower "priority" for being attached to).
 
 ![seeker-barrier](https://github.com/EverestAPI/Resources/assets/49392266/f436145e-d9f6-479d-91f7-6bdf0fdc0b5e)
 
@@ -1053,7 +1053,7 @@ Sliders take the shape of a large red circle, with a hazardous hitbox only sligh
 Sliders come with two parameters. "Clockwise" controls the movement direction of the slider. The more important parameter is the Face parameter, which determines which surface the slider should attach to when the room loads. 
 
 In a few specific scenarios, sliders will try to move downward (relatively, in a direction based on which side of a block they're currently sticking to) until they reach a viable surface. In each of these cases, if no such surface is found, the game will crash. The first of these scenarios is as soon as the room is loaded. The second is when whatever block the Slider is attached to is no longer solid (e.g., a [Cassette Block](#cassette-block) swapping or a [Crumble Block](#crumble-block) breaking). Since sliders do not properly attach to moving blocks, this also happens if any moving object is moving too fast for the slider to catch up.
-The best way to avoid these scenarios is to place any Sliders on solid ground that does not move or change, and make sure to double check the Face parameter before loading the level in Celeste. If any moving objects have a chance to interact with Sliders, the entire system can be made crash-proof by encasing it in Foreground Tiles such that there's no way for a slider to ever "fall" without anywhere to "land". In this case, though, the "falling" effects mean that Sliders will still appear to teleport in some cases.
+The best way to avoid these scenarios is to place any Sliders on solid ground that does not move or change, and make sure to double-check the Face parameter before loading the level in Celeste. If any moving objects have a chance to interact with Sliders, the entire system can be made crash-proof by encasing it in Foreground Tiles such that there's no way for a slider to ever "fall" without anywhere to "land". In this case, though, the "falling" effects mean that Sliders will still appear to teleport in some cases.
 
 ![3 Sliders](https://github.com/user-attachments/assets/a5f7bbd9-5e3a-4437-ac2e-91afd48967e2)
 
@@ -1083,13 +1083,13 @@ When the player interacts with these, they lose all momentum they previously had
 
 ### Starjump Block
 
-Apart from looking cool, they sink a little if you stand on them, unless "Sinks" is set to false. If two are touching each other, they will merge visually, but will still move separately. Overlapping blocks can result in the game crashing. If a Star Climb Controller, or Star Climb Color Controller, is present, they will gain a light blue visual effect inside (the colors can be customized with the latter).
+Apart from looking cool, they sink a little if you stand on them, unless "Sinks" is set to false. If two are touching each other, they will merge visually, but will still move separately. Overlapping blocks can result in the game crashing. If a Star Climb Controller or a Star Climb Color Controller is present, they will gain a light blue visual effect inside (the colors can be customized with the latter).
 
 ![starjump-block](https://github.com/EverestAPI/Resources/assets/49392266/d8e6b656-7f97-4522-987c-a349792287b7)
 
 ### Strawberry
 
-Your regular fun but useless collectibles. After grabbing a strawberry, you have to land on "safe ground" (FG tiles, most stationary solid objects, or water) for at least 9 frames to collect it.
+Your regular fun but useless collectibles. After grabbing a strawberry, you have to land on "safe ground" (foreground tiles, most stationary solid objects, or water) for at least 9 frames to collect it.
 
 If winged, strawberries fly upward on dash, but can still be collected while they're flying away.
 If you add nodes to them, strawberry seeds will appear. If you touch the ground for more than 9 frames, or jump or dash while on the ground, you will lose any seeds you are carrying. (However, you can touch the ground and then walk off within 9 frames to keep them.) If all seeds are collected together, the strawberry itself will appear and remain until collected, even if the player dies.
@@ -1109,7 +1109,7 @@ If the player is touching one of these, they will not collect any strawberries, 
 This entity manages the Summit launch cutscenes; when Madeline passes its vertical position (generally during a [Badeline Booster](#badeline-boost)'s final boost, otherwise the animation may look quite strange), she'll freeze in place and the launch scene will begin. The "Cutscene" parameter determines what dialog entry to play for the cutscene, which will be skipped if the parameter is left empty or if the Intro Launch box is ticked. Badeline will always appear during the launch sequence for a cutscene included. The "Ambience" parameter determines the background ambience during (and after) the launch sequence, and if the "Dark" box is ticked, the background will become the dark version seen in Chapter 9. When the sequence finishes, the player will automatically take the screen transition directly above them in the room.
 
 > [!WARNING]  
-> If the player enters this cutscene with an X position that isn't aligned to a tile grid (this can be avoided by placing an on-grid badeline orb) the shake at the end of the sequence results in Madeline being aligned to either adjacent tile based off pure RNG.
+> If the player enters this cutscene with an X-position that isn't aligned to a tile grid (this can be avoided by placing an on-grid Badeline Booster), the shake at the end of the sequence results in Madeline being aligned to either adjacent tile based on pure RNG.
 
 ![summit-background-manager](https://github.com/EverestAPI/Resources/assets/49392266/2428aeff-bcbf-4135-9e98-64575ee05250)
 
@@ -1121,7 +1121,7 @@ In essence, they are glorified mid-screen spawn point markers. Once the player i
 
 ### Swap Block
 
-These blocks move from their original position to their node when the player uses their dash. It moves with a speed of 360 pixels-per-second. It has a timeout of 0.8 seconds, and once it completes this timeout, it will return to its original position (regardless of whether it reaches its node or not). Dashing again resets this timeout. If the node of a given swap block is too far away, it may time out before it reaches the node, meaning it won't reach it unless the player dashes again, resetting the timeout and giving the block time to reach it.
+These blocks move from their original position to their node when the player uses their dash. It moves at a speed of 360 pixels per second. It has a timeout of 0.8 seconds, and once it completes this timeout, it will return to its original position regardless of whether it reaches its node. Dashing again resets this timeout. If the node of a given swap block is too far away, it may time out before it reaches the node, meaning it won't reach it unless the player dashes again, resetting the timeout and giving the block time to reach it.
 
 The "Theme" parameter is only visual, but may be useful since the Normal variant comes with a big block of background texture which looks kind of bad if it isn't placed entirely above a patch of background tiles (with a bit of padding at that)
 
@@ -1129,7 +1129,7 @@ The "Theme" parameter is only visual, but may be useful since the Normal variant
 
 ### Switch Gate
 
-These gates move to their node once all [Touch Switches](#touch-switch) have been collected, ignoring anything solid in their way. If set to "Persistent", all Touch Switches remain collected and the Switch Gate in its node, even after a respawn. It always moves to its node in 2 seconds/120 frames.
+These gates move to their node once all [Touch Switches](#touch-switch) have been collected, ignoring anything solid in their way. If set to "Persistent", all Touch Switches remain collected and the Switch Gate in its node, even after a respawn. It always moves to its node in 2 seconds (120 frames).
 
 ![switch-gate](https://github.com/EverestAPI/Resources/assets/49392266/40b851f9-e72c-481f-8eb0-a988387cf54d)
 
@@ -1149,7 +1149,7 @@ These gates have different modes, all of which act slightly differently.
 - `TouchSwitches` opens when all [Touch Switches](#touch-switch) have been collected. Combined with Persistent, it will remain open even after respawns.
 - `HoldingTheo` turns it yellowish and only opens if a [Theo Crystal](#theo-crystal) is nearby. Commonly used to prevent the player from reaching the end of a screen without the [Theo Crystal](#theo-crystal) (which the game really dislikes).
 
-The top of all Temple Gate is marked by a visual-only black rectangle. Temple Gates have a visual-only Sprite parameter, and their Height can be adjusted. However, because the game isn't really expecting this to ever happen, the gate sprite won't extend past the default height of 48 pixels so any gates taller than that will have an invisible component. This parameter is still occasionally useful for hiding that black rectangle, or making very tiny gates, though.
+The top of all Temple Gate is marked by a visual-only black rectangle. Temple Gates have a visual-only Sprite parameter, and their Height can be adjusted. However, because the game isn't really expecting this to ever happen, the gate sprite won't extend past the default height of 48 pixels, so any gates taller than that will have an invisible component. This parameter is still occasionally useful for hiding that black rectangle or making very tiny gates, though.
 
 ![temple-gate](https://github.com/EverestAPI/Resources/assets/49392266/5f86bb34-79ad-48e8-b8c3-7fe1ed378b30)
 
@@ -1168,7 +1168,7 @@ The result of Theo entering the mirror, showing how he feels, frozen in place. T
 
 ### Touch Switch
 
-These Switches are activated by simply touching them or getting near enough. If you collect every single one in a screen, either a [Switch Gate](#switch-gate) will activate or a [Temple Gate](#temple-gate) open up. [Seekers](#seeker) and [Theo Crystals](#theo-crystal) can activate these as well. Touch switch hitboxes are noticeably larger if the player is flying with a [Feather](#feather).
+These Switches are activated by simply touching them or getting near enough. If you collect every single one in a screen, either a [Switch Gate](#switch-gate) will activate or a [Temple Gate](#temple-gate) will open up. [Seekers](#seeker) and [Theo Crystals](#theo-crystal) can activate these as well. Touch switch hitboxes are noticeably larger if the player is flying with a [Feather](#feather).
 
 ![touch-switch](https://github.com/EverestAPI/Resources/assets/49392266/23770f08-ed17-412b-b71c-7a236e678b3a)
 
@@ -1185,22 +1185,22 @@ A surface covered with trigger spikes will become deadly after the player has to
 
 When the Core mode is None or Hot, they will act as upward conveyors that automatically move the player up while they are grabbing it.
 
-When the Core mode is set to Cold, or the entity has "Not Core Mode" set, it will act as an icy wall that the player cannot grab onto or climb jump off of (though they can still neutral jump off of it). If a player is already grabbing ahold of a wall when it freezes, they'll keep ahold of it, but won't be able to climb up or down.
+When the Core mode is set to Cold, or the entity has "Not Core Mode" set, it will act as an icy wall that the player cannot grab onto or climbjump off of (though they can still neutral jump off of it). If a player is already grabbing ahold of a wall when it freezes, they'll keep ahold of it, but won't be able to climb up or down.
 
 ![wall-booster](https://github.com/EverestAPI/Resources/assets/49392266/c08cc76b-1b28-4810-b28b-a5623001b5d0)
 ![ice-wall](https://github.com/EverestAPI/Resources/assets/49392266/f1fec4b2-3e95-40dc-a3ef-1c0a5509bb07)
 
 ### Watchtower / Binoculars
 
-A grey pair of binoculars that madeline can interact with to remotely view the entirety of the room by controlling the camera's position. Normally, the player can move the camera in any direction, only stopped by the boundary of the room (and [Lookout Blockers](#lookout-blockers)). If the Watchtower's "only Y" parameter is enabled, the camera cannot pan horizontally, no matter the room's shape. If a Watchtower is given nodes, then the camera will be controlled in an entirely different way: the camera is locked to a path determined by the nodes of the camera, visiting each in turn. If the Summit parameter is enabled, then a noded Watchtower will zoom into its last node once reached, as seen in the final Watchtower for the last 5 flags of Summit A-Side. If the Summit parameter is enabled for a non-noded Watchtower, the game will crash once the player leaves the Watchtower.
+A grey pair of binoculars that Madeline can interact with to remotely view the entirety of the room by controlling the camera's position. Normally, the player can move the camera in any direction, only stopped by the boundary of the room (and [Lookout Blockers](#lookout-blockers)). If the Watchtower's "only Y" parameter is enabled, the camera cannot pan horizontally, no matter the room's shape. If a Watchtower is given nodes, then the camera will be controlled in an entirely different way: the camera is locked to a path determined by the nodes of the camera, visiting each in turn. If the Summit parameter is enabled, then a noded Watchtower will zoom into its last node once reached, as seen in the final Watchtower for the last 5 flags of Summit A-Side. If the Summit parameter is enabled for a non-noded Watchtower, the game will crash once the player leaves the Watchtower.
 
-The player can be forced out of the watchtower interaction early if they fall, or are pushed off; If the player then contacts something that grants them movement (ie a [Srping](#spring)), this can result in a glitchy player state. Watchtowers' use to control the camera can also be used to temporarily unload [Spinners](#crystal-spinner--dust-bunny) or related hazards. Noded watchtowers are not subject to respect the room boundary, and can show outside the room if a node is placed too close to the edge.
+The player can be forced out of the watchtower interaction early if they fall or are pushed off. If the player then contacts something that grants them movement (i.e., a [Spring](#spring)), this can result in a glitchy player state. Watchtowers can also be used to temporarily unload [Spinners](#crystal-spinner--dust-bunny) or related hazards. Noded watchtowers are not subject to respecting the room boundary, and can show outside the room if a node is placed too close to the edge.
 
 ![Watchtower](https://github.com/user-attachments/assets/0842f0fa-69c7-4894-8311-8a62214b0c59)
 
 ### White Block
 
-The core component of Golden Ridge A-side's crystal heart puzzle. If madeline is crouching on this platform for 3 continuous seconds, she will fall through it. As this happens, all the Background Tiles in the current room will become solid, with the condition that they will stop being solid once the room is reloaded, or there are no more [Crystal Heart](#crystal-heart) entities in the room. if there were no crystal hearts to start with, the BGtiles will be solid for just one frame
+The core component of Golden Ridge A-side's crystal heart puzzle. If Madeline is crouching on this platform for 3 continuous seconds, she will fall through it. As this happens, all the Background Tiles in the current room will become solid, only stopping being solid once the room is reloaded or if there are no more [Crystal Heart](#crystal-heart) entities in the room. If there were no crystal hearts to start with, the background tiles will be solid for just one frame.
 
 ### Water
 
@@ -1210,22 +1210,22 @@ Though its outline is dynamic, it has an even hitbox. While swimming, the player
 
 ### Waterfall
 
-These decorative, thin waterfalls will extend from the Y-position where they were placed, downwards, until hitting a solid object or [Water](#water). This effect is determined when the room loads, and won't change, even if a solid block moves out from underneath the Waterfall's bottom. Waterfalls may be placed up to 1 tile inside a ceiling without triggering this collision check.
+These decorative, thin waterfalls will extend from the Y-position where they were placed downwards until hitting a solid object or [Water](#water). This effect is determined when the room loads, and won't change, even if a solid block moves out from underneath the Waterfall's bottom. Waterfalls may be placed up to 1 tile inside a ceiling without triggering this collision check.
 
 > [!NOTE]
-> If the "Heatwave" stylegorund effect is present in the current level, regardless of Core Mode, waterfalls will appear to move upwards, in a different shape. In practice, this is an incredibly subtle change, but may be confusing if one isn't aware of the cause.
+> If the "Heatwave" styleground effect is present in the current level, regardless of Core Mode, waterfalls will appear to move upwards in a different shape. In practice, this is an incredibly subtle change, but may be confusing if one isn't aware of the cause.
 
 ![waterfall](https://github.com/user-attachments/assets/ded2d3b1-e0e0-4e6c-99d4-21dedf53d915)
 
 ### Wire
 
-Wires are decorative entities, thin arced lines that connect two points and which naturally sway around a little bit. They can be recolored. Wires theoretically react to [Wind](#wind) when it is present, swaying more intensely -- however, due to an oversight, the swaying is increased to unreasonably high levels, so vanilla Wire entities should be avoided in places where Wind could be present.
+Wires are decorative entities, thin arced lines that connect two points and which naturally sway around a little bit. They can be recolored. Wires react to [Wind](#wind) when it is present, swaying more intensely — however, due to an oversight, the swaying is increased to unreasonably high levels, so vanilla Wire entities should be avoided in places where Wind could be present.
 
 ![wire](https://github.com/user-attachments/assets/2c5860ce-10bf-4821-87a7-4f61941bf2a5)
 
 ### Zip Mover / Traffic Block
 
-These move from their original position to wherever their node is set, marked visually by the zip line, ignoring everything on their way, even Foreground tiles. When activated (by grabbing or landing on top), they always take the same time to reach their node (0.5 seconds/30 frames), regardless of the distance; the farther the node is, the faster it'll go. After it reaches its node, there are 0.5 seconds/30 frames of cooldown before it returns to its original position (over the course of 2 seconds). It will only move again after it has returned to its original position, and after 0.5 seconds/30 frames of cooldown.
+These move from their original position to wherever their node is set, marked visually by the zip line, ignoring everything on their way, even Foreground tiles. When activated (by grabbing or landing on top), they always take the same time to reach their node (0.5 seconds/30 frames), regardless of the distance; the farther the node is, the faster it'll go. After it reaches its node, there are 30 frames of cooldown before it returns to its original position (over the course of 2 seconds). It will only move again after it has returned to its original position and after the cooldown.
 
 ![zipper](https://github.com/EverestAPI/Resources/assets/49392266/394a953a-a2a4-4225-a97d-b4ec8cd24df5)
 
@@ -1234,7 +1234,7 @@ These move from their original position to wherever their node is set, marked vi
 ### Alt Music
 
 Works like the [Music trigger](#Music) but sets the "Alt Music" instead.
-Alt Music is a song that, if present, plays instead of the normal Music. However, the game won't "forget" about the orignal music, and won't restart the original music from the beginning if the Alt Music is turned off.
+Alt Music is a song that, if present, plays instead of the normal Music. However, the game won't "forget" about the original music, and won't restart the original music from the beginning if the Alt Music is turned off.
 
 ### Ambience Param
 
@@ -1247,7 +1247,7 @@ The following ambiences have parameters that can be changed using the ambience p
 
 ### Bird Path
 
-If this trigger is present in a room with a [Bird Path](#bird-path) entity, that entity won't begin its effect until the player hits this trigger. This only applies to the Bird Path with the lowest entity ID - all others behave as normal. If multiple Bird Path triggers are in the same room, only the first one Madeline touches will have any effects.
+If this trigger is present in a room with a [Bird Path](#bird-path) entity, that entity won't begin its effect until the player hits this trigger. This only applies to the Bird Path with the lowest entity ID — all others behave as normal. If multiple Bird Path triggers are in the same room, only the first one Madeline touches will have any effects.
 
 ### Black Hole Strength
 
@@ -1263,7 +1263,7 @@ These work exactly the same as a Camera Target, but Lerp Strength and Position M
 
 ### Camera Offset
 
-This trigger forces the camera to move a certain amount of space specified, moving it away from the player being in the center. Camera X moves the camera in the X axis and Camera Y in the Y axis. The values can be any number, including decimals or negatives. The ratio of camera movement per value is 1 tile offset per 0.25 value, meaning a value of 1 will move the camera 4 tiles. The camera won't move past a screen's edges. This offset will remain after you exit the trigger until the player dies or transitions.
+This trigger forces the camera to move a certain amount of space specified, moving it away from the player who is in the center. Camera X moves the camera in the X axis and Camera Y in the Y axis. The values can be any number, including decimals or negatives. The ratio of camera movement per value is 1 tile offset per 0.25 value, meaning a value of 1 will move the camera 4 tiles. The camera won't move past a screen's edges. This offset will remain after you exit the trigger until the player dies or transitions.
 
 ### Camera Target
 
@@ -1278,15 +1278,15 @@ Sets the player's spawn point to the closest [Player](#player-spawn-point) objec
 
 ### Checkpoint Blocker
 
-If a room is set to be a checkpoint, the checkpoint won't activate if the player is in this trigger if they enter or respawn in this trigger. Used in Temple A-side for theo's pedestal room.
+If a room is set to be a checkpoint, the checkpoint won't activate if the player is in this trigger if they enter or respawn in this trigger. Used in Temple A-side for Theo's pedestal room.
 
 ### Credits
 
-Used in the vanilla credits sequence, and not useful outside of that cutscene. During that cutscene, it's used to issue certain hardcoded commands to the cutscene (e.g. "Wait").
+Used in the vanilla credits sequence, and not useful outside of that cutscene. During that cutscene, it's used to issue certain hardcoded commands to the cutscene (e.g., "Wait").
 
 ### Detach Followers
 
-This trigger will detach any [Strawberries](#strawberry) following the player and move them to its node position, making a gong sound effect in the process. Keys following the player are unaffected. Strawberries sent to the trigger's node become Global, and will stay in the position even if the player dies or leaves/reenters the room. If the "Global" option is disabled, berries will still persist if the player leaves the room, but not if they die. The original strawberry entity will still show up while this is happening, so strawberries can be "duplicated", but they all still count as the same strawberry when collected so the berry counter won't go any higher than it should.
+This trigger will detach any [Strawberries](#strawberry) following the player and move them to its node position, making a gong sound effect in the process. Keys following the player are unaffected. Strawberries sent to the trigger's node become Global and will stay in the position even if the player dies or leaves/reenters the room. If the "Global" option is disabled, berries will still persist if the player leaves the room, but not if they die. The original strawberry entity will still show up while this is happening, so strawberries can be "duplicated", but they all still count as the same strawberry when collected, so the berry counter won't go any higher than it should.
 If the player brings multiple strawberries into a detach follower trigger, then recollects the berries and enters the trigger again, sometimes the berries can wind up in the wrong spot.
 
 ### Event
@@ -1295,7 +1295,7 @@ Used to trigger certain vanilla cutscenes. These cutscenes are all hardcoded and
 
 One event accessible through this entity that is worth mentioning is `ch9_ding_ding_ding`, which is placed at the end of the golden room in vanilla. It simply plays a sound effect and creates confetti out of the first `10-farewell/finalflag00` decal in the room.
 
-Events `ch9_goto_the_future` and `ch9_goto_the_past` can be used as teleport triggers (but require rooms with the very particular names `intro-00-past` or `intro-00-future` in order to function) but modded alternatives should be used for teleportation instead.
+Events `ch9_goto_the_future` and `ch9_goto_the_past` can be used as teleport triggers (but require rooms with the very particular names `intro-00-past` or `intro-00-future` in order to function), but modded alternatives should be used for teleportation instead.
 
 ### Golden Berry Collection
 
@@ -1329,7 +1329,7 @@ Used to change the music of a screen. If a screen already has music to it (set f
 
 Works the same as a [Light Fade](#light-fade), except they allow dynamic music control instead. Resets if the player dies.
 
-By default, these control the volume of the music. However, if the "Parameter" option isn't left blank, other behavior is possible too. This option corresponds with the name of a Parameter in FMOD ([explained here](Advanced-Custom-Audio#understanding-parameters), e.g. "progress" or "layer1") that the trigger will change to/from your specified input values.
+By default, these control the volume of the music. However, if the "Parameter" option isn't left blank, other behavior is possible too. This option corresponds with the name of a Parameter in FMOD ([explained here](Advanced-Custom-Audio#understanding-parameters), e.g., "progress" or "layer1") that the trigger will change to/from your specified input values.
 
 ### Oshiro (Spawn / Leave)
 
@@ -1345,7 +1345,7 @@ If "State" is set to true, touching it will disable the player from regaining th
 
 ### Rumble
 
-Entering this trigger will cause all [Crumble Wall on Rumble](#crumble-wall-on-rumble) entities between the trigger's nodes to crumble. The trigger only checks for the entities' horizontal position - the targeted entities will crumble regardless of their vertical position.
+Entering this trigger will cause all [Crumble Wall on Rumble](#crumble-wall-on-rumble) entities between the trigger's nodes to crumble. The trigger only checks for the entities' horizontal position — the targeted entities will crumble regardless of their vertical position.
 
 ### Snowballs / Wind Attack
 
@@ -1353,7 +1353,7 @@ Entering this will make [Snowballs](#snowball) start appearing at regular interv
 
 ### Spawn Facing
 
-Normally, when Madeline respawns, she will always be facing towards the center of the room. When this is undesired, the Spawn Facing trigger can be placed over the Spawn Point in order to override this.
+Normally, when Madeline respawns, she will always be facing towards the center of the room. When this is undesired, the Spawn Facing trigger can be placed over the Spawn Point to override this.
 
 ### Stop Boost
 
@@ -1365,47 +1365,47 @@ These triggers activate whichever [Wind](#wind) pattern they have set when the p
 
 ### Wind
 
-Activated by triggers (and honestly not an entity, but presented here for completeness), it pushes the player in the opposite direction depending on the strength. There are 4 directions: right, left, up, and down. Horizontal wind is stored separately from vertical wind, so both axes' worth of wind can be active at once (e.g. Strong Left, Up). However, neither the "Windsnow" nor "Stardust" Styleground Effects are able to show the effects of diagonal wind.
+Activated by triggers (and honestly not an entity, but presented here for completeness), it pushes the player in the opposite direction depending on the strength. There are 4 directions: right, left, up, and down. Horizontal wind is stored separately from vertical wind, so both can be active at once (e.g., Strong Left along with Up). However, neither the "Windsnow" nor "Stardust" Styleground Effects can show the effects of diagonal wind.
 
 > [!NOTE]
-> Wind has no visual, or auditory, effect on its own. A "Windsnow" or "Stardust" Styleground Effect is heavily recommended to telegraph the presence of Wind to the player. In addition, the level's Ambience should be set to "env_04_main" or "env_10_voidspiral" otherwise the wind will not make noise.
-> The "Blackhole" Styleground Effect is also effected by wind, but generally should not be the only styleground effect used to telegraph wind.
+> Wind has no visual or auditory effect on its own. A "Windsnow" or "Stardust" Styleground Effect is heavily recommended to indicate the presence of wind to the player. In addition, the level's Ambience should be set to "env_04_main" or "env_10_voidspiral" for the wind to make noise.
+> The "Blackhole" Styleground Effect is also affected by wind, but generally should not be the only styleground effect used to indicate wind.
 
 * **Left:**
-  * Normal: 40 pixels-per-second
-  * Strong: 80 pixels-per-second
+  * Normal: 40 pixels per second
+  * Strong: 80 pixels per second
 * **Right:**
-  * Normal: 40 pixels-per-second
-  * Strong: 80 pixels-per-second
-  * Crazy: 120 pixels-per-second
+  * Normal: 40 pixels per second
+  * Strong: 80 pixels per second
+  * Crazy: 120 pixels per second
 * **Up:**
-  * Normal: 40 pixels-per-second
-  * Space: 60 pixels-per-second
+  * Normal: 40 pixels per second
+  * Space: 60 pixels per second
 * **Down:**
-  * Normal: 30 pixels-per-second
-* **OnOff:** always uses 80 pixels-per-second (strong).
+  * Normal: 30 pixels per second
+* **OnOff:** always uses 80 pixels per second (strong).
   * Normal: switches every 3 seconds.
   * Fast: switches every 2 seconds.
-* **Alternating:** always uses 40 pixels-per-second (normal).
+* **Alternating:** always uses 40 pixels per second (normal).
   * Blow wind for 3 seconds with 2-second pauses, switching between left and right after each pause.
-* **LeftGemsOnly:** blows left at 40 pixels-per-second (normal) if the player is holding strawberry seeds
+* **LeftGemsOnly:** blows left at 40 pixels per second (normal) if the player is holding strawberry seeds
 
 ![wind](https://github.com/EverestAPI/Resources/assets/49392266/2423552a-9a1e-46b4-9e2b-e3292d761b4f)
 
 ## Everest Triggers
-These triggers are built into Celeste's mod loader - they don't require any "helper mods" to work, but aren't technically vanilla.
+These triggers are built into Celeste's mod loader — they don't require any "helper mods" to work, but aren't technically vanilla.
 
-* Activate Dream Blocks - allows activation of Dream Blocks without the Dream Mirror entity
-* Ambience Volume - changes the ambience volume
-* Ambience - changes the ambience
-* Change Inventory - changes the Inventory metadata option
-* Complete area - automatically clears the level
-* Core Mode - change core mode without a switch
-* Crystal Shatter - break all spinners in the room
-* Custom Bird Tutorial - use with the Custom Bird Tutorial entity
-* Custom Height Display - shows the "x meters" textbox from summit, with custom text
-* Dialog Cutscene - plays a dialog-only cutscene using a dialog key of your choice
-* Flag - sets a Flag
-* Lava Blocker - prevents Rising Lava or Sandwich Lava from moving
-* Music Layer - sets a music layer on or off
-* Smooth Camera Offset - a version of the camera offset with a different smoothing curve
+* Activate Dream Blocks — allows activation of Dream Blocks without the Dream Mirror entity
+* Ambience Volume — changes the ambience volume
+* Ambience — changes the ambience
+* Change Inventory — changes the Inventory metadata option
+* Complete area — automatically clears the level
+* Core Mode — change core mode without a switch
+* Crystal Shatter — break all spinners in the room
+* Custom Bird Tutorial — use with the Custom Bird Tutorial entity
+* Custom Height Display — shows the "x meters" textbox from The Summit, with custom text
+* Dialog Cutscene — plays a dialog-only cutscene using a dialog key of your choice
+* Flag — sets a Flag
+* Lava Blocker — prevents Rising Lava or Sandwich Lava from moving
+* Music Layer — sets a music layer on or off
+* Smooth Camera Offset — a version of the camera offset with a different smoothing curve
