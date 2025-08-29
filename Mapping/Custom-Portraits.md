@@ -1,7 +1,8 @@
 Create a file named Portraits.xml in your Graphics folder (see [here](Mod-Structure) for how to set that up).
 
 > [!NOTE]
-> If your `Portraits.xml` file is *not* in the top level of the Graphics folder (giving it a unique path is recommended for maps) then it needs to be added to your map's metadata. 
+> If your `Portraits.xml` file is *not* in the top level of the Graphics folder (giving it a unique path is recommended for maps) then it needs to be added to your map's metadata.  
+This will **replace** the vanilla `Portraits.xml` file so include the vanilla portraits in your own one if you plan to use them.
 
 Follow this example, replacing all instances of `{yourportrait}` (including `{}`) with the name of your portrait:
 ```xml
@@ -18,8 +19,6 @@ Follow this example, replacing all instances of `{yourportrait}` (including `{}`
   </portrait_{yourportrait}>
 </Sprites>
 ```
-
-**You do not need to copy the vanilla portraits, as they are always loaded.**
 
 `portrait_{yourportrait}` corresponds to `YOURPORTRAIT` in `[YOURPORTRAIT right normal]`
 - `path` indicates the folder within the Portraits atlas (`Graphics/Atlases/Portraits/`), not including `Graphics/Atlases/Portraits/`
