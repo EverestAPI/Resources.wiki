@@ -192,6 +192,12 @@ You'll find most of those references as dlls in your Celeste installation direct
 
 -->
 
+
+<!--
+
+TODO: combine the info from these sections into existing articles methinks
+- Snip @ 2025-08-29
+
 ## Module class
 
 For your mod to load, you **have** to create a class extending `EverestModule` in your project. (You can leave `Load()` and `Unload()` methods empty if you don't need them though.)
@@ -348,8 +354,10 @@ namespace Celeste.Mod.Example {
 }
 ```
 
+-->
+
 ## Code mod hot reloading
 
 For convenience, Everest features a setting that automatically reloads code mods ingame after they are built. It can be enabled by opening `modsettings-Everest.celeste` in your `Celeste/Saves` folder and setting the option `CodeReload_WIP` to `true`.
 
-Please note that this feature is a work in progress, so it may not work correctly for everything.
+Please note that this feature is a work in progress, so it may not behave correctly all the time. Restarting usually ensures that everything is loaded correctly.
