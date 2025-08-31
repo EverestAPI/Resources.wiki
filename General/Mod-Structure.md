@@ -137,7 +137,7 @@ Once you built a bank with your custom audio, drop the .bank and .guids.txt file
 
 ### Adding Custom Tutorial Ghosts
 
-You can record a tutorial with, for example, [Kayden's Commands :link:](https://gamebanana.com/mods/53671). Open the debug console, type `start_rec`, do the action to record, then type `stop_rec`. You'll find the result in `Content/Tutorials/CustomPlaybacks/latestCustomRecording.bin`.
+You can record a tutorial using the mod [Modder's Toolkit :link:](https://gamebanana.com/mods/419764). When the mod is installed, press F12 (the key can be changed in the mod's options) do the action to record, then press it again. You'll find the result in `Celeste/Playbacks/latestCustomRecording.bin`.
 
 Move this file to `Mods/yourmod/Tutorials/yournickname/yourcampaignname/tutorial.bin`. Then, place a "player playback" and set its tutorial to `yournickname/yourcampaignname/tutorial`. The ghost will now replay the action you recorded!
 
