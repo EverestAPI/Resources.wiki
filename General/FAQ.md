@@ -68,19 +68,19 @@ Make a copy of the `Saves` folder. Its location is:
 ## What's .NET Core Everest?
 As some readers might already know, Celeste is written in C#, which is one language in the .NET ecosystem.
 The base game, in addition to previous versions of Everest, used to run on an older .NET runtime called .NET Framework.
-.NET Core Everest however, as the name implies, runs a more modern runtime, simply called ".NET" (which used to be called .NET Core - blame MS for not being able to properly name things).
+.NET Core Everest, as the name implies, runs a more modern runtime, simply called ".NET" (which used to be called .NET Core — blame Microsoft for not naming things properly).
 
 Switching runtimes offers numerous advantages; see the following (paraphrased) list of advantages from the initial announcement:
 > **For players:**
 > - full backwards compatibility with mods
-> - `core`-branch Windows installs run as 64 bit instead of 32 bit processes. **This means that the 4GB memory limit is no longer present, Celeste can now take advantage of all the RAM in your system!**
+> - `core`-branch Windows installs run as 64-bit instead of 32-bit processes. **This means that the 4GB memory limit is no longer present, Celeste can now take advantage of all the RAM in your system!**
 > - **big performance improvements on all platforms: load times have been reported as being up to halved** (first starts may take longer because Everest needs to rebuild the relinker cache)**
 > 
 > **For modders:**
-> - ability to use up-to-date cross-platform tooling to for your mods, including debuggers
-> - access to modern .NET API improvements like e.g. fast `Span`s
+> - ability to use up-to-date cross-platform tooling for your mods, including debuggers
+> - access to modern .NET API improvements like fast `Span`s
 > - `reorg` MonoMod is being used instead of the old legacy MonoMod, increasing performance and stability of hooks
-> - full technical consistency across all platforms. Mods made on one platforms should now always work on all other platforms out of the box, instead of sometimes encountering API differences / other compatibility issues
+> - full technical consistency across all platforms. Mods made on one platform should now always work on all other platforms out of the box, instead of sometimes encountering API differences or other compatibility issues
 
 Everest versions 4465 and above are running on .NET Core Everest, while 4449 and below are considered legacy. Make sure to update Everest if you haven't played for a while.
 
@@ -89,7 +89,7 @@ If you encounter any issues, let us know in the `#modding_help` channel over at 
 # Making Maps
 
 ## What do you use to make maps?
-[Lönn :link:](https://github.com/CelestialCartographers/Loenn/blob/master/README.md), the community made map making program. It is a visual editor, with full support for modded entities.  
+[Lönn :link:](https://github.com/CelestialCartographers/Loenn/blob/master/README.md), the community-made map-making program. It is a visual editor that has full support for modded entities.  
 Lönn can be installed through [Olympus :link:](https://everestapi.github.io/#olympus) (recommended), or manually by following the instructions on the [README page :link:](https://github.com/CelestialCartographers/Loenn/blob/master/README.md).
 
 ## How do I play my custom map?
@@ -114,7 +114,7 @@ Vanilla and Everest entities and triggers will always be visible.
 Check the [Mod Structure](Mod-Structure) and [Map Metadata](Map-Metadata) pages, your question will likely be answered there. 
 
 ## What is \[...\] called in Lönn?
-See the list of [base-game Entities](Entity-and-Trigger-Documentation) for the commonly used names (The Celeste Fandom wiki is unreliable).
+See the list of [base-game Entities](Entity-and-Trigger-Documentation). Neither celeste.ink nor the Celeste Fandom wiki offers all names used in Lönn.
 
 ## How do I add a background to my map?
 Read the [Stylegrounds](Adding-Stylegrounds) guide.
@@ -122,7 +122,7 @@ Read the [Stylegrounds](Adding-Stylegrounds) guide.
 ## How do I add custom \[...\] to my map?
 1. Check for a wiki page that covers it (check the sidebar too!):  
    [Dialog](Adding-Custom-Dialogue), [Tilesets](Custom-Tilesets), [Portraits](Custom-Portraits), [Music/Audio](Adding-Custom-Audio)
-2. Make sure to check the [Mod Structure](Mod-Structure) and [Map Metadata](Map-Metadata) pages too
+2. Make sure to check the [Mod Structure](Mod-Structure) and [Map Metadata](Map-Metadata) pages as well
 3. Look for an existing [custom entity :link:](https://maddie480.ovh/celeste/custom-entity-catalog) that does what you want
 4. Ask in the `#modding_help` channel on the [Celeste Discord :link:](https://discord.gg/6qjaePQ)
 
@@ -131,7 +131,7 @@ Read the [Stylegrounds](Adding-Stylegrounds) guide.
 In short, a session flag is something that can be enabled or disabled.  
 When starting a level, all flags start disabled and can be turned on/off with flag triggers, some custom entities, and within [Lua Cutscenes :link:](https://gamebanana.com/mods/53678).  
 Flags are particularly useful for two things: 
-1. When you enable a flag it stays enabled until the player exits or restarts your level so you can use it to make something happen only once.
+1. When you enable a flag, it stays enabled until the player exits or restarts your level, so you can use it to make something happen only once.
 2. Many things react to flags being enabled or disabled, like flag switch gates or stylegrounds, which makes it possible to easily create new interactions between different helpers.
 
 The easiest to play around with flags is with the Lever and Lamp from the Pandora's Box mod. By setting the flag property of both entities to the same thing, you can toggle the session flag by flipping the lever, and the lamp will react accordingly.
@@ -149,4 +149,4 @@ Everest uses [MonoMod :link:](https://github.com/MonoMod/MonoMod), which allows 
 [Set up your code mod](Code-Mod-Setup), then try [modifying vanilla code](Making-Code-Mods), making [custom entities](Custom-Entities,-Triggers-and-Stylegrounds), or [writing your own cutscenes](Creating-Custom-Events). This wiki assumes an existing knowledge of the C# programming language. 
 
 ## Why can't I build my code mod after an update to Core?
-Older Code mods need to be migrated to properly work on .NET Core versions of Everest - see [the migration guide](Code-Mod-Core-Migration-Guide) for details on how to do this.
+Older Code mods need to be migrated to properly work on .NET Core versions of Everest — see [the migration guide](Code-Mod-Core-Migration-Guide) for details on how to do this.
