@@ -264,10 +264,10 @@ using (new DetourConfigContext(
 ```
 
 See also:
-- [RuntimeDetour usage documentation](https://github.com/MonoMod/MonoMod/blob/reorganize/docs/RuntimeDetour/Usage.md)
-- [`DetourConfig` source](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.RuntimeDetour/DetourConfig.cs)
-- [`DetourConfigContext` source](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.RuntimeDetour/DetourContext.cs)
-- [MonoMod detour order unit tests](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.UnitTest/RuntimeDetour/DetourOrderTest.cs)
+- [RuntimeDetour usage documentation :link:](https://github.com/MonoMod/MonoMod/blob/reorganize/docs/RuntimeDetour/Usage.md)
+- [`DetourConfig` source :link:](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.RuntimeDetour/DetourConfig.cs)
+- [`DetourConfigContext` source :link:](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.RuntimeDetour/DetourContext.cs)
+- [MonoMod detour order unit tests :link:](https://github.com/MonoMod/MonoMod/blob/reorganize/src/MonoMod.UnitTest/RuntimeDetour/DetourOrderTest.cs)
 
 # Accessing private fields/properties/methods
 
