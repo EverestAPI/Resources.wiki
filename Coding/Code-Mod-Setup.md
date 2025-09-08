@@ -77,7 +77,7 @@ dotnet new celestemod
 > You can add parameters to the `dotnet new celestemod` command to adjust the template. They are documented in the [template repository :link:](https://github.com/EverestAPI/CelesteModTemplate).
 > 
 > For example, `dotnet new celestemod --Samples` will give you some example entities; a normal entity, a solid, and a trigger.
-> If you want to read up on those, take a look at the [Custom Entities, Triggers and Stylegrounds](https://github.com/EverestAPI/Resources/wiki/Custom-Entities,-Triggers-and-Stylegrounds) wiki page!
+> If you want to read up on those, take a look at the [Custom Entities, Triggers and Stylegrounds](Custom-Entities,-Triggers-and-Stylegrounds) wiki page!
 
 You should get an output similar to this:
 
@@ -113,7 +113,7 @@ dotnet new celestemod
 > You can add parameters to the `dotnet new celestemod` command to adjust the template. They are documented in the [template repository :link:](https://github.com/EverestAPI/CelesteModTemplate).
 > 
 > For example, `dotnet new celestemod --Samples` will give you some example entities; a normal entity, a solid, and a trigger.
-> If you want to read up on those, take a look at the [Custom Entities, Triggers and Stylegrounds](https://github.com/EverestAPI/Resources/wiki/Custom-Entities,-Triggers-and-Stylegrounds) wiki page!
+> If you want to read up on those, take a look at the [Custom Entities, Triggers and Stylegrounds](Custom-Entities,-Triggers-and-Stylegrounds) wiki page!
 
 Close the Terminal window.  
 Then, open the `MyCelesteMod` folder that is inside your `Mods` folder.
