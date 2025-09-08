@@ -73,7 +73,7 @@ Using the `Copy Room From Map` script, you can quickly put a copy of a room from
 
 #### ⚠️ This section refers to the effects of the scripts at the time of writing. The authors of the mod may change the scripts code at any time, so proceed with caution!
 
-### [Kyfex Helper](https://gamebanana.com/mods/581132)
+### [Kyfex Helper :link:](https://gamebanana.com/mods/581132)
 
 This useful helper adds a few scripts for quickly transferring content (like stylegrounds or rooms) between multiple maps.
 
@@ -83,13 +83,13 @@ Another useful script is `Copy Stylegrounds From Map` which lets you add all sty
 
 There also is the script `Randomize Decal Colors` for replacing the tint of all decals that match a list, changing them to a randomly selected color from another list. This is particularly useful when going for natural decoration styles and aiming for more versatile decals.
 
-### [Aurora's Lönn Plugin](https://gamebanana.com/tools/12572)
+### [Aurora's Lönn Plugin :link:](https://gamebanana.com/tools/12572)
 
 This versatile helper mod adds more scripts which, similarly to the [Change Attributes](https://github.com/EverestAPI/Resources/wiki/Useful-Mapping-Tools#change-properties-of-multiple-of-the-same-entities-at-once) script, edit the properties of objects in the map. However, these scripts will allow a few more detailed options. Instead of just overriding properties of entities, you can specify an original value, and only replace that value with the new one, which means you can, for example, replace all spinners of a certain type with a new type, while leaving other spinner types untouched.
 
 This option, however, comes at the cost of only being able to edit one property at a time.
 
-# [Bits & Bolts](https://gamebanana.com/mods/457887)
+# [Bits & Bolts :link:](https://gamebanana.com/mods/457887)
 
 #### ⚠️ Both of the tools supplied by this mod might not work properly with all triggers/controllers, since some of them might not expect being moved/resized/loaded by another mod, so DO NOT blame helper mods for not implementing proper interoperability with the Bits & Bolts mod!
 
@@ -103,7 +103,7 @@ A simple yet effective trigger, this trigger will pick all other triggers within
 
 You can also (as long as this mod is enabled) add a room with the prefix `_bb_global_`, to make this room loaded at any time while the map is loaded. This allows you to put entities like controllers, or triggers like Extended Variant settings, in one spot, and still have them affect the whole map.
 
-# [Celeste TAS](https://gamebanana.com/tools/6715)
+# [Celeste TAS :link:](https://gamebanana.com/tools/6715)
 
 While this mod was specifically developed to assist with TASing levels of the game, it also comes with some handy tools for mapmaking.
 
@@ -111,7 +111,7 @@ While this mod was specifically developed to assist with TASing levels of the ga
 
 As one of the mod's features, opening the debug console with it adds a cursor that can be moved using your mouse. On the top-left you will see several technical details of the spot the cursor is on, which may sometimes be important. Left-clicking on any spot on the screen will show details of the trigger/entity which is at that spot. Clicking multiple times will cycle through the stack of entities/triggers, should there be multiple. This can be used to find the `entity ID` and the `entity class` of any object, which might be required for some advanced modded entities. An important note is that `entity class` and `Lönn Entity Type` are **NOT** the same thing!
 
-# [Aurora's Lönn Plugin](https://gamebanana.com/tools/12572)
+# [Aurora's Lönn Plugin :link:](https://gamebanana.com/tools/12572)
 
 One of the key features of this mod is adding more information to the map in Lönn while the game is running.
 
