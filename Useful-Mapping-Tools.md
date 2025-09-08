@@ -64,7 +64,7 @@ Using the `Replace Tiles` script, you can select any tile type (foreground or ba
 This can be particularly useful if you chose a vanilla tileset (e. g. the Summit tileset), but later decided that the map should not have snow on the tiles and instead should use SummitNoSnow tiles.
 
 The script asks for the **tileset ID** of the tiles you want to change, as well as the tileset ID to change them to, so you need to find these. 
-That can be done either by looking at the [Tileset XML](https://github.com/EverestAPI/Resources/wiki/Custom-Tilesets#step-1---making-your-own-xml), or by selecting a tile in Lönn, and copypasting it into a text editor.
+That can be done either by looking at the [Tileset XML](Custom-Tilesets#step-1---making-your-own-xml), or by selecting a tile in Lönn, and copypasting it into a text editor.
 
 ### Copy a room from another map
 Using the `Copy Room From Map` script, you can quickly put a copy of a room from any other bin into the current map, which is useful when working with bigger mapping projects.
