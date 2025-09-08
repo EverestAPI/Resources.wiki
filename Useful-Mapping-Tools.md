@@ -39,7 +39,7 @@ Debug commands can be typed using your keyboard while the console is open, and w
 
 The base game already adds quite a few basic debug commands, like `give_golden`, `returntomap`, `mainmenu` and `exit` (you can view a full list by using the `help` command). Some maps might also add more commands, most notably the `ah_flag` and `ah_flag_set` commands from [Aurora's Helper](https://gamebanana.com/tools/9805), which let you change flags in-game for testing.
 
-# [Lönn Scripts](https://gamebanana.com/tools/8050)
+# [Lönn Scripts :link:](https://gamebanana.com/tools/8050)
 
 **Lönn Scripts** is a strong Lönn plugin that adds a new section to the Lönn toolbar: **Scripts**!
 These are short bits of code with parameters that can be used to automate editing your map.
