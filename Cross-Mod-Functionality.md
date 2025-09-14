@@ -68,7 +68,7 @@ Here is a list of public ModInterop APIs (feel free to add or update your own):
 - [Frost Helper :link:](https://github.com/JaThePlayer/FrostHelper/blob/master/Code/FrostHelper/API/API.cs)
 - [Gravity Helper :link:](https://github.com/swoolcock/GravityHelper/blob/develop/Source/GravityHelperExports.cs)
 - [Head 2 Head :link:](https://github.com/corkr900/Head2Head/wiki/API-Reference)
-- [Speedrun Tool :link:](https://github.com/DemoJameson/Celeste.SpeedrunTool/blob/master/SpeedrunTool/Source/ModInterop/SpeedrunToolInterop.cs)
+- [Speedrun Tool :link:](https://github.com/DemoJameson/Celeste.SpeedrunTool/tree/master/SpeedrunTool/Source/ModInterop)
 - [Viv Helper :link:](https://github.com/Viv-0/VivHelper/blob/master/_Code/Module,%20Extensions,%20Etc/VivHelperAPI.cs)
 
 ## Assembly Reference
