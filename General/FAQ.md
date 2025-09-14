@@ -97,7 +97,16 @@ Once you have Everest installed, you can play your map simply by saving the `.bi
 *However*, it is recommended to follow the [Mod Structure](Mod-Structure) guide, since it allows you to do things like add custom assets, change your map's name in-game, and much more.
 
 ## How do I see file extensions?
+
+Click on the "View" menu in Explorer, and click on "File name extensions" in the Show section.
+
+### Windows 10
+
 ![Enable "File name extensions" in explorer](https://github.com/EverestAPI/Resources/assets/52103563/c3952fd0-ba87-4ce8-828d-ded455265940)
+
+### Windows 11
+
+![Enable "File Name Extensions" in Explorer, Windows 11](https://github.com/user-attachments/assets/a6d26b7d-92b9-45c5-be1c-6b9134cece29)
 
 ## Why do I have to include my nickname and modname in my folders?
 <a id="conflicts"></a>
