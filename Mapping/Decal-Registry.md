@@ -5,9 +5,10 @@
 * [Applying properties to multiple decals at once](#applying-properties-to-multiple-decals-at-once)
 * [Adding Custom Properties](#adding-custom-properties)
 * [Helper Properties](#helper-properties)
-  * [Brokemia Helper](#brokemia-helper)
   * [Adam's Addons](#adams-addons)
+  * [Brokemia Helper](#brokemia-helper)
   * [Frost Helper](#frost-helper)
+  * [Kosei Helper](#kosei-helper)
   * [Jungle Helper](#jungle-helper)
   * [Sardine7](#sardine7)
   * [Sorbet Helper](#sorbet-helper)
@@ -310,6 +311,13 @@ It is recommended to read the [official documentation :link:](https://github.com
 
 ### Jungle Helper
 * `<jungleHelper_rainbow>`. It makes the decals rainbow, replicating vanilla rainbow spinners.
+
+### Kosei Helper
+* `<koseihelper.kill>`. Creates a kill hitbox.
+* `<koseihelper.moving>`. Moves the decal in a direction, optionally colliding with solids.
+* `<koseihelper.trail>`. Creates a trail similar to the player trail for decals that move.
+
+It is recommended to read the [official documentation :link:](https://github.com/koseidiamond/KoseiHelper/wiki/Decal-Registry) for more exhaustive explanations and examples.
 
 ### Sardine7
 * `<Sardine7_pollution>`. Same as the `smoke` property, but recolored to be greyish.
