@@ -279,12 +279,6 @@ public static void ScaleRectangle(this Decal self, ref int x, ref int y, ref int
 These are the currently available helpers that add extra properties.
 Warning: This is one of the few rare cases where Lönn won't automatically detect the dependencies for you. You will have to add the helpers you use manually to your everest.yaml. Otherwise, the mod will still be playable, but the attributes will not take effect.
 
-### Brokemia Helper
-* `<BrokemiaHelper_cassetteAnimated>`.
-* `<BrokemiaHelper_playerMotion>`.
-
-It is recommended to read the [official documentation :link:](https://github.com/EverestAPI/ModResources/wiki/Brokemia-Helper-Extra-Features) for more exhaustive explanations and examples.
-
 ### Adam's Addons
 This helper adds multiple properties, including:
 * `<adamsaddons.rotate>`. Rotates in a constant speed.
@@ -300,14 +294,22 @@ This helper adds multiple properties, including:
 * `<adamsaddons.playerAttach>`. Attaches the decal to the player.
 * `<adamsaddons.cameraAttach>`. Attaches the decal to the center of the camera (like stylegrounds).
 * `<adamsaddons.debris>`. If used with the `staticMover` attribute, the decal will turn into debris once the block it attaches to breaks.
+* `<adamsaddons.global>`. The decal will remain active even if the player is in a different room, optionally animating during transitions, freeze frames or while paused.
 
 It is recommended to read the [official documentation :link:](https://gist.github.com/AdamKorinek/7e27d288701db5a0df095f756f0f8e9a) for more exhaustive explanations and examples.
 
+### Brokemia Helper
+* `<BrokemiaHelper_cassetteAnimated>`.
+* `<BrokemiaHelper_playerMotion>`.
+
+It is recommended to read the [official documentation :link:](https://github.com/EverestAPI/ModResources/wiki/Brokemia-Helper-Extra-Features) for more exhaustive explanations and examples.
+
 ### Frost Helper
-* `<frosthelper.rainbow>`.
+* `<frosthelper.rainbow>`. It makes the decals rainbow.
+* `<frosthelper.decalContainerIgnore>`. Useful to keep other attributes that might break with a decal container.
 
 ### Jungle Helper
-* `<jungleHelper_rainbow>`. It makes the decals rainbow.
+* `<jungleHelper_rainbow>`. It makes the decals rainbow, replicating vanilla rainbow spinners.
 
 ### Sardine7
 * `<Sardine7_pollution>`. Same as the `smoke` property, but recolored to be greyish.
