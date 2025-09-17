@@ -112,7 +112,9 @@ Click on the "View" menu in Explorer, and click on "File name extensions" in the
 <a id="conflicts"></a>
 While Celeste loads, Everest merges all custom assets with the ones from the base game. When it does, *it does not keep track of the mod that the assets came from*.  
 This means that if two mods have a file in the same location *relative to the mod folder*, one will overwrite the other. This also applies to vanilla assets, and it is heavily discouraged to overwrite vanilla assets (textures, maps, dialog, etc) because it can be difficult to pin down which mod is overwriting them.  
-:information_source: Some files are handled specially by Everest, and conflicting ones will be merged together rather than overwritten. This includes dialog files and top-level spritebanks.
+> [!NOTE]
+> Some files are handled specially by Everest, and conflicting ones will be merged together rather than overwritten.  
+> Examples include dialog files and top-level `.xml`s in `Graphics`, like `Sprites.xml`.
 
 ## How can I hide modded entities/triggers/decals?
 Lönn has a *Dependency Only* setting under the *View* tab, which allows you to hide all entities, triggers and decals from mods you don't depend on.
