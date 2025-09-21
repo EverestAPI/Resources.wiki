@@ -252,16 +252,43 @@ Note that building an IL hook manually is also useful to hook orig_* methods and
 
 ## Changing hook order
 
-You can change the order hooks are applied in with a `DetourConfigContext`:
+By default hooks are run in a stack-like fashion, where the first hook that gets applied will be the last to run, and the last hook 
+applied will be the first to run once the target method is called.
+
+MonoMod provides a way to declare the ordering of your hooks, relative to others:
 ```cs
+// Via the using pattern (to apply it to multiple hooks, or hooks via `On.`):
 using (new DetourConfigContext(
-    new DetourConfig("BeforeAll")
-        .AddBefore("*")).Use()
+    new DetourConfig("ModID")
+        .AddBefore("ModID1")
+        .AddAfter("ModID2")
+        .WithPriority(0)).Use()
 ) {
-    // This hook is applied before all other hooks (where possible); i.e. it will appear last in the call order, and have the innermost `orig`
+    // This hook will be ran before hooks tagged with ModID1 and after the ones with ModID2
     On.Celeste.Player.WallJumpCheck += modPlayerWallJumpCheck;
 }
+// or directly into the hook instance
+myHook = new Hook(typeof(Player).GetMethod("WallJumpCheck"), modPlayerWallJumpCheck, 
+                  new DetourConfig("ModID1", priority: 0, before: ["ModID1"], after: ["ModID2"]));
 ```
+> [!NOTE]
+> When the `DetourConfig` is passed directly to the `Hook` constructor (2nd form), it takes precedence over the `using` pattern.
+
+You need to provide an ID to every `DetourConfig` you make, it should be representative of what it's applied to. A good pattern is to put 
+your mod's name plus some suffix identifying what the hook is for: "MyMod_PlayerWallJumpCheck".
+This is the ID that other mods will have to use in their `DetourConfig`s.
+
+Additionally, there is a priority parameter of type `int?` (nullable `int`). When not `null`, it refines the ordering of hooks that would be placed on the same position (higher values get placed first), it's always checked after the `before` and `after` lists. When `null` is passed in (the default), any hooks with a non-null priority will be placed before.
+
+> [!IMPORTANT]
+> Hooks that are applied without any `DetourConfig` will be run after *all* the hooks with a `DetourConfig`, consequently having your hook be 
+> called right before the original method is called is impossible currently. A workaround is to ILHook the method instead, and `EmitDelegate` 
+> your hook callback at the very start of the method.
+
+> [!NOTE]
+> Having a hook run before all the other hooks is possible though, just set the `priority` to `int.MaxValue`. This doesn't entirely guarantee
+> your hook will go first (another mod may do the same, or it may specify your id in its `before` list) but in most cases it will be reliable
+> enough.
 
 See also:
 - [RuntimeDetour usage documentation :link:](https://github.com/MonoMod/MonoMod/blob/reorganize/docs/RuntimeDetour/Usage.md)
