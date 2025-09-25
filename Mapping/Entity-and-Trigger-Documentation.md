@@ -1368,8 +1368,8 @@ These triggers activate whichever [Wind](#wind) pattern they have set when the p
 Activated by triggers (and honestly not an entity, but presented here for completeness), it pushes the player in the opposite direction depending on the strength. There are 4 directions: right, left, up, and down. Horizontal wind is stored separately from vertical wind, so both can be active at once (e.g., Strong Left along with Up). However, neither the "Windsnow" nor "Stardust" Styleground Effects can show the effects of diagonal wind.
 
 > [!NOTE]
-> Wind has no visual or auditory effect on its own. A "Windsnow" or "Stardust" Styleground Effect is heavily recommended to indicate the presence of wind to the player. In addition, the level's Ambience should be set to "env_04_main" or "env_10_voidspiral" for the wind to make noise.
-> The "Blackhole" Styleground Effect is also affected by wind, but generally should not be the only styleground effect used to indicate wind.
+> Wind has no visual or auditory effect on its own. A "Windsnow" or "Stardust" Styleground Effect is heavily recommended to indicate the presence of wind to the player. In addition, the level's Ambience must be set to "env_04_main" or "env_10_voidspiral" for the wind to make noise.
+> The "Cliffside Big Flag" entity and "Blackhole" Styleground Effect are also affected by wind, but these should generally not be the only way wind is indicated in a level.
 
 * **Left:**
   * Normal: 40 pixels per second
