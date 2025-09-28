@@ -817,6 +817,11 @@ Golden Strawberries have the "Moon" parameter like the vanilla game; these have 
 
 ![golden-strawberry](https://github.com/EverestAPI/Resources/assets/49392266/a21b49e9-a188-4cc6-abe3-a640de567397)
 
+### Gondola
+
+The gondola is a mostly-decorative entity which is used for a cutscene in Golden Ridge. It cannot be made to move without that cutscene.
+The entity has a main placement and a node, each corresponding with an end of the cable. It has a single parameter, "active", which toggles whether the gondola should appear at the placement or the node. If at the node, the gondola's lever will be missing (since this is the version of the entity seen in Mirror Temple) The gondola's floor is its only solid surface.
+
 ### Hanging Lamp
 
 Hanging lamps from Old Site, which emit light. They sway a bit when dashed or moved through.
@@ -828,6 +833,10 @@ Hanging lamps from Old Site, which emit light. They sway a bit when dashed or mo
 These are the gates blocking progress into Chapter 8, its B- and C-side, and the latter two-thirds of Chapter 9. The Requires parameter determines the number of [Crystal Hearts](#crystal-heart) the player needs to have collected to open the gate. If Start Hidden is ticked, the gate will be hidden at first, and come crashing down when the player gets within 12 tiles of it horizontally. The falling Heart Door will destroy any [Dash Blocks](#dash-block) in its way, and is the only thing that can kill Madeline in Assist Mode.
 
 ![heart-gate](https://github.com/EverestAPI/Resources/assets/49392266/442f7690-7065-491c-bac2-2cfe7761db13)
+
+### Internet Cafe
+
+The building housing the classic "wavedash.ppt". The cutscene itself cannot be changed. The building has a solid ceiling and walls, made from a single solid block, which are deactivated (such that the player can pass through it) while the player is inside the building. The screen will also zoom in while the player is inside (or below) the building.
 
 ### Intro Car
 
@@ -877,6 +886,10 @@ While "attacking", a Kevin may be "pushed" if a slow-moving solid moves into it.
 If "Chillout" is marked, Kevin cannot be interrupted and will not attempt a "return" motion. If moving right, Chillout Kevins will slow down as they approach their destination (this behavior appears somewhat inconsistent based on the room layout). If a Chillout Kevin is longer than 6 tiles in both directions, the game considers it "giant" and it becomes hardcoded to only ever successfully move right, regardless of which axes are enabled.
 
 ![kevin](https://github.com/EverestAPI/Resources/assets/49392266/4e518910-e594-488b-91d8-6d9fa6059090)
+
+### Kevin's PC
+
+An easter egg and ARG step found hidden in Farewell, and seldom ever used in mods. Kevin's PC is an entity that does not impact gameplay and plays a very loud constant noise if the player is nearby. It will attach to any [Floaty Space Block](#floaty-space-block) placed below itself, and can relatedly be pushed by other moving blocks at its bottom center.
 
 ### Key
 
@@ -970,6 +983,18 @@ In A-sides, there is a pattern for how long he takes to lock and charge after re
 
 ![oshiro-boss](https://github.com/EverestAPI/Resources/assets/49392266/33afed36-4274-4723-bfcb-de771c190685)
 
+### Payphone
+
+The payphone is a decorative entity used for several cutscenes in Old Site. It emits an ambient noise when nearby but has no gameplay function.
+
+### Pico Console
+
+The pico-8 console allows Madeline to play the original Celeste for pico-8. The game itself is hardcoded and cannot be changed without helper mods made to do so. The music will fade out when approaching this entity, but not every song does so.
+
+### Plateau
+
+This is a decorative entity used by the chapter 6 "fall" cutscene. It is a wide horizontal stretch of ground, slightly less tall than a tile. Its collision-box ends a tile earlier than the graphic on each side.
+
 ### Player (Spawn Point)
 
 These entities define where the player will respawn if they die. Upon a screen transition, the game will choose the one closest to the player to be the spawn point.
@@ -1007,6 +1032,10 @@ This entity is responsible for the entire Reflection Heart puzzle. Its torches, 
 A decorative lighting entity. Each resort lantern will attempt to connect its pole to a tile to its right; otherwise, the pole will always be to the left. The light from these entities subtly pulses in intensity over time.
 
 ![Resort Lantern](https://github.com/user-attachments/assets/b1d32014-a3d4-46ad-9817-6690d9fedcd1)
+
+### Resort Mirror
+
+This is a decorative mirror entity used for the Presidential Suite cutscene in the Resort. Madeline's sprite will display in the mirror at an offset. The mirror itself has a shine with a vertical parallax effect, though it appears to "cut off" after enough vertical space.
 
 ### Rising Lava / Ice
 
