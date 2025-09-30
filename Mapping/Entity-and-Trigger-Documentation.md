@@ -62,25 +62,25 @@
   * [Flutterbird](#flutterbird)
   * [Foreground Debris](#foreground-debris)
   * Forsaken City Satellite
-  * Ghost Player Playback
+  * [Ghost Player Playback](#ghost-player-playback)
   * [Glass Block](#glass-block)
   * [Golden Block](#golden-block)
   * [Golden Strawberry](#golden-strawberry)
-  * Gondola
+  * [Gondola](#gondola)
   * Hahaha
   * [Hanging Lamp](#hanging-lamp)
   * [Heart Door](#heart-door)
   * [Ice Ball](#fireball--ice-ball)
   * [Ice Block](#fire-barrier--ice-block)
   * [Ice Wall](#wall-booster--ice-wall)
-  * Internet Cafe
+  * [Internet Cafe](#internet-cafe)
   * [Intro Car](#intro-car)
   * [Intro Crusher](#intro-crusher)
   * [Invisible Barrier](#invisible-barrier)
   * [Jellyfish](#jellyfish)
   * [Jump Through](#jump-through)
   * [Kevin](#kevin--crush-block)
-  * Kevin's PC
+  * [Kevin's PC](#kevins-pc)
   * [Key](#key)
   * [Killbox](#Killbox)
   * [Lamp](#lamp)
@@ -88,7 +88,7 @@
   * [Lightning](#lightning)
   * [Lightning Breaker Box](#lightning-breaker-box)
   * [Lock Block](#lock-block)
-  * Moon Creature
+  * [Moon Creature](#moon-creature)
   * [Move Block](#move-block)
   * [Moving Block](#moving-block--badeline-block)
   * [Moving or Spinning Blade](#moving-or-spinning-blade-dust-bunny-and-star)
@@ -98,10 +98,10 @@
   * [Nega Block](#nega-block)
   * [Oshiro Boss](#oshiro-boss)
   * Oshiro Door
-  * Payphone
-  * Pico Console
-  * Playback Billboard
-  * Plateau
+  * [Payphone](#payphone)
+  * [Pico Console](#pico-console)
+  * [Playback Billboard](#playback-billboard)
+  * [Plateau](#plateau)
   * Player Seeker
   * [Player (Spawn Point)](#player-spawn-point)
   * Power Source Number
@@ -109,7 +109,7 @@
   * [Refill](#refill)
   * [Reflection Heart Statue](#reflection-heart-statue)
   * [Resort Lantern](#resort-lantern)
-  * Resort Mirror
+  * [Resort Mirror](#resort-mirror)
   * Resort Roof Ending
   * Ridge Gate
   * [Rising Ice](#rising-lava--ice)
@@ -250,7 +250,7 @@
     * [Floating Debris](#floating-debris)
     * [Foreground Debris](#foreground-debris)
     * [Hanging Lamp](#hanging-lamp)
-    * Payphone
+    * [Payphone](#payphone)
 * Celestial Resort
   * [Clutter Block](#clutter-block-cabinet-door-and-switch)
   * [Clutter Cabinet](#clutter-block-cabinet-door-and-switch)
@@ -269,9 +269,9 @@
     * [Door & Trapdoor](#door--trapdoor)
     * Clothesline
     * [Cobweb](#cobweb)
-    * Pico Console
+    * [Pico Console](#pico-console)
     * [Resort Lantern](#resort-lantern)
-    * Resort Mirror
+    * [Resort Mirror](#resort-mirror)
     * Resort Roof Ending
 * Golden Ridge
   * [Bubble (Green / Red)](#booster-green--red)
@@ -285,7 +285,7 @@
   * Decorative & Cutscenes
     * Cliffside big flag
     * Cliffside flagline
-    * Gondola
+    * [Gondola](#gondola)
 * Mirror Temple
   * [Dash Switch](#dash-switch)
   * [Key](#key)
@@ -315,7 +315,7 @@
   * [Water](#water)
   * Decorative & Cutscenes
     * [Big Waterfall (Foreground / Background)](#Big-Waterfall)
-    * Plateau
+    * [Plateau](#plateau)
     * [Reflection Heart Statue](#reflection-heart-statue)
     * Star Climb Controller
     * Tentacles
@@ -350,11 +350,11 @@
   * Power Source Number
   * [Pufferfish](#pufferfish)
   * Decorative & Cutscenes
-    * Ghost Player Playback
-    * Internet Cafe
-    * Kevin's PC
-    * Moon Creature
-    * Playback Billboard
+    * [Ghost Player Playback](#ghost-player-playback)
+    * [Internet Cafe](#internet-cafe)
+    * [Kevin's PC](#kevins-pc)
+    * [Moon Creature](#moon-creature)
+    * [Playback Billboard](#playback-billboard)
 
 </details>
 
@@ -786,6 +786,13 @@ This is a large decorative stone that floats in place. It has no gameplay purpos
 
 <img width="379" height="357" alt="Foreground Debris" src="https://github.com/user-attachments/assets/8a829b09-789f-4bdd-a265-bca932e8ffbf" />
 
+
+###Ghost Player Playback
+
+A monochrome shadow version of Madeline used in vanilla to help tutorialize wavedashes in Farewell. The entity has a parameter which allows picking which tutorial to play (each is a pre-recorded series of madeline's inputs). While custom playbacks are possible, the vanilla options include the 3 tutorials seen in early Event Horizon, as well as those in wavedash.ppt (e.g., the tutorial showing what happens when you press jump too late). This entity is commonly used in combination with the [Playback Billboard](#playback-billboard), but that's only visual.
+
+![ghost-player-playback](https://github.com/user-attachments/assets/b3be9832-5fd0-4b35-a5d9-2d99dd591113)
+
 ### Glass Block
 
 Unused in vanilla Celeste, these blocks sport a wobbling starry texture and have the same contact noises as [Starjump Blocks](#starjump-block). Adjacent Glass Blocks will merge visually, similarly to [Starjump Blocks](#starjump-block) and [Floaty Space Blocks](#floaty-space-block). Glass blocks have a parameter called "sinks" but it doesn't do anything.
@@ -822,6 +829,9 @@ Golden Strawberries have the "Moon" parameter like the vanilla game; these have 
 The gondola is a mostly-decorative entity which is used for a cutscene in Golden Ridge. It cannot be made to move without that cutscene.
 The entity has a main placement and a node, each corresponding with an end of the cable. It has a single parameter, "active", which toggles whether the gondola should appear at the placement or the node. If at the node, the gondola's lever will be missing (since this is the version of the entity seen in Mirror Temple) The gondola's floor is its only solid surface.
 
+![gondola](https://github.com/user-attachments/assets/88ed42ac-b92c-43e4-af27-158c6b365953)
+
+
 ### Hanging Lamp
 
 Hanging lamps from Old Site, which emit light. They sway a bit when dashed or moved through.
@@ -837,6 +847,8 @@ These are the gates blocking progress into Chapter 8, its B- and C-side, and the
 ### Internet Cafe
 
 The building housing the classic "wavedash.ppt". The cutscene itself cannot be changed. The building has a solid ceiling and walls, made from a single solid block, which are deactivated (such that the player can pass through it) while the player is inside the building. The screen will also zoom in while the player is inside (or below) the building.
+
+![internet-cafe](https://github.com/user-attachments/assets/491b0dcf-5084-4ebb-a818-6cd79fadc8ae)
 
 ### Intro Car
 
@@ -891,6 +903,9 @@ If "Chillout" is marked, Kevin cannot be interrupted and will not attempt a "ret
 
 An easter egg and ARG step found hidden in Farewell, and seldom ever used in mods. Kevin's PC is an entity that does not impact gameplay and plays a very loud constant noise if the player is nearby. It will attach to any [Floaty Space Block](#floaty-space-block) placed below itself, and can relatedly be pushed by other moving blocks at its bottom center.
 
+![kevins-pc](https://github.com/user-attachments/assets/7894c027-410e-4c78-9faa-c34fbb914f9a)
+
+
 ### Key
 
 Once you collect one, it will remain with you unless you use it, even if you die. You can even pause and retry the moment you get the Key, and you'll still keep it. They can only open a [Lock Block](#lock-block). Key (with return) will, when collected, place Madeline in a bubble to follow the key's nodes until the last is reached, where she will be deposited. 
@@ -937,6 +952,12 @@ These doors can only be opened with a Key and will open once you get close enoug
 For the key to start opening the door, the player needs to be within about a 32 pixel circular radius of the door and not have any solid objects between the two. The unlocking action becomes permanent roughly when the key visually enters the lock.
 
 ![lock-block](https://github.com/EverestAPI/Resources/assets/49392266/bfac7f2a-443d-4720-9f24-86cf0301288c)
+
+### Moon Creature
+
+Moon creatures are tiny blobs that float about and try to follow Madeline if she comes close. They are purely decorative. A single moon creature placement can spawn multiple creatures if the "Number" parameter is adjusted.
+
+![moon-creature](https://github.com/user-attachments/assets/f5fc151e-e97a-4cc2-8441-23272587caee)
 
 ### Move Block
 
@@ -987,13 +1008,25 @@ In A-sides, there is a pattern for how long he takes to lock and charge after re
 
 The payphone is a decorative entity used for several cutscenes in Old Site. It emits an ambient noise when nearby but has no gameplay function.
 
+![payphone](https://github.com/user-attachments/assets/ba13c910-c426-4c54-8340-034169e803a8)
+
 ### Pico Console
 
 The pico-8 console allows Madeline to play the original Celeste for pico-8. The game itself is hardcoded and cannot be changed without helper mods made to do so. The music will fade out when approaching this entity, but not every song does so.
 
+![pico-console](https://github.com/user-attachments/assets/33ea6e67-fac4-4ab7-8163-b0d63c9bd68b)
+
+### Playback Billboard
+
+A decorative-only rectangular billboard placed behind [Ghost Player Playbacks](#ghost-player-playback) to create the idea of a TV display. They can be resized. If two billboards are flush with each other their borders will connect; however, if two billboards fully overlap, their TV-static will compound, revealing the overlapping region.
+
+![playback-billboard](https://github.com/user-attachments/assets/f5a2e2be-1a68-4e81-97b1-3bbc04f9a83c)
+
 ### Plateau
 
 This is a decorative entity used by the chapter 6 "fall" cutscene. It is a wide horizontal stretch of ground, slightly less tall than a tile. Its collision-box ends a tile earlier than the graphic on each side.
+
+![plateau](https://github.com/user-attachments/assets/e48a352c-f7bd-419b-bfc7-2e5152ee6baa)
 
 ### Player (Spawn Point)
 
@@ -1036,6 +1069,8 @@ A decorative lighting entity. Each resort lantern will attempt to connect its po
 ### Resort Mirror
 
 This is a decorative mirror entity used for the Presidential Suite cutscene in the Resort. Madeline's sprite will display in the mirror at an offset. The mirror itself has a shine with a vertical parallax effect, though it appears to "cut off" after enough vertical space.
+
+![resort-mirror](https://github.com/user-attachments/assets/2725cf77-c66d-4e37-887a-212eb81d2ba8)
 
 ### Rising Lava / Ice
 
