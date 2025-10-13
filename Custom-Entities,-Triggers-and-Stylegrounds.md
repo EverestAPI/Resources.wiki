@@ -171,8 +171,8 @@ public override void Render()
         Draw.Rect(
             x: X - SquareSize / 2, 
             y: Y - SquareSize / 2,
-            width: 16,
-            height: 16,
+            width: SquareSize,
+            height: SquareSize,
             color: Color.Red
         );
     }
@@ -187,7 +187,7 @@ There are also some lifecycle methods:
   - Scene changes **do not** call `Removed`, and need to be handled separately.
 
 > [!NOTE]
-> The order those methods are called in depends on addition/removal order.
+> The order in which different entities' lifecycle methods are called depends on their addition/removal order.
 
 > [!WARNING]
 > `Scene` will be `null` if `Added` has not yet been called. This means that `Scene` will always be `null` in the constructor!  
