@@ -11,6 +11,10 @@
 
 - [Table of Contents](#table-of-contents)
 - [Custom Entities](#custom-entities)
+  - [Brief API Overview](#brief-api-overview)
+  - [Hitboxes / Collision](#hitboxes--collision)
+  - [Depth / Update and Render Order](#depth--update-and-render-order)
+  - [Components](#components)
   - [Extra `[CustomEntity]` functionality](#extra-customentity-functionality)
 - [Custom Triggers](#custom-triggers)
 - [Extra Attributes](#extra-attributes)
@@ -113,18 +117,109 @@ Here are a few:
 - `data.HexColor(...)` - Read a hexadecimal color value
 - `data.Nodes` - An array of node positions relative to the entity
 
----
+## Brief API Overview
+
+Here are some basic members that are available to an `Entity`.
+- `Position` - The entity's absolute position
+- `Scene` - The scene that the entity has been added to
+- `Collider` - The entity's collider - [read more below](#hitboxes--collision)
+- `Depth` - The entity's update/render order - [read more below](#depth--update-and-render-order)
+- `Components` - The components added to the entity - [read more below](#components)
+
+> [!NOTE]
+> For the purposes of this tutorial, `Scene` is assumed to always be a `Level`.  
+> Cast it to `Level` yourself or use `SceneAs<Level>()`.
 
 The `Entity` class has two important methods you can override:
 - `Update` - Called every frame while the entity is `Active`
 - `Render` - Called every frame while the entity is `Visible`
+
+> [!NOTE]
+> Usually you should expect one `Update` call, then one `Render` call per frame.  
+> However, during lag frames, `Update` may be called multiple times. `Render` is guaranteed to run once per frame.
+
+```cs
+// ExampleEntity.cs
+
+// Update your entity state here - not called if Active is false
+public override void Update()
+{
+    // Remember to call base.Update() to update your entity's components!
+    // (read more about components below)
+    base.Update();
+
+    // Spawn confetti every second at the entity position
+    if (Scene.OnInterval(1f))
+        Scene.Add(new SummitCheckpoint.ConfettiRenderer(Position));
+}
+
+// Render your entity here - not called if Visible is false
+public override void Render()
+{
+    // Remember to call base.Render() to render your entity's components!
+    // (read more about components below)
+    base.Render();
+
+    // Render a centered red square that flashes every second
+    // at the entity position
+    if (Scene.BetweenInterval(1f))
+    {
+        const float SquareSize = 16; // pixels
+        Draw.Rect(
+            x: X - SquareSize / 2, 
+            y: Y - SquareSize / 2,
+            width: 16,
+            height: 16,
+            color: Color.Red
+        );
+    }
+}
+```
 
 There are also some lifecycle methods:
 - `Added` - Called once when the entity is first added to the level
 - `Awake` - Called once when *all* entities are added to the level on this frame
 - `Removed` - Called once when the entity is being removed from the level *(like after a transition, or when respawning)*
 
-The entity can define a custom collider, via the `Collider` field. For a rectangular hitbox, you can assign a `Hitbox` to `Collider`:
+> [!NOTE]
+> The order those methods are called in depends on addition/removal order.
+
+> [!WARNING]
+> `Scene` will be `null` if `Added` has not yet been called. This means that `Scene` will always be `null` in the constructor!  
+> Move code that requires the use of `Scene` to after calling `base.Added(scene)`.
+
+```cs
+// ExampleEntity.cs
+
+// Do things immediately after your entity has been added to the level
+public override void Added(Scene scene)
+{
+    // Remember to call base.Added(scene)!
+    base.Added(scene);
+    Logger.Verbose("ExampleMod/ExampleEntity", "Example entity added!");
+}
+
+// Do things after all entities have been added to the level on this frame
+public override void Awake(Scene scene)
+{
+    // Remember to call base.Awake(scene)!
+    base.Awake(scene);
+    Logger.Verbose("ExampleMod/ExampleEntity", "Example entity awake!");
+}
+
+// Do things after your entity has been removed from the level
+public override void Removed(Scene scene)
+{
+    // Remember to call base.Removed(scene)!
+    base.Removed(scene);
+    Logger.Verbose("ExampleMod/ExampleEntity", "Example entity removed!");
+}
+```
+
+
+## Hitboxes / Collision
+
+The entity can define a custom collider via the `Collider` field. For a rectangular hitbox, you can assign a `Hitbox` to `Collider`:
 
 ```cs
 // ExampleEntity.cs
@@ -137,7 +232,19 @@ public ExampleEntity(EntityData data, Vector2 offset)
 }
 ```
 
-You can change the order in which an entity is rendered/updated by changing its `Depth`.  
+Examples of colliders include:
+- `Hitbox` - A rectangular hitbox
+- `Circle` - An approximate circular hitbox
+- `Grid` - A rectangular grid of hitboxes
+- `ColliderList` - A combination of one or more `Collider`s
+
+You can define your own custom colliders by extending the `Collider` class if necessary.
+
+You can disable collisions with the entity by setting `Collidable` to `false`.
+
+## Depth / Update and Render Order
+
+You can change the order in which an entity is updated/rendered by changing its `Depth`.  
 Lower values mean that the entity is *closer in front* and updates *later*. Higher values mean that the entity is *further back* and updates *earlier*. Madeline uses depth `0`.  
 Some general depth constants can be found in the `Depths` class.
 
@@ -158,6 +265,8 @@ public ExampleEntity(EntityData data, Vector2 offset)
     Depth = Depths.BGDecals + 50;
 }
 ```
+
+## Components
 
 Entities can have `Component`s, which are reusable bits of code that can be attached to multiple entities independently.  
 This helps prevent code duplication and simplifies logic.
