@@ -122,6 +122,9 @@ Here are a few:
 Here are some basic members that are available to an `Entity`.
 - `Position` - The entity's absolute position
 - `Scene` - The scene that the entity has been added to
+- `Active` - Whether the entity can update its state
+- `Visible` - Whether the entity can render itself
+- `Collidable` - Whether the entity can be collided with - [read more below](#hitboxes--collision)
 - `Collider` - The entity's collider - [read more below](#hitboxes--collision)
 - `Depth` - The entity's update/render order - [read more below](#depth--update-and-render-order)
 - `Components` - The components added to the entity - [read more below](#components)
@@ -135,8 +138,8 @@ The `Entity` class has two important methods you can override:
 - `Render` - Called every frame while the entity is `Visible`
 
 > [!NOTE]
-> Usually you should expect one `Update` call, then one `Render` call per frame.  
-> However, during lag frames, `Update` may be called multiple times. `Render` is guaranteed to run once per frame.
+> Usually you should expect one `Update` call, then one `Render` call per visible frame.  
+> However, during lag frames, this may not be the case. `Update` may be called multiple times per visible frame. `Render` is guaranteed to run once per visible frame.
 
 ```cs
 // ExampleEntity.cs
@@ -180,6 +183,8 @@ There are also some lifecycle methods:
 - `Added` - Called once when the entity is first added to the level
 - `Awake` - Called once when *all* entities are added to the level on this frame
 - `Removed` - Called once when the entity is being removed from the level *(like after a transition, or when respawning)*
+- `SceneEnd` - Called once when the scene changes *(like when exiting the level via Save and Quit / Return to Map, or when opening the PICO-8 console in Celestial Resort)*
+  - Scene changes **do not** call `Removed`, and need to be handled separately.
 
 > [!NOTE]
 > The order those methods are called in depends on addition/removal order.
@@ -213,6 +218,14 @@ public override void Removed(Scene scene)
     // Remember to call base.Removed(scene)!
     base.Removed(scene);
     Logger.Verbose("ExampleMod/ExampleEntity", "Example entity removed!");
+}
+
+// Do things before exiting the level
+public override void SceneEnd(Scene scene)
+{
+    // Remember to call base.SceneEnd(scene)!
+    base.SceneEnd(scene);
+    Logger.Verbose("ExampleMod/ExampleEntity", "Exiting the level!");
 }
 ```
 
