@@ -124,7 +124,7 @@ If you were using `DetourContext`s to manage hook application order, you will ne
 For instance,
 ```cs
 using (new DetourContext {
-    Before = { "*" }
+    Before = { "ExampleMod" }
 }) {
     ...
 }
@@ -133,7 +133,7 @@ becomes
 ```cs
 using (new DetourConfigContext(
     new DetourConfig("BeforeAll")
-        .AddBefore("*")
+        .AddBefore("ExampleMod")
 ).Use()) {
     ...
 }
