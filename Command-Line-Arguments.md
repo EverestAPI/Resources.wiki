@@ -95,6 +95,6 @@ headless:
 --fastmode:
     Installs Everest skipping certain steps of the process, intended for usage during Everest's development.
 </pre>
-Further details of the `--fastmode` documentation can be found in the source code as xmldocs on the `Program.FastMode` method for the `MiniInstaller` project ([:link: here](https://github.com/EverestAPI/Everest/blob/b301758585d07e69e053fdba40dbeb33d8397d72/MiniInstaller/Program.cs#L130)) as those are subject to change.
+Further details of the `--fastmode` documentation can be found in the source code as xmldocs on the `Program.FastMode` method for the `MiniInstaller` project ([here :link:](https://github.com/EverestAPI/Everest/blob/b301758585d07e69e053fdba40dbeb33d8397d72/MiniInstaller/Program.cs#L130)) as those are subject to change.
 
 For questions and feedback, please contact @coloursofnoise on the Celeste discord.
