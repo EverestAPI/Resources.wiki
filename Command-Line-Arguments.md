@@ -86,4 +86,15 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
     Headless mode was re-implemented and it is now enabled with a MiniInstaller argument instead.
 </pre>
 
+## MiniInstaller
+MiniInstaller (a small program that install everest on your game) also has some command line arguments:
+<pre>
+headless:
+    Patches the game to always run in headless mode.
+
+--fastmode:
+    Installs Everest skipping certain steps of the process, intended for usage during Everest's development.
+</pre>
+Further details of the `--fastmode` documentation can be found in the source code as xmldocs on the `Program.FastMode` method for the `MiniInstaller` project ([:link: here](https://github.com/EverestAPI/Everest/blob/b301758585d07e69e053fdba40dbeb33d8397d72/MiniInstaller/Program.cs#L130)) as those are subject to change.
+
 For questions and feedback, please contact @coloursofnoise on the Celeste discord.
