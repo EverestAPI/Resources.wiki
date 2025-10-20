@@ -66,7 +66,10 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
     Set the temporary mod blacklist file (combined with blacklist.txt).
 
 --disable-splash
-    Prevents the everest boot splash from appearing when the game is loading the main window.
+    Prevents the Everest boot splash from appearing when the game is loading the main window.
+
+--use-scancodes
+    Makes key input layout-independent, so keys from non-English or custom keyboard layouts are correctly detected by Everest.
 </pre>
 
 ## Deprecated Settings
