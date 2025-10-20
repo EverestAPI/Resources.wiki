@@ -69,7 +69,7 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
     Prevents the Everest boot splash from appearing when the game is loading the main window.
 
 --use-scancodes
-    Makes key input layout-independent, so keys from non-English or custom keyboard layouts are correctly detected by Everest.
+    Uses the physical key identifier (scancode) instead of the keyboard layout values for each key (keycode), often used so non-English keyboard layouts are correctly detected by Everest.
 </pre>
 
 ## Deprecated Settings
