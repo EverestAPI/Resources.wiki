@@ -25,9 +25,6 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
 </pre>
 ## Everest (Modded)
 <pre>
---no-appdomain
-    Command-line only: launches Everest without an app domain.
-
 --vanilla
     Command-line only: launches Celeste without Everest (usable for speedruns).
 
@@ -56,9 +53,6 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
 --dump-all
     Dumps all graphics into ModDUMP folder.
 
---headless
-    Launches Everest in headless mode (*currently crashes*).
-
 --whitelist [file]
     Sets the mod whitelist file.
 
@@ -69,7 +63,8 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
     Prevents the Everest boot splash from appearing when the game is loading the main window.
 
 --use-scancodes
-    Uses the physical key identifier (scancode) instead of the keyboard layout values for each key (keycode), often used so non-English keyboard layouts are correctly detected by Everest.
+    Uses the physical key identifier (scancode) instead of the keyboard layout values for each key (keycode), 
+    often used so non-English keyboard layouts are correctly detected by Everest.
 </pre>
 
 ## Deprecated Settings
@@ -83,8 +78,12 @@ For commands with options, replace the brackets with the chosen option, e.g. `--
     FNA-only. Still present in-game, but does nothing as FNA now disables lateswaptear by default.
 --everest-disabled
     Launches Celeste without Everest (not usable for speedruns).
+--no-appdomain
+    Command-line only: launches Everest without an app domain.
+    Does nothing post Everest Core since `AppDomain`s aren't used anymore.
+--headless
+    Launches Everest in headless mode.
+    Headless mode was re-implemented and it is now enabled with a MiniInstaller argument instead.
 </pre>
-
-Headless mode currently crashes Everest ([#381 :link:](https://github.com/EverestAPI/Everest/issues/381)).
 
 For questions and feedback, please contact @coloursofnoise on the Celeste discord.
