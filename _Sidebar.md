@@ -25,7 +25,8 @@
 [**Vanilla Audio IDs**](Audio-ID-Dump)  
 [**Vanilla Decal Registry Reference**](Vanilla-Decal-Registry-Reference)  
 [**Vanilla Player States** :link:](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States)  
-[**Character Portraits**](Character-Dialogues)  
+[**Character Dialogue**](Character-Dialogues)  
+[**Character Portraits**](Custom-Portraits)  
 
 ## General
 [**Mod Structure**](Mod-Structure)  
