@@ -164,7 +164,7 @@ Everest currently supports these properties:
   * Note that some solid entities, e.g. crumble blocks, may not work with static mover decals. 
   * Static mover decals attached to persistent solids like dash blocks will get removed when they do.
 > [!TIP]
-**You can add a solid with the same properties (x, y, width, height) and check the hitboxes with [CelesteTAS](https://gamebanana.com/tools/6715). This way, testing if your `staticMover` is well positioned will be easier**.
+**You can add a solid with the same properties (x, y, width, height) and check the hitboxes with [CelesteTAS :link:](https://gamebanana.com/tools/6715). This way, testing if your `staticMover` is well positioned will be easier**.
 * `<scared>` <a id="scared" /> Makes a decal play certain animations depending on how close a player is to it. Used for certain plants in Farewell.
   * `hideRange(int)` - if the player gets within `hideRange` pixels, "hide" the decal (default: `32`).
   * `showRange(int)` - if the player moves further away than `showRange` pixels while we're hiding, "show" the decal (default: `48`).
