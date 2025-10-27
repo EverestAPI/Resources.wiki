@@ -66,7 +66,7 @@ Here is a list of public ModInterop APIs (feel free to add or update your own):
 - [Communal Helper :link:](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs)
 - Collab Utils 2 - [Lobby utility methods :link:](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/LobbyHelper.cs) and [custom heart sprite bank access :link:](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/UI/InGameOverworldHelper.cs) (see at the bottom of both classes)
 - [Frost Helper :link:](https://github.com/JaThePlayer/FrostHelper/blob/master/Code/FrostHelper/API/API.cs)
-- [Gravity Helper :link:](https://github.com/swoolcock/GravityHelper/blob/develop/Source/GravityHelperExports.cs)
+- [Gravity Helper :link:](https://github.com/swoolcock/GravityHelper/blob/develop/Source/GravityHelperAPI.cs)
 - [Head 2 Head :link:](https://github.com/corkr900/Head2Head/wiki/API-Reference)
 - [Speedrun Tool :link:](https://github.com/DemoJameson/Celeste.SpeedrunTool/tree/master/SpeedrunTool/Source/ModInterop)
 - [Viv Helper :link:](https://github.com/Viv-0/VivHelper/blob/master/_Code/Module,%20Extensions,%20Etc/VivHelperAPI.cs)
