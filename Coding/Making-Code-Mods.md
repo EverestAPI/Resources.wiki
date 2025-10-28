@@ -9,6 +9,7 @@
   * [On.Celeste hooks](#onceleste-hooks)
   * [IL.Celeste hooks](#ilceleste-hooks)
   * [Hooking coroutines](#hooking-coroutines)
+  * [Changing hook order](#changing-hook-order)
 * [Accessing private fields/properties/methods](#accessing-private-fieldspropertiesmethods)
 
 # Reading the game's code
