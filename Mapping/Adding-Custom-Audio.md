@@ -11,7 +11,7 @@ Note: if a musician or someone else handed you usable FMOD files to use in your 
 ## Setting Yourself Up
 
 You'll need:
-- FMOD Studio **1.10.\*** (**Don't** use FMOD Studio 2.\*, as it is incompatible with Celeste and will break projects made in 1.\*. Also note that despite them being labeled as `unsupported` **you can still download these versions, and they should still work fine for you**.). You will find it on the [FMOD downloads page :link:](https://www.fmod.com/download) (you need to create an account, but the program is free).
+- FMOD Studio **1.10.20** (**Don't** use FMOD Studio 2.\*, as it is incompatible with Celeste and will break projects made in 1.\*. Any version between **1.10.\*** and **1.10.20** will work, but versions older than **1.10.20** will be missing some features. Also note that despite them being labeled as `unsupported` **you can still download these versions, and they should still work fine for you**.). You will find it on the [FMOD downloads page :link:](https://www.fmod.com/download) (you need to create an account, but the program is free).
 - The Celeste FMOD project: you will also find it on the [FMOD downloads page :link:](https://www.fmod.com/download), in the Learning Resources section. **Make sure to read the [EULA :link:](https://www.fmod.com/docs/2.02/studio/appendix-a-celeste.html#license).**
 
 _FMOD Studio is compatible with WINE._
