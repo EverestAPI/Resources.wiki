@@ -11,7 +11,7 @@ Note: if a musician or someone else handed you usable FMOD files to use in your 
 ## Setting Yourself Up
 
 You'll need:
-- FMOD Studio **1.10.20** (**Don't** use FMOD Studio 2.\*, as it is incompatible with Celeste and will break projects made in 1.\*. Any version between **1.10.\*** and **1.10.20** will work, but versions older than **1.10.20** will be missing some features. Also note that despite them being labeled as `unsupported` **you can still download these versions, and they should still work fine for you**.). You will find it on the [FMOD downloads page :link:](https://www.fmod.com/download) (you need to create an account, but the program is free).
+- FMOD Studio **1.10.20** (**Don't** use FMOD Studio 2.\*, as it is incompatible with Celeste and will break projects made in 1.\*. Any version between **1.10.\*** and **1.10.20** will work, but versions older than **1.10.20** will be missing some features. Also note that despite them being labeled as `unsupported` **you can still download older versions, and they should still work fine for you**.). You will find it on the [FMOD downloads page :link:](https://www.fmod.com/download) (you need to create an account, but the program is free).
 - The Celeste FMOD project: you will also find it on the [FMOD downloads page :link:](https://www.fmod.com/download), in the Learning Resources section. **Make sure to read the [EULA :link:](https://www.fmod.com/docs/2.02/studio/appendix-a-celeste.html#license).**
 
 _FMOD Studio is compatible with WINE._
@@ -82,6 +82,7 @@ Choose "2D Event", hit Create, then close the Audio Bin window.
     ![](https://github.com/EverestAPI/Resources/assets/52103563/22a6fd42-7f88-435b-bfcc-20fa8cbbe29e)
 
     - Extend the loop region to however you see fit.
+    - It can be helpful to add a Tempo Marker so that the handles on the loop region will snap to the beats of the music. To create a Tempo Marker, right click the logic track area, and select "Add Tempo Marker". Adjust the tempo and time signature to match the song, and adjust its position to align with the beat of the song (if needed). If you don't know the tempo of the song, you can use the "tap tempo" feature found on many online metronomes such as https://www.musicca.com/metronome to find it.
 
     ![](https://github.com/EverestAPI/Resources/assets/52103563/f6598eb4-d58f-46d4-a5ef-c5d6234e289c)
 
