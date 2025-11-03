@@ -86,6 +86,9 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## KoseiHelper
 - [Wiki :link:](https://github.com/koseidiamond/KoseiHelper/wiki)
 
+## Leniency Helper
+- [Wiki :link:](https://github.com/Parralax128/Leniency-Helper/wiki)
+
 ## LuaCutscenes
 - [Mod Documentation :link:](https://maddie480.ovh/lua-cutscenes-documentation/index.html)
 - [Lua Documentation :link:](https://www.lua.org/pil/1.html)
