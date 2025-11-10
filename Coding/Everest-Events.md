@@ -5,6 +5,10 @@ To subscribe to an event, use the following format:
 ```c#
 Everest.Events.Level.OnLoadLevel += Your_OnLoadLevel_Method;
 ```
+To unsubscribe to an event, use the following format:  
+```c#
+Everest.Events.Level.OnLoadLevel -= Your_OnLoadLevel_Method;
+```
 where `Your_OnLoadLevel_Method` is a method with arguments matching those listed in this guide:  
 ```c#
 private void Your_OnLoadLevel_Method(Level level, Player.IntroTypes playerIntro, bool isFromLoader){
@@ -15,8 +19,10 @@ private void Your_OnLoadLevel_Method(Level level, Player.IntroTypes playerIntro,
 # Event Types
 - [Celeste](#celeste)
 - [Main Menu](#mainmenu)
-- [Level](#level)
+- [GameLoader](#gameloader)
 - [LevelLoader](#levelloader)
+- [Level](#level)
+- [Session](#session)
 - [Player](#player)
 - [Input](#input)
 - [Journal](#journal)
@@ -24,6 +30,7 @@ private void Your_OnLoadLevel_Method(Level level, Player.IntroTypes playerIntro,
 - [FileSelectSlot](#fileselectslot)
 - [EventTrigger](#eventtrigger)
 - [CustomBirdTutorial](#custombirdtutorial)
+- [SubHudRenderer](#subhudrenderer)
 
 
 # Events
@@ -47,6 +54,12 @@ Event | Raised By | Notes
 `OnCreateButtons`(OuiMainMenu menu, List<MenuButton> buttons) | Celeste.OuiMainMenu.Added<br>Celeste.OuiMainMenu.RebuildMainAndTitle<br>Celeste.Settings.Reload | Used for adding new MenuButtons to the OuiMainMenu<br>Ex: [Everest.CoreModule :link:](https://github.com/EverestAPI/Everest/blob/be193a4e29a8f9d94971a5997d5caad08c5494bd/Celeste.Mod.mm/Mod/Core/CoreModule.cs#L159)
 
 
+## GameLoader
+Event | Raised By | Notes
+--- | --- | ---
+`OnLoadThread`() | Celeste.GameLoader.LoadThread | Added in Everest 5901. This event is invoked **only once**, when starting the game.
+
+
 ## LevelLoader
 Event | Raised By | Notes
 --- | --- | ---
@@ -66,6 +79,14 @@ Event | Raised By | Notes
 `OnEnter`(Session session, bool fromSaveData) | Celeste.LevelEnter.Go | As of Everest 1436, is called on ctrl+f5
 `OnExit`(Level level, LevelExit exit, LevelExit.Mode mode, Session session, HiresSnow snow) | Celeste.LevelExit.LevelExit
 `OnComplete`(Level level) | Celeste.Level.RegisterAreaComplete
+`OnBeforeUpdate`(Level level) | Celeste.Level.Update | Added in Everest 5901
+`OnAfterUpdate`(Level level) | Celeste.Level.Update | Added in Everest 5901
+
+
+## Session
+Event | Raised By | Notes
+--- | --- | ---
+`OnSliderChanged`(Session session, Session.Slider slider, float? previous) | Celeste.Session.Slider.Value setter, Celeste.Session.GetSliderObject | Added in Everest 5184 
 
 
 ## Player
@@ -74,6 +95,8 @@ Event | Raised By | Notes
 `OnSpawn`(Player player) | Celeste.Player.Added
 `OnDie`(Player player) | Celeste.Player.Die
 `OnRegisterStates`(Player player) | Celeste.Player.PostCtor
+`OnBeforeUpdate`(Player player) | Celeste.Player.Update | Added in Everest 5901
+`OnAfterUpdate`(Player player) | Celeste.Player.Update | Added in Everest 5901
 
 
 ## Seeker
@@ -201,11 +224,19 @@ Event | Raised By | Notes
 --- | --- | ---
 `OnBeforeReload`(bool silent) | Everest.AssetReloadHelper.Do
 `OnAfterReload`(bool silent) | Everest.AssetReloadHelper.Do
+`OnBeforeNextReload`(bool silent) | Everest.AssetReloadHelper.Do | Added in Everest 5326. Any methods subscribing to this event will only be invoked on the next reload, before being unsubscribed automatically.
+`OnAfterNextReload`(bool silent) | Everest.AssetReloadHelper.Do | Added in Everest 5326. Any methods subscribing to this event will only be invoked on the next reload, before being unsubscribed automatically.
 `OnReloadLevel`(Level level) | Everest.AssetReloadHelper.ReloadLevel
 `OnReloadAllMaps`(Level level) | Everest.AssetReloadHelper.ReloadAllMaps
+
+
+## SubHudRenderer
+Event | Raised By | Notes
+--- | --- | ---
+`OnBeforeRender`(SubHudRenderer renderer, Scene scene) | Celeste.Mod.UI.SubHudRenderer.BeforeRender | Added in Everest 4607
 
 
 ---
 
 The source code for all events can be found [here :link:](https://github.com/EverestAPI/Everest/blob/master/Celeste.Mod.mm/Mod/Everest/Everest.Events.cs).    
-For questions and feedback, please contact @coloursofnoise on the Celeste [Discord :link:](https://discord.gg/6qjaePQ).
+For questions and feedback, please ask on the Celeste [Discord :link:](https://discord.gg/6qjaePQ).
