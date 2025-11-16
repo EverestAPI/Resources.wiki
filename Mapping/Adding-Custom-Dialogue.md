@@ -78,7 +78,7 @@ Example: `MAPAUTHOR_MAPNAME_JUMPDIALOG_1` instead of `Jump1`
 
 These Attributes can be completely left out, which is useful when an Entity does only display text, and not a Dialogue Box, for Example.
 
-The rest of the Dialogue is the actual lines of text that will appear ingame when the ID is called. Here, text commands can also be used. To see a list of some available commands for modifying the displaying of text ingame and what exactly they do, check the top of the Vanilla `English.txt`. Other Commands are used throughout the game but aren't documented, like `*` which makes the displayed text shake. Be sure that you don't use the `trigger` command though, as it heavily hardcoded. If you are in dire need of more advanced Cutscenes, check [Cruor's Lua Cutscenes Mod :link:](https://gamebanana.com/mods/53678).
+The rest of the Dialogue is the actual lines of text that will appear ingame when the ID is called. Here, text commands can also be used. To see a list of some available commands for modifying the displaying of text ingame and what exactly they do, check the top of the Vanilla `English.txt`. Other Commands are used throughout the game but aren't documented, like `*` which makes the displayed text shake. The `trigger` command is hardcoded for vanilla dialog, but usable in code mods via the `Textbox.Say` method (explained further below). If you are in dire need of more advanced Cutscenes, check [Cruor's Lua Cutscenes Mod :link:](https://gamebanana.com/mods/53678) or [the page on Creating Custom Events](https://github.com/EverestAPI/Resources/wiki/Creating-Custom-Events).
 
 If you want to translate your text into another Language, create the same ID in the corresponding Language's Dialogue File. What text will be displayed, depends on the currently selected Language.
 
@@ -123,6 +123,11 @@ The texts in your dialog file can have special properties. Here are some example
 
 - New line: `New{n}line`. It creates a new line in the same textbox without progressing to a new one (page break).
 - Pauses: `Pause{0.5} between {0.5} words`. This sentence will stop for 0.5 seconds between each word.
+
+- Triggers: `{trigger #}`. This will play a coroutine (i.e. make a character do something, make something happen, etc.) in the middle of the dialog, with `#` being a numbered index starting from 0, referring to which coroutine to play.
+  This is usable with code mods via the `Textbox.Say` method, which takes the dialog ID, and (optionally) one or multiple extra arguments each containing a coroutine to be played with `trigger`.
+  Optionally, you may include some text after the number (e.g. `{trigger 0 Maddy walks to the right}`). That text won't be parsed, so it merely serves as a comment describing what the coroutine will do (think stage directions).
+  `{silent_trigger #}` works the same, but it can be used in the middle of a character's speech without closing the textbox.
 
 If you have Bits And Bolts Helper, you can also use:
 - Text with different size: `{^ 1.5}` sets the text size to 150% of normal size. `{/^}` resets the text size to normal (1.0)
