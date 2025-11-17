@@ -84,6 +84,13 @@ A vanilla example of this is the Forsaken City music, where there are three laye
 
 A good event to reference to make sure you’re doing things correctly is ``music/lvl6/main``, i.e. the track that plays during the first few checkpoints of Reflection before the Badeline fight.
 
+> [!IMPORTANT]
+> If the map metadata option "Seeker Slowdown" is enabled, then this will unset music layer to 3 whenever the player enters the map (either from the start, a checkpoint, or after a save+quit).
+> To avoid this, either:
+> - Disable seeker slowdown
+> - Avoid using layer 3
+> - Change layer 3 to the value you want with a trigger after the seeker slowdown unsets it
+
 To add layers to your custom music:
 
 1. Start by separating each of your audio files into Audio Tracks, with each Track containing all the audio files you want for a certain layer. Here, I have three audio files that I want to act as layers, so I’ve split them into _Layer 1 - base_, _Layer 2 - percussion_, and _Layer 3 - peak_.
