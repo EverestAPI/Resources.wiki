@@ -54,13 +54,19 @@ Choose "2D Event", hit Create, then close the Audio Bin window.
 
 6. Re-route your new event to the right bus:
 
-    - Open the mixer window.  
-    ![](https://github.com/EverestAPI/Resources/assets/52103563/d603c72e-1baa-43dd-b640-8c4f9d8e9ec6)
+    - Open the mixer routing window.  
+    
 
-    - Right-click your event and reroute the event to the mains group. Don't create a new group.  
-    ![](https://github.com/EverestAPI/Resources/assets/52103563/976e1b07-38f1-493e-9f92-d67e06e057fe)
+    <img width="325" height="465" alt="image" src="https://github.com/user-attachments/assets/fcdebbc3-6e9f-4974-a17e-3e4b10bb23d8" />
+    
 
-    - You can now close the mixer window.
+    - Drag your new event into music/tunes/mains. This is how Celeste is able to adjust the music volume in the in-game settings. New events are unsorted and can be found at the bottom of the list in the mixer routing window. 
+    
+
+    <img width="388" height="594" alt="image" src="https://github.com/user-attachments/assets/e8aaf8f5-3c96-45ef-a4ef-85a8f58dc588" />
+    
+
+    - You can now close the mixer routing window.
 
 7. Add the fade parameter to your music:
 
