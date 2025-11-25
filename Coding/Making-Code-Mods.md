@@ -216,9 +216,22 @@ This is due to the one frame delay that is present when switching between IEnume
 > [!WARNING]
 > This one-line method might not work in all cases, especially if the vanilla routine is a "state machine" routine that changes the state (`StateMachine.State = xx`). In this case, any code you insert **after** the coroutine ends isn't run. To fix that, you can use this instead:
 > ```cs
-> IEnumerator origEnum = orig(self);
+> IEnumerator origEnum = orig(self).SafeEnumerate();
 > while (origEnum.MoveNext()) yield return origEnum.Current;
 > ```
+
+Additionally if you want to process each value returned by the `orig()` coroutine, make sure to call `SafeEnumerate` before iterating over it:
+```cs
+private static IEnumerator onFileSelectLeave(On.Celeste.OuiFileSelect.orig_Leave orig, OuiFileSelect self, Oui next) {
+    IEnumerator origEnum = orig(self, next).SafeEnumerate();
+    while (origEnum.MoveNext()) {
+        // do your processing here
+        yield return /* origEnum.Current or anything you'd wish */;
+        // do anything after
+    }
+}
+```
+This ensures that you iterate over all values even in the case where `origEnum` would return an `IEnumerator` (or a `SwapImmediately` object). Notice that even if the vanilla method you are hooking does not do this, `orig` points to the next hook to call, or the actual vanilla method, so it may return anything in the former case.
 
 ### IL.* hooks
 
