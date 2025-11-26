@@ -10,6 +10,7 @@ The steps to follow depend on which entity you are trying to reskin.
   * [Spikes](#spikes)
   * [Switch Gates](#switch-gates)
   * [Jump Throughs](#jump-throughs)
+  * [Crumble Blocks](#crumble-blocks)
   * [Planets effect](#planets-effect)
 * [Reskinning entities through Sprites.xml](#reskinning-entities-through-spritesxml)
 * [Other entities](#other-entities)
@@ -26,16 +27,23 @@ In order to make custom spikes textures:
 ### Switch Gates
 
 In order to customize the switch gate block:
-- head to `Graphics/Atlases/Gameplay/objects/switchgate` in the graphics dump and copy one of block.png, mirror.png, stars.png or temple.png.
-- paste it in `Mods/yourmod/Graphics/Atlases/Gameplay/objects/switchgate/yourmod/campaignname/myblock.png`.
+- head to `Graphics/Atlases/Gameplay/objects/switchgate` in the graphics dump and copy one of `block.png`, `mirror.png`, `stars.png` or `temple.png`.
+- paste it at `Mods/yourmod/Graphics/Atlases/Gameplay/objects/switchgate/yourmod/campaignname/myblock.png`.
 - in Lönn, right click on your switch gate, then in the "Sprite" field, use `yourmod/campaignname/myblock`
 
 ### Jump Throughs
 
 In order to customize jumpthru textures:
 - head to `Graphics/Atlases/Gameplay/objects/jumpthru` in the graphics dump and copy one of them.
-- paste it in `Mods/yourmod/Graphics/Atlases/Gameplay/objects/jumpthru/yourmod/campaignname/myjumpthru.png`.
+- paste it at `Mods/yourmod/Graphics/Atlases/Gameplay/objects/jumpthru/yourmod/campaignname/myjumpthru.png`.
 - in Lönn, right click on your jump through, then in the "Texture" field, use `yourmod/campaignname/myjumpthru`. Note that you can also change the footstep sounds with the "Surface Index" parameter.
+
+### Crumble Blocks
+
+In order to customize crumble block textures:
+- head to `Graphics/Atlases/Gameplay/objects/crumbleBlock` in the graphics dump and copy either `default.png` or `cliffside.png`.
+- paste it at `Mods/yourmod/Graphics/Atlases/Gameplay/objects/crumbleBlock/yourmod/campaignname/mycrumbleblock.png`.
+- in Lönn, right click on your jump through, then in the "Texture" field, use `yourmod/campaignname/mycrumbleblock`. 
 
 ### Planets effect
 
