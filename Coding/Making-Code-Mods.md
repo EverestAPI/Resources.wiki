@@ -220,7 +220,7 @@ This is due to the one frame delay that is present when switching between IEnume
 > while (origEnum.MoveNext()) yield return origEnum.Current;
 > ```
 > 
-> Note that as of the dev build 6026 this is not necessary anymore, so to enjoy the fix depend on any stable Everest version which contains the changes from build 6026 in your everest.yaml. (None exist yet, this will be updated once those happen.)
+> Note that as of the Everest 6064 this is not necessary anymore, so to enjoy the fix depend on Everest 6064 or later in your everest.yaml.
 
 Additionally if you want to process each value returned by the `orig()` coroutine, make sure to call `SafeEnumerate` before iterating over it:
 ```cs
@@ -235,7 +235,7 @@ private static IEnumerator onFileSelectLeave(On.Celeste.OuiFileSelect.orig_Leave
 ```
 This ensures that you iterate over all values in the case where `origEnum` would return a `SwapImmediately` object. Notice that even if the vanilla method you are hooking does not do this, `orig` points to the next hook to call, or the actual vanilla method, so it may return anything in the former case.
 > [!IMPORTANT]
-> To be able to use `SafeEnumerate` without issues, you need to depend on any stable Everest version which contains the changes from build 6026 in your everest.yaml. (None exist yet, this will be updated once those happen.)
+> To be able to use `SafeEnumerate` without issues, you need to depend on Everest 6064 or later in your everest.yaml.
 
 ### IL.* hooks
 
