@@ -27,6 +27,8 @@
 [**Vanilla Player States** :link:](https://github.com/EverestAPI/CelesteTAS-EverestInterop/wiki/Player-States)  
 [**Character Dialogue**](Character-Dialogues)  
 [**Character Portraits**](Custom-Portraits)  
+[**TextMenu Reference**](TextMenu-Reference)  
+[**Monocle Reference**](Monocle-Reference)  
 
 ## General
 [**Mod Structure**](Mod-Structure)  
@@ -84,8 +86,3 @@
 [**Custom Events**](Creating-Custom-Events)  
 [**Adding Sprites**](Adding-Sprites)  
 [**Adding Preexisting Audio**](Audio-ID-Dump)  
-
-## References
-[**Dialogue Reference**](Character-Dialogues)  
-[**TextMenu Reference**](TextMenu-Reference)  
-[**Monocle Reference**](Monocle-Reference)  
