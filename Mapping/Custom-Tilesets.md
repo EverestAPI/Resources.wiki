@@ -139,9 +139,9 @@ If you want to exclude certain id's from being ignored you can add: `ignoreExcep
 
 ## Giving your tileset a display name
 
-Put the `displayName="tileset_name"` tag in your tileset for it to get a custom name in lönn
+Add the `displayName="Tileset name"` tag to your tileset to give it a custom name in Lönn.
 ```xml
-<Tileset id="1" copy="z" path="dirt" displayName="muddy dirt"/>
+<Tileset id="1" copy="z" path="dirt" displayName="Muddy Dirt"/>
 ```
 
 ## FAQ and common errors
