@@ -43,7 +43,7 @@ In order to customize jumpthru textures:
 In order to customize crumble block textures:
 - head to `Graphics/Atlases/Gameplay/objects/crumbleBlock` in the graphics dump and copy either `default.png` or `cliffside.png`.
 - paste it at `Mods/yourmod/Graphics/Atlases/Gameplay/objects/crumbleBlock/yourmod/campaignname/mycrumbleblock.png`.
-- in Lönn, right click on your jump through, then in the "Texture" field, use `yourmod/campaignname/mycrumbleblock`. 
+- in Lönn, right click on your crumble block, then in the "Texture" field, use `yourmod/campaignname/mycrumbleblock`. 
 
 ### Planets effect
 
