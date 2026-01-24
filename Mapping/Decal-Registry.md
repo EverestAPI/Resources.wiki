@@ -114,7 +114,7 @@ Everest currently supports these properties:
   * `x(float)` and `y(float)` - the top-left corner of the solid relative to the center of the decal (default: `0`).
   * `width(float)` and `height(float)` - the dimensions of the solid (default: `16`).
   * `index(int)` - the sound surface index to use for e.g. footstep sounds (default: `14` [Resort Roof]). See the table below for reference.
-  * `priority(int)` - the sound surface priority. Useful if it's placed on Solid Tiles or other Solids, and you'd like to ensure that this sound is played.
+  * `priority(int)` - the sound surface priority (default: `0`). In cases where this solid overlaps with another e.g. Solid Tiles, a higher number ensures that the sound associated with this solid is played.
   * `blockWaterfalls(bool)` - whether or not this surface blocks waterfalls (default: `true`).
   * `safe(bool)` - whether or not berries will collect on this surface (default: `true`).
   * This property can be applied to a decal multiple times.
