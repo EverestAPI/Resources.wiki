@@ -137,7 +137,7 @@ If you have Bits And Bolts Helper, you can also use:
 
 Emotes are small images that you can use in-game in any place dialog is normally displayed. To add some, drop images in `Graphics/Atlases/Gui/emoji/yourusername/yourmodname/` in your mod's root folder. To then start using your new emote, simply write `:yourusername/yourmodname/emote_name:` in your `English.txt`, where `emote_name` refers to the name of your emote file, minus the extension.
 
-If you want your emote to change color based on the text color, you can make it _monochrome_. This can be done by adding `.m` to the end of your image name, just before the extension; like `emote_name.m.mpng`. The suffix `.m` is not considered part of the emote name, you can use it by typing `:yourusername/yourmodname/emote_name:` in your `English.txt`, just like a normal emote
+If you want your emote to change color based on the text color, you can make it _monochrome_. This can be done by adding `.m` to the end of your image name, just before the extension; like `emote_name.m.png`. The suffix `.m` is not considered part of the emote name. You can use it by typing `:yourusername/yourmodname/emote_name:` in your `English.txt`, just like a normal emote.
 
 ## Custom Font Loading
 
