@@ -1,14 +1,18 @@
 # What is Map Metadata?
-Map metadata is information that defines how some level-wide characteristics should be configured. This is primarily split up into two parts - the Metadata menu in Lönn/Ahorn, and the meta.yaml file for each map. The lönn and Ahorn windows are relatively self explanatory, and can be found under `Map > Metadata`. The meta.yaml file is more complex, and is where you define information like the endscreen a level uses, or what the overworld should look like.
+Map metadata is information that defines how some level-wide characteristics should be configured. This is primarily split up into two parts - the Metadata menu in Lönn, and the `.meta.yaml` file for each map. The Lönn window is relatively self explanatory, and can be found under `Map > Metadata`. The `.meta.yaml` file structure is more complex, and is where you define information like the endscreen a level uses, or what the overworld should look like.
 
-ℹ️ Many of the simpler options are documented in Ahorn itself via tooltips, which you can view by hovering over the options name.
+> [!TIP]
+> Many of the simpler options are documented in Lönn itself via tooltips, which you can view by hovering over the options name.
 
-ℹ️ The metadata for the vanilla maps is not stored like this. You can find a compilation in .meta.yaml format on the [**Vanilla Metadata**](Vanilla-Metadata) page.
+> [!NOTE]
+> The metadata for the vanilla maps is not stored like this. You can find a compilation in `.meta.yaml` format on the [**Vanilla Metadata**](Vanilla-Metadata) page.
 
-# Setting up a meta.yaml file
-To set up a meta.yaml file, either create a blank `mapname.meta.yaml`, or grab one from the example mod, and paste it into the same folder as your map's .bin file. Note the `mapname` part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your .bin file.
+# Setting up a `.meta.yaml` file
+To set up a `.meta.yaml` file, either create a blank `mapname.meta.yaml`, or grab one from the example mod, and paste it into the same folder as your map's `.bin` file.  
+Note the `mapname` part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your `.bin` file.
 
-ℹ️ Note that meta.yaml changes aren't hot reloaded, so if you want to check any changes you make, you'll need to restart Celeste.
+> [!NOTE]
+> `.meta.yaml` changes aren't hot reloaded, so if you want to check any changes you make, you'll need to restart Celeste.
 
 # Table of Contents
 
@@ -207,15 +211,28 @@ Colorgrades are essentially a map for the game of what colors should be shown as
 
 ## Postcards
 
-Postcards will appear whenever you start a level, and display a short snippet of text.
+Postcards will appear whenever you start a level, and display a short snippet of text.  
+To customize them, head back to your `English.txt` and paste in the following:
 
-To customize them, head back to your English.txt and paste in
 ```
 yournickname_campaignname_mapname_postcard= YourTextHere
 ```
+
 What the example text corresponds to and what to replace it with is documented above.
 
-Note: the postcard only appears when you haven't completed the chapter or select the chapter in debug mode.
+> [!NOTE]
+> The postcard only appears when you haven't completed the chapter or if you begin the chapter in a debug save file.
+
+Additionally, as of Everest 6170, it is possible to change the texture of the postcard.  
+In your `.meta.yaml` file, add this section:
+
+```yaml
+Postcard:
+  Texture: yournickname/campaignname/postcardtexture  # relative to the Gui atlas
+```
+
+> [!NOTE]
+> More postcard customization features are planned to be added in the future. See [EverestAPI/Everest#1058](https://github.com/EverestAPI/Everest/issues/1058) for more details.
 
 ## Loading Vignette
 
