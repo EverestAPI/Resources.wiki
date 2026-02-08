@@ -109,7 +109,7 @@ int dreamTunnelState = CommunalHelperImports.GetDreamTunnelDashState?.Invoke() ?
 > [!TIP]
 > Snip's [ModInteropImportGenerator :link:](https://github.com/SnipUndercover/ModInteropImportGenerator) makes the importing process easier.  
 > It's a Roslyn source generator that lets you use the familiar method declaration syntax to declare imports - simply copy and paste the method signature without the body and make it `partial`. That's it!  
-> It also provides load-time validation. Depending on whether the dependency is required or not
+> It also provides load-time validation; if something goes wrong (required dependency is disabled, called an import without importing it, import succeeded partially, etc), it will throw an exception with detailed information and instructions on what to check.
 > 
 > See its README for more details. Below is an example of an import class that makes use of it:
 > 
