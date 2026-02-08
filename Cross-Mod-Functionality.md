@@ -111,7 +111,7 @@ int dreamTunnelState = CommunalHelperImports.GetDreamTunnelDashState?.Invoke() ?
 > It's a Roslyn source generator that lets you use the familiar method declaration syntax to declare imports - simply copy and paste the method signature without the body and make it `partial`. That's it!  
 > It also provides load-time validation. Depending on whether the dependency is required or not
 > 
-> See its README for more details. Below is an example of it in action:
+> See its README for more details. Below is an example of an import class that makes use of it:
 > 
 > ```cs
 > [GenerateImports("CommunalHelper.DashStates", RequiredDependency = true)]
