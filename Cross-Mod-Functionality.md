@@ -27,37 +27,103 @@ Below are several different ways to implement cross-mod functionality, roughly i
 It may seem obvious, but the easiest, safest way to implement any new feature involving another mod is to **add it to that mod**. If you just want to e.g. create an entity that is similar to another modded entity or slightly tweak an existing entity, try reaching out to the creator about adding it to their mod directly. Many older mods are maintained by the [Communal Helper organization :link:](https://github.com/CommunalHelper#legacy-helper-project) and are open to contributions and requests. 
 
 ## ModInterop
-[ModInterop :link:](https://github.com/MonoMod/MonoMod/blob/master/README-ModInterop.md) is a MonoMod feature and the closest thing we have to an "official" API. One mod creates a set of methods to export, and then other mods can import them as delegates using `MonoMod.Interop`. If the dependency is disabled, the delegate will be null, otherwise you can invoke it to access the other mod's features without adding a direct dependency. 
+[ModInterop :link:](https://github.com/MonoMod/MonoMod/blob/master/README-ModInterop.md) is a MonoMod feature and the closest thing we have to an "official" API. One mod creates a set of methods to export, and then other mods can import them as delegates using `MonoMod.Interop`. If the dependency is disabled, the delegate will be null, otherwise you can invoke it to access the other mod's features without adding a direct dependency.
 
-Of course, a mod must first create the API for others to use it. Consider reaching out to a mod creator about adding a ModInterop API if there are fields or methods that you need to access inside of your mod. You can also consider it for your own mod! Just remember, an **API is a contract**. Modders who use your API will expect it to work until at least the next major version of your mod. It's also recommended to document your API, at minimum with the version each method was added.
+Of course, a mod must first create the API for others to use it. Consider reaching out to a mod creator about adding a ModInterop API if there are fields or methods that you need to access inside of your mod.
 
-Here is an example using an excerpt from the [Communal Helper API :link:](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs) vs. how we could use it in another mod:
-```csharp
-// Interop exports provided by Communal Helper
-[ModExportName("CommunalHelper.DashStates")]
-public static class DashStates {
-  public static int GetDreamTunnelDashState() => DreamTunnelDash.StDreamTunnelDash;
-}
-
-// Create this class in your project
-[ModImportName("CommunalHelper.DashStates")]
-public static class CommunalHelperImports {
-  public static Func<int> GetDreamTunnelDashState;
-}
-
-// Add this using statement to your module's class file
-using MonoMod.Utils;
-
-// Add this call to your module's Load() method
-typeof(CommunalHelperImports).ModInterop();
-
-// Using the import
-bool inDreamTunnelState = player.StateMachine.State == (CommunalHelperImports.GetDreamTunnelDashState?.Invoke() ?? -1);
-```
-Communal Helper exports the field as a method, which lets our mod import it as a delegate. We can then use some logic to return a default value if Communal Helper was not loaded and the delegate is null, but otherwise we can call the delegate to get the original field. 
+You can also consider it for your own mod! Just remember, **an API is a contract**. Modders who use your API will expect it to work until at least the next major version of your mod. It's also recommended to document your API, at minimum with the version each method was added.
 
 > [!NOTE]
-> To use a ModInterop API, you should add an **optional dependency** (hard dependency is fine) for the mod with the version that the interface was added.  In the above example, `GetDreamTunnelDashState` was added in Communal Helper 1.13.3, so that would be the minimum version we use in our everest.yaml.
+> To use a ModInterop API, you should add a **dependency** for the mod with the version that the interface was added. Use an *optional dependency* if your mod can work without the imported API.
+> 
+> In the example below, `GetDreamTunnelDashState` was added in Communal Helper 1.13.3, so that would be the minimum version we use in our everest.yaml.
+
+---
+
+Below is an example on how to use ModInterop.  
+Let's say that we need to check for CommunalHelper's Dream Tunnel state.
+
+CommunalHelper's [Exports class :link:](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs) exports a function that can be called to retrieve the `StDreamTunnel` state number.
+```cs
+[ModExportName("CommunalHelper.DashStates")]
+public static class DashStates
+{
+    public static int GetDreamTunnelDashState()
+    {
+        return DreamTunnelDash.StDreamTunnelDash;
+    }
+}
+```
+
+To use it, we need to import it first. Create a `public` class and annotate it with `[ModImportName]` that matches the `[ModExportName]` of CommunalHelper's DashStates class.  
+Then, create a **`public static`** field whose name **is the same the exported method name**, and whose type **is a delegate type that matches the exported method signature**.  
+In this case, `int GetDreamTunnelState()` can be assigned to a `Func<int>`, so we create an `Func<int> GetDreamTunnelDashState` field in the import class.
+
+```cs
+[ModImportName("CommunalHelper.DashStates")]
+public static class CommunalHelperImports
+{
+    public static Func<int> GetDreamTunnelDashState;
+}
+```
+
+> [!TIP]
+> Sometimes the signature types get a bit unwieldy. In those situations, you can create a delegate type yourself, and use it in the field, as long as it matches the signature of the exported method.  
+> The benefit of doing so is that you get parameter names directly in your IDE.
+> 
+> ```cs
+> [ModImportName("CommunalHelper.DashStates")]
+> public static class CommunalHelperImports
+> {   
+>     public delegate Component DreamTunnelInteractionDelegate(
+>         Action<Player> onPlayerEnter, Action<Player> onPlayerExit);
+> 
+>     public static DreamTunnelInteractionDelegate DreamTunnelInteraction;
+>     
+>     // would've been the following otherwise:
+>     // public static Func<Action<Player>, Action<Player>, Component> DreamTunnelInteraction;
+> }
+> ```
+
+Then, we need to tell ModInterop to actually do the import. We can do this with `typeof(CommunalHelperImports).ModInterop();` - usually in your module's `Load()` method.
+```cs
+public override void Load()
+{
+    typeof(CommunalHelperImports).ModInterop();
+}
+```
+
+Finally, we can use the import. You can invoke the method by simply invoking the field in your import class.  
+If your dependency is optional, the field *may be* `null`. Check if your dependency is loaded or if the field is not `null` first.
+
+If importing a method failed (either the signature or the name does not match), then the field will also be `null`.
+
+```cs
+// If the dependency is required:
+int dreamTunnelState = CommunalHelperImports.GetDreamTunnelDashState();
+
+// If the dependency is optional: (falls back to -1 if it's disabled)
+int dreamTunnelState = CommunalHelperImports.GetDreamTunnelDashState?.Invoke() ?? -1;
+```
+
+> [!TIP]
+> Snip's [ModInteropImportGenerator :link:](https://github.com/SnipUndercover/ModInteropImportGenerator) makes the importing process easier.  
+> It's a Roslyn source generator that lets you use the familiar method declaration syntax to declare imports - simply copy and paste the method signature without the body and make it `partial`. That's it!  
+> It also provides load-time validation. Depending on whether the dependency is required or not
+> 
+> See its README for more details. Below is an example of it in action:
+> 
+> ```cs
+> [GenerateImports("CommunalHelper.DashStates", RequiredDependency = true)]
+> public static partial class CommunalHelperImports
+> {
+>     public static partial int GetDreamTunnelDashState();
+>     public static partial Component DreamTunnelInteraction(
+>         Action<Player> onPlayerEnter, Action<Player> onPlayerExit);
+> }
+> ```
+> 
+> To perform the import, you call `CommunalHelperImports.Load()` instead.
 
 Here is a list of public ModInterop APIs (feel free to add or update your own):
 - [Achievement Helper :link:](https://github.com/Brokemia/AchievementHelper/blob/master/AchievementHelperExports.cs)
