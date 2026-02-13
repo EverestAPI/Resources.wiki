@@ -39,7 +39,7 @@ Here is a step-by-step guide to create a bank with music you have as sound files
 
 ![](https://github.com/EverestAPI/Resources/assets/52103563/e9d527ac-7204-4894-bc0f-b9c447462510)
 
-3. Select File > Import Audio Files... then browse to your song. This brings up a new "Audio Bin" window. You'll want to right click on your song, then select "Create New Event":
+3. Select File > Import Audio Files... then browse to your song. This brings up a new "Audio Bin" window. You'll want to right click on your song, then select "Create Event":
 
 ![image](https://github.com/EverestAPI/Resources/assets/52103563/0068b473-08cf-43dc-a33b-1fd0aa8683de)
 
