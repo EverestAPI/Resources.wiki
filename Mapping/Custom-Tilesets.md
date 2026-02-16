@@ -95,10 +95,10 @@ Then, save and close the file.
 * Copy your tileset there, and name it the same thing you put in ForegroundTiles.xml (`tilesetName.png` in this example)
 
 ### Step 5 - Linking the xml to your map
-* Open your map editor and load your map
+* Open Lönn and load your map
 * Go to Map -> Metadata
-* In the Foreground Tiles field, click the folder icon and select your `ForegroundTiles.xml`. (If you're still using Ahorn, you'll need to copy the path to your `ForegroundTiles.xml` manually instead: in this tutorial, it is `Graphics/yournickname/campaignname/ForegroundTiles.xml` (replace `yournickname/campaignname` by the name of the folders you created in step 1))
-* Click Update. Save and reload your map.
+* In the Foreground Tiles field, click the folder icon and select your `ForegroundTiles.xml`.
+* Click "Save changes". Save and reload your map.
 
 _Thanks Xaphan and Coffe for the tutorial!_
 
