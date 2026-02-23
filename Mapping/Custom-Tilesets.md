@@ -123,6 +123,11 @@ debrisTexture02.png
 ...
 ```
 
+## Adding animated tiles
+
+Refer to the Animated Tiles section of the [Tileset Format Reference](https://github.com/EverestAPI/Resources/wiki/Tileset-Format-Reference#animatedtiles) page.
+
+
 ## Making your tileset ignore other tiles
 
 Note the `ignores` tag in the tileset below:
