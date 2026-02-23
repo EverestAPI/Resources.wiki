@@ -89,7 +89,7 @@ where:
 `posX` and `posY` are the position relative to the tile.  
 `origX` and `origY` are the origin of the sprite.
 
-To add an AnimatedTile to a tileset mask, add the `name` of the AnimatedTile to the `sprites` attribute of the mask in your `(Fore/Back)groundTiles.xml`:
+To add an AnimatedTile to a tileset mask, add the `name` of the AnimatedTile to the `sprites` attribute of each mask in your `(Fore/Back)groundTiles.xml` that you want the AnimatedTile to appear on (refer to vanilla grass tiles as a working example):
 ```xml
 <set mask="x0x-111-x1x" tiles="0,0" sprites="sprite_name"/> 
 ```
@@ -110,9 +110,9 @@ Multiple AnimatedTiles can be added to a mask, separated by commas, and will be 
 > ```xml
 > <Tileset id="X" path="SnipUndercover/ExampleMap/pink_grass" ignores="*" sound="33">
 >   <set mask="x0x-111-x1x" tiles="0,0;1,0;2,0;3,0" sprites="pink_grass_top_a" />
->   <set mask="x1x-111-x0x" tiles="0,1;1,1;2,1;3,1"/>
+>   <set mask="x1x-111-x0x" tiles="0,1;1,1;2,1;3,1" sprites="pink_grass_top_a"/>
 >   <set mask="x1x-011-x1x" tiles="0,2;1,2;2,2;3,2"/>
->   <set mask="x1x-110-x1x" tiles="0,3;1,3;2,3;3,3"/>
+>   <set mask="x1x-110-x1x" tiles="0,3;1,3;2,3;3,3" sprites="pink_grass_top_a"/>
 > 
 >   <!-- the rest of the copied masks... -->
 > </Tileset>
