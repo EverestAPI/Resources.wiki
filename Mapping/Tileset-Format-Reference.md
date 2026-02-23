@@ -31,10 +31,10 @@ Characters accepted in vanilla masks are:
 `0` - Absense of a tile  
 `x` - Any  
 
-The `tiles` attribute contains coordinates for the tile in the tileset image. Tiles are 8x8 so the coordinates align with and 8x8 grid, starting at `0,0`. You can list multiple tiles by separating them with commas, for example:
+The `tiles` attribute contains coordinates for the tile in the tileset image. Tiles are 8x8 so the coordinates align with and 8x8 grid, starting at `0,0`. You can list multiple tiles by separating them with semicolons, for example:
 
 ```xml
-<set mask="x0x-111-x1x" tiles="0,1"/>
+<set mask="x0x-111-x1x" tiles="0,0; 0,1; 1,2"/>
 ```
 ---
 ```xml
