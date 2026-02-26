@@ -68,7 +68,7 @@ At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, co
 ```xml
 <Tileset id="w" copy="z" path="yournickname/campaignname/tilesetname" sound="8"/>
 ```
-* Replace `w` with any ID that isn't already used. Reserved IDs are listed below.
+* Replace `w` with any ID that isn't already used. Capital letters and lower case letters are treated as separate IDs. Reserved IDs are listed below.
   * Vanilla tilesets use IDs from `3` to `9` and from `a` to `o`, as well as IDs `1`, `z`, and `G`.
   * 0x0ade's template uses `y`.
   * Air uses `0`.
