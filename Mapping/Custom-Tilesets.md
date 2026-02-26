@@ -68,17 +68,16 @@ At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, co
 ```xml
 <Tileset id="w" copy="z" path="yournickname/campaignname/tilesetname" sound="8"/>
 ```
-* Replace `w` with any ID that isn't already used. Capital letters and lower case letters are treated as separate IDs. Reserved IDs are listed below.
+* Replace `w` with any single character that isn't already used. Reserved IDs are listed below.
   * Vanilla tilesets use IDs from `3` to `9` and from `a` to `o`, as well as IDs `1`, `z`, and `G`.
   * 0x0ade's template uses `y`.
   * Air uses `0`.
-  * See the important note below for specifics on available tileset IDs.
+  * See the note below for specifics on available tileset IDs.
 * The `copy` value sets which template the tileset uses. **Use `y` for 0x0ade's template**, or use `z` for the vanilla template.
 * Replace `yournickname/campaignname/tilesetName` by your nickname, your map or campaign name, and what you want to call your tileset. Remember those names, you will need them in the next step.
 * Replace `8` by whatever sound you want (see [below](#Tileset-sound-IDs) for the list).
 
-> [!IMPORTANT]
-> The tileset ID has to be 1 character long. However, it can be any character.  
+> [!NOTE]
 > You can use lowercase or uppercase letters, symbols, accented characters, or almost anything you can think of.  
 > Just make sure that the tileset ID isn't already used, because that will crash Celeste.
 >
