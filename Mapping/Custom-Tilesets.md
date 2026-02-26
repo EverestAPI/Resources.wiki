@@ -72,6 +72,7 @@ At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, co
   * Vanilla tilesets use IDs from `3` to `9` and from `a` to `o`, as well as IDs `1`, `z`, and `G`.
   * 0x0ade's template uses `y`.
   * Air uses `0`.
+  * See the important note below for specifics on available tileset IDs.
 * The `copy` value sets which template the tileset uses. **Use `y` for 0x0ade's template**, or use `z` for the vanilla template.
 * Replace `yournickname/campaignname/tilesetName` by your nickname, your map or campaign name, and what you want to call your tileset. Remember those names, you will need them in the next step.
 * Replace `8` by whatever sound you want (see [below](#Tileset-sound-IDs) for the list).
