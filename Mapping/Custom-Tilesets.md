@@ -6,6 +6,7 @@
 *    [Designing a tileset](#designing-a-tileset)
 *    [Getting the tileset to appear ingame](#getting-the-tileset-to-appear-ingame)
 *    [Adding custom debris](#adding-custom-debris)
+*    [Adding animated tiles](#adding-animated-tiles)
 *    [Making your tileset ignore other tiles](#making-your-tileset-ignore-other-tiles)
 *    [Giving your tileset a display name](#giving-your-tileset-a-display-name)
 *    [FAQ and common errors](#faq-and-common-errors)
