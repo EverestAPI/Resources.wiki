@@ -12,6 +12,9 @@ To set up a `.meta.yaml` file, either create a blank `mapname.meta.yaml`, or gra
 Note the `mapname` part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your `.bin` file.
 
 > [!NOTE]
+> `.yaml` files don't support tabs as indentations, only spaces. If there are tabs in your `.yaml` file, it will not load.
+
+> [!NOTE]
 > `.meta.yaml` changes aren't hot reloaded, so if you want to check any changes you make, you'll need to restart Celeste.
 
 # Table of Contents
