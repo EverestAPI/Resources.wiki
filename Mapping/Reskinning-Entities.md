@@ -22,35 +22,35 @@ The steps to follow depend on which entity you are trying to reskin.
 In order to make custom spikes textures:
 - head to `Graphics/Atlases/Gameplay/danger/spikes` in the graphics dump and copy the spike textures you want to base yourself on.
 - paste those in `Mods/yourmod/Graphics/Atlases/Gameplay/danger/spikes/yourmod/campaignname` and rename them. For example, `custom_down00.png`, `custom_down01.png`, etc. **Don't touch anything after the _**
-- in Lönn, right click on your spikes, then in the "Type" field, type `yourmod/campaignname/custom`
+- in Lönn, right click on your spikes, then in the "Type" field, type in `yourmod/campaignname/custom`
 
 ### Switch Gates
 
 In order to customize the switch gate block:
 - head to `Graphics/Atlases/Gameplay/objects/switchgate` in the graphics dump and copy one of `block.png`, `mirror.png`, `stars.png` or `temple.png`.
 - paste it at `Mods/yourmod/Graphics/Atlases/Gameplay/objects/switchgate/yourmod/campaignname/myblock.png`.
-- in Lönn, right click on your switch gate, then in the "Sprite" field, use `yourmod/campaignname/myblock`
+- in Lönn, right click on your switch gate, then in the "Sprite" field, type in `yourmod/campaignname/myblock`
 
 ### Jump Throughs
 
 In order to customize jumpthru textures:
 - head to `Graphics/Atlases/Gameplay/objects/jumpthru` in the graphics dump and copy one of them.
 - paste it at `Mods/yourmod/Graphics/Atlases/Gameplay/objects/jumpthru/yourmod/campaignname/myjumpthru.png`.
-- in Lönn, right click on your jump through, then in the "Texture" field, use `yourmod/campaignname/myjumpthru`. Note that you can also change the footstep sounds with the "Surface Index" parameter.
+- in Lönn, right click on your jump through, then in the "Texture" field, type in `yourmod/campaignname/myjumpthru`. Note that you can also change the footstep sounds with the "Surface Index" parameter.
 
 ### Crumble Blocks
 
 In order to customize crumble block textures:
 - head to `Graphics/Atlases/Gameplay/objects/crumbleBlock` in the graphics dump and copy either `default.png` or `cliffside.png`.
 - paste it at `Mods/yourmod/Graphics/Atlases/Gameplay/objects/crumbleBlock/yourmod/campaignname/mycrumbleblock.png`.
-- in Lönn, right click on your crumble block, then in the "Texture" field, use `yourmod/campaignname/mycrumbleblock`. 
+- in Lönn, right click on your crumble block, then in the "Texture" field, type in `yourmod/campaignname/mycrumbleblock`. 
 
 ### Planets effect
 
 You can have a Planets styleground with custom planets:
 - if you want to use the vanilla planets as a reference, have a look at `Graphics/Atlases/Gameplay/bgs/10/smallXX.png` and `bigXX.png` in the graphics dump. 
 - drop your custom planets in `Mods/yourmod/Graphics/Atlases/Gameplay/bgs/10/yourmod/campaignname/customplanetXX.png`, XX being a number starting from 00. You can have as many as you want, the planets displayed will be randomly picked from them.
-- in Lönn, in the "Size" field for the planets effect, use `yourmod/campaignname/customplanet`.
+- in Lönn, in the "Size" field for the planets effect, type in `yourmod/campaignname/customplanet`.
 
 Note: if you check the graphics dump, you can see that the `Graphics/Atlases/Gameplay/bgs/10/Planets` folder has actual planets (instead of stars). You can use those by typing `Planets/big` and `Planets/small` in the "Size" field of your planets effect, without having to ship those with your mod!
 
