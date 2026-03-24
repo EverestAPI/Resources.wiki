@@ -22,7 +22,7 @@ The steps to follow depend on which entity you are trying to reskin.
 In order to make custom spikes textures:
 - head to `Graphics/Atlases/Gameplay/danger/spikes` in the graphics dump and copy the spike textures you want to base yourself on.
 - paste those in `Mods/yourmod/Graphics/Atlases/Gameplay/danger/spikes/yourmod/campaignname` and rename them. For example, `custom_down00.png`, `custom_down01.png`, etc. **Don't touch anything after the _**
-- in Lönn, right click on your spikes, then in the "Type" field, use `yourmod/campaignname/custom`
+- in Lönn, right click on your spikes, then in the "Type" field, type `yourmod/campaignname/custom`
 
 ### Switch Gates
 
