@@ -126,7 +126,7 @@ debrisTexture02.png
 
 ## Adding animated tiles
 
-Refer to the Animated Tiles section of the [Tileset Format Reference](https://github.com/EverestAPI/Resources/wiki/Tileset-Format-Reference#animatedtiles) page.
+Refer to the Animated Tiles section of the [Tileset Format Reference](Tileset-Format-Reference#animatedtiles) page.
 
 
 ## Making your tileset ignore other tiles
