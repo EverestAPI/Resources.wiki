@@ -235,7 +235,7 @@ Postcard:
 ```
 
 > [!NOTE]
-> More postcard customization features are planned to be added in the future. See [EverestAPI/Everest#1058](https://github.com/EverestAPI/Everest/issues/1058) for more details.
+> More postcard customization features are planned to be added in the future. See [EverestAPI/Everest#1058 :link:](https://github.com/EverestAPI/Everest/issues/1058) for more details.
 
 ## Loading Vignette
 
