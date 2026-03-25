@@ -48,7 +48,7 @@
 [**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
 [**Overworld Customisation**](Overworld-Customisation)  
 [**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
-[**Custom Entity List**:link:](https://maddie480.ovh/celeste/custom-entity-catalog)  
+[**Custom Entity List** :link:](https://maddie480.ovh/celeste/custom-entity-catalog)  
 [**Camera**](Camera)  
 [**Useful Mapping Tools**](Useful-Mapping-Tools)  
 
@@ -83,7 +83,7 @@
 ## Code Additions
 [**Custom Entities, Triggers and Stylegrounds**](Custom-Entities,-Triggers-and-Stylegrounds)  
 <!-- [**Ahorn Integration**](Adding-Custom-Objects-to-Ahorn)   -->
-[**Lönn Integration**:link:](https://github.com/CelestialCartographers/Loenn/wiki)  
+[**Lönn Integration** :link:](https://github.com/CelestialCartographers/Loenn/wiki)  
 [**Custom Events**](Creating-Custom-Events)  
 [**Adding Sprites**](Adding-Sprites)  
 [**Adding Preexisting Audio**](Audio-ID-Dump)  
