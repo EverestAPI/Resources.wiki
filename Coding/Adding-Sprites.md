@@ -58,16 +58,20 @@ A Spritebank file can also be created elsewhere within your mod, but it must be 
 
 Adding your own sprite to this file will loosely emulate the following example:
 ```xml
-<spriteName path="sprite/folder" start="initialanimation">
-  <!-- If you want it centered: -->
-  <Center/>
+<Sprites>
+  <!-- ...other sprites... -->
+  <spriteName path="sprite/folder" start="initialanimation">
+    <!-- If you want it centered: -->
+    <Center/>
 
-  <!-- This animation will loop until changed: -->
-  <Loop id="loopID" path="texturename" delay="0.15"/>
+    <!-- This animation will loop until changed: -->
+    <Loop id="loopID" path="texturename" delay="0.15"/>
 
-  <!-- This animation will play once: -->
+    <!-- This animation will play once: -->
   <Anim id="animID" path="othertexturename" delay="0.08" frames="3,7-9"/>
-</spriteName>
+  </spriteName>
+  <!-- ...other sprites... -->
+</Sprites>
 ```
 
 In the above example, your file structure would look something like this:
