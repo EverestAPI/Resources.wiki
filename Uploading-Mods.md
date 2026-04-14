@@ -7,7 +7,7 @@
 
 # Prerequisites
 
-Celeste mods are typically published on GameBanana, a mod hosting site. You must register an account in order to upload mods - [click here to be taken to the signup page :link:](https://gamebanana.com/members/account/register).
+Celeste mods are typically published on GameBanana, a mod hosting site. You must register an account in order to upload mods - [click here to be taken to the signup page :link:](https://gamebanana.com/members/account/signup).
 
 To comply with the Celeste category's rules, please ensure you have:
 - A properly structured mod zip file. See [the Mod Structure article](Mod-Structure) if your mod doesn't meet this requirement.
