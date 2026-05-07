@@ -116,6 +116,9 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## SaladimHelper
 - [Documentation :link:](https://github.com/Saplonily/SaladimHelper/blob/main/Documentation.md#english)
 
+## ScugHelper
+- [Wiki :link:](https://github.com/balt-dev/ScugHelper/wiki)
+
 ## SkinModHelper
 - [Documentation :link:](https://github.com/bigkahuna443/SkinModHelper/blob/dev/README.md)
 
