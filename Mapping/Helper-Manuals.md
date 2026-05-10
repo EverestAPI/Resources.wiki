@@ -38,6 +38,9 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## BossesHelper
 - [Documentation :link:](https://github.com/TheDavSmasher/BossesHelper/blob/master/README.md)
 
+## BreadHelper
+- [Wiki :link:](https://github.com/Luke8700/BreadHelper/wiki)
+
 ## CollabUtils2
 - [Documentation :link:](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/DOCUMENTATION.md)
 
