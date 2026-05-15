@@ -25,13 +25,13 @@ These are the required and recommended software for creating mods for Celeste.
 
 # Custom Maps
 - [Lönn :link:](https://github.com/CelestialCartographers/Loenn) for creating maps.
-- (*Optional*) [FMOD Studio **Version 1** :link:](http://studio.fmod.com/download#fmodstudio) for adding custom music.
+- (*Optional*) [FMOD Studio **Version 1** :link:](https://www.fmod.com/download) for adding custom music.
 - (*Optional*) Any art program suitable for pixel art ([LibreSprite :link:](https://libresprite.github.io) is a good free option).
 
 # Texture Packs
 - The [Vanilla Graphics Dump :link:](https://drive.google.com/file/d/1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet/view) to use as a reference for textures and their locations.
 - Any art program suitable for pixel art ([LibreSprite :link:](https://libresprite.github.io) is a good free option).
-- (*Optional*) [FMOD Studio **Version 1** :link:](http://studio.fmod.com/download#fmodstudio) for replacing music and sound effects.
+- (*Optional*) [FMOD Studio **Version 1** :link:](https://www.fmod.com/download) for replacing music and sound effects.
 - (*Optional*) Any art program suitable for high-resolution art ([GIMP :link:](https://www.gimp.org/) or [Krita :link:](https://krita.org/en/) are free options) for drawing UI elements.
 
 # Code Mods
