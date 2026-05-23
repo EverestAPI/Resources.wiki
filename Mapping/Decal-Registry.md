@@ -9,6 +9,7 @@
   * [Brokemia Helper](#brokemia-helper)
   * [Frost Helper](#frost-helper)
   * [Kosei Helper](#kosei-helper)
+  * [Mint Chocolate Helper](#mint-chocolate-helper)
   * [Jungle Helper](#jungle-helper)
   * [Sardine7](#sardine7)
   * [Sorbet Helper](#sorbet-helper)
@@ -319,8 +320,14 @@ It is recommended to read the [official documentation :link:](https://github.com
 * `<koseihelper.kill>`. Creates a kill hitbox.
 * `<koseihelper.moving>`. Moves the decal in a direction, optionally colliding with solids.
 * `<koseihelper.trail>`. Creates a trail similar to the player trail for decals that move.
+* `<koseihelper.multiflagSwap>`. Allows swapping between multiple textures based on multiple flags.
+* `<koseihelper.counterSwap>`. Allows swapping between multiple textures based on the value of a session counter.
 
 It is recommended to read the [official documentation :link:](https://github.com/koseidiamond/KoseiHelper/wiki/Decal-Registry) for more exhaustive explanations and examples.
+
+### Mint Chocolate Helper
+* `<mint.clockHand>`.  Specifically designed to make things rotate in a clock hand-like fashion.
+* `<mint.playerDistanceFade>`. Undocumented.
 
 ### Sardine7
 * `<Sardine7_pollution>`. Same as the `smoke` property, but recolored to be greyish.
