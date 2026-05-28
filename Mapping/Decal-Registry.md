@@ -304,8 +304,8 @@ This helper adds multiple properties, including:
 It is recommended to read the [official documentation :link:](https://gist.github.com/AdamKorinek/7e27d288701db5a0df095f756f0f8e9a) for more exhaustive explanations and examples.
 
 ### Brokemia Helper
-* `<BrokemiaHelper_cassetteAnimated>`.
-* `<BrokemiaHelper_playerMotion>`.
+* `<BrokemiaHelper_cassetteAnimated>`. Animates a decal along with the cassette cycle.
+* `<BrokemiaHelper_playerMotion>`. Plays an animation and sounds when the player moves into its hitbox while going above a certain speed. Example windchimes included.
 
 It is recommended to read the [official documentation :link:](https://github.com/EverestAPI/ModResources/wiki/Brokemia-Helper-Extra-Features) for more exhaustive explanations and examples.
 
