@@ -7,6 +7,7 @@
 * [Helper Properties](#helper-properties)
   * [Adam's Addons](#adams-addons)
   * [Brokemia Helper](#brokemia-helper)
+  * [Chronia Helper](#chronia-helper)
   * [Frost Helper](#frost-helper)
   * [Kosei Helper](#kosei-helper)
   * [Mint Chocolate Helper](#mint-chocolate-helper)
@@ -309,6 +310,15 @@ It is recommended to read the [official documentation :link:](https://gist.githu
 
 It is recommended to read the [official documentation :link:](https://github.com/EverestAPI/ModResources/wiki/Brokemia-Helper-Extra-Features) for more exhaustive explanations and examples.
 
+### Chronia Helper
+* `<chronia.frameIndexFlag>`. Sets up the frames by its sequence, and sets up a flag when certain frame is a match.
+Using the example `<chronia.frameIndexFlag indexes="3*20,4" flags="flagNames"/>`, the new animation sequence consists of 20 frames of texture 3, then texture 4. And `flagNames` will be active when the animation is playing frame `3` or `4` (texture 0).
+* `<chronia.textureIndexFlag>`. Reads the texture index. If you set up `<chronia.frameIndexFlag indexes="3,4" flags="flagN"/>` with the example above (where the first 20 frames are the same), flagN will be active when the animation is playing frame 22 (texture 3) and frame 23 (texture 4).
+* `<chronia.color tag="tagName"/>`. The session stores a built-in color system called Chronia Color, and it's defined through 3 counters and a slider, representing the R, G, B, A values of the color.
+To define a ChroniaColor through session values, based on the same tag, the relative values are: `ChroniaHelper_ChroniaColor_tagName_R` (counter), `ChroniaHelper_ChroniaColor_tagName_G` (counter), `ChroniaHelper_ChroniaColor_tagName_B` (counter), `ChroniaHelper_ChroniaColor_tagName_A` (slider). Not all these values need to be set - if they don't exist, the default will be White (RGBA = 255, 255, 255, 1).
+* `<chronia.sessionColor/>`. Uses counters and sliders, and the color does not store in the session. Attributes: `r="counterName"` (red), `g="counterName"` (green), `b="counterName"` (blue), `a="sliderName"` (alpha), from 0 to 255.
+* `<chronia.sessionPosition/>`. Sets the decal position through slider values. Attributes: `x="sliderName"` `y="sliderName"`.
+* `<chronia.sessionScale/>`. Sets the decal scale through slider values. Attributes: `x="sliderName"` `y="sliderName"`.
 ### Frost Helper
 * `<frosthelper.rainbow>`. It makes the decals rainbow.
 * `<frosthelper.decalContainerIgnore>`. Useful to keep other attributes that might break with a decal container.
