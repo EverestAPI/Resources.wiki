@@ -312,7 +312,7 @@ It is recommended to read the [official documentation :link:](https://github.com
 
 ### Chronia Helper
 * `<chronia.frameIndexFlag>`. Sets up the frames by its sequence, and sets up a flag when certain frame is a match.
-Using the example `<chronia.frameIndexFlag indexes="3*20,4" flags="flagNames"/>`, the new animation sequence consists of 20 frames of texture 3, then texture 4. And `flagNames` will be active when the animation is playing frame `3` or `4` (texture 0).
+Using the example `<chronia.frameIndexFlag indexes="3,4" flags="flagM"/>`, say that using the vanilla registry `animation`, now the new animation sequence consists of 20 frames of texture 3, then texture 4. And `flagM` will be active when the animation is playing frame `3` or `4` (which refers to texture 3 because there are 20 frames of it at the beginning).
 * `<chronia.textureIndexFlag>`. Reads the texture index. If you set up `<chronia.frameIndexFlag indexes="3,4" flags="flagN"/>` with the example above (where the first 20 frames are the same), flagN will be active when the animation is playing frame 22 (texture 3) and frame 23 (texture 4).
 * `<chronia.color tag="tagName"/>`. The session stores a built-in color system called Chronia Color, and it's defined through 3 counters and a slider, representing the R, G, B, A values of the color.
 To define a ChroniaColor through session values, based on the same tag, the relative values are: `ChroniaHelper_ChroniaColor_tagName_R` (counter), `ChroniaHelper_ChroniaColor_tagName_G` (counter), `ChroniaHelper_ChroniaColor_tagName_B` (counter), `ChroniaHelper_ChroniaColor_tagName_A` (slider). Not all these values need to be set - if they don't exist, the default will be White (RGBA = 255, 255, 255, 1).
