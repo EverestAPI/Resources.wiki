@@ -311,14 +311,21 @@ It is recommended to read the [official documentation :link:](https://gist.githu
 It is recommended to read the [official documentation :link:](https://github.com/EverestAPI/ModResources/wiki/Brokemia-Helper-Extra-Features) for more exhaustive explanations and examples.
 
 ### Chronia Helper
-* `<chronia.frameIndexFlag>`. Sets up the frames by its sequence, and sets up a flag when certain frame is a match.
-Using the example `<chronia.frameIndexFlag indexes="3,4" flags="flagM"/>`, say that using the vanilla registry `animation`, now the new animation sequence consists of 20 frames of texture 3, then texture 4. And `flagM` will be active when the animation is playing frame `3` or `4` (which refers to texture 3 because there are 20 frames of it at the beginning).
-* `<chronia.textureIndexFlag>`. Reads the texture index. If you set up `<chronia.frameIndexFlag indexes="3,4" flags="flagN"/>` with the example above (where the first 20 frames are the same), flagN will be active when the animation is playing frame 22 (texture 3) and frame 23 (texture 4).
-* `<chronia.color tag="tagName"/>`. The session stores a built-in color system called Chronia Color, and it's defined through 3 counters and a slider, representing the R, G, B, A values of the color.
-To define a ChroniaColor through session values, based on the same tag, the relative values are: `ChroniaHelper_ChroniaColor_tagName_R` (counter), `ChroniaHelper_ChroniaColor_tagName_G` (counter), `ChroniaHelper_ChroniaColor_tagName_B` (counter), `ChroniaHelper_ChroniaColor_tagName_A` (slider). Not all these values need to be set - if they don't exist, the default will be White (RGBA = 255, 255, 255, 1).
-* `<chronia.sessionColor/>`. Uses counters and sliders, and the color does not store in the session. Attributes: `r="counterName"` (red), `g="counterName"` (green), `b="counterName"` (blue), `a="sliderName"` (alpha), from 0 to 255.
+* `<chronia.frameIndexFlag>`. Sets up a flag when certain decal frame is a match.
+In vanilla registry, you can set up the animation sequence by using `animation`, now let's say that you make an animation like:
+`<animation frames="3*20,4"/>`
+By setting up the sequence like this, the new decal animation sequence consists of 20 frames of texture 3 (xxx03.png) and one frame of texture 4 (xxx04.png), a total of 21 frames.
+So if I set up `<chronia.frameIndexFlag indexes="3,4" flags="flagM"/>`, `flagM` will be active when the animation is playing frame 3 and frame 4, which is the 4th and 5th item in the animation sequence (index starts from 0), both of them are using texture 3.
+* `<chronia.textureIndexFlag>`. Sets up a flag when certain decal texture is a match.
+Let's use the same animation sequence set up above, and set up another registry like this: `<chronia.textureIndexFlag indexes="3,4" flags="flagN"/>`
+`flagN` will be active when the animation is using the texture 3 (xxx03.png) and tetxure 4 (xxx04.png), notice that the animation we set up above consists of 20 frames of texture 3 and one frame of texture 4, which means, this animation ONLY contains texture 3 and texture 4, therefore, the `flagN` will always be active!
+* `<chronia.color tag="tagName"/>`. Tint the decal using color session values based on the same tag, the relative values are: `ChroniaHelper_ChroniaColor_tagName_R` (counter, 0 - 255), `ChroniaHelper_ChroniaColor_tagName_G` (counter, 0 - 255), `ChroniaHelper_ChroniaColor_tagName_B` (counter, 0 - 255), `ChroniaHelper_ChroniaColor_tagName_A` (slider, 0 - 1). Not all these values need to be set - if they don't exist, the default will be White (RGBA = 255, 255, 255, 1).
+* `<chronia.sessionColor/>`. Uses counters and sliders, and the color does not store in the session. Attributes: `r="counterName"` (red, 0 - 255), `g="counterName"` (green, 0 - 255), `b="counterName"` (blue, 0 - 255), `a="sliderName"` (alpha, 0 - 1).
 * `<chronia.sessionPosition/>`. Sets the decal position through slider values. Attributes: `x="sliderName"` `y="sliderName"`.
 * `<chronia.sessionScale/>`. Sets the decal scale through slider values. Attributes: `x="sliderName"` `y="sliderName"`.
+
+It is recommended to read the [official documentation :link:](https://github.com/Und3rDragon/ChroniaHelper/wiki/Decal-Registry) for more exhaustive explanations and examples.
+
 ### Frost Helper
 * `<frosthelper.rainbow>`. It makes the decals rainbow.
 * `<frosthelper.decalContainerIgnore>`. Useful to keep other attributes that might break with a decal container.
