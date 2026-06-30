@@ -319,7 +319,7 @@ See also:
 In order to access a private field/property/method in a class, you can use the [CelesteMod.Publicizer package :link:](https://nuget.org/packages/CelesteMod.Publicizer). Simply update your reference to the `Celeste.dll` inside your `.csproj` **and rebuild the project**.
 
 > [!IMPORTANT]
-> Your IDE might complain about not finding the Celeste types. This can usually be resolved by just restarting it / invalidating it's cache.
+> Your IDE might complain about not finding the Celeste types. This can usually be resolved by just restarting it / invalidating its cache.
 
 Then you can simply access everything as if it were public:
 
@@ -331,7 +331,7 @@ someStrawberrySeedObject.sprite = modSprite;
 You might realize that some parts are still not public. Those are part of Everest and are intentionally left alone, to avoid mods depending on Everest-internal behaviour.
 
 
-Alternativly, you can use [DynamicData :link:](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs). For that, create or retrieve the cached DynamicData object, passing it the object you want the access the fields of:
+Alternatively, you can use [DynamicData :link:](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs). For that, create or retrieve the cached DynamicData object, passing it the object you want the access the fields of:
 ```cs
 DynamicData strawberrySeedData = new DynamicData(someStrawberrySeedObject);
 
@@ -354,7 +354,32 @@ strawberrySeedData.Invoke("OnGainLeader");
 strawberrySeedData.Invoke("OnPlayer", player);
 ```
 
-DynamicData can also be used to **"attach" data to any object**. This is done by simply writing to a field that doesn't actually exist in the object `strawberrySeedData.Set("nonExistentField", 42)`. You can then get this field back with `strawberrySeedData.Get<int>("nonExistentField")`. This can be used, for example, to save some data in a hook on an entity, and get it back later when the hook is executed again / in another hook.
+> [!CAUTION]
+> Avoid creating DynamicData with DynamicData.For() repeatedly in hot paths like per-frame hooks, as it can result in significant performance impacts that are hard to notice, especially when done on large objects.
 
-> [!NOTE]
-> DynamicData is slower performance-wise and more annoying to use, so you'll probably want to use the publicizer in most cases.
+## Attaching custom data to objects
+
+While DynamicData can be used to attach custom data to any object, this is not recommended for performance reasons. Instead, it is recommended to use a custom component that you attach to the entity and check for:
+```
+// The component:
+public class CustomDataComponent : Component
+{
+    public int Data;
+
+    public CustomDataComponent(int data) : base(visible: false, active: false) {
+        this.Data = data;
+    }
+}
+
+// Adding the component to e.g. the player:
+if (player.Get<CustomDataComponent>() is null) {
+    player.Add(new CustomDataComponent(5));
+}
+
+// Reading the component:
+if (player.Get<CustomDataComponent>() is CustomDataComponent customData) {
+    int data = customData.Data;
+}
+```
+
+Note that `Entity.Get<T>()` has a linear performance depending on the amount of components of the entity. This is usually acceptable, but alternatively, a [ConditionalWeakTable :link:](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.conditionalweaktable-2?view=net-10.0) can be used for ~constant access time with entities as keys. However, if such a table is made static, you would need to be careful with SpeedrunTool compatibility, so only use it if you must.
