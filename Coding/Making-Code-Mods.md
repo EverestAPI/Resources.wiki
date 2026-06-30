@@ -360,7 +360,7 @@ strawberrySeedData.Invoke("OnPlayer", player);
 ## Attaching custom data to objects
 
 While DynamicData can be used to attach custom data to any object, this is not recommended for performance reasons. Instead, it is recommended to use a custom component that you attach to the entity and check for:
-```
+```cs
 // The component:
 public class CustomDataComponent : Component
 {
