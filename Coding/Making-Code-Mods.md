@@ -7,10 +7,11 @@
 * [Executing code when specific events occur](#executing-code-when-specific-events-occur)
 * [Modifying the game's code](#modifying-the-games-code)
   * [On.Celeste hooks](#onceleste-hooks)
-  * [IL.Celeste hooks](#ilceleste-hooks)
-  * [Hooking coroutines](#hooking-coroutines)
-  * [Changing hook order](#changing-hook-order)
+  * [IL.Celeste hooks (Advanced)](#ilceleste-hooks)
+  * [Hooking coroutines (Advanced)](#hooking-coroutines)
+  * [Changing hook order (Advanced)](#changing-hook-order)
 * [Accessing private fields/properties/methods](#accessing-private-fieldspropertiesmethods)
+* [Attaching custom data to objects](#attaching-custom-data-to-objects)
 
 # Reading the game's code
 Reading the code of compiled programs is made possible through the use of [decompilers :link:](https://en.wikipedia.org/wiki/Decompiler).
@@ -99,7 +100,7 @@ When `Settings.DisableWallJumping` is true, the vanilla code for `Player.WallJum
 It is commonly agreed in the Celeste modding community that On hooks should be declared as static, even if [MonoMod :link:](https://github.com/MonoMod/MonoMod) supports declaring as instance methods. This is because hooks are thought as some "global" modification to a method, regardless of how many or which instances exist of the class that contains the method, consequently, from a code design point of view, static makes the most sense.
 There's also a tiny speed improvement with this since the object that hooks a method does not need to be stored and then retrieved on each call of the hooked method.
 
-## `IL.Celeste` hooks
+## `IL.Celeste` hooks (Advanced)
 
 Those hooks allow modifying the _contents_ of a method. Those are useful when you want to inject or modify code at a specific point in a big method, and don't want to copy-paste the entirety of it in your mod.
 
@@ -188,7 +189,7 @@ The dash attack timer (determining dash length) is now multiplied with an arbitr
 
 **Please note that IL code is slightly different between the XNA and FNA versions, at least on Steam**. Testing IL hooks against both versions is highly recommended.
 
-## Hooking coroutines
+## Hooking coroutines (Advanced)
 
 Coroutines are methods returning `IEnumerator` and containing `yield return xxx` in them. Their name usually ends with "Routine".
 
@@ -268,7 +269,7 @@ dashCoroutineHook.Dispose();
 
 Note that building an IL hook manually is also useful to hook orig_* methods and other methods that are not made available through `IL.Celeste.*`.
 
-## Changing hook order
+## Changing hook order (Advanced)
 
 By default hooks are run in a stack-like fashion, where the first hook that gets applied will be the last to run, and the last hook 
 applied will be the first to run once the target method is called.
@@ -357,7 +358,7 @@ strawberrySeedData.Invoke("OnPlayer", player);
 > [!CAUTION]
 > Avoid creating DynamicData with DynamicData.For() repeatedly in hot paths like per-frame hooks, as it can result in significant performance impacts that are hard to notice, especially when done on large objects.
 
-## Attaching custom data to objects
+# Attaching custom data to objects
 
 While DynamicData can be used to attach custom data to any object, this is not recommended for performance reasons. Instead, it is recommended to use a custom component that you attach to the entity and check for:
 ```cs
