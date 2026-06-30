@@ -787,7 +787,7 @@ This is a large decorative stone that floats in place. It has no gameplay purpos
 <img width="379" height="357" alt="Foreground Debris" src="https://github.com/user-attachments/assets/8a829b09-789f-4bdd-a265-bca932e8ffbf" />
 
 
-###Ghost Player Playback
+### Ghost Player Playback
 
 A monochrome shadow version of Madeline used in vanilla to help tutorialize wavedashes in Farewell. The entity has a parameter which allows picking which tutorial to play (each is a pre-recorded series of madeline's inputs). While custom playbacks are possible, the vanilla options include the 3 tutorials seen in early Event Horizon, as well as those in wavedash.ppt (e.g., the tutorial showing what happens when you press jump too late). This entity is commonly used in combination with the [Playback Billboard](#playback-billboard), but that's only visual.
 
