@@ -7,9 +7,9 @@
 * [Executing code when specific events occur](#executing-code-when-specific-events-occur)
 * [Modifying the game's code](#modifying-the-games-code)
   * [On.Celeste hooks](#onceleste-hooks)
-  * [IL.Celeste hooks (Advanced)](#ilceleste-hooks)
-  * [Hooking coroutines (Advanced)](#hooking-coroutines)
-  * [Changing hook order (Advanced)](#changing-hook-order)
+  * [IL.Celeste hooks (Advanced)](#ilceleste-hooks-advanced)
+  * [Hooking coroutines (Advanced)](#hooking-coroutines-advanced)
+  * [Changing hook order (Advanced)](#changing-hook-order-advanced)
 * [Accessing private fields/properties/methods](#accessing-private-fieldspropertiesmethods)
 * [Attaching custom data to objects](#attaching-custom-data-to-objects)
 
