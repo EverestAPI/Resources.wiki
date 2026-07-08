@@ -271,7 +271,7 @@ Alternatively, you may use the `Collide` class:
 > For colliding with the player, you should use a `PlayerCollider` component, as it's more efficient.  
 > You can read more about components [here](#components).
 
-Here is an example of an entity that deletes any jellies (`Glider`s) that enter its hitbox:
+Here is an example of an entity that deletes any `TheoCrystal`s that enter its hitbox:
 ```cs
 using Celeste.Mod.Entities;
 using Monocle;
@@ -297,14 +297,15 @@ public class ExampleEntity : Entity
         // (read more about components below)
         base.Update();
 
-        // Get the first jelly that collides with our entity, if any
-        // CollideFirst<T>() requires T to be [Tracked], which Glider happens to be
+        // Get the first Theo Crystal that collides with our entity, if any
+        // CollideFirst<T>() requires T to be [Tracked], which TheoCrystal
+        // happens to be
         // (read more about [Tracked] entities below)
-        Glider jelly = CollideFirst<Glider>();
+        TheoCrystal theo = CollideFirst<TheoCrystal>();
 
         // Delete it if we find one
-        if (jelly is not null)
-            jelly.RemoveSelf();
+        if (theo is not null)
+            theo.RemoveSelf();
     }
 }
 ```
