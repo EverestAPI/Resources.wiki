@@ -255,6 +255,60 @@ You can define your own custom colliders by extending the `Collider` class if ne
 
 You can disable collisions with the entity by setting `Collidable` to `false`.
 
+To actually check for collision, you may use the various methods starting with `Collide`, such as...
+- `CollideCheck<T>` - Check for collision against any [**tracked**](#tracked) entity of type `T`
+- `CollideFirst<T>` - Return the first [**tracked**](#tracked) entity of type `T` that collides with your entity, or `null` if none do
+- `CollideAll<T>` - Return all [**tracked**](#tracked) entities of type `T` that collide with your entity, or an empty list if none do
+- ...and more.
+
+Alternatively, you may use the `Collide` class:
+- `Collide.Check` - Check for collision against a given entity or at least one entity from a given collection of entities
+- `Collide.First` - Return the first entity that collides with your entity from a given collection of entities, or `null` if none do
+- `Collide.All` - Return all entities that collide with your entity from a given collection of entities, or an empty list if none do
+- ...and more.
+
+> [!TIP]
+> For colliding with the player, you should use a `PlayerCollider` component, as it's more efficient.  
+> You can read more about components [here](#components).
+
+Here is an example of an entity that deletes any jellies (`Glider`s) that enter its hitbox:
+```cs
+using Celeste.Mod.Entities;
+using Monocle;
+using Microsoft.Xna.Framework;
+
+namespace Celeste.Mod.ExampleMod.Entities;
+
+[CustomEntity("ExampleMod/ExampleEntity")]
+public class ExampleEntity : Entity
+{
+    // ExampleEntity.cs
+    public ExampleEntity(EntityData data, Vector2 offset)
+        : base(data.Position + offset)
+    {
+        // Create an 8x8 collider, offset 4 pixels left and 4 pixels up
+        // (which makes it centered)
+        Collider = new Hitbox(8, 8, -4, -4);
+    }
+
+    public override void Update()
+    {
+        // Remember to call base.Update() to update your entity's components!
+        // (read more about components below)
+        base.Update();
+
+        // Get the first jelly that collides with our entity, if any
+        // CollideFirst<T>() requires T to be [Tracked], which Glider happens to be
+        // (read more about [Tracked] entities below)
+        Glider jelly = CollideFirst<Glider>();
+
+        // Delete it if we find one
+        if (jelly is not null)
+            jelly.RemoveSelf();
+    }
+}
+```
+
 ## Depth / Update and Render Order
 
 You can change the order in which an entity is updated/rendered by changing its `Depth`.  
