@@ -45,7 +45,7 @@ If your bank is in the correct location and Everest cannot find it, even after a
 * Deleting your bank from the banks tab in FMOD
 <img width="300" height="149" alt="image" src="https://github.com/user-attachments/assets/f3f677d4-da7e-434e-b783-d3008e389f33" />
 
-* Creating a new bank (do *not* copy an existing bank! This is usually what causes this particular issue)
+* Creating a new bank (do *not* copy or rename an existing bank! This is usually what causes this particular issue)
 * Re-assigning your event(s) to the newly created bank
 
 ### 3B - Everest cannot find the guids
