@@ -196,7 +196,7 @@ An `int` property can either be a slider, or a button which takes the user to a 
 To make the property a slider, you must give it the `[SettingRange]` attribute to define the allowable range for your setting.  
 You can also specify whether to optimize the slider for large ranges.
 
-To make the property a slider, you must give it the `[SettingNumberInput]` attribute to define the max amount of digits, and whether negatives are valid.  
+To make the property a number input, you must give it the `[SettingNumberInput]` attribute to define the max amount of digits, and whether negatives are valid.  
 By default, negatives are allowed, and the setting can have max `6` digits.
 
 > [!IMPORTANT]
