@@ -32,32 +32,38 @@
 
 ## Getting started for mapping
 
-- Create a folder named after your mod in the Mods folder, for example `Mods/yourmod`
-- Drop your map inside it, in `Mods/yourmod/Maps/yournickname/campaignname/1-yourmap.bin`
+- Create a folder named after your mod in the Mods folder, for example `Mods/yourmodname`
+- Drop your map inside it, in `Mods/yourmodname/Maps/yournickname/campaignname/1-yourmap.bin`
+  - the `yournickname` and `campaignname` folders are created so that the filepath to your map is unique. These two folders do not necessarily have to be your name and your campaign's name, as long as they are unique, but doing it like this is a useful standard.
   - a "campaign" is a group of maps in chapter select. For example, vanilla Celeste is a campaign with 11 chapters (counting Prologue and Epilogue).
   - the `1-` prefix in the bin name will be useful if you want to make a campaign with multiple chapters.
-- Create the `Mods/yourmod/Dialog` folder (:warning: not Dialogue) and create a file named English.txt in it. Add those lines to it:
+- Create the `Mods/yourmodname/Dialog` folder (:warning: not Dialogue) and create a file named English.txt in it. Add those lines to it:
 ```
 yournickname_campaignname= Your Campaign Name
 yournickname_campaignname_1_yourmap= Your Map Name
 ```
-Now, your map should show up in-game in its own category, and have the name you defined in your English.txt. If this doesn't work, double-check the file isn't actually called English.txt.txt. For this, check this box to see the actual file name:
+`yournickname` and `campaignname` should match the folder names you set up earlier, and `1_yourmap` should match your bin's filename. Make sure to replace any spaces (` `), hyphens (`-`), forward slashes (`/`) and plus signs (`+`) with underscores (`_`) in dialog IDs (the part of the line before the = sign). Now, your map should show up in-game in its own category, and have the name you defined in your English.txt. If this doesn't work, double-check the file isn't actually called English.txt.txt. For this, check this box to see the actual file name:
 
 ![hide file extensions](https://github.com/EverestAPI/Resources/assets/52103563/228b1f73-6b38-4f1b-92f3-a589932fa2f5)
 
-- create an [everest.yaml](everest.yaml-Setup) file at `Mods/yourmodname/everest.yaml`. Here is how it should look like:
+- create an [everest.yaml](everest.yaml-Setup) file at `Mods/yourmodname/everest.yaml`.
+
+> [!TIP]
+> If you are creating a map, nowadays Lönn will typically manage your everest.yaml file for you, so you do not need to create one manually.
+
+If you would like to create one manually, here is how it should look like:
 ```yaml
 - Name: YourModName
   Version: 1.0.0
   Dependencies:
     - Name: Everest
-      Version: 1.3000.0
+      Version: 1.6458.0
 ```
-Replace 3000 with the version of Everest you're using, and YourModName with your mod name (it should be unique, and you should not change it once your map is published).
+Replace 6458 with the version of Everest you're using, and **YourModName with your mod name (it should be unique, and you should not change it once your map is published)**.
 
-You are now ready to go and you will be able to add more folders / files to `Mods/yourmod` when you will need to!
+You are now ready to go and you will be able to add more folders / files to `Mods/yourmodname` when you will need to!
 
-To get started and playtest your map quickly, you can also just save your map as a bin file in your Mods folder next to Celeste (`Mods/mymap.bin`). It will appear as "uncategorized" in-game. This is not recommended if you have any plans to share or publish your map, but can be occasionally useful for one-off tests.
+To get started and playtest your map quickly, you can also just save your map as a bin file in your Mods folder next to Celeste (`Mods/mymap.bin`). It will appear as "Uncategorized" in-game. This is **not recommended** if you have any plans to share or publish your map, but can be occasionally useful for one-off tests.
 
 You will need to get a folder structure for your mod as soon as:
 - you want to publish your map, and want to package it in a zip
@@ -79,12 +85,12 @@ Once you compiled your mod, you should get a DLL (often in a `bin/Debug/net452` 
   DLL: Code/mymod.dll
   Dependencies:
     - Name: Everest
-      Version: 1.3000.0
+      Version: 1.6458.0
 ```
 Replace:
-- 3000 with the version of Everest you're using
+- 6458 with the version of Everest you're using
 - YourModName with your mod name (it should be unique, and you should not change it once your map is published)
-- `Code/mymod.dll` with the path to your mod's DLL (for example, here, Everest would expect the DLL to be in `Mods/yourmod/Code/mymod.dll`).
+- `Code/mymod.dll` with the path to your mod's DLL (for example, here, Everest would expect the DLL to be in `Mods/yourmodname/Code/mymod.dll`).
 
 If you are making a helper, **pay particular attention to the version number**, since your mod is going to be used as a dependency: Everest uses [semantic versioning :link:](https://semver.org/). It means that version numbers are on the format MAJOR.MINOR (or MAJOR.MINOR.PATCH), and that **changing MAJOR means you made a change that would break mods depending on your helper**, which you usually don't want.
 
@@ -98,7 +104,7 @@ So, if a mod depends on YourMod 1.3:
 
 ### Adding More Maps
 
-**If you want to make another chapter for your campaign**, just save the map bin in `Mods/yourmodname/Maps/yournickname/yourcampaignname` next to your existing chapter. They will appear next to each other in chapter select.
+**If you want to make another chapter for your campaign**, just save the map bin in `Mods/yourmodname/Maps/yournickname/yourcampaignname` next to your existing chapter. They will appear next to each other in chapter select. The chapters will appear in alphabetical order. If you would like to change the order of the chapters, change the `1-` prefix at the start of each filename.
 
 **If you want to make a B-Side or C-Side for `1-mymap.bin`**, save the map bin next to it, and name it `1-mymap-B.bin` or `1-mymap-C.bin`.
 
@@ -110,22 +116,25 @@ yourname_campaignname_dialogid=
 	[MADELINE left normal]
 	Yay it works!
 ```
-Keep in mind that all your dialog IDs should start with `yourname_campaignname_` to be sure they are unique.
+Keep in mind that all your dialog IDs should start with `yourname_campaignname_` (or similar) to be sure they are unique.
 
-You can also add more languages (for example, `Mods/yourmod/Dialog/French.txt`). If a language does not exist, the game will use English instead.
+You can also add more languages (for example, `Mods/yourmodname/Dialog/French.txt`). If a language does not exist, the game will use English instead.
 
-For more details about how dialogue works, refer to [Adding Custom Dialogue](Adding-Custom-Dialogue).  
+For more details about how dialogue works, refer to [Adding Custom Dialogue](Adding-Custom-Dialogue).
 For a reference for adding custom portraits, see [here](Custom-Portraits)
 
 ### Adding Graphics
 
-All custom graphics go to `Mods/yourmodname/Graphics`. For example,
-- if you want to add decals, drop them in `Mods/yourmod/Graphics/Atlases/Gameplay/decals/yournickname/yourcampaignname/decal.png`. The decal's dimensions should be multiples of 16.
-- if you want to add stylegrounds, drop them in `Mods/yourmod/Graphics/Atlases/Gameplay/bgs/yournickname/yourcampaignname/bg.png`
-- to add Everest custom NPC textures, drop the frames in `Mods/yourmod/Graphics/Atlases/Gameplay/characters/yournickname/yourcampaignname/animXX.png` then use `yournickname/yourcampaignname/anim` in the NPC's properties.
-- to add a custom icon to your map, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areas/yournickname/yourcampaignname/mymapicon.png` and set the "title banner icon" to `areas/yournickname/yourcampaignname/mymapicon` in your map's metadata in Lönn.
+All custom graphics go to `Mods/yourmodname/Graphics`. For example:
+- if you want to add decals, drop them in `Mods/yourmodname/Graphics/Atlases/Gameplay/decals/yournickname/yourcampaignname/decal.png`. The decal's dimensions at the very least should be **even** (multiples of 2) to prevent rendering bugs, but setting the dimensions to multiples of 8 or 16 can be useful depending on your preference. If the filename of the decal ends with a number, the game will think it is part of an animation. If you would like to avoid this, you can use letters at the end instead (like `decalA`, `decalB`, `decalC`, etc.)
+- if you want to add stylegrounds, drop them in `Mods/yourmodname/Graphics/Atlases/Gameplay/bgs/yournickname/yourcampaignname/bg.png`
+- to add Everest custom NPC textures, drop the frames in `Mods/yourmodname/Graphics/Atlases/Gameplay/characters/yournickname/yourcampaignname/animXX.png` then use `yournickname/yourcampaignname/anim` in the NPC's properties.
+- to add a custom icon to your map, drop it in `Mods/yourmodname/Graphics/Atlases/Gui/areas/yournickname/yourcampaignname/mymapicon.png` and set the "title banner icon" to `areas/yournickname/yourcampaignname/mymapicon` in your map's metadata in Lönn.
 
-**You should always have your nickname and campaign name in the path to prevent conflicts.**
+> [!IMPORTANT]
+> You should always have your nickname and campaign name (or another unique identifier) in the path to prevent conflicts.
+>
+> Everest only supports graphics that are in PNG file format. Simply renaming the file extension to PNG is insufficient; you should open the file in an image editor and resave the image as a PNG.
 
 If you are code modding, you can access those textures in code as well: check [Adding Sprites](Adding-Sprites) for more details.
 
@@ -133,19 +142,24 @@ If you are code modding, you can access those textures in code as well: check [A
 
 _Check the [Audio: How Tos](Adding-Custom-Audio) to learn how to make a custom bank file._
 
-Once you built a bank with your custom audio, drop the .bank and .guids.txt file to the `Mods/yourmod/Audio` folder: `Mods/yourmod/Audio/yournickname_yourcampaignname.bank` and `.guids.txt`. Everest will load the bank, and you will be able to use events in it as background music in Lönn, or in code mods.
+Once you built a bank with your custom audio, drop the .bank and .guids.txt file to the `Mods/yourmodname/Audio` folder: `Mods/yourmodname/Audio/yournickname_yourcampaignname.bank` and `yournickname_yourcampaignname.guids.txt`. Everest will load the bank, and you will be able to use events in it as background music in Lönn, or in code mods.
 
 ### Adding Custom Tutorial Ghosts
 
 You can record a tutorial using the mod [Modder's Toolkit :link:](https://gamebanana.com/mods/419764). When the mod is installed, press F12 (the key can be changed in the mod's options) do the action to record, then press it again. You'll find the result in `Celeste/Playbacks/latestCustomRecording.bin`.
 
-Move this file to `Mods/yourmod/Tutorials/yournickname/yourcampaignname/tutorial.bin`. Then, place a "player playback" and set its tutorial to `yournickname/yourcampaignname/tutorial`. The ghost will now replay the action you recorded!
+Move this file to `Mods/yourmodname/Tutorials/yournickname/yourcampaignname/tutorial.bin`. Then, place a "player playback" and set its tutorial to `yournickname/yourcampaignname/tutorial`. The ghost will now replay the action you recorded!
 
 ## Using Helper Mods
 
-When making maps, you can use helper mods: you can find the list [on GameBanana, under the Helpers category :link:](https://gamebanana.com/mods/cats/5081). Just install one of them as you would install any other mod and restart Lönn to access the entities/triggers it provides.
+When making maps, you can use helper mods: you can find the list [on GameBanana, under the Helpers category :link:](https://gamebanana.com/mods/cats/5081). Just install one of them as you would install any other mod and restart both Celeste and Lönn to access the entities/triggers it provides.
 
-When you use something from a helper, you must _add a dependency_ to this helper, to be sure that people that play your map also have it installed. To do that:
+When you use something from a helper, you must _add the helper as a dependency_, to be sure that people that play your map also have it installed.
+
+> [!TIP]
+> If you are creating a map, nowadays Lönn will typically manage your dependencies for you, and you do not need to add them manually.
+
+To add dependencies manually:
 - open the helper's zip, and open its everest.yaml. You should see something like this:
 ```yaml
 - Name: FrostHelper
@@ -210,6 +224,9 @@ _Optional Dependencies were added in Everest 2002._
 
 *   Mod `.zip`s: Best used when using other's mods or when uploading your mod somewhere.
 *   Mod subfolders: Best used for prototyping mods on your own machine.
+
+> [!TIP]
+> Zipping mods is better for performance, as Everest considers a `.zip` as only 1 file to load, compared to an unzipped mod having potentially hundreds of files.
 
 A mod can't contain "submods", unless a code mod loads the "submods" dynamically.
 
