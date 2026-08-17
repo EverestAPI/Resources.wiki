@@ -1383,7 +1383,7 @@ Causes a small text box with the specified dialog ID to appear at the top of the
 
 ### Moon Glitch Background
 
-Causes all stylegrounds with their Tag set to "moon" to be enabled for a short period of time. If "Glitch" is enabled, this will be accompanied by a visual and audio effect. The particular length of time is determined by the Duration parameters. The Stay parameter causes the relevant stylegrounds to stick around once the effect is over.
+Causes all stylegrounds with their Tag set to "blackhole" to be enabled for a short period of time. If "Glitch" is enabled, this will be accompanied by a visual and audio effect. The particular length of time is determined by the Duration parameters. The Stay parameter causes the relevant stylegrounds to stick around once the effect is over.
 
 ### Music
 
