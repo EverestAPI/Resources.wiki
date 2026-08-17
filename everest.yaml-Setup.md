@@ -4,7 +4,7 @@ An everest.yaml is a file within your mod that tells Everest information about y
 
 ## Name
 
-This specifies the name of your mod internally so the update checker can identify your mod between updates. It doesn't have to match the name of your mods zip file, but it does need to be unique and remain consistent between updates, so make sure you get it right. 
+This specifies the name of your mod internally so the update checker can identify your mod between updates. It's considered good practice to prefix whatever name you choose with your username to keep it unique (i.e. `YourUsername_YourModName` instead of just `YourModName`) - if it overlaps with another mod, the duplicate will get downloaded by the update checker instead of yours. It doesn't have to match the name of your mod's zip file, but it does need to be unique and remain consistent between updates, so make sure you get it right. 
 
 ## Version
 
@@ -25,7 +25,7 @@ These dependencies get loaded before your mod only if the user already has them 
 ## An example everest.yaml 
 
 ```yaml
-- Name: YourModName
+- Name: YourUsername_YourModName
   Version: 1.0.0
   DLL: Code/YourCode.dll
   Dependencies:
