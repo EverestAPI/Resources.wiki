@@ -344,7 +344,9 @@ It is recommended to read the [official documentation :link:](https://github.com
 
 ### Mint Chocolate Helper
 * `<mint.clockHand>`.  Specifically designed to make things rotate in a clock hand-like fashion.
-* `<mint.playerDistanceFade>`. Undocumented.
+* `<mint.playerDistanceFade>`. The transparency will be determined by the distance from the player and the specified radio.
+
+It is recommended to read the [official documentation :link:](https://github.com/tart1997/MintChocolateHelper/wiki/Decal-Registry-Attributes) for more exhaustive explanations and examples.
 
 ### Sardine7
 * `<Sardine7_pollution>`. Same as the `smoke` property, but recolored to be greyish.
