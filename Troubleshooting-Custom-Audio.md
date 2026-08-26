@@ -57,7 +57,8 @@ To ensure that Everest can find and use the guids, make sure that:
 ### 3C - Getting the map to find the song
 The music for a map is determined by the song chosen in Map Metadata. Unlike the dropdown provided by Lönn, the song's name will not locate the correct event. Instead, the full "event path" is required.\
 The most straightforward way to get this is to copy it from your guids. Open your guids, and locate your event. Then, copy the entire path beginning with "event:/", then paste into the song field of map metadata.\
-<img width="462" height="62" alt="image" src="https://github.com/user-attachments/assets/2be6d07a-b0da-41e0-85b9-d02351fe976f" />
+<img width="462" height="62" alt="image" src="https://github.com/user-attachments/assets/2be6d07a-b0da-41e0-85b9-d02351fe976f" />\
+Also ensure there are no trailing spaces at the end of the path, these can cause the game to not recognize the event name.
 
 If that still doesn't work, ensure that the map metadata is not being overridden by *room* metadata. If the room's `Song` field is not empty, then it will take precedence over the map metadata's `Song` field.
 
