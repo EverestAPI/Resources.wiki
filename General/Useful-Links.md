@@ -39,7 +39,7 @@ If you want something entirely new, go write a code mod for Everest.
 Great information on how to design good maps.
 
 ### [iamdadbod's Ahorn Tutorials :link:](https://youtube.com/playlist?list=PLBP5_qAilzbjr7DGxatTQbPfftY3LiVA4)
-Basic video guides to Ahorn functionality. Information in these may be out of data, it is recommended to look through the Wiki first.  
+Basic video guides to Ahorn functionality. Information in these may be out of date, it is recommended to look through the Wiki first.  
 :information_source: Most information also applies to using Lönn.
 
 
