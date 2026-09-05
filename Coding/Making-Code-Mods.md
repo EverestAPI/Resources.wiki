@@ -21,7 +21,7 @@ Celeste has been written in C#, and is therefore a .NET assembly. This means tha
 Below is a set of commonly used .NET decompilers.  
 *All of the listed programs are able to export the decompiled source for the game, which can then be opened and browsed with any editor.*
 
-- [**ILSpy** :link:](https://github.com/icsharpcode/ILSpy) *(Windows only)* & [**AvaloniaILSpy** :link:](https://github.com/icsharpcode/AvaloniaILSpy) *(cross-platform)*
+- [**ILSpy** :link:](https://github.com/icsharpcode/ILSpy) *(cross-platform)*
   - Has an addon available to modify the decompilation engine used by Visual Studio to use ILSpy's instead
 
 - [**dnSpy** :link:](https://github.com/dnSpyEx/dnSpy) *(Windows only)*
