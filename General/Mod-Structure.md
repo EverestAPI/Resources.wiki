@@ -42,7 +42,7 @@
 yournickname_campaignname= Your Campaign Name
 yournickname_campaignname_1_yourmap= Your Map Name
 ```
-`yournickname` and `campaignname` should match the folder names you set up earlier, and `1_yourmap` should match your bin's filename. Make sure to replace any spaces (` `), hyphens (`-`), forward slashes (`/`) and plus signs (`+`) with underscores (`_`) in dialog IDs (the part of the line before the = sign). Now, your map should show up in-game in its own category, and have the name you defined in your English.txt. If this doesn't work, double-check the file isn't actually called English.txt.txt. For this, check this box to see the actual file name:
+`yournickname` and `campaignname` should match the folder names you set up earlier, and `1_yourmap` should match your bin's filename. **The `1_` is part of the `.bin` filename as well; if your filename doesn't have a number at the start, you shouldn't have it in your dialog ID!** Make sure to replace any spaces (` `), hyphens (`-`), forward slashes (`/`) and plus signs (`+`) with underscores (`_`) in dialog IDs (the part of the line before the = sign). Now, your map should show up in-game in its own category, and have the name you defined in your English.txt. If this doesn't work, double-check the file isn't actually called English.txt.txt. For this, check this box to see the actual file name:
 
 ![hide file extensions](https://github.com/EverestAPI/Resources/assets/52103563/228b1f73-6b38-4f1b-92f3-a589932fa2f5)
 
