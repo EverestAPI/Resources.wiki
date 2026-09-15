@@ -41,6 +41,9 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## BreadHelper
 - [Wiki :link:](https://github.com/Luke8700/BreadHelper/wiki)
 
+## ChroniaHelper
+- [Wiki :link:](https://github.com/Und3rDragon/ChroniaHelper/wiki)
+
 ## CollabUtils2
 - [Documentation :link:](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/DOCUMENTATION.md)
 
