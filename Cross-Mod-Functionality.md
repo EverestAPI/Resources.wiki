@@ -180,7 +180,7 @@ Here is an example:
 // MyModule.Load()
 // communalHelper -> EverestModuleMetadata from previous section
 // dreamTunnelDashState -> public static FieldInfo
-if (Everest.Loader.TryGetDependency(communalHelper, out EverestModule communalModule) {
+if (Everest.Loader.TryGetDependency(communalHelper, out EverestModule communalModule)) {
   Assembly communalAssembly = communalModule.GetType().Assembly;
   Type dreamTunnelDash = communalAssembly.GetType("Celeste.Mod.CommunalHelper.DashStates.DreamTunnelDash");
   dreamTunnelDashState = dreamTunnelDash.GetField("StDreamTunnelDash", BindingFlags.Public | BindingFlags.Static);
