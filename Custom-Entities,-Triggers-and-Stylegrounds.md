@@ -659,7 +659,7 @@ It allows custom strawberries to be taken into account correctly in the total st
 Here's an example from *Spring Collab 2020*:
 
 ```cs
-[RegisterStrawberry(isTracked: true, blocksNormalCollection: false)]
+[RegisterStrawberry(tracked: true, blocksCollection: false)]
 [CustomEntity("SpringCollab2020/CassetteFriendlyStrawberry")]
 public class CassetteFriendlyStrawberry : Strawberry
 {
