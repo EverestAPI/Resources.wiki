@@ -668,10 +668,10 @@ public class CassetteFriendlyStrawberry : Strawberry
 ```
 
 This attribute has two parameters:
-- `isTracked` - Whether the strawberry should be counted in the maximum berry count, and should show up on the checkpoint card / the pause menu tracker.  
+- `tracked` - Whether the strawberry should be counted in the maximum berry count, and should show up on the checkpoint card / the pause menu tracker.  
   Its checkpoint ID and order will be auto-assigned by Everest in this case.
 
-- `blocksNormalCollection` - Whether the berry has specific collection rules, similarly to golden berries.  
+- `blocksCollection` - Whether the berry has specific collection rules, similarly to golden berries.  
   In this case, it will allow berries behind it in the "berry train" to be collected.
 
 For reference, in vanilla:
