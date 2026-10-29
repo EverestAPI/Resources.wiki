@@ -76,7 +76,7 @@ Dictionary of entity depth values.
 
 ### Editor Tutorials
 
-#### [Video: AverageImposter's Map A-Loenn-g with Me!](https://www.youtube.com/playlist?list=PLnCQQ7SaIgMfl-ytOr_4CbglwzEQ2587f)
+#### [Video: AverageImposter's Map A-Loenn-g with Me! :link:](https://www.youtube.com/playlist?list=PLnCQQ7SaIgMfl-ytOr_4CbglwzEQ2587f)
 
 #### [Video: Lost in Nowhere's Lönn 101 :link:](https://www.youtube.com/playlist?list=PL6zs9BBf3ArgrYqIB6mSAjuaKolU6q1Q-)
 
