@@ -645,6 +645,25 @@ public void CreateIntegerToggleEntry(TextMenu menu, bool inGame)
 >     }
 > }
 > ```
+> 
+> If you still need a reference to the parent `TextMenu` - for example to add a description to an item - insert a `TextMenu` argument in the middle:
+> ```cs
+> public void CreateIntegerToggleEntry(TextMenuExt.SubMenu subMenu, TextMenu menu, bool inGame)
+> {
+>     subMenu.Add(IntegerToggleEntry = new TextMenu.OnOff(
+>         label: Dialog.Clean("MODOPTIONS_EXAMPLEMOD_EXAMPLEMENU_INTEGERTOGGLE"),
+>         on: IntegerToggle == 50
+>     ));
+> 
+>     // Add a description to the toggle we just created
+>     IntegerToggleEntry.AddDescription(subMenu, menu,
+>         Dialog.Clean("MODOPTIONS_EXAMPLEMOD_EXAMPLEMENU_INTEGERTOGGLE_HINT"));
+> 
+>     IntegerToggleEntry.Disabled = !inGame;
+> 
+>     IntegerToggleEntry.Change(newValue => IntegerToggle = newValue ? 50 : 40);
+> }
+> ```
 
 ---
 
