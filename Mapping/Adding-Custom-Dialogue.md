@@ -74,9 +74,7 @@ Example: `MAPAUTHOR_MAPNAME_JUMPDIALOG_1` instead of `Jump1`
 
 `left` is the orientation of the Dialogue Portrait, in this case it would appear on the left side of the Dialogue Box.
 
-`upsidedown` can also be used in combination to flip the Dialogue Portrait upside down.
-
-`flip` can also be used in combination to flip the Dialogue Portrait horizontally.
+Other options, such as `upsidedown`, `flip`, `sigh` and more can also be used in combination to alter the effects or animations of the Dialogue Portrait.
 
 `normal` is what expression the Dialogue Portrait should use. What expressions are available for a specific character, can be seen ingame by using the `portraits` command in the Debug Mode Console.
 
