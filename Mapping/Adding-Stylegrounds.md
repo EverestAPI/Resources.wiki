@@ -49,7 +49,7 @@ This tutorial explains the _entire_ Stylegrounds menu in Lönn and how you are a
 
 # The Stylegrounds menu
 
-The stylegrounds menu is initially empty, and stylegrounds must be added using the _New_ button for the remaining buttons in the styleground window to function. This button will add the type of styleground picked from the dropdown to the button's left. If the dropdown is set to _Based on Current_, the selected styleground will be effectively duplicated.
+The stylegrounds menu can be accessed by going to the top left in Lönn and going to the `Map` dropdown, then selecting `Stylegrounds`. It is initially empty, and stylegrounds must be added using the _New_ button for the remaining buttons in the styleground window to function. This button will add the type of styleground picked from the dropdown to the button's left. If the dropdown is set to _Based on Current_, the selected styleground will be effectively duplicated.
 
 Most settings in a styleground will reset to their default values on pressing _New_, and should thus be set after adding the styleground. To register changes to a styleground, press the _Update_ button. If you don't do this, the changes will be lost if you close the styleground window or select a different styleground.
 
@@ -87,9 +87,8 @@ Below is an image of what they look like, followed by explanations of each of th
 
 ### Texture
 
-Here you enter the path to the image that the parallax should use, relative to the `Graphics/Atlases/Gameplay` atlas.
+Here you enter the path to the image that the parallax should use, relative to the `Graphics/Atlases/Gameplay` or the `Graphics/Atlases/Misc` atlas.
 Typically, you should only use background textures from the vanilla game (like `bgs/10/granny/bg`) or ones you've inserted into your own mod. Avoid reusing backgrounds from existing mods, as that will create unnecessary dependencies.
-There are also four other backgrounds that you can freely use which are not in the `bgs/` folder at all: `purplesunset`, `darkswamp`, `mist` and `northernlights`.
 
 Lönn does not at the time of this writing contain a dropdown for Parallax texture selection. Instead, the entire file path (starting at `bgs/...`) must be typed in manually.  
 In the meantime, however, you can copy and paste vanilla styleground paths from the reference [found here :link:](https://styleground-picker.modded-celeste.com/).
@@ -266,4 +265,4 @@ Tentacles like those in Reflection.
 Setting the side field to down or up will crash the game. This may be useful for emulating something like last screen of the Badeline bossfight in Reflection, where the tentacles move smoothly. However, this effect is not used in the base game - the entity with the same name is used instead.
 
 ### Windsnow
-Used to indicate wind in Golden Ridge. It is best practice to include either this effect or [Stardust](#stardust) in any rooms with wind.
+Used to indicate wind in Golden Ridge and Summit. It is best practice to include either this effect or [Stardust](#stardust) in any rooms with wind.
