@@ -131,9 +131,8 @@ The texts in your dialog file can have special properties. Here are some example
   Optionally, you may include some text after the number (e.g. `{trigger 0 Maddy walks to the right}`). That text won't be parsed, so it merely serves as a comment describing what the coroutine will do (think stage directions).
   `{silent_trigger #}` works the same, but it can be used in the middle of a character's speech without closing the textbox.
 
-If you have Bits And Bolts Helper, you can also use:
+If you're using [bits & bolts](https://gamebanana.com/mods/457887), you can also use:
 - Text with different size: `{^ 1.5}` sets the text size to 150% of normal size. `{/^}` resets the text size to normal (1.0)
-
 
 ## Custom Emotes
 
