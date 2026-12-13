@@ -158,7 +158,7 @@ A common implementation of this check looks like this:
 // communalHelperLoaded -> public static bool 
 EverestModuleMetadata communalHelper = new() {
   Name = "CommunalHelper",
-  Version = new Version(1, 13 ,3)
+  Version = new Version(1, 13, 3)
 };
 
 communalHelperLoaded = Everest.Loader.DependencyLoaded(communalHelper);
